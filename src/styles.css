@@ -504,6 +504,181 @@ button {
   font-size: 12px;
 }
 
+/* ---------- Seasonal home screens ---------- */
+.season-banner {
+  align-self: center;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: -4px 0 0;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font: 700 13px var(--font-ui);
+  text-align: center;
+}
+.season-christmas .season-banner {
+  background: #1f6b3a;
+  color: #fff;
+}
+.season-newyear .season-banner {
+  background: #f0b429;
+  color: #13284f;
+}
+
+.home.season-christmas {
+  position: relative;
+}
+.snow {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 2;
+}
+.snow i {
+  position: absolute;
+  top: -8px;
+  background: #bccbe0;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+.theme-hundred .snow i,
+.theme-oneday .snow i {
+  background: rgba(255, 255, 255, 0.75);
+}
+@keyframes fall-a {
+  50% {
+    transform: translate(8px, 55vh);
+  }
+  100% {
+    transform: translate(0, 110vh);
+  }
+}
+@keyframes fall-b {
+  50% {
+    transform: translate(-8px, 55vh);
+  }
+  100% {
+    transform: translate(0, 110vh);
+  }
+}
+.garland {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: -8px 0 -14px;
+  overflow: visible;
+}
+.bauble {
+  transform-box: fill-box;
+  transform-origin: 50% 0;
+  animation: sway 3.2s ease-in-out infinite;
+}
+@keyframes sway {
+  0%,
+  100% {
+    transform: rotate(-3deg);
+  }
+  50% {
+    transform: rotate(3deg);
+  }
+}
+.season-christmas .btn.wide[data-act="walk"] {
+  position: relative;
+  overflow: hidden;
+}
+/* Pixel snow settled on the walk-out button, dripping over its top edge. */
+.season-christmas .btn.wide[data-act="walk"]::before {
+  content: "";
+  position: absolute;
+  left: 3px;
+  right: 3px;
+  top: 0;
+  height: 7px;
+  pointer-events: none;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 118 4' preserveAspectRatio='none' shape-rendering='crispEdges' fill='%23fff'%3E%3Crect width='118' height='1'/%3E%3Crect x='4' y='1' width='16' height='1'/%3E%3Crect x='28' y='1' width='26' height='1'/%3E%3Crect x='62' y='1' width='12' height='1'/%3E%3Crect x='82' y='1' width='22' height='1'/%3E%3Crect x='108' y='1' width='6' height='1'/%3E%3Crect x='8' y='2' width='6' height='1'/%3E%3Crect x='36' y='2' width='10' height='1'/%3E%3Crect x='88' y='2' width='8' height='1'/%3E%3Crect x='40' y='3' width='3' height='1'/%3E%3Crect x='91' y='3' width='2' height='1'/%3E%3C/svg%3E")
+    0 0 / 100% 100% no-repeat;
+}
+
+.sky {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin: -20px -18px 0;
+  padding: 12px 18px 40px;
+  background: #0d1433;
+  overflow: hidden;
+  --logo-color: #fff;
+  --muted: #b8c2e0;
+}
+.sky > :not(svg) {
+  position: relative;
+}
+.sky .fireworks {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.sky .ground {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 84px;
+}
+.fw {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: burst 2.8s steps(10, end) infinite;
+}
+@keyframes burst {
+  0% {
+    transform: scale(0.1);
+    opacity: 0;
+  }
+  8% {
+    opacity: 1;
+  }
+  60% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.15);
+    opacity: 0;
+  }
+}
+.tw {
+  animation: twinkle 1.6s steps(4, end) infinite;
+}
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.15;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+/*
+ * Still snow would sit over text for good, so it goes. Fireworks pause instead: their negative
+ * delays leave them spread out, mid-burst, behind the logo.
+ */
+@media (prefers-reduced-motion: reduce) {
+  .snow {
+    display: none;
+  }
+  .bauble,
+  .fw,
+  .tw {
+    animation-play-state: paused;
+  }
+}
+
 /* ---------- Scorecard and answers ---------- */
 .card {
   flex: 1;

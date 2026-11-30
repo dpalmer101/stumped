@@ -149,8 +149,18 @@ Run out, Hit wicket.
   shine over the ground in every theme. The first ball's scene opens almost black, and the
   floodlights flicker on 1 second later, before the ball is faced; every ball after starts lit.
   Landing scenes match: their skies and clouds are darkened the same way.
+- **Seasonal home screens** (player's local date), on top of whichever format is chosen; looks only,
+  never questions or scoring:
+  - Christmas Eve to Boxing Day (24–26 December), UK players only (a browser language with region
+    GB, such as en-GB, or the Europe/London time zone): falling pixel snow, a garland of cricket-ball baubles, a holly
+    banner, snow on the walk-out button and a festive quote.
+  - New Year's Eve and New Year's Day: the logo on a night sky with pixel fireworks over a ground and
+    its floodlights, a gold banner naming the year ending or starting, and a New Year quote.
+  - `?theme=christmas-eve|christmas|boxing-day|newyear-eve|newyear` shows one on any day, `?theme=none` hides
+    it, for testing.
 - `prefers-reduced-motion`: replace motion with a short fade + text result. Landing scenes show
-  their last frame with no wipe; at night the floodlights are simply on.
+  their last frame with no wipe; at night the floodlights are simply on. Seasonal snow is hidden and fireworks
+  hold still.
 
 ## 10. Persistence and stats (localStorage)
 
@@ -265,3 +275,4 @@ the anonymous counts in §1.
 - 2026-11-26: A one-time What's new sheet tells returning players about changes to how the game is played (§10a), up to the latest 5; new players skip it. First item: deliveries.
 - 2026-11-27: County questions need at least 16 answers instead of 20, as England has only 18 first-class counties (e.g. one-day cup winners since 1995).
 - 2026-11-28: Easy questions, where nearly any sensible guess is right and the challenge is a rare answer, can have up to about 110 answers when a source keeps a complete list. One goes on each day that hasn't started, from day 7.
+- 2026-11-30: Seasonal home screens for 24–26 December (UK only) and 31 December–1 January (§9), with a `?theme=` override for testing.

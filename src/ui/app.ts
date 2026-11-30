@@ -16,6 +16,7 @@ import { createMatcher, type Matcher, normalise } from "../engine/match";
 import { type NewsItem, newsIds, unseenNews } from "../engine/news";
 import { isNight } from "../engine/night";
 import { puzzleDate, puzzleNumber, questionIdsFor, scheduleHasWrapped } from "../engine/puzzle";
+import { isUk, parseSeasonOverride, seasonDay, seasonOf } from "../engine/season";
 import { shareText } from "../engine/share";
 import {
   type BallMark,
@@ -40,6 +41,7 @@ import { Sound } from "./audio";
 import { bowledBall } from "./pixels";
 import { pickQuote } from "./quotes";
 import { duckSvg, Pitch, sceneSvg } from "./scene";
+import { bannerHtml, garlandHtml, SEASON_QUOTES, skyArt, snowHtml } from "./season";
 import { THEMES } from "./themes";
 
 type View = "home" | "play" | "scorecard" | "answers" | "archive";
@@ -254,6 +256,14 @@ export class App {
   private loadedPuzzle = 0;
   /** A new one each page load, not each redraw. */
   private readonly quote = pickQuote();
+  /** `?theme=christmas` and friends: a season's home screen on any day, for testing. */
+  private readonly seasonOverride = parseSeasonOverride(
+    new URLSearchParams(location.search).get("theme"),
+  );
+  private readonly inUk = isUk(
+    navigator.languages?.length ? navigator.languages : [navigator.language],
+    Intl.DateTimeFormat().resolvedOptions().timeZone,
+  );
   /** Pending long press on the innings total. */
   private holdTimer = 0;
   /**
@@ -693,11 +703,18 @@ export class App {
       const t = THEMES[k];
       return `<button data-theme="${k}" aria-pressed="${k === this.saved.theme}" style="background:${t.swatch[0]};box-shadow:inset 0 -6px ${t.swatch[1]}">${t.label}<small>${t.blurb}</small></button>`;
     }).join("");
-    return `<main class="home"><h1 class="big logo" aria-label="Stumped">${[..."Stumped"].map((l) => `<span class="l" aria-hidden="true">${l}</span>`).join("")}</h1><div class="date">#${this.innings.puzzle} · ${date}</div>
+    const now = new Date();
+    const day = seasonDay(now, this.inUk, this.seasonOverride);
+    const season = day && seasonOf(day);
+    const [quote, by] = season ? SEASON_QUOTES[season] : this.quote;
+    let top = `<h1 class="big logo" aria-label="Stumped">${[..."Stumped"].map((l) => `<span class="l" aria-hidden="true">${l}</span>`).join("")}</h1><div class="date">#${this.innings.puzzle} · ${date}</div>${day ? bannerHtml(day, now) : ""}`;
+    if (season === "christmas") top = `${snowHtml()}${garlandHtml()}${top}`;
+    if (season === "newyear") top = `<div class="sky">${skyArt()}${top}</div>`;
+    return `<main class="home${season ? ` season-${season}` : ""}">${top}
       <ul><li>1 over, 6 questions</li><li>Right answers get you runs</li><li>The rarer the answers, the bigger the shot</li></ul>
       <div class="cat" id="formats-label">Choose your format</div>
       <div class="formats" role="group" aria-labelledby="formats-label">${formats}</div>
-      <figure class="quote"><blockquote>“${this.quote[0]}”</blockquote><figcaption>${this.quote[1]}</figcaption></figure>
+      <figure class="quote"><blockquote>“${quote}”</blockquote><figcaption>${by}</figcaption></figure>
       <div class="grow"></div><button class="btn wide" data-act="walk"${this.beforeLaunch() ? " disabled" : ""}>${cta}</button>
       <div class="home-links"><button class="btn ghost" data-act="help">How to play</button>${
         this.beforeLaunch() ? "" : `<button class="btn ghost" data-act="archive">Archive</button>`

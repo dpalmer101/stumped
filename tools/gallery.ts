@@ -34,6 +34,8 @@ const GIF_H = 238;
 
 const SCREENS = [
   ["home", "Home"],
+  ["christmas", "Home at Christmas"],
+  ["newyear", "Home at New Year"],
   ["help", "How to play"],
   ["news", "What's new"],
   ["ready", "Ball one, ready"],
@@ -124,6 +126,13 @@ async function innings(
 async function screens(browser: Browser, theme: ThemeKey) {
   const page = await open(browser, theme, STILL);
   await still(page, theme, "home");
+  const home = page.url();
+  for (const season of ["christmas", "newyear"] as const) {
+    await page.goto(`${home}?theme=${season}`);
+    await page.locator(".season-banner").waitFor();
+    await still(page, theme, season);
+  }
+  await page.goto(home);
   await page.getByRole("button", { name: "How to play" }).click();
   await page.locator("#htp-title").waitFor();
   await still(page, theme, "help");

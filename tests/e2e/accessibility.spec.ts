@@ -55,6 +55,12 @@ for (const theme of THEMES) {
     await audit(page, "what's new");
     await page.getByRole("button", { name: "Got it" }).click();
     await audit(page, "home");
+    for (const season of ["christmas", "newyear"]) {
+      await page.goto(`./?theme=${season}`);
+      await expect(page.locator(".season-banner")).toBeVisible();
+      await audit(page, `home at ${season}`);
+    }
+    await page.goto("./");
 
     await page.getByRole("button", { name: "Walk out to bat" }).click();
     await audit(page, "ready");

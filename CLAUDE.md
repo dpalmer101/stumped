@@ -6,6 +6,8 @@ Daily cricket knowledge game, static site on GitHub Pages.
 - **Acceptance criteria — check every change against [docs/CRITERIA.md](docs/CRITERIA.md) before committing.**
 - Tech choices: [docs/TECH.md](docs/TECH.md)
 - Question content process: [docs/CONTENT.md](docs/CONTENT.md)
+- Recipes for common tasks (questions, re-balancing, seasonal themes): [docs/HOW_TO.md](docs/HOW_TO.md).
+  Keep it current when a process it describes changes.
 
 Rules:
 

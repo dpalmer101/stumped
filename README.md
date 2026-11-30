@@ -18,6 +18,8 @@ answers go for six or out of the ground; run out of time and you're out.
 
 See [docs/REQUIREMENTS.md](docs/REQUIREMENTS.md) for how it plays, [docs/CRITERIA.md](docs/CRITERIA.md) for the
 acceptance criteria and [docs/CONTENT.md](docs/CONTENT.md) for how questions are written and checked.
+[docs/HOW_TO.md](docs/HOW_TO.md) has step-by-step recipes for common jobs, such as adding questions or
+a seasonal theme.
 
 ## Privacy
 

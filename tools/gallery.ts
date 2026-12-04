@@ -17,6 +17,7 @@ import {
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { type Browser, chromium, type Page } from "@playwright/test";
+import { IDLE_KINDS, IDLE_MS, type IdleKind } from "../src/engine/idle";
 import type { Question, Tier } from "../src/engine/types";
 import { THEME_KEYS, type ThemeKey } from "../src/storage";
 import { THEMES } from "../src/ui/themes";
@@ -60,6 +61,13 @@ const SCORES: { tier: Tier | "out"; label: string }[] = [
   { tier: "out", label: "Out" },
 ];
 const RECORD_MS = 4000;
+const IDLES: Record<IdleKind, string> = {
+  pigeons: "Pigeons drop in",
+  roller: "The groundsman's roller",
+  ball: "A ball comes back",
+  wave: "Mexican wave",
+  dog: "A dog on the pitch",
+};
 // Held on the last frame so the end can be seen before the GIF loops.
 const HOLD_MS = 1500;
 
@@ -222,9 +230,12 @@ async function record(page: Page, act: () => Promise<void>, ms: number): Promise
   return frames;
 }
 
-/** Turns frames into a GIF of the scene, keeping each frame's real timing. */
-async function gif(page: Page, frames: Frame[], out: string) {
-  const box = await page.locator(".scene").boundingBox();
+/**
+ * Turns frames into a GIF of the scene, keeping each frame's real timing. `whole` takes the whole
+ * screen at half size instead, for the scenes that cross the home screen.
+ */
+async function gif(page: Page, frames: Frame[], out: string, whole = false) {
+  const box = whole ? { y: 0, height: SIZE.height } : await page.locator(".scene").boundingBox();
   if (!box || !frames[0]) throw new Error(`Nothing to record for ${out}`);
   const tmp = mkdtempSync(join(tmpdir(), "stumped-gif-"));
   try {
@@ -239,13 +250,15 @@ async function gif(page: Page, frames: Frame[], out: string) {
     writeFileSync(join(tmp, "list.txt"), list.join("\n"));
     // Screencast frames needn't match the page's pixel ratio; a PNG's width is at byte 16.
     const scale = Buffer.from(frames[0].data, "base64").readUInt32BE(16) / SIZE.width;
-    const top = Math.max(0, box.y + box.height / 2 - GIF_H / 2);
-    const crop = [SIZE.width, GIF_H, 0, top].map((n) => Math.round(n * scale)).join(":");
+    const h = whole ? SIZE.height : GIF_H;
+    const top = Math.max(0, box.y + box.height / 2 - h / 2);
+    const crop = [SIZE.width, h, 0, top].map((n) => Math.round(n * scale)).join(":");
+    const half = whole ? `,scale=${SIZE.width / 2}:${SIZE.height / 2}:flags=neighbor` : "";
     ffmpeg(
       ...["-f", "concat", "-safe", "0"],
       ...["-i", join(tmp, "list.txt")],
       "-vf",
-      `crop=${crop},split[a][b];[a]palettegen=stats_mode=diff[p];[b][p]paletteuse=dither=none`,
+      `crop=${crop}${half},split[a][b];[a]palettegen=stats_mode=diff[p];[b][p]paletteuse=dither=none`,
       ...["-fps_mode", "vfr", out],
     );
   } finally {
@@ -283,6 +296,29 @@ async function floodlights(browser: Browser, theme: ThemeKey) {
   await page.context().close();
 }
 
+/** Sits on the home screen for each scene in turn: one round shows every one. */
+async function idles(browser: Browser, theme: ThemeKey) {
+  const page = await open(browser, theme, { size: SIZE, motion: "no-preference" });
+  await page.getByRole("heading", { name: "Stumped" }).waitFor();
+  const seen = new Set<string>();
+  for (const _ of IDLE_KINDS) {
+    let kind = "";
+    const frames = await record(
+      page,
+      async () => {
+        await page.clock.fastForward(IDLE_MS);
+        kind = (await page.locator(".idle").getAttribute("data-idle")) ?? "";
+      },
+      RECORD_MS,
+    );
+    await page.locator(".idle").waitFor({ state: "detached" });
+    if (!(kind in IDLES) || seen.has(kind)) throw new Error(`Unexpected home scene ${kind}`);
+    seen.add(kind);
+    await gif(page, frames, join(DIR, file(theme, `idle-${kind}`, "gif")), true);
+  }
+  await page.context().close();
+}
+
 function doc(): string {
   const row = (label: string, name: string, ext: "png" | "gif") =>
     `| **${label}** | ${THEME_KEYS.map(
@@ -306,6 +342,11 @@ function doc(): string {
     head,
     ...SCORES.map((s) => row(s.label, s.tier, "gif")),
     row("Floodlights on", "floodlights", "gif"),
+    "",
+    "## On the home screen, a minute in",
+    "",
+    head,
+    ...IDLE_KINDS.map((k) => row(IDLES[k], `idle-${k}`, "gif")),
     "",
   ].join("\n");
 }
@@ -332,6 +373,7 @@ try {
       if (!stills) {
         for (const { tier } of SCORES) await score(browser, theme, tier);
         await floodlights(browser, theme);
+        await idles(browser, theme);
       }
       console.log(`Captured ${theme}`);
     }

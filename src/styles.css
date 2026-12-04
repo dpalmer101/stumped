@@ -528,6 +528,19 @@ button {
 .home.season-christmas {
   position: relative;
 }
+/* The minute-on-home scenes (src/ui/idle.ts): over the page, under any sheet. */
+.idle {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 5;
+}
+.idle svg {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
 .snow {
   position: absolute;
   inset: 0;

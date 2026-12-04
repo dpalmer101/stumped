@@ -158,9 +158,15 @@ Run out, Hit wicket.
     its floodlights, a gold banner naming the year ending or starting, and a New Year quote.
   - `?theme=christmas-eve|christmas|boxing-day|newyear-eve|newyear` shows one on any day, `?theme=none` hides
     it, for testing.
+- **A minute on the home screen:** after a full minute on it (tab in front, no sheet open), a
+  short pixel scene of 2–4 seconds crosses the screen, then another each minute after: pigeons
+  drop in, the groundsman's roller, a ball comes back, a Mexican wave, a dog on the pitch. Every
+  format gets all five in its own colours. They come round in a shuffled order, each once before any
+  repeats, and never the same one twice running. Leaving home or putting the tab in the background
+  starts the minute again. Looks only; never in the way of a tap.
 - `prefers-reduced-motion`: replace motion with a short fade + text result. Landing scenes show
   their last frame with no wipe; at night the floodlights are simply on. Seasonal snow is hidden and fireworks
-  hold still.
+  hold still. Nothing crosses the home screen.
 
 ## 10. Persistence and stats (localStorage)
 
@@ -276,3 +282,4 @@ the anonymous counts in §1.
 - 2026-11-27: County questions need at least 16 answers instead of 20, as England has only 18 first-class counties (e.g. one-day cup winners since 1995).
 - 2026-11-28: Easy questions, where nearly any sensible guess is right and the challenge is a rare answer, can have up to about 110 answers when a source keeps a complete list. One goes on each day that hasn't started, from day 7.
 - 2026-11-30: Seasonal home screens for 24–26 December (UK only) and 31 December–1 January (§9), with a `?theme=` override for testing.
+- 2026-12-04: After a minute on the home screen a short pixel scene crosses it, one of five in turn (§9); never with reduced motion.

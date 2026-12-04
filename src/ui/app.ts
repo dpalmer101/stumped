@@ -38,6 +38,7 @@ import {
 } from "../engine/types";
 import { browserStore, load, readRaw, type Saved, STORAGE_KEY, save, THEME_KEYS } from "../storage";
 import { Sound } from "./audio";
+import { HomeIdle } from "./idle";
 import { bowledBall } from "./pixels";
 import { pickQuote } from "./quotes";
 import { duckSvg, Pitch, sceneSvg } from "./scene";
@@ -274,6 +275,15 @@ export class App {
   private archiveCounts = false;
   /** The newer deploy that's live, to reload into when it won't interrupt play. */
   private updateReady: string | null = null;
+  private readonly idle = new HomeIdle(
+    () => this.saved.theme,
+    () =>
+      this.view === "home" &&
+      document.visibilityState === "visible" &&
+      // The loading and error screens are "home" too, without the home screen's content.
+      !!this.root.querySelector(".home .formats") &&
+      !this.root.querySelector(".sheet"),
+  );
 
   constructor(
     private readonly root: HTMLElement,
@@ -294,9 +304,10 @@ export class App {
       if (e.key === STORAGE_KEY && this.loadedPuzzle && !this.busy && this.sync()) this.render();
     });
     document.addEventListener("visibilitychange", () => {
-      if (document.visibilityState !== "visible") return;
+      if (document.visibilityState !== "visible") return this.idle.stop();
       this.checkDay();
       void this.checkForUpdate();
+      if (this.view === "home" && !this.root.querySelector(".sheet")) this.idle.start();
     });
     window.setInterval(() => void this.checkForUpdate(), UPDATE_CHECK_MS);
     window.setInterval(() => this.checkDay(), 30_000);
@@ -487,6 +498,7 @@ export class App {
     const retry =
       puzzle === undefined ? 'data-act="retry"' : `data-act="play-day" data-day="${puzzle}"`;
     this.root.classList.remove("live");
+    this.idle.stop();
     this.root.innerHTML = `<main class="home"><p class="loading" role="alert">Couldn't load ${what}. Check your connection.</p>
       <button class="btn wide" ${retry}>Try again</button></main>`;
   }
@@ -650,6 +662,9 @@ export class App {
     else if (this.view === "scorecard") this.renderScorecard();
     else if (this.view === "archive") this.root.innerHTML = this.archiveHtml();
     else this.root.innerHTML = this.answersHtml();
+    // A sheet over home stops the minute; closing it starts a fresh one.
+    if (this.view === "home" && !this.root.querySelector(".sheet")) this.idle.start();
+    else this.idle.stop();
   }
 
   private scoreHtml() {

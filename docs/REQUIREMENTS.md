@@ -287,3 +287,4 @@ the anonymous counts in §1.
 - 2026-11-30: Seasonal home screens for 24–26 December (UK only) and 31 December–1 January (§9), with a `?theme=` override for testing.
 - 2026-12-04: After a minute on the home screen a short pixel scene crosses it, one of five in turn (§9); never with reduced motion.
 - 2026-12-07: From day 17, typo tolerance won't turn another real name into an answer: a guess at least as close to a different name of the same kind elsewhere in the bank, or listed on the question ("Mohammad Asif" for "Mohammad Amir", "Women's T20 World Cup" in a men's question), is refused. The day files carry these decoys; days 1–16 had started, so they match as before.
+- 2026-12-07: England may have two questions a day (other countries still one), as the quiz leans towards English cricket. Days 17 on were re-dealt with the rule, running to day 29.

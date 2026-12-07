@@ -61,6 +61,13 @@ describe("dayProblems", () => {
     expect(dayProblems(day, { countryRule: false })).toEqual([]);
   });
 
+  it("allows two questions about England, the quiz's home side", () => {
+    const england = (n: number) =>
+      varied.map((x, i) => ({ ...x, tags: [...x.tags, ...((i < n ? ["england"] : []) as Tag[])] }));
+    expect(dayProblems(england(2))).toEqual([]);
+    expect(dayProblems(england(3))).toEqual(["3 questions about england"]);
+  });
+
   it("allows one women's cricket question, not counting ones open to men's answers too", () => {
     const tagged = (second: Tag[]) => varied.map((x, i) => (i === 1 ? { ...x, tags: second } : x));
     expect(dayProblems(tagged(["women", "odi"]))).toEqual(["2 women's cricket questions"]);
@@ -104,9 +111,16 @@ describe("allocate", () => {
   });
 
   it("keeps questions about the same country on different days", () => {
-    const tagged = pool.map((x, i) => (i < 2 ? { ...x, tags: [...x.tags, "england" as Tag] } : x));
+    const tagged = pool.map((x, i) => (i < 2 ? { ...x, tags: [...x.tags, "india" as Tag] } : x));
     for (const day of allocate(tagged, 2)) {
-      expect(day.filter((x) => x.tags.includes("england"))).toHaveLength(1);
+      expect(day.filter((x) => x.tags.includes("india"))).toHaveLength(1);
+    }
+  });
+
+  it("puts at most two England questions on a day", () => {
+    const tagged = pool.map((x, i) => (i < 4 ? { ...x, tags: [...x.tags, "england" as Tag] } : x));
+    for (const day of allocate(tagged, 2)) {
+      expect(day.filter((x) => x.tags.includes("england"))).toHaveLength(2);
     }
   });
 

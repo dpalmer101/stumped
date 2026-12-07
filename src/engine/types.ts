@@ -29,7 +29,7 @@ export type AnswerType =
   | "ground"
   | "other";
 
-/** Country tags: a day has at most one question about each (see docs/CONTENT.md). */
+/** Country tags: a day has at most one question about each, two for England (see docs/CONTENT.md). */
 const COUNTRY_TAGS = [
   "england",
   "india",

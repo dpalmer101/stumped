@@ -13,7 +13,7 @@ const MAX_GENERAL = 2;
 const WEEK = 7;
 const MAX_CATEGORY_PER_WEEK = 2;
 export const REUSE_AFTER_DAYS = 30;
-/** Days 1–4 were played before the one-question-per-country rule, so they keep their clashes. */
+/** Days 1–4 were played before the country rule, so they keep their clashes. */
 export const COUNTRY_RULE_FROM_DAY = 5;
 /** Days 1–3 were played before the one-women's-question rule. */
 export const WOMEN_RULE_FROM_DAY = 4;
@@ -23,13 +23,15 @@ const isGeneral = (q: Question) => q.tags.includes("general");
 /** Women's cricket only; questions open to men's and women's answers don't count. */
 const isWomens = (q: Question) => q.tags.includes("women") && !q.tags.includes("men");
 const countries = (q: Question) => q.tags.filter((t) => COUNTRIES.includes(t));
-const sharesCountry = (a: Question, b: Question) =>
-  countries(a).some((c) => countries(b).includes(c));
+/** The quiz leans towards English cricket, so England may have two questions a day. */
+const maxOfCountry = (c: Tag) => (c === "england" ? 2 : 1);
+const countryFull = (day: Question[], q: Question) =>
+  countries(q).some((c) => day.filter((d) => d.tags.includes(c)).length >= maxOfCountry(c));
 
 function fitsDay(day: Question[], q: Question): boolean {
   if (day.length >= BALLS_PER_INNINGS) return false;
   if (day.some((d) => d.category === q.category)) return false;
-  if (day.some((d) => sharesCountry(d, q))) return false;
+  if (countryFull(day, q)) return false;
   if (day.filter((d) => d.answerType === q.answerType).length >= maxOfType(q.answerType))
     return false;
   if (isGeneral(q) && day.filter(isGeneral).length >= MAX_GENERAL) return false;
@@ -70,7 +72,7 @@ export function dayProblems(
   if (countryRule) {
     for (const c of COUNTRIES) {
       const n = day.filter((q) => q.tags.includes(c)).length;
-      if (n > 1) problems.push(`${n} questions about ${c}`);
+      if (n > maxOfCountry(c)) problems.push(`${n} questions about ${c}`);
     }
   }
   for (const type of new Set(day.map((q) => q.answerType))) {

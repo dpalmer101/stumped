@@ -104,8 +104,9 @@ Run out, Hit wicket.
 - Case-, accent- and punctuation-insensitive; ignores leading "the", treats `&` as `and`,
   collapses whitespace.
 - Each answer has a display name and optional aliases (e.g. "MCG", "Melbourne Cricket Ground").
-- **Players**: surname alone is accepted if it is unique among that question's answers;
-  otherwise the player needs a fuller name (e.g. "M Waugh" vs "S Waugh").
+- **Players**: surname alone is accepted if it is unique among that question's answers and no
+  decoy (below) shares it; otherwise the player needs a fuller name (e.g. "M Waugh" vs "S Waugh",
+  or "Tom Curran" when Sam Curran is a decoy).
 - **Typos**: a guess within edit distance 1 (names 5–8 chars) or 2 (9+ chars) of exactly one
   answer or alias is accepted. Ambiguous or short guesses must match exactly.
   From day 17, a typo guess is refused when it's at least as close to another real name (from
@@ -287,4 +288,5 @@ the anonymous counts in §1.
 - 2026-11-30: Seasonal home screens for 24–26 December (UK only) and 31 December–1 January (§9), with a `?theme=` override for testing.
 - 2026-12-04: After a minute on the home screen a short pixel scene crosses it, one of five in turn (§9); never with reduced motion.
 - 2026-12-07: From day 17, typo tolerance won't turn another real name into an answer: a guess at least as close to a different name of the same kind elsewhere in the bank, or listed on the question ("Mohammad Asif" for "Mohammad Amir", "Women's T20 World Cup" in a men's question), is refused. The day files carry these decoys; days 1–16 had started, so they match as before.
+- 2026-12-07: A surname alone no longer counts when a decoy shares it ("Curran" when Tom is the answer and Sam is a decoy). Days 17 on run to 31 December (day 38).
 - 2026-12-07: England may have two questions a day (other countries still one), as the quiz leans towards English cricket. Days 17 on were re-dealt with the rule, running to day 29.

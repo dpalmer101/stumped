@@ -1,0 +1,5429 @@
+[
+  {
+    "id": "county-championship-runners-up-1980-2026",
+    "prompt": "Name a county that finished runner-up in the County Championship (Division One from 2000) between 1980 and 2026",
+    "category": "Championship runners-up",
+    "answerType": "county",
+    "tags": [
+      "men",
+      "domestic",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_official_County_Championship_winners"
+    ],
+    "metrics": [
+      {
+        "label": "Runner-up finishes, 1980–2026",
+        "rarerWhen": "lower"
+      },
+      {
+        "label": "Most recent runner-up finish",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 0
+    },
+    "delivery": "Reverse swing",
+    "answers": [
+      {
+        "name": "Lancashire",
+        "aliases": [
+          "Lancs"
+        ],
+        "wiki": "Lancashire County Cricket Club",
+        "values": [
+          9,
+          2022
+        ],
+        "verified": {
+          "wiki": "Lancashire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1e1aoj2"
+        },
+        "views": 61400,
+        "tier": "single"
+      },
+      {
+        "name": "Somerset",
+        "wiki": "Somerset County Cricket Club",
+        "values": [
+          7,
+          2026
+        ],
+        "verified": {
+          "wiki": "Somerset County Cricket Club",
+          "date": "2026-12-07",
+          "key": "9fxunb"
+        },
+        "views": 60353,
+        "tier": "single"
+      },
+      {
+        "name": "Warwickshire",
+        "aliases": [
+          "Warks"
+        ],
+        "wiki": "Warwickshire County Cricket Club",
+        "values": [
+          4,
+          2014
+        ],
+        "verified": {
+          "wiki": "Warwickshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1igjn97"
+        },
+        "views": 54426,
+        "tier": "two"
+      },
+      {
+        "name": "Kent",
+        "wiki": "Kent County Cricket Club",
+        "values": [
+          4,
+          2004
+        ],
+        "verified": {
+          "wiki": "Kent County Cricket Club",
+          "date": "2026-12-07",
+          "key": "g2n93r"
+        },
+        "views": 43110,
+        "tier": "four"
+      },
+      {
+        "name": "Hampshire",
+        "aliases": [
+          "Hants"
+        ],
+        "wiki": "Hampshire County Cricket Club",
+        "values": [
+          3,
+          2024
+        ],
+        "verified": {
+          "wiki": "Hampshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1jvaj07"
+        },
+        "views": 59305,
+        "tier": "single"
+      },
+      {
+        "name": "Essex",
+        "wiki": "Essex County Cricket Club",
+        "values": [
+          3,
+          2023
+        ],
+        "verified": {
+          "wiki": "Essex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "nsh8nb"
+        },
+        "views": 39137,
+        "tier": "four"
+      },
+      {
+        "name": "Middlesex",
+        "aliases": [
+          "Middx"
+        ],
+        "wiki": "Middlesex County Cricket Club",
+        "values": [
+          3,
+          2015
+        ],
+        "verified": {
+          "wiki": "Middlesex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1yf3yir"
+        },
+        "views": 48247,
+        "tier": "two"
+      },
+      {
+        "name": "Nottinghamshire",
+        "aliases": [
+          "Notts"
+        ],
+        "wiki": "Nottinghamshire County Cricket Club",
+        "values": [
+          3,
+          2009
+        ],
+        "verified": {
+          "wiki": "Nottinghamshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "19l7pt5"
+        },
+        "views": 50492,
+        "tier": "two"
+      },
+      {
+        "name": "Surrey",
+        "wiki": "Surrey County Cricket Club",
+        "values": [
+          2,
+          2025
+        ],
+        "verified": {
+          "wiki": "Surrey County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1in5iqj"
+        },
+        "views": 69472,
+        "tier": "single"
+      },
+      {
+        "name": "Leicestershire",
+        "aliases": [
+          "Leics"
+        ],
+        "wiki": "Leicestershire County Cricket Club",
+        "values": [
+          2,
+          1994
+        ],
+        "verified": {
+          "wiki": "Leicestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "pxmhb7"
+        },
+        "views": 33236,
+        "tier": "six"
+      },
+      {
+        "name": "Yorkshire",
+        "aliases": [
+          "Yorks"
+        ],
+        "wiki": "Yorkshire County Cricket Club",
+        "values": [
+          1,
+          2013
+        ],
+        "verified": {
+          "wiki": "Yorkshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "16vqzl5"
+        },
+        "views": 69567,
+        "tier": "two"
+      },
+      {
+        "name": "Durham",
+        "wiki": "Durham County Cricket Club",
+        "values": [
+          1,
+          2007
+        ],
+        "verified": {
+          "wiki": "Durham County Cricket Club",
+          "date": "2026-12-07",
+          "key": "118ppx7"
+        },
+        "views": 50017,
+        "tier": "four"
+      },
+      {
+        "name": "Derbyshire",
+        "aliases": [
+          "Derbys"
+        ],
+        "wiki": "Derbyshire County Cricket Club",
+        "values": [
+          1,
+          1996
+        ],
+        "verified": {
+          "wiki": "Derbyshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1hsqtue"
+        },
+        "views": 32483,
+        "tier": "ootg"
+      },
+      {
+        "name": "Worcestershire",
+        "aliases": [
+          "Worcs"
+        ],
+        "wiki": "Worcestershire County Cricket Club",
+        "values": [
+          1,
+          1993
+        ],
+        "verified": {
+          "wiki": "Worcestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1bkjz9l"
+        },
+        "views": 33199,
+        "tier": "six"
+      },
+      {
+        "name": "Gloucestershire",
+        "aliases": [
+          "Glos",
+          "Gloucs"
+        ],
+        "wiki": "Gloucestershire County Cricket Club",
+        "values": [
+          1,
+          1986
+        ],
+        "verified": {
+          "wiki": "Gloucestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1j2telb"
+        },
+        "views": 40101,
+        "tier": "six"
+      },
+      {
+        "name": "Sussex",
+        "wiki": "Sussex County Cricket Club",
+        "values": [
+          1,
+          1981
+        ],
+        "verified": {
+          "wiki": "Sussex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "75ehxb"
+        },
+        "views": 45021,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "championship-top-run-scorer-counties-1970-2026",
+    "prompt": "Name a county whose batter scored the most runs in a County Championship season between 1970 and 2026",
+    "category": "Top run-scorer's county",
+    "answerType": "county",
+    "tags": [
+      "men",
+      "domestic",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_official_County_Championship_winners"
+    ],
+    "metrics": [
+      {
+        "label": "Seasons with the leading run-scorer, 1970–2026",
+        "rarerWhen": "lower"
+      },
+      {
+        "label": "Most recent such season",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Knuckle ball",
+    "answers": [
+      {
+        "name": "Surrey",
+        "wiki": "Surrey County Cricket Club",
+        "values": [
+          7,
+          2025
+        ],
+        "verified": {
+          "wiki": "Surrey County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1in5iqj"
+        },
+        "views": 69472,
+        "tier": "single"
+      },
+      {
+        "name": "Somerset",
+        "wiki": "Somerset County Cricket Club",
+        "values": [
+          7,
+          2012
+        ],
+        "verified": {
+          "wiki": "Somerset County Cricket Club",
+          "date": "2026-12-07",
+          "key": "9fxunb"
+        },
+        "views": 60353,
+        "tier": "single"
+      },
+      {
+        "name": "Worcestershire",
+        "aliases": [
+          "Worcs"
+        ],
+        "wiki": "Worcestershire County Cricket Club",
+        "values": [
+          6,
+          2013
+        ],
+        "verified": {
+          "wiki": "Worcestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1bkjz9l"
+        },
+        "views": 33199,
+        "tier": "four"
+      },
+      {
+        "name": "Lancashire",
+        "aliases": [
+          "Lancs"
+        ],
+        "wiki": "Lancashire County Cricket Club",
+        "values": [
+          5,
+          2023
+        ],
+        "verified": {
+          "wiki": "Lancashire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1e1aoj2"
+        },
+        "views": 61400,
+        "tier": "single"
+      },
+      {
+        "name": "Warwickshire",
+        "aliases": [
+          "Warks"
+        ],
+        "wiki": "Warwickshire County Cricket Club",
+        "values": [
+          4,
+          2019
+        ],
+        "verified": {
+          "wiki": "Warwickshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1igjn97"
+        },
+        "views": 54426,
+        "tier": "two"
+      },
+      {
+        "name": "Essex",
+        "wiki": "Essex County Cricket Club",
+        "values": [
+          4,
+          1999
+        ],
+        "verified": {
+          "wiki": "Essex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "nsh8nb"
+        },
+        "views": 39137,
+        "tier": "six"
+      },
+      {
+        "name": "Sussex",
+        "wiki": "Sussex County Cricket Club",
+        "values": [
+          3,
+          2021
+        ],
+        "verified": {
+          "wiki": "Sussex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "75ehxb"
+        },
+        "views": 45021,
+        "tier": "two"
+      },
+      {
+        "name": "Middlesex",
+        "aliases": [
+          "Middx"
+        ],
+        "wiki": "Middlesex County Cricket Club",
+        "values": [
+          3,
+          2005
+        ],
+        "verified": {
+          "wiki": "Middlesex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1yf3yir"
+        },
+        "views": 48247,
+        "tier": "four"
+      },
+      {
+        "name": "Northamptonshire",
+        "aliases": [
+          "Northants"
+        ],
+        "wiki": "Northamptonshire County Cricket Club",
+        "values": [
+          3,
+          2001
+        ],
+        "verified": {
+          "wiki": "Northamptonshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "4p8h58"
+        },
+        "views": 44582,
+        "tier": "four"
+      },
+      {
+        "name": "Yorkshire",
+        "aliases": [
+          "Yorks"
+        ],
+        "wiki": "Yorkshire County Cricket Club",
+        "values": [
+          3,
+          2000
+        ],
+        "verified": {
+          "wiki": "Yorkshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "16vqzl5"
+        },
+        "views": 69567,
+        "tier": "single"
+      },
+      {
+        "name": "Nottinghamshire",
+        "aliases": [
+          "Notts"
+        ],
+        "wiki": "Nottinghamshire County Cricket Club",
+        "values": [
+          2,
+          2026
+        ],
+        "verified": {
+          "wiki": "Nottinghamshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "19l7pt5"
+        },
+        "views": 50492,
+        "tier": "two"
+      },
+      {
+        "name": "Durham",
+        "wiki": "Durham County Cricket Club",
+        "values": [
+          2,
+          2024
+        ],
+        "verified": {
+          "wiki": "Durham County Cricket Club",
+          "date": "2026-12-07",
+          "key": "118ppx7"
+        },
+        "views": 50017,
+        "tier": "two"
+      },
+      {
+        "name": "Hampshire",
+        "aliases": [
+          "Hants"
+        ],
+        "wiki": "Hampshire County Cricket Club",
+        "values": [
+          2,
+          2014
+        ],
+        "verified": {
+          "wiki": "Hampshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1jvaj07"
+        },
+        "views": 59305,
+        "tier": "two"
+      },
+      {
+        "name": "Gloucestershire",
+        "aliases": [
+          "Glos",
+          "Gloucs"
+        ],
+        "wiki": "Gloucestershire County Cricket Club",
+        "values": [
+          2,
+          1981
+        ],
+        "verified": {
+          "wiki": "Gloucestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1j2telb"
+        },
+        "views": 40101,
+        "tier": "six"
+      },
+      {
+        "name": "Leicestershire",
+        "aliases": [
+          "Leics"
+        ],
+        "wiki": "Leicestershire County Cricket Club",
+        "values": [
+          1,
+          2004
+        ],
+        "verified": {
+          "wiki": "Leicestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "pxmhb7"
+        },
+        "views": 33236,
+        "tier": "six"
+      },
+      {
+        "name": "Glamorgan",
+        "aliases": [
+          "Glam"
+        ],
+        "wiki": "Glamorgan County Cricket Club",
+        "values": [
+          1,
+          1997
+        ],
+        "verified": {
+          "wiki": "Glamorgan County Cricket Club",
+          "date": "2026-12-07",
+          "key": "qjddui"
+        },
+        "views": 56554,
+        "tier": "four"
+      },
+      {
+        "name": "Derbyshire",
+        "aliases": [
+          "Derbys"
+        ],
+        "wiki": "Derbyshire County Cricket Club",
+        "values": [
+          1,
+          1980
+        ],
+        "verified": {
+          "wiki": "Derbyshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1hsqtue"
+        },
+        "views": 32483,
+        "tier": "ootg"
+      }
+    ]
+  },
+  {
+    "id": "county-60-over-cup-finalists-1963-1994",
+    "prompt": "Name a county that reached the final of English cricket's 60-over county knockout cup between 1963 and 1994",
+    "category": "60-over cup finalists",
+    "answerType": "county",
+    "tags": [
+      "men",
+      "odi",
+      "domestic",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/NatWest_Trophy"
+    ],
+    "metrics": [
+      {
+        "label": "Finals reached, 1963–1994",
+        "rarerWhen": "lower"
+      },
+      {
+        "label": "Most recent final in the span",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 2,
+      "breadth": 2,
+      "conditions": 0
+    },
+    "delivery": "Googly",
+    "answers": [
+      {
+        "name": "Warwickshire",
+        "aliases": [
+          "Warks"
+        ],
+        "wiki": "Warwickshire County Cricket Club",
+        "values": [
+          8,
+          1994
+        ],
+        "verified": {
+          "wiki": "Warwickshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1d03e7o"
+        },
+        "views": 54426,
+        "tier": "single"
+      },
+      {
+        "name": "Sussex",
+        "wiki": "Sussex County Cricket Club",
+        "values": [
+          8,
+          1993
+        ],
+        "verified": {
+          "wiki": "Sussex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1jddnk8"
+        },
+        "views": 45021,
+        "tier": "single"
+      },
+      {
+        "name": "Lancashire",
+        "aliases": [
+          "Lancs"
+        ],
+        "wiki": "Lancashire County Cricket Club",
+        "values": [
+          8,
+          1990
+        ],
+        "verified": {
+          "wiki": "Lancashire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1iagc2p"
+        },
+        "views": 61400,
+        "tier": "single"
+      },
+      {
+        "name": "Northamptonshire",
+        "aliases": [
+          "Northants"
+        ],
+        "wiki": "Northamptonshire County Cricket Club",
+        "values": [
+          6,
+          1992
+        ],
+        "verified": {
+          "wiki": "Northamptonshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "wgmn8f"
+        },
+        "views": 44582,
+        "tier": "two"
+      },
+      {
+        "name": "Middlesex",
+        "aliases": [
+          "Middx"
+        ],
+        "wiki": "Middlesex County Cricket Club",
+        "values": [
+          6,
+          1989
+        ],
+        "verified": {
+          "wiki": "Middlesex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "iwbezg"
+        },
+        "views": 48247,
+        "tier": "two"
+      },
+      {
+        "name": "Kent",
+        "wiki": "Kent County Cricket Club",
+        "values": [
+          5,
+          1984
+        ],
+        "verified": {
+          "wiki": "Kent County Cricket Club",
+          "date": "2026-12-07",
+          "key": "3rtcqo"
+        },
+        "views": 43110,
+        "tier": "four"
+      },
+      {
+        "name": "Worcestershire",
+        "aliases": [
+          "Worcs"
+        ],
+        "wiki": "Worcestershire County Cricket Club",
+        "values": [
+          4,
+          1994
+        ],
+        "verified": {
+          "wiki": "Worcestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "su6vya"
+        },
+        "views": 33199,
+        "tier": "four"
+      },
+      {
+        "name": "Surrey",
+        "wiki": "Surrey County Cricket Club",
+        "values": [
+          4,
+          1991
+        ],
+        "verified": {
+          "wiki": "Surrey County Cricket Club",
+          "date": "2026-12-07",
+          "key": "zm32hg"
+        },
+        "views": 69472,
+        "tier": "single"
+      },
+      {
+        "name": "Somerset",
+        "wiki": "Somerset County Cricket Club",
+        "values": [
+          4,
+          1983
+        ],
+        "verified": {
+          "wiki": "Somerset County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1ocv33k"
+        },
+        "views": 60353,
+        "tier": "two"
+      },
+      {
+        "name": "Nottinghamshire",
+        "aliases": [
+          "Notts"
+        ],
+        "wiki": "Nottinghamshire County Cricket Club",
+        "values": [
+          2,
+          1987
+        ],
+        "verified": {
+          "wiki": "Nottinghamshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "zsq0v6"
+        },
+        "views": 50492,
+        "tier": "four"
+      },
+      {
+        "name": "Derbyshire",
+        "aliases": [
+          "Derbys"
+        ],
+        "wiki": "Derbyshire County Cricket Club",
+        "values": [
+          2,
+          1981
+        ],
+        "verified": {
+          "wiki": "Derbyshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1xd5u89"
+        },
+        "views": 32483,
+        "tier": "ootg"
+      },
+      {
+        "name": "Yorkshire",
+        "aliases": [
+          "Yorks"
+        ],
+        "wiki": "Yorkshire County Cricket Club",
+        "values": [
+          2,
+          1969
+        ],
+        "verified": {
+          "wiki": "Yorkshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "gqzi1u"
+        },
+        "views": 69567,
+        "tier": "two"
+      },
+      {
+        "name": "Leicestershire",
+        "aliases": [
+          "Leics"
+        ],
+        "wiki": "Leicestershire County Cricket Club",
+        "values": [
+          1,
+          1992
+        ],
+        "verified": {
+          "wiki": "Leicestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "19asuyk"
+        },
+        "views": 33236,
+        "tier": "six"
+      },
+      {
+        "name": "Hampshire",
+        "aliases": [
+          "Hants"
+        ],
+        "wiki": "Hampshire County Cricket Club",
+        "values": [
+          1,
+          1991
+        ],
+        "verified": {
+          "wiki": "Hampshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "qtzm00"
+        },
+        "views": 59305,
+        "tier": "two"
+      },
+      {
+        "name": "Essex",
+        "wiki": "Essex County Cricket Club",
+        "values": [
+          1,
+          1985
+        ],
+        "verified": {
+          "wiki": "Essex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1h4pi1c"
+        },
+        "views": 39137,
+        "tier": "six"
+      },
+      {
+        "name": "Glamorgan",
+        "aliases": [
+          "Glam"
+        ],
+        "wiki": "Glamorgan County Cricket Club",
+        "values": [
+          1,
+          1977
+        ],
+        "verified": {
+          "wiki": "Glamorgan County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1ux4awd"
+        },
+        "views": 56554,
+        "tier": "four"
+      },
+      {
+        "name": "Gloucestershire",
+        "aliases": [
+          "Glos",
+          "Gloucs"
+        ],
+        "wiki": "Gloucestershire County Cricket Club",
+        "values": [
+          1,
+          1973
+        ],
+        "verified": {
+          "wiki": "Gloucestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "cw7hbc"
+        },
+        "views": 40101,
+        "tier": "six"
+      }
+    ]
+  },
+  {
+    "id": "young-cricketer-of-the-year-counties-1950-2025",
+    "prompt": "Name a county whose player won the Cricket Writers' Club Young Cricketer of the Year award between 1950 and 2025",
+    "category": "Young Cricketer award counties",
+    "answerType": "county",
+    "tags": [
+      "men",
+      "domestic",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cricket_Writers%27_Club_Young_Cricketer_of_the_Year"
+    ],
+    "metrics": [
+      {
+        "label": "Winners, 1950–2025",
+        "rarerWhen": "lower"
+      },
+      {
+        "label": "Most recent winner",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Doosra",
+    "answers": [
+      {
+        "name": "Yorkshire",
+        "aliases": [
+          "Yorks"
+        ],
+        "wiki": "Yorkshire County Cricket Club",
+        "values": [
+          12,
+          2021
+        ],
+        "verified": {
+          "wiki": "Yorkshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1pktkji"
+        },
+        "views": 69567,
+        "tier": "single"
+      },
+      {
+        "name": "Surrey",
+        "wiki": "Surrey County Cricket Club",
+        "values": [
+          9,
+          2018
+        ],
+        "verified": {
+          "wiki": "Surrey County Cricket Club",
+          "date": "2026-12-07",
+          "key": "ma4aw4"
+        },
+        "views": 69472,
+        "tier": "single"
+      },
+      {
+        "name": "Middlesex",
+        "aliases": [
+          "Middx"
+        ],
+        "wiki": "Middlesex County Cricket Club",
+        "values": [
+          8,
+          2010
+        ],
+        "verified": {
+          "wiki": "Middlesex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1nu33i4"
+        },
+        "views": 48247,
+        "tier": "two"
+      },
+      {
+        "name": "Lancashire",
+        "aliases": [
+          "Lancs"
+        ],
+        "wiki": "Lancashire County Cricket Club",
+        "values": [
+          7,
+          2003
+        ],
+        "verified": {
+          "wiki": "Lancashire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "17pds0j"
+        },
+        "views": 61400,
+        "tier": "single"
+      },
+      {
+        "name": "Kent",
+        "wiki": "Kent County Cricket Club",
+        "values": [
+          6,
+          2022
+        ],
+        "verified": {
+          "wiki": "Kent County Cricket Club",
+          "date": "2026-12-07",
+          "key": "18v6vw8"
+        },
+        "views": 43110,
+        "tier": "two"
+      },
+      {
+        "name": "Essex",
+        "wiki": "Essex County Cricket Club",
+        "values": [
+          6,
+          2017
+        ],
+        "verified": {
+          "wiki": "Essex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "bpvo4o"
+        },
+        "views": 39137,
+        "tier": "four"
+      },
+      {
+        "name": "Somerset",
+        "wiki": "Somerset County Cricket Club",
+        "values": [
+          5,
+          2024
+        ],
+        "verified": {
+          "wiki": "Somerset County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1y2qn0o"
+        },
+        "views": 60353,
+        "tier": "single"
+      },
+      {
+        "name": "Leicestershire",
+        "aliases": [
+          "Leics"
+        ],
+        "wiki": "Leicestershire County Cricket Club",
+        "values": [
+          4,
+          2025
+        ],
+        "verified": {
+          "wiki": "Leicestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "3ogrg"
+        },
+        "views": 33236,
+        "tier": "two"
+      },
+      {
+        "name": "Gloucestershire",
+        "aliases": [
+          "Glos",
+          "Gloucs"
+        ],
+        "wiki": "Gloucestershire County Cricket Club",
+        "values": [
+          3,
+          1995
+        ],
+        "verified": {
+          "wiki": "Gloucestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "gx09yo"
+        },
+        "views": 40101,
+        "tier": "six"
+      },
+      {
+        "name": "Sussex",
+        "wiki": "Sussex County Cricket Club",
+        "values": [
+          3,
+          1992
+        ],
+        "verified": {
+          "wiki": "Sussex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "tk7a6o"
+        },
+        "views": 45021,
+        "tier": "six"
+      },
+      {
+        "name": "Derbyshire",
+        "aliases": [
+          "Derbys"
+        ],
+        "wiki": "Derbyshire County Cricket Club",
+        "values": [
+          3,
+          1976
+        ],
+        "verified": {
+          "wiki": "Derbyshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "9zod6z"
+        },
+        "views": 32483,
+        "tier": "ootg"
+      },
+      {
+        "name": "Northamptonshire",
+        "aliases": [
+          "Northants"
+        ],
+        "wiki": "Northamptonshire County Cricket Club",
+        "values": [
+          2,
+          2016
+        ],
+        "verified": {
+          "wiki": "Northamptonshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1exnk3x"
+        },
+        "views": 44582,
+        "tier": "six"
+      },
+      {
+        "name": "Warwickshire",
+        "aliases": [
+          "Warks"
+        ],
+        "wiki": "Warwickshire County Cricket Club",
+        "values": [
+          2,
+          2004
+        ],
+        "verified": {
+          "wiki": "Warwickshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1bc5osk"
+        },
+        "views": 54426,
+        "tier": "two"
+      },
+      {
+        "name": "Hampshire",
+        "aliases": [
+          "Hants"
+        ],
+        "wiki": "Hampshire County Cricket Club",
+        "values": [
+          2,
+          1968
+        ],
+        "verified": {
+          "wiki": "Hampshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1o2aopk"
+        },
+        "views": 59305,
+        "tier": "two"
+      },
+      {
+        "name": "Durham",
+        "wiki": "Durham County Cricket Club",
+        "values": [
+          1,
+          2013
+        ],
+        "verified": {
+          "wiki": "Durham County Cricket Club",
+          "date": "2026-12-07",
+          "key": "9sipj8"
+        },
+        "views": 50017,
+        "tier": "four"
+      },
+      {
+        "name": "Nottinghamshire",
+        "aliases": [
+          "Notts"
+        ],
+        "wiki": "Nottinghamshire County Cricket Club",
+        "values": [
+          1,
+          2000
+        ],
+        "verified": {
+          "wiki": "Nottinghamshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1lzzcla"
+        },
+        "views": 50492,
+        "tier": "four"
+      },
+      {
+        "name": "Glamorgan",
+        "aliases": [
+          "Glam"
+        ],
+        "wiki": "Glamorgan County Cricket Club",
+        "values": [
+          1,
+          1988
+        ],
+        "verified": {
+          "wiki": "Glamorgan County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1f2xktj"
+        },
+        "views": 56554,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "pca-player-of-the-year-counties-1970-2026",
+    "prompt": "Name a county whose player won the players' union (PCA) men's Player of the Year award between 1970 and 2026",
+    "category": "Players' Player counties",
+    "answerType": "county",
+    "tags": [
+      "men",
+      "domestic",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/PCA_Player_of_the_Year_awards"
+    ],
+    "metrics": [
+      {
+        "label": "Winners, 1970–2026",
+        "rarerWhen": "lower"
+      },
+      {
+        "label": "Most recent winner",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Flipper",
+    "answers": [
+      {
+        "name": "Somerset",
+        "wiki": "Somerset County Cricket Club",
+        "values": [
+          6,
+          2026
+        ],
+        "verified": {
+          "wiki": "Somerset County Cricket Club",
+          "date": "2026-12-07",
+          "key": "ffczm"
+        },
+        "views": 60353,
+        "tier": "single"
+      },
+      {
+        "name": "Essex",
+        "wiki": "Essex County Cricket Club",
+        "values": [
+          6,
+          2025
+        ],
+        "verified": {
+          "wiki": "Essex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "fbgrm"
+        },
+        "views": 39137,
+        "tier": "two"
+      },
+      {
+        "name": "Yorkshire",
+        "aliases": [
+          "Yorks"
+        ],
+        "wiki": "Yorkshire County Cricket Club",
+        "values": [
+          5,
+          2023
+        ],
+        "verified": {
+          "wiki": "Yorkshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1vtiic"
+        },
+        "views": 69567,
+        "tier": "single"
+      },
+      {
+        "name": "Nottinghamshire",
+        "aliases": [
+          "Notts"
+        ],
+        "wiki": "Nottinghamshire County Cricket Club",
+        "values": [
+          5,
+          2017
+        ],
+        "verified": {
+          "wiki": "Nottinghamshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1281778"
+        },
+        "views": 50492,
+        "tier": "two"
+      },
+      {
+        "name": "Lancashire",
+        "aliases": [
+          "Lancs"
+        ],
+        "wiki": "Lancashire County Cricket Club",
+        "values": [
+          5,
+          2005
+        ],
+        "verified": {
+          "wiki": "Lancashire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "orraq1"
+        },
+        "views": 61400,
+        "tier": "single"
+      },
+      {
+        "name": "Gloucestershire",
+        "aliases": [
+          "Glos",
+          "Gloucs"
+        ],
+        "wiki": "Gloucestershire County Cricket Club",
+        "values": [
+          5,
+          1992
+        ],
+        "verified": {
+          "wiki": "Gloucestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "10xdxx6"
+        },
+        "views": 40101,
+        "tier": "four"
+      },
+      {
+        "name": "Warwickshire",
+        "aliases": [
+          "Warks"
+        ],
+        "wiki": "Warwickshire County Cricket Club",
+        "values": [
+          4,
+          2020
+        ],
+        "verified": {
+          "wiki": "Warwickshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1so5z32"
+        },
+        "views": 54426,
+        "tier": "two"
+      },
+      {
+        "name": "Hampshire",
+        "aliases": [
+          "Hants"
+        ],
+        "wiki": "Hampshire County Cricket Club",
+        "values": [
+          3,
+          2024
+        ],
+        "verified": {
+          "wiki": "Hampshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "iexwb6"
+        },
+        "views": 59305,
+        "tier": "single"
+      },
+      {
+        "name": "Durham",
+        "wiki": "Durham County Cricket Club",
+        "values": [
+          3,
+          2019
+        ],
+        "verified": {
+          "wiki": "Durham County Cricket Club",
+          "date": "2026-12-07",
+          "key": "dn219a"
+        },
+        "views": 50017,
+        "tier": "two"
+      },
+      {
+        "name": "Kent",
+        "wiki": "Kent County Cricket Club",
+        "values": [
+          3,
+          2018
+        ],
+        "verified": {
+          "wiki": "Kent County Cricket Club",
+          "date": "2026-12-07",
+          "key": "pi6cj6"
+        },
+        "views": 43110,
+        "tier": "four"
+      },
+      {
+        "name": "Worcestershire",
+        "aliases": [
+          "Worcs"
+        ],
+        "wiki": "Worcestershire County Cricket Club",
+        "values": [
+          3,
+          2013
+        ],
+        "verified": {
+          "wiki": "Worcestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "ure6j8"
+        },
+        "views": 33199,
+        "tier": "six"
+      },
+      {
+        "name": "Surrey",
+        "wiki": "Surrey County Cricket Club",
+        "values": [
+          3,
+          2006
+        ],
+        "verified": {
+          "wiki": "Surrey County Cricket Club",
+          "date": "2026-12-07",
+          "key": "19mpo5a"
+        },
+        "views": 69472,
+        "tier": "two"
+      },
+      {
+        "name": "Northamptonshire",
+        "aliases": [
+          "Northants"
+        ],
+        "wiki": "Northamptonshire County Cricket Club",
+        "values": [
+          2,
+          2016
+        ],
+        "verified": {
+          "wiki": "Northamptonshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1qdexvz"
+        },
+        "views": 44582,
+        "tier": "four"
+      },
+      {
+        "name": "Glamorgan",
+        "aliases": [
+          "Glam"
+        ],
+        "wiki": "Glamorgan County Cricket Club",
+        "values": [
+          2,
+          1997
+        ],
+        "verified": {
+          "wiki": "Glamorgan County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1w0ni99"
+        },
+        "views": 56554,
+        "tier": "four"
+      },
+      {
+        "name": "Sussex",
+        "wiki": "Sussex County Cricket Club",
+        "values": [
+          1,
+          2003
+        ],
+        "verified": {
+          "wiki": "Sussex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "192nmze"
+        },
+        "views": 45021,
+        "tier": "six"
+      },
+      {
+        "name": "Leicestershire",
+        "aliases": [
+          "Leics"
+        ],
+        "wiki": "Leicestershire County Cricket Club",
+        "values": [
+          1,
+          1996
+        ],
+        "verified": {
+          "wiki": "Leicestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "vmaazq"
+        },
+        "views": 33236,
+        "tier": "six"
+      },
+      {
+        "name": "Derbyshire",
+        "aliases": [
+          "Derbys"
+        ],
+        "wiki": "Derbyshire County Cricket Club",
+        "values": [
+          1,
+          1995
+        ],
+        "verified": {
+          "wiki": "Derbyshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1dmgkj5"
+        },
+        "views": 32483,
+        "tier": "ootg"
+      }
+    ]
+  },
+  {
+    "id": "test-hat-trick-grounds-before-2027",
+    "prompt": "Name a ground where a bowler took a hat-trick in a men's Test before 2027",
+    "category": "Test hat-trick grounds",
+    "answerType": "ground",
+    "tags": [
+      "men",
+      "test",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Test_cricket_hat-tricks"
+    ],
+    "metrics": [
+      {
+        "label": "Test hat-tricks at the ground",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 0,
+      "conditions": 1
+    },
+    "delivery": "Off cutter",
+    "answers": [
+      {
+        "name": "Melbourne Cricket Ground",
+        "aliases": [
+          "MCG",
+          "The G",
+          "Melbourne"
+        ],
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Melbourne Cricket Ground",
+          "date": "2026-12-07",
+          "key": "xxji4e"
+        },
+        "views": 295181,
+        "tier": "single"
+      },
+      {
+        "name": "Old Trafford",
+        "aliases": [
+          "Manchester",
+          "Emirates Old Trafford"
+        ],
+        "wiki": "Old Trafford Cricket Ground",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Old Trafford Cricket Ground",
+          "date": "2026-12-07",
+          "key": "14i1l0z"
+        },
+        "views": 63059,
+        "tier": "single"
+      },
+      {
+        "name": "Headingley",
+        "aliases": [
+          "Leeds",
+          "Emerald Headingley"
+        ],
+        "wiki": "Headingley Cricket Ground",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Headingley Cricket Ground",
+          "date": "2026-12-07",
+          "key": "bbchgr"
+        },
+        "views": 32741,
+        "tier": "single"
+      },
+      {
+        "name": "Gaddafi Stadium",
+        "aliases": [
+          "Gaddafi",
+          "Lahore"
+        ],
+        "misspellings": [
+          "Gadaffi Stadium",
+          "Qaddafi Stadium",
+          "Gadaffi"
+        ],
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Gaddafi Stadium",
+          "date": "2026-12-07",
+          "key": "rv7h1t"
+        },
+        "views": 61625,
+        "tier": "single"
+      },
+      {
+        "name": "WACA Ground",
+        "aliases": [
+          "WACA",
+          "Perth"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "WACA Ground",
+          "date": "2026-12-07",
+          "key": "1d5iro9"
+        },
+        "views": 38440,
+        "tier": "single"
+      },
+      {
+        "name": "Sydney Cricket Ground",
+        "aliases": [
+          "SCG",
+          "Sydney"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Sydney Cricket Ground",
+          "date": "2026-12-07",
+          "key": "18oan5u"
+        },
+        "views": 77906,
+        "tier": "single"
+      },
+      {
+        "name": "Sabina Park",
+        "aliases": [
+          "Kingston",
+          "Sabina",
+          "Jamaica"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Sabina Park",
+          "date": "2026-12-07",
+          "key": "17owtee"
+        },
+        "views": 18061,
+        "tier": "four"
+      },
+      {
+        "name": "Rawalpindi Cricket Stadium",
+        "aliases": [
+          "Rawalpindi",
+          "Pindi"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Rawalpindi Cricket Stadium",
+          "date": "2026-12-07",
+          "key": "naauqp"
+        },
+        "views": 21100,
+        "tier": "two"
+      },
+      {
+        "name": "Kensington Oval",
+        "aliases": [
+          "Bridgetown",
+          "Kensington",
+          "Barbados"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Kensington Oval",
+          "date": "2026-12-07",
+          "key": "z3skfq"
+        },
+        "views": 28950,
+        "tier": "single"
+      },
+      {
+        "name": "Harare Sports Club",
+        "aliases": [
+          "Harare"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Harare Sports Club",
+          "date": "2026-12-07",
+          "key": "ppxv1k"
+        },
+        "views": 24188,
+        "tier": "two"
+      },
+      {
+        "name": "Galle International Stadium",
+        "aliases": [
+          "Galle"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Galle International Stadium",
+          "date": "2026-12-07",
+          "key": "10s2unw"
+        },
+        "views": 24227,
+        "tier": "two"
+      },
+      {
+        "name": "Bangabandhu National Stadium",
+        "aliases": [
+          "Bangabandhu Stadium",
+          "Dhaka Stadium",
+          "National Stadium Dhaka",
+          "Dhaka National Stadium",
+          "Dhaka"
+        ],
+        "wiki": "National Stadium, Dhaka",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "List of Test cricket hat-tricks",
+          "date": "2026-12-07",
+          "key": "1cvqeeb"
+        },
+        "views": 26687,
+        "tier": "two"
+      },
+      {
+        "name": "Zahur Ahmed Chowdhury Stadium",
+        "aliases": [
+          "Chittagong",
+          "Chattogram",
+          "ZAC Stadium",
+          "Zohur Ahmed Chowdhury Stadium"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "List of Test cricket hat-tricks",
+          "date": "2026-12-07",
+          "key": "1et1k7q"
+        },
+        "views": 26687,
+        "tier": "four"
+      },
+      {
+        "name": "Trent Bridge",
+        "aliases": [
+          "Nottingham"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Trent Bridge",
+          "date": "2026-12-07",
+          "key": "6hcivk"
+        },
+        "views": 43815,
+        "tier": "four"
+      },
+      {
+        "name": "The Oval",
+        "aliases": [
+          "Kennington"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "The Oval",
+          "date": "2026-12-07",
+          "key": "1xrh09x"
+        },
+        "views": 113122,
+        "tier": "two"
+      },
+      {
+        "name": "The Gabba",
+        "aliases": [
+          "Brisbane Cricket Ground",
+          "Woolloongabba"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "The Gabba",
+          "date": "2026-12-07",
+          "key": "1w4piup"
+        },
+        "views": 110181,
+        "tier": "single"
+      },
+      {
+        "name": "St George's Park",
+        "aliases": [
+          "Gqeberha",
+          "Port Elizabeth",
+          "St George's"
+        ],
+        "wiki": "St George's Park Cricket Ground",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "List of Test cricket hat-tricks",
+          "date": "2026-12-07",
+          "key": "afb1vu"
+        },
+        "views": 26687,
+        "tier": "four"
+      },
+      {
+        "name": "Sheikh Zayed Cricket Stadium",
+        "aliases": [
+          "Abu Dhabi",
+          "Sheikh Zayed Stadium",
+          "Zayed Cricket Stadium"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Sheikh Zayed Cricket Stadium",
+          "date": "2026-12-07",
+          "key": "yiib2z"
+        },
+        "views": 10322,
+        "tier": "six"
+      },
+      {
+        "name": "Seddon Park",
+        "aliases": [
+          "Hamilton",
+          "Seddon",
+          "Westpac Park",
+          "WestpacTrust Park",
+          "Trust Bank Park"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Seddon Park",
+          "date": "2026-12-07",
+          "key": "gzd42t"
+        },
+        "views": 12810,
+        "tier": "six"
+      },
+      {
+        "name": "Old Wanderers",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Old Wanderers",
+          "date": "2026-12-07",
+          "key": "sijua3"
+        },
+        "views": 3200,
+        "tier": "ootg"
+      },
+      {
+        "name": "Newlands",
+        "aliases": [
+          "Cape Town",
+          "Sahara Park Newlands",
+          "PPC Newlands",
+          "Newlands Cricket Ground"
+        ],
+        "wiki": "Newlands Cricket Ground",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Newlands Cricket Ground",
+          "date": "2026-12-07",
+          "key": "1vza4hs"
+        },
+        "views": 32543,
+        "tier": "four"
+      },
+      {
+        "name": "National Stadium, Karachi",
+        "aliases": [
+          "Karachi",
+          "Karachi National Stadium"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "National Stadium, Karachi",
+          "date": "2026-12-07",
+          "key": "1lq8za2"
+        },
+        "views": 17422,
+        "tier": "six"
+      },
+      {
+        "name": "Multan Cricket Stadium",
+        "aliases": [
+          "Multan"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Multan Cricket Stadium",
+          "date": "2026-12-07",
+          "key": "1x02bi9"
+        },
+        "views": 10653,
+        "tier": "six"
+      },
+      {
+        "name": "Lord's",
+        "aliases": [
+          "Home of Cricket"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Lord's",
+          "date": "2026-12-07",
+          "key": "ouvw9z"
+        },
+        "views": 141437,
+        "tier": "two"
+      },
+      {
+        "name": "Lancaster Park",
+        "aliases": [
+          "Jade Stadium",
+          "AMI Stadium",
+          "Christchurch"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "List of Test cricket hat-tricks",
+          "date": "2026-12-07",
+          "key": "s2n0zf"
+        },
+        "views": 26687,
+        "tier": "four"
+      },
+      {
+        "name": "Eden Gardens",
+        "aliases": [
+          "Kolkata",
+          "Calcutta"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Eden Gardens",
+          "date": "2026-12-07",
+          "key": "5pxqgd"
+        },
+        "views": 134054,
+        "tier": "two"
+      },
+      {
+        "name": "Daren Sammy Cricket Ground",
+        "aliases": [
+          "Darren Sammy",
+          "Beausejour",
+          "Beausejour Stadium",
+          "Gros Islet",
+          "St Lucia",
+          "Darren Sammy Stadium",
+          "Darren Sammy National Cricket Stadium",
+          "Daren Sammy National Cricket Stadium"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Daren Sammy Cricket Ground",
+          "date": "2026-12-07",
+          "key": "9t525j"
+        },
+        "views": 9445,
+        "tier": "six"
+      },
+      {
+        "name": "Basin Reserve",
+        "aliases": [
+          "Basin",
+          "Wellington"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Basin Reserve",
+          "date": "2026-12-07",
+          "key": "cqsi4m"
+        },
+        "views": 23162,
+        "tier": "four"
+      },
+      {
+        "name": "Bagh-e-Jinnah",
+        "aliases": [
+          "Lawrence Gardens",
+          "Bagh-i-Jinnah"
+        ],
+        "wiki": "Bagh-e-Jinnah, Lahore",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Bagh-e-Jinnah, Lahore",
+          "date": "2026-12-07",
+          "key": "5fxddn"
+        },
+        "views": 6469,
+        "tier": "six"
+      },
+      {
+        "name": "Arbab Niaz Stadium",
+        "aliases": [
+          "Arbab Niaz",
+          "Peshawar",
+          "Imran Khan Cricket Stadium",
+          "Imran Khan Stadium"
+        ],
+        "wiki": "Imran Khan Cricket Stadium",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "List of Test cricket hat-tricks",
+          "date": "2026-12-07",
+          "key": "1lx8vsy"
+        },
+        "views": 26687,
+        "tier": "four"
+      },
+      {
+        "name": "Adelaide Oval",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Adelaide Oval",
+          "date": "2026-12-07",
+          "key": "8olqee"
+        },
+        "views": 78630,
+        "tier": "two"
+      }
+    ]
+  },
+  {
+    "id": "test-triple-century-grounds-before-2027",
+    "prompt": "Name a ground where a batter scored a triple century in a men's Test before 2027",
+    "category": "Triple-century grounds",
+    "answerType": "ground",
+    "tags": [
+      "men",
+      "test",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Test_cricket_triple_centuries"
+    ],
+    "metrics": [
+      {
+        "label": "Test triple centuries at the ground",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 0,
+      "conditions": 1
+    },
+    "delivery": "Leg cutter",
+    "answers": [
+      {
+        "name": "Antigua Recreation Ground",
+        "aliases": [
+          "ARG",
+          "Recreation Ground",
+          "Antigua Rec"
+        ],
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Antigua Recreation Ground",
+          "date": "2026-12-07",
+          "key": "r8c1h4"
+        },
+        "views": 8617,
+        "tier": "four"
+      },
+      {
+        "name": "Headingley",
+        "aliases": [
+          "Leeds",
+          "Emerald Headingley"
+        ],
+        "wiki": "Headingley Cricket Ground",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Headingley Cricket Ground",
+          "date": "2026-12-07",
+          "key": "1vqyq1a"
+        },
+        "views": 32741,
+        "tier": "single"
+      },
+      {
+        "name": "Multan Cricket Stadium",
+        "aliases": [
+          "Multan"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Multan Cricket Stadium",
+          "date": "2026-12-07",
+          "key": "1emdqck"
+        },
+        "views": 10653,
+        "tier": "four"
+      },
+      {
+        "name": "Sabina Park",
+        "aliases": [
+          "Kingston",
+          "Sabina",
+          "Jamaica"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Sabina Park",
+          "date": "2026-12-07",
+          "key": "x8qxgf"
+        },
+        "views": 18061,
+        "tier": "two"
+      },
+      {
+        "name": "Kensington Oval",
+        "aliases": [
+          "Bridgetown",
+          "Kensington",
+          "Barbados"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Kensington Oval",
+          "date": "2026-12-07",
+          "key": "16gdyv3"
+        },
+        "views": 28950,
+        "tier": "single"
+      },
+      {
+        "name": "The Oval",
+        "aliases": [
+          "Kennington"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "The Oval",
+          "date": "2026-12-07",
+          "key": "xagyyg"
+        },
+        "views": 113122,
+        "tier": "single"
+      },
+      {
+        "name": "M. A. Chidambaram Stadium",
+        "aliases": [
+          "Chepauk",
+          "Chennai",
+          "Madras"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "M. A. Chidambaram Stadium",
+          "date": "2026-12-07",
+          "key": "ubr5n5"
+        },
+        "views": 99430,
+        "tier": "single"
+      },
+      {
+        "name": "Eden Park",
+        "aliases": [
+          "Auckland",
+          "Eden Park Outer Oval",
+          "Eden Park & Outer Oval",
+          "Outer Oval"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Eden Park",
+          "date": "2026-12-07",
+          "key": "zljmj2"
+        },
+        "views": 106256,
+        "tier": "single"
+      },
+      {
+        "name": "Old Trafford",
+        "aliases": [
+          "Manchester",
+          "Emirates Old Trafford"
+        ],
+        "wiki": "Old Trafford Cricket Ground",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Old Trafford Cricket Ground",
+          "date": "2026-12-07",
+          "key": "1jycmh2"
+        },
+        "views": 63059,
+        "tier": "four"
+      },
+      {
+        "name": "Melbourne Cricket Ground",
+        "aliases": [
+          "MCG",
+          "The G",
+          "Melbourne"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Melbourne Cricket Ground",
+          "date": "2026-12-07",
+          "key": "1ue03br"
+        },
+        "views": 295181,
+        "tier": "single"
+      },
+      {
+        "name": "Lord's",
+        "aliases": [
+          "Home of Cricket"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "List of Test cricket triple centuries",
+          "date": "2026-12-07",
+          "key": "1896gi2"
+        },
+        "views": 63174,
+        "tier": "two"
+      },
+      {
+        "name": "R. Premadasa Stadium",
+        "aliases": [
+          "Premadasa",
+          "Premadasa Stadium",
+          "Khettarama"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "R. Premadasa Stadium",
+          "date": "2026-12-07",
+          "key": "sabl44"
+        },
+        "views": 77020,
+        "tier": "two"
+      },
+      {
+        "name": "Arbab Niaz Stadium",
+        "aliases": [
+          "Arbab Niaz",
+          "Peshawar",
+          "Imran Khan Cricket Stadium",
+          "Imran Khan Stadium"
+        ],
+        "wiki": "Imran Khan Cricket Stadium",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "List of Test cricket triple centuries",
+          "date": "2026-12-07",
+          "key": "9nifl7"
+        },
+        "views": 63174,
+        "tier": "four"
+      },
+      {
+        "name": "Gaddafi Stadium",
+        "aliases": [
+          "Gaddafi",
+          "Lahore"
+        ],
+        "misspellings": [
+          "Gadaffi Stadium",
+          "Qaddafi Stadium",
+          "Gadaffi"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Gaddafi Stadium",
+          "date": "2026-12-07",
+          "key": "7ys8l0"
+        },
+        "views": 61625,
+        "tier": "four"
+      },
+      {
+        "name": "WACA Ground",
+        "aliases": [
+          "WACA",
+          "Perth"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "WACA Ground",
+          "date": "2026-12-07",
+          "key": "1r6qc5o"
+        },
+        "views": 38440,
+        "tier": "four"
+      },
+      {
+        "name": "Sinhalese Sports Club Ground",
+        "aliases": [
+          "SSC",
+          "Sinhalese Sports Club"
+        ],
+        "wiki": "Sinhalese Sports Club Cricket Ground",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "List of Test cricket triple centuries",
+          "date": "2026-12-07",
+          "key": "6ah7jc"
+        },
+        "views": 63174,
+        "tier": "two"
+      },
+      {
+        "name": "National Stadium, Karachi",
+        "aliases": [
+          "Karachi",
+          "Karachi National Stadium"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "National Stadium, Karachi",
+          "date": "2026-12-07",
+          "key": "58u6b7"
+        },
+        "views": 17422,
+        "tier": "six"
+      },
+      {
+        "name": "Galle International Stadium",
+        "aliases": [
+          "Galle"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Galle International Stadium",
+          "date": "2026-12-07",
+          "key": "nbya1p"
+        },
+        "views": 24227,
+        "tier": "six"
+      },
+      {
+        "name": "Sydney Cricket Ground",
+        "aliases": [
+          "SCG",
+          "Sydney"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Sydney Cricket Ground",
+          "date": "2026-12-07",
+          "key": "dgy36z"
+        },
+        "views": 77906,
+        "tier": "two"
+      },
+      {
+        "name": "Zahur Ahmed Chowdhury Stadium",
+        "aliases": [
+          "Chittagong",
+          "Chattogram",
+          "ZAC Stadium",
+          "Zohur Ahmed Chowdhury Stadium"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "List of Test cricket triple centuries",
+          "date": "2026-12-07",
+          "key": "17shg67"
+        },
+        "views": 63174,
+        "tier": "two"
+      },
+      {
+        "name": "Basin Reserve",
+        "aliases": [
+          "Basin",
+          "Wellington"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Basin Reserve",
+          "date": "2026-12-07",
+          "key": "kpxswf"
+        },
+        "views": 23162,
+        "tier": "six"
+      },
+      {
+        "name": "Dubai International Cricket Stadium",
+        "aliases": [
+          "Dubai",
+          "Dubai International Stadium"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Dubai International Cricket Stadium",
+          "date": "2026-12-07",
+          "key": "amz55y"
+        },
+        "views": 19747,
+        "tier": "six"
+      },
+      {
+        "name": "Adelaide Oval",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Adelaide Oval",
+          "date": "2026-12-07",
+          "key": "131i2jz"
+        },
+        "views": 78630,
+        "tier": "single"
+      },
+      {
+        "name": "Queens Sports Club",
+        "aliases": [
+          "Bulawayo"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Queens Sports Club",
+          "date": "2026-12-07",
+          "key": "v0nxis"
+        },
+        "views": 13572,
+        "tier": "ootg"
+      }
+    ]
+  },
+  {
+    "id": "tendulkar-test-century-grounds",
+    "prompt": "Name a ground where Sachin Tendulkar scored a Test century",
+    "category": "Tendulkar's Test hundreds",
+    "answerType": "ground",
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "india"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Sachin_Tendulkar"
+    ],
+    "metrics": [
+      {
+        "label": "Tendulkar Test centuries at the ground",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 2,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Off-break",
+    "answers": [
+      {
+        "name": "M. A. Chidambaram Stadium",
+        "aliases": [
+          "Chepauk",
+          "Chennai",
+          "Madras"
+        ],
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "M. A. Chidambaram Stadium",
+          "date": "2026-12-07",
+          "key": "1tiq6si"
+        },
+        "views": 99430,
+        "tier": "single"
+      },
+      {
+        "name": "Sinhalese Sports Club Ground",
+        "aliases": [
+          "SSC",
+          "Sinhalese Sports Club"
+        ],
+        "wiki": "Sinhalese Sports Club Cricket Ground",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Sinhalese Sports Club Cricket Ground",
+          "date": "2026-12-07",
+          "key": "bx3h1b"
+        },
+        "views": 47204,
+        "tier": "single"
+      },
+      {
+        "name": "Vidarbha Cricket Association Stadium",
+        "aliases": [
+          "VCA Stadium",
+          "Jamtha"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Vidarbha Cricket Association Stadium",
+          "date": "2026-12-07",
+          "key": "1hx79u9"
+        },
+        "views": 27501,
+        "tier": "two"
+      },
+      {
+        "name": "Sydney Cricket Ground",
+        "aliases": [
+          "SCG",
+          "Sydney"
+        ],
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Sydney Cricket Ground",
+          "date": "2026-12-07",
+          "key": "1d7lqkk"
+        },
+        "views": 77906,
+        "tier": "single"
+      },
+      {
+        "name": "Narendra Modi Stadium",
+        "aliases": [
+          "Motera",
+          "Ahmedabad",
+          "Sardar Patel Stadium",
+          "Sardar Patel Gujarat Stadium",
+          "Motera Stadium"
+        ],
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "List of international cricket centuries by Sachin Tendulkar",
+          "date": "2026-12-07",
+          "key": "13ghobs"
+        },
+        "views": 136128,
+        "tier": "single"
+      },
+      {
+        "name": "Vidarbha Cricket Association Ground",
+        "aliases": [
+          "VCA Ground"
+        ],
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Vidarbha Cricket Association Ground",
+          "date": "2026-12-07",
+          "key": "142xleq"
+        },
+        "views": 7067,
+        "tier": "two"
+      },
+      {
+        "name": "Sher-e-Bangla National Cricket Stadium",
+        "aliases": [
+          "Sher-e-Bangla",
+          "Mirpur",
+          "Mirpur Stadium",
+          "Shere Bangla Stadium"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Sher-e-Bangla National Cricket Stadium",
+          "date": "2026-12-07",
+          "key": "1qi356x"
+        },
+        "views": 26024,
+        "tier": "two"
+      },
+      {
+        "name": "Arun Jaitley Stadium",
+        "aliases": [
+          "Feroz Shah Kotla",
+          "Kotla",
+          "Delhi",
+          "New Delhi"
+        ],
+        "wiki": "Arun Jaitley Cricket Stadium",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Arun Jaitley Cricket Stadium",
+          "date": "2026-12-07",
+          "key": "1yeb7df"
+        },
+        "views": 69458,
+        "tier": "single"
+      },
+      {
+        "name": "Newlands",
+        "aliases": [
+          "Cape Town",
+          "Sahara Park Newlands",
+          "PPC Newlands",
+          "Newlands Cricket Ground"
+        ],
+        "wiki": "Newlands Cricket Ground",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Newlands Cricket Ground",
+          "date": "2026-12-07",
+          "key": "1bkk2xu"
+        },
+        "views": 32543,
+        "tier": "two"
+      },
+      {
+        "name": "Eden Gardens",
+        "aliases": [
+          "Kolkata",
+          "Calcutta"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Eden Gardens",
+          "date": "2026-12-07",
+          "key": "wfnusn"
+        },
+        "views": 134054,
+        "tier": "single"
+      },
+      {
+        "name": "M. Chinnaswamy Stadium",
+        "aliases": [
+          "Chinnaswamy",
+          "Bangalore",
+          "Bengaluru"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "M. Chinnaswamy Stadium",
+          "date": "2026-12-07",
+          "key": "vsixrb"
+        },
+        "views": 91403,
+        "tier": "single"
+      },
+      {
+        "name": "Old Trafford",
+        "aliases": [
+          "Manchester",
+          "Emirates Old Trafford"
+        ],
+        "wiki": "Old Trafford Cricket Ground",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Old Trafford Cricket Ground",
+          "date": "2026-12-07",
+          "key": "akvj39"
+        },
+        "views": 63059,
+        "tier": "two"
+      },
+      {
+        "name": "WACA Ground",
+        "aliases": [
+          "WACA",
+          "Perth"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "WACA Ground",
+          "date": "2026-12-07",
+          "key": "ntnfqj"
+        },
+        "views": 38440,
+        "tier": "four"
+      },
+      {
+        "name": "Wanderers Stadium",
+        "aliases": [
+          "Wanderers",
+          "Johannesburg",
+          "Bullring",
+          "Imperial Wanderers",
+          "DP World Wanderers"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Wanderers Stadium",
+          "date": "2026-12-07",
+          "key": "iedde6"
+        },
+        "views": 45551,
+        "tier": "four"
+      },
+      {
+        "name": "K. D. Singh Babu Stadium",
+        "aliases": [
+          "Lucknow"
+        ],
+        "wiki": "K. D. Singh Babu Stadium, Lucknow",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "K. D. Singh Babu Stadium, Lucknow",
+          "date": "2026-12-07",
+          "key": "mw6sjy"
+        },
+        "views": 10522,
+        "tier": "ootg"
+      },
+      {
+        "name": "Edgbaston",
+        "aliases": [
+          "Birmingham"
+        ],
+        "wiki": "Edgbaston Cricket Ground",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Edgbaston Cricket Ground",
+          "date": "2026-12-07",
+          "key": "1xs9emu"
+        },
+        "views": 41539,
+        "tier": "four"
+      },
+      {
+        "name": "Trent Bridge",
+        "aliases": [
+          "Nottingham"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Trent Bridge",
+          "date": "2026-12-07",
+          "key": "1gbvqwi"
+        },
+        "views": 43815,
+        "tier": "four"
+      },
+      {
+        "name": "R. Premadasa Stadium",
+        "aliases": [
+          "Premadasa",
+          "Premadasa Stadium",
+          "Khettarama"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "R. Premadasa Stadium",
+          "date": "2026-12-07",
+          "key": "pcrt0j"
+        },
+        "views": 77020,
+        "tier": "two"
+      },
+      {
+        "name": "Wankhede Stadium",
+        "aliases": [
+          "Mumbai",
+          "Bombay"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Wankhede Stadium",
+          "date": "2026-12-07",
+          "key": "1twhflm"
+        },
+        "views": 141938,
+        "tier": "two"
+      },
+      {
+        "name": "Basin Reserve",
+        "aliases": [
+          "Basin",
+          "Wellington"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Basin Reserve",
+          "date": "2026-12-07",
+          "key": "1yk4qhs"
+        },
+        "views": 23162,
+        "tier": "four"
+      },
+      {
+        "name": "Punjab Cricket Association IS Bindra Stadium",
+        "aliases": [
+          "Mohali",
+          "PCA Stadium",
+          "IS Bindra Stadium",
+          "Bindra",
+          "Punjab Cricket Association Stadium"
+        ],
+        "wiki": "I. S. Bindra Stadium",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "I. S. Bindra Stadium",
+          "date": "2026-12-07",
+          "key": "mmjrrr"
+        },
+        "views": 21829,
+        "tier": "six"
+      },
+      {
+        "name": "Melbourne Cricket Ground",
+        "aliases": [
+          "MCG",
+          "The G",
+          "Melbourne"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Melbourne Cricket Ground",
+          "date": "2026-12-07",
+          "key": "un86o8"
+        },
+        "views": 295181,
+        "tier": "single"
+      },
+      {
+        "name": "Goodyear Park",
+        "aliases": [
+          "Bloemfontein",
+          "Mangaung Oval",
+          "Springbok Park",
+          "Chevrolet Park"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "List of international cricket centuries by Sachin Tendulkar",
+          "date": "2026-12-07",
+          "key": "1jg3a5k"
+        },
+        "views": 136128,
+        "tier": "four",
+        "override": {
+          "tier": "four",
+          "reason": "page views are the source list's (verify matched the list page), not the ground's; a lesser Test ground"
+        }
+      },
+      {
+        "name": "Queen's Park Oval",
+        "aliases": [
+          "Port of Spain",
+          "QPO",
+          "Trinidad"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Queen's Park Oval",
+          "date": "2026-12-07",
+          "key": "mzzvp3"
+        },
+        "views": 16068,
+        "tier": "six"
+      },
+      {
+        "name": "Headingley",
+        "aliases": [
+          "Leeds",
+          "Emerald Headingley"
+        ],
+        "wiki": "Headingley Cricket Ground",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Headingley Cricket Ground",
+          "date": "2026-12-07",
+          "key": "s2lgwd"
+        },
+        "views": 32741,
+        "tier": "four"
+      },
+      {
+        "name": "Multan Cricket Stadium",
+        "aliases": [
+          "Multan"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Multan Cricket Stadium",
+          "date": "2026-12-07",
+          "key": "dx2lk3"
+        },
+        "views": 10653,
+        "tier": "six"
+      },
+      {
+        "name": "Bangabandhu National Stadium",
+        "aliases": [
+          "Bangabandhu Stadium",
+          "Dhaka Stadium",
+          "National Stadium Dhaka",
+          "Dhaka National Stadium"
+        ],
+        "wiki": "National Stadium, Dhaka",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "National Stadium, Dhaka",
+          "date": "2026-12-07",
+          "key": "1ywapzo"
+        },
+        "views": 24578,
+        "tier": "four"
+      },
+      {
+        "name": "M. A. Aziz Stadium",
+        "aliases": [
+          "Bir Shrestha Shahid Ruhul Amin Stadium",
+          "Aziz Stadium"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "List of international cricket centuries by Sachin Tendulkar",
+          "date": "2026-12-07",
+          "key": "1lw9x29"
+        },
+        "views": 136128,
+        "tier": "six",
+        "override": {
+          "tier": "six",
+          "reason": "page views are the source list's (verify matched the list page), not the ground's; an obscure, little-used Chittagong ground"
+        }
+      },
+      {
+        "name": "Adelaide Oval",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Adelaide Oval",
+          "date": "2026-12-07",
+          "key": "gh79vk"
+        },
+        "views": 78630,
+        "tier": "two"
+      },
+      {
+        "name": "Seddon Park",
+        "aliases": [
+          "Hamilton",
+          "Seddon",
+          "Westpac Park",
+          "WestpacTrust Park",
+          "Trust Bank Park"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Seddon Park",
+          "date": "2026-12-07",
+          "key": "4j7yrz"
+        },
+        "views": 12810,
+        "tier": "six"
+      },
+      {
+        "name": "Zahur Ahmed Chowdhury Stadium",
+        "aliases": [
+          "ZAC Stadium",
+          "Zohur Ahmed Chowdhury Stadium"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Bir Shrestho Flight Lieutenant Matiur Rahman Cricket Stadium",
+          "date": "2026-12-07",
+          "key": "i3jpx0"
+        },
+        "views": 13849,
+        "tier": "six"
+      },
+      {
+        "name": "SuperSport Park",
+        "aliases": [
+          "Centurion",
+          "Centurion Park"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "List of international cricket centuries by Sachin Tendulkar",
+          "date": "2026-12-07",
+          "key": "18ricx2"
+        },
+        "views": 136128,
+        "tier": "two"
+      }
+    ]
+  },
+  {
+    "id": "womens-test-grounds-outside-eng-aus-to-2026",
+    "prompt": "Name a ground outside England and Australia that has hosted a women's Test (up to 2026)",
+    "category": "Women's Test grounds abroad",
+    "answerType": "ground",
+    "tags": [
+      "women",
+      "test",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_women%27s_Test_cricket_grounds"
+    ],
+    "metrics": [
+      {
+        "label": "Women's Tests hosted",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 2,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Bouncer",
+    "answers": [
+      {
+        "name": "Lancaster Park",
+        "aliases": [
+          "Lancaster",
+          "Jade Stadium",
+          "AMI Stadium"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Lancaster Park",
+          "date": "2026-12-07",
+          "key": "1w0mns2"
+        },
+        "views": 34270,
+        "tier": "single"
+      },
+      {
+        "name": "Basin Reserve",
+        "aliases": [
+          "Basin",
+          "Wellington"
+        ],
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Basin Reserve",
+          "date": "2026-12-07",
+          "key": "1fsz2vy"
+        },
+        "views": 23162,
+        "tier": "single"
+      },
+      {
+        "name": "Eden Park",
+        "aliases": [
+          "Auckland",
+          "Eden Park Outer Oval",
+          "Eden Park & Outer Oval",
+          "Outer Oval"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Eden Park",
+          "date": "2026-12-07",
+          "key": "1o10edt"
+        },
+        "views": 106256,
+        "tier": "single"
+      },
+      {
+        "name": "St George's Park",
+        "aliases": [
+          "Gqeberha",
+          "Port Elizabeth",
+          "St George's Oval"
+        ],
+        "wiki": "St George's Park Cricket Ground",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "List of women's Test cricket grounds",
+          "date": "2026-12-07",
+          "key": "lz1d8c"
+        },
+        "views": 1623,
+        "tier": "six"
+      },
+      {
+        "name": "Wanderers Stadium",
+        "aliases": [
+          "Wanderers",
+          "Johannesburg",
+          "Bullring",
+          "Imperial Wanderers",
+          "DP World Wanderers"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Wanderers Stadium",
+          "date": "2026-12-07",
+          "key": "1y673bs"
+        },
+        "views": 45551,
+        "tier": "single"
+      },
+      {
+        "name": "Kingsmead",
+        "aliases": [
+          "Durban",
+          "Hollywoodbets Kingsmead",
+          "Sahara Stadium Kingsmead"
+        ],
+        "wiki": "Kingsmead Cricket Ground",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Kingsmead Cricket Ground",
+          "date": "2026-12-07",
+          "key": "1ul4ayq"
+        },
+        "views": 17050,
+        "tier": "single"
+      },
+      {
+        "name": "Newlands",
+        "aliases": [
+          "Cape Town",
+          "Sahara Park Newlands",
+          "PPC Newlands",
+          "Newlands Cricket Ground"
+        ],
+        "wiki": "Newlands Cricket Ground",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Newlands Cricket Ground",
+          "date": "2026-12-07",
+          "key": "18jh3a4"
+        },
+        "views": 32543,
+        "tier": "single"
+      },
+      {
+        "name": "Carisbrook",
+        "aliases": [
+          "Dunedin",
+          "House of Pain"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Carisbrook",
+          "date": "2026-12-07",
+          "key": "97h08y"
+        },
+        "views": 10679,
+        "tier": "two"
+      },
+      {
+        "name": "Hagley Oval",
+        "aliases": [
+          "Hagley",
+          "Christchurch",
+          "Hagley Park"
+        ],
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Hagley Oval",
+          "date": "2026-12-07",
+          "key": "186v58p"
+        },
+        "views": 22857,
+        "tier": "single"
+      },
+      {
+        "name": "Cornwall Park",
+        "aliases": [
+          "Cornwall Park Stadium"
+        ],
+        "wiki": "Cornwall Park Stadium",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "List of women's Test cricket grounds",
+          "date": "2026-12-07",
+          "key": "u83og0"
+        },
+        "views": 1623,
+        "tier": "two"
+      },
+      {
+        "name": "Jarrett Park",
+        "aliases": [
+          "Montego Bay"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Jarrett Park",
+          "date": "2026-12-07",
+          "key": "uy8ons"
+        },
+        "views": 1045,
+        "tier": "six"
+      },
+      {
+        "name": "Sabina Park",
+        "aliases": [
+          "Kingston",
+          "Sabina",
+          "Jamaica"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Sabina Park",
+          "date": "2026-12-07",
+          "key": "1e94ua6"
+        },
+        "views": 18061,
+        "tier": "two"
+      },
+      {
+        "name": "M. Chinnaswamy Stadium",
+        "aliases": [
+          "Chinnaswamy",
+          "Bangalore",
+          "Bengaluru"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "M. Chinnaswamy Stadium",
+          "date": "2026-12-07",
+          "key": "apqv27"
+        },
+        "views": 91403,
+        "tier": "two"
+      },
+      {
+        "name": "M. A. Chidambaram Stadium",
+        "aliases": [
+          "Chepauk",
+          "Chennai",
+          "Madras"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "M. A. Chidambaram Stadium",
+          "date": "2026-12-07",
+          "key": "nhzxss"
+        },
+        "views": 99430,
+        "tier": "single"
+      },
+      {
+        "name": "Arun Jaitley Stadium",
+        "aliases": [
+          "Feroz Shah Kotla",
+          "Kotla",
+          "Delhi",
+          "New Delhi"
+        ],
+        "wiki": "Arun Jaitley Cricket Stadium",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "List of women's Test cricket grounds",
+          "date": "2026-12-07",
+          "key": "1wfko97"
+        },
+        "views": 1623,
+        "tier": "two"
+      },
+      {
+        "name": "Moin-ul-Haq Stadium",
+        "aliases": [
+          "Patna"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Moin-ul-Haq Stadium",
+          "date": "2026-12-07",
+          "key": "hzaye6"
+        },
+        "views": 18622,
+        "tier": "two"
+      },
+      {
+        "name": "K. D. Singh Babu Stadium",
+        "aliases": [
+          "Lucknow"
+        ],
+        "wiki": "K. D. Singh Babu Stadium, Lucknow",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "K. D. Singh Babu Stadium, Lucknow",
+          "date": "2026-12-07",
+          "key": "kj7ons"
+        },
+        "views": 10522,
+        "tier": "single"
+      },
+      {
+        "name": "Maulana Azad Stadium",
+        "aliases": [
+          "Jammu"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Maulana Azad Stadium",
+          "date": "2026-12-07",
+          "key": "g0oqfr"
+        },
+        "views": 4214,
+        "tier": "four"
+      },
+      {
+        "name": "Sardar Vallabhbhai Patel Stadium",
+        "aliases": [
+          "Ahmedabad",
+          "Sardar Patel Stadium"
+        ],
+        "wiki": "Sardar Patel Stadium, Motera",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "List of women's Test cricket grounds",
+          "date": "2026-12-07",
+          "key": "115qai7"
+        },
+        "views": 1623,
+        "tier": "two"
+      },
+      {
+        "name": "Wankhede Stadium",
+        "aliases": [
+          "Mumbai",
+          "Bombay"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Wankhede Stadium",
+          "date": "2026-12-07",
+          "key": "rqcrw4"
+        },
+        "views": 141938,
+        "tier": "single"
+      },
+      {
+        "name": "Barabati Stadium",
+        "aliases": [
+          "Cuttack"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Barabati Stadium",
+          "date": "2026-12-07",
+          "key": "1v91p37"
+        },
+        "views": 35512,
+        "tier": "two"
+      },
+      {
+        "name": "Cooks Gardens",
+        "aliases": [
+          "Wanganui",
+          "Whanganui"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Cooks Gardens",
+          "date": "2026-12-07",
+          "key": "1dprds8"
+        },
+        "views": 1699,
+        "tier": "four"
+      },
+      {
+        "name": "Pukekura Park",
+        "aliases": [
+          "New Plymouth",
+          "Pukekura"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Pukekura Park",
+          "date": "2026-12-07",
+          "key": "11nbxh5"
+        },
+        "views": 5399,
+        "tier": "four"
+      },
+      {
+        "name": "Trafalgar Park",
+        "aliases": [
+          "Trafalgar"
+        ],
+        "wiki": "Trafalgar Park, Nelson",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Trafalgar Park, Nelson",
+          "date": "2026-12-07",
+          "key": "4uqe4p"
+        },
+        "views": 3554,
+        "tier": "four"
+      },
+      {
+        "name": "Calcutta Cricket and Football Club",
+        "aliases": [
+          "Kolkata",
+          "Calcutta",
+          "CC&FC"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Calcutta Cricket and Football Club",
+          "date": "2026-12-07",
+          "key": "3zyxq8"
+        },
+        "views": 15256,
+        "tier": "four"
+      },
+      {
+        "name": "Keenan Stadium",
+        "aliases": [
+          "Jamshedpur"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Keenan Stadium",
+          "date": "2026-12-07",
+          "key": "1k8y581"
+        },
+        "views": 8347,
+        "tier": "four"
+      },
+      {
+        "name": "Lal Bahadur Shastri Stadium",
+        "aliases": [
+          "Hyderabad",
+          "Fateh Maidan"
+        ],
+        "wiki": "Lal Bahadur Shastri Stadium, Hyderabad",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Lal Bahadur Shastri Stadium, Hyderabad",
+          "date": "2026-12-07",
+          "key": "17kh0g6"
+        },
+        "views": 14727,
+        "tier": "four"
+      },
+      {
+        "name": "Colts Cricket Club Ground",
+        "aliases": [
+          "Colts",
+          "Colts Cricket Club",
+          "Colombo"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Colts Cricket Club Ground",
+          "date": "2026-12-07",
+          "key": "1ug4b5a"
+        },
+        "views": 758,
+        "tier": "ootg"
+      },
+      {
+        "name": "College Park",
+        "aliases": [
+          "Dublin",
+          "Trinity College"
+        ],
+        "wiki": "College Park, Dublin",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "College Park, Dublin",
+          "date": "2026-12-07",
+          "key": "1q8l3tw"
+        },
+        "views": 1405,
+        "tier": "six"
+      },
+      {
+        "name": "Boland Park",
+        "aliases": [
+          "Boland Bank Park",
+          "Paarl"
+        ],
+        "wiki": "Boland Bank Park",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "List of women's Test cricket grounds",
+          "date": "2026-12-07",
+          "key": "1iqbfmw"
+        },
+        "views": 1623,
+        "tier": "six"
+      },
+      {
+        "name": "Bilakhiya Stadium",
+        "aliases": [
+          "Vapi"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Bilakhiya Stadium",
+          "date": "2026-12-07",
+          "key": "s6j8wy"
+        },
+        "views": 822,
+        "tier": "six"
+      },
+      {
+        "name": "National Stadium, Karachi",
+        "aliases": [
+          "Karachi",
+          "National Stadium",
+          "Karachi National Stadium",
+          "National Bank Stadium"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "National Stadium, Karachi",
+          "date": "2026-12-07",
+          "key": "x2bjx6"
+        },
+        "views": 17422,
+        "tier": "two"
+      },
+      {
+        "name": "Jamia Millia Ground",
+        "aliases": [
+          "Jamia Millia Islamia",
+          "Jamia Millia"
+        ],
+        "wiki": "Jamia Millia Islamia University Ground",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "List of women's Test cricket grounds",
+          "date": "2026-12-07",
+          "key": "1jqafjq"
+        },
+        "views": 1623,
+        "tier": "six"
+      },
+      {
+        "name": "Hazelaarweg Stadion",
+        "aliases": [
+          "Hazelaarweg",
+          "Rotterdam"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Hazelaarweg Stadion",
+          "date": "2026-12-07",
+          "key": "137iigt"
+        },
+        "views": 3645,
+        "tier": "four"
+      },
+      {
+        "name": "Gangothri Glades Cricket Ground",
+        "aliases": [
+          "Mysore",
+          "Mysuru",
+          "Gangothri Glades"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "List of women's Test cricket grounds",
+          "date": "2026-12-07",
+          "key": "11vlxj"
+        },
+        "views": 1623,
+        "tier": "six"
+      },
+      {
+        "name": "DY Patil Stadium",
+        "aliases": [
+          "DY Patil",
+          "Navi Mumbai",
+          "Nerul"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "DY Patil Stadium",
+          "date": "2026-12-07",
+          "key": "vg1s8v"
+        },
+        "views": 45237,
+        "tier": "two"
+      },
+      {
+        "name": "Mangaung Oval",
+        "aliases": [
+          "Bloemfontein",
+          "Goodyear Park",
+          "Chevrolet Park",
+          "OUTsurance Oval"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Mangaung Oval",
+          "date": "2026-12-07",
+          "key": "16xirbs"
+        },
+        "views": 9416,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "tied-mens-odi-grounds-before-2026",
+    "prompt": "Name a ground that hosted a tied men's ODI before 2026",
+    "category": "Tied ODI grounds",
+    "answerType": "ground",
+    "tags": [
+      "men",
+      "odi",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tied_One_Day_Internationals"
+    ],
+    "metrics": [
+      {
+        "label": "Tied ODIs at the ground",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 0,
+      "conditions": 1
+    },
+    "delivery": "Fast ball",
+    "answers": [
+      {
+        "name": "Melbourne Cricket Ground",
+        "aliases": [
+          "MCG",
+          "The G",
+          "Melbourne"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Melbourne Cricket Ground",
+          "date": "2026-12-07",
+          "key": "71pst"
+        },
+        "views": 295181,
+        "tier": "single"
+      },
+      {
+        "name": "Trent Bridge",
+        "aliases": [
+          "Nottingham"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Trent Bridge",
+          "date": "2026-12-07",
+          "key": "18fuyxj"
+        },
+        "views": 43815,
+        "tier": "single"
+      },
+      {
+        "name": "Gaddafi Stadium",
+        "aliases": [
+          "Gaddafi",
+          "Lahore"
+        ],
+        "misspellings": [
+          "Gadaffi Stadium",
+          "Qaddafi Stadium",
+          "Gadaffi"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Gaddafi Stadium",
+          "date": "2026-12-07",
+          "key": "17bn13e"
+        },
+        "views": 61625,
+        "tier": "two"
+      },
+      {
+        "name": "WACA Ground",
+        "aliases": [
+          "WACA",
+          "Perth"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "WACA Ground",
+          "date": "2026-12-07",
+          "key": "38jbg2"
+        },
+        "views": 38440,
+        "tier": "two"
+      },
+      {
+        "name": "Bellerive Oval",
+        "aliases": [
+          "Bellerive",
+          "Blundstone Arena",
+          "Ninja Stadium",
+          "Hobart"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Bellerive Oval",
+          "date": "2026-12-07",
+          "key": "6g5vve"
+        },
+        "views": 36312,
+        "tier": "two"
+      },
+      {
+        "name": "Bourda",
+        "aliases": [
+          "Georgetown",
+          "Bourda Oval"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Bourda",
+          "date": "2026-12-07",
+          "key": "1wa4w19"
+        },
+        "views": 5756,
+        "tier": "two"
+      },
+      {
+        "name": "Nehru Stadium, Indore",
+        "aliases": [
+          "Indore",
+          "Nehru Stadium"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Nehru Stadium, Indore",
+          "date": "2026-12-07",
+          "key": "aawwp2"
+        },
+        "views": 5304,
+        "tier": "six"
+      },
+      {
+        "name": "Eden Park",
+        "aliases": [
+          "Auckland",
+          "Eden Park Outer Oval",
+          "Eden Park & Outer Oval",
+          "Outer Oval"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Eden Park",
+          "date": "2026-12-07",
+          "key": "12lbsf0"
+        },
+        "views": 106256,
+        "tier": "single"
+      },
+      {
+        "name": "Harare Sports Club",
+        "aliases": [
+          "Harare"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Harare Sports Club",
+          "date": "2026-12-07",
+          "key": "wvsvqn"
+        },
+        "views": 24188,
+        "tier": "four"
+      },
+      {
+        "name": "Sharjah Cricket Stadium",
+        "aliases": [
+          "Sharjah",
+          "Sharjah Cricket Association Stadium"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Sharjah Cricket Stadium",
+          "date": "2026-12-07",
+          "key": "lqn3si"
+        },
+        "views": 22494,
+        "tier": "single"
+      },
+      {
+        "name": "Boland Park",
+        "aliases": [
+          "Paarl"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Boland Park",
+          "date": "2026-12-07",
+          "key": "1mfm5yq"
+        },
+        "views": 11886,
+        "tier": "six"
+      },
+      {
+        "name": "McLean Park",
+        "aliases": [
+          "Napier",
+          "McLean"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "McLean Park",
+          "date": "2026-12-07",
+          "key": "mhf4qr"
+        },
+        "views": 12848,
+        "tier": "two"
+      },
+      {
+        "name": "Queens Sports Club",
+        "aliases": [
+          "Queens",
+          "Bulawayo"
+        ],
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Queens Sports Club",
+          "date": "2026-12-07",
+          "key": "8hlmi5"
+        },
+        "views": 13572,
+        "tier": "single"
+      },
+      {
+        "name": "Edgbaston",
+        "aliases": [
+          "Birmingham"
+        ],
+        "wiki": "Edgbaston Cricket Ground",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Edgbaston Cricket Ground",
+          "date": "2026-12-07",
+          "key": "sdalsj"
+        },
+        "views": 41539,
+        "tier": "two"
+      },
+      {
+        "name": "Docklands Stadium",
+        "aliases": [
+          "Docklands",
+          "Marvel Stadium",
+          "Etihad Stadium",
+          "Telstra Dome",
+          "Colonial Stadium"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Docklands Stadium",
+          "date": "2026-12-07",
+          "key": "1qqz6rj"
+        },
+        "views": 139942,
+        "tier": "single"
+      },
+      {
+        "name": "Senwes Park",
+        "aliases": [
+          "Potchefstroom",
+          "North West Stadium",
+          "Witrand"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "List of tied One Day Internationals",
+          "date": "2026-12-07",
+          "key": "4xt8pk"
+        },
+        "views": 26133,
+        "tier": "two"
+      },
+      {
+        "name": "Kingsmead",
+        "aliases": [
+          "Durban",
+          "Hollywoodbets Kingsmead",
+          "Sahara Stadium Kingsmead"
+        ],
+        "wiki": "Kingsmead Cricket Ground",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Kingsmead Cricket Ground",
+          "date": "2026-12-07",
+          "key": "fh655t"
+        },
+        "views": 17050,
+        "tier": "four"
+      },
+      {
+        "name": "Mangaung Oval",
+        "aliases": [
+          "Bloemfontein",
+          "Goodyear Park",
+          "Chevrolet Park",
+          "OUTsurance Oval"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Mangaung Oval",
+          "date": "2026-12-07",
+          "key": "1w6fi63"
+        },
+        "views": 9416,
+        "tier": "six"
+      },
+      {
+        "name": "Lord's",
+        "aliases": [
+          "Home of Cricket",
+          "London"
+        ],
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Lord's",
+          "date": "2026-12-07",
+          "key": "1obwwwo"
+        },
+        "views": 141437,
+        "tier": "single"
+      },
+      {
+        "name": "Sabina Park",
+        "aliases": [
+          "Kingston",
+          "Sabina",
+          "Jamaica"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Sabina Park",
+          "date": "2026-12-07",
+          "key": "f9daph"
+        },
+        "views": 18061,
+        "tier": "two"
+      },
+      {
+        "name": "M. Chinnaswamy Stadium",
+        "aliases": [
+          "Chinnaswamy",
+          "Bangalore",
+          "Bengaluru"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "M. Chinnaswamy Stadium",
+          "date": "2026-12-07",
+          "key": "1r32wly"
+        },
+        "views": 91403,
+        "tier": "single"
+      },
+      {
+        "name": "Adelaide Oval",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Adelaide Oval",
+          "date": "2026-12-07",
+          "key": "1mulh51"
+        },
+        "views": 78630,
+        "tier": "single"
+      },
+      {
+        "name": "Castle Avenue",
+        "aliases": [
+          "Clontarf",
+          "Dublin"
+        ],
+        "wiki": "Castle Avenue, Dublin",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "List of tied One Day Internationals",
+          "date": "2026-12-07",
+          "key": "1cl54xu"
+        },
+        "views": 26133,
+        "tier": "four"
+      },
+      {
+        "name": "Sophia Gardens",
+        "aliases": [
+          "Cardiff",
+          "SWALEC Stadium",
+          "SSE SWALEC"
+        ],
+        "wiki": "Sophia Gardens (cricket ground)",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Sophia Gardens (cricket ground)",
+          "date": "2026-12-07",
+          "key": "1g794p5"
+        },
+        "views": 29451,
+        "tier": "two"
+      },
+      {
+        "name": "VRA Cricket Ground",
+        "aliases": [
+          "Amstelveen",
+          "VRA Ground",
+          "Sportpark Het Loopveld"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "List of tied One Day Internationals",
+          "date": "2026-12-07",
+          "key": "1jdjsi3"
+        },
+        "views": 26133,
+        "tier": "four",
+        "override": {
+          "tier": "four",
+          "reason": "page views are the source list's (verify matched the list page), not the ground's; an associate ground in Amstelveen"
+        }
+      },
+      {
+        "name": "Daren Sammy Cricket Ground",
+        "aliases": [
+          "Darren Sammy",
+          "Beausejour",
+          "Beausejour Stadium",
+          "Gros Islet",
+          "St Lucia",
+          "Darren Sammy Stadium",
+          "Darren Sammy National Cricket Stadium",
+          "Daren Sammy National Cricket Stadium"
+        ],
+        "wiki": "Darren Sammy Cricket Ground",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "List of tied One Day Internationals",
+          "date": "2026-12-07",
+          "key": "ckn9gq"
+        },
+        "views": 26133,
+        "tier": "two"
+      },
+      {
+        "name": "Dubai International Cricket Stadium",
+        "aliases": [
+          "Dubai",
+          "Dubai International Stadium"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Dubai International Cricket Stadium",
+          "date": "2026-12-07",
+          "key": "hnmpgk"
+        },
+        "views": 19747,
+        "tier": "four"
+      },
+      {
+        "name": "ACA–VDCA Cricket Stadium",
+        "aliases": [
+          "ACA-VDCA Stadium",
+          "Visakhapatnam",
+          "Vizag",
+          "Y. S. Rajasekhara Reddy Stadium"
+        ],
+        "wiki": "Dr. Y. S. Rajasekhara Reddy ACA–VDCA Cricket Stadium",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "List of tied One Day Internationals",
+          "date": "2026-12-07",
+          "key": "1oe6l8"
+        },
+        "views": 26133,
+        "tier": "four"
+      },
+      {
+        "name": "Rawalpindi Cricket Stadium",
+        "aliases": [
+          "Pindi Cricket Stadium",
+          "Pindi Stadium"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Rawalpindi Cricket Stadium",
+          "date": "2026-12-07",
+          "key": "jdvdks"
+        },
+        "views": 21100,
+        "tier": "four"
+      },
+      {
+        "name": "Oman Cricket Academy Ground",
+        "aliases": [
+          "Al Amerat",
+          "Muscat",
+          "Oman",
+          "Oman Cricket Academy"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Oman Cricket Academy Ground",
+          "date": "2026-12-07",
+          "key": "12j65tw"
+        },
+        "views": 6370,
+        "tier": "six"
+      },
+      {
+        "name": "Moosa Stadium",
+        "aliases": [
+          "Moosa",
+          "Pearland",
+          "Houston"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Moosa Stadium",
+          "date": "2026-12-07",
+          "key": "18r7aww"
+        },
+        "views": 3391,
+        "tier": "six"
+      },
+      {
+        "name": "Amini Park",
+        "aliases": [
+          "Port Moresby"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Amini Park",
+          "date": "2026-12-07",
+          "key": "1nkxim"
+        },
+        "views": 1330,
+        "tier": "ootg"
+      },
+      {
+        "name": "Takashinga Sports Club",
+        "aliases": [
+          "Takashinga",
+          "Highfield"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "List of tied One Day Internationals",
+          "date": "2026-12-07",
+          "key": "w0vpbz"
+        },
+        "views": 26133,
+        "tier": "six",
+        "override": {
+          "tier": "six",
+          "reason": "page views are the source list's (verify matched the list page), not the ground's; a little-known Harare club ground"
+        }
+      },
+      {
+        "name": "R. Premadasa Stadium",
+        "aliases": [
+          "Premadasa",
+          "Premadasa Stadium",
+          "Khettarama",
+          "Colombo"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "R. Premadasa Stadium",
+          "date": "2026-12-07",
+          "key": "1boib3n"
+        },
+        "views": 77020,
+        "tier": "single"
+      },
+      {
+        "name": "Wanderers Cricket Ground",
+        "aliases": [
+          "Windhoek",
+          "Windhoek Wanderers"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Wanderers Cricket Ground",
+          "date": "2026-12-07",
+          "key": "12g63wk"
+        },
+        "views": 6613,
+        "tier": "six"
+      },
+      {
+        "name": "Central Broward Park",
+        "aliases": [
+          "Lauderhill",
+          "Florida",
+          "Broward County Stadium",
+          "Central Broward Regional Park"
+        ],
+        "wiki": "Broward County Stadium",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "List of tied One Day Internationals",
+          "date": "2026-12-07",
+          "key": "4qyco5"
+        },
+        "views": 26133,
+        "tier": "four"
+      },
+      {
+        "name": "Sher-e-Bangla National Cricket Stadium",
+        "aliases": [
+          "Sher-e-Bangla",
+          "Mirpur",
+          "Mirpur Stadium",
+          "Shere Bangla Stadium",
+          "Dhaka"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Sher-e-Bangla National Cricket Stadium",
+          "date": "2026-12-07",
+          "key": "1ilva8r"
+        },
+        "views": 26024,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "mens-odi-world-cup-grounds-1975-1992",
+    "prompt": "Name a ground that hosted a match at a men's ODI World Cup between 1975 and 1992",
+    "category": "Early World Cup venues",
+    "answerType": "ground",
+    "tags": [
+      "men",
+      "odi",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Cricket_World_Cup",
+      "https://en.wikipedia.org/wiki/1979_Cricket_World_Cup",
+      "https://en.wikipedia.org/wiki/1983_Cricket_World_Cup",
+      "https://en.wikipedia.org/wiki/1987_Cricket_World_Cup",
+      "https://en.wikipedia.org/wiki/1992_Cricket_World_Cup"
+    ],
+    "rating": {
+      "recency": 2,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Leg-break",
+    "answers": [
+      {
+        "name": "Lord's",
+        "aliases": [
+          "Home of Cricket",
+          "Lord's Cricket Ground"
+        ],
+        "verified": {
+          "wiki": "Lord's",
+          "date": "2026-12-07",
+          "key": "1qv9k9"
+        },
+        "views": 141437,
+        "tier": "single"
+      },
+      {
+        "name": "Trent Bridge",
+        "aliases": [
+          "Nottingham"
+        ],
+        "verified": {
+          "wiki": "Trent Bridge",
+          "date": "2026-12-07",
+          "key": "15px0p3"
+        },
+        "views": 43815,
+        "tier": "two"
+      },
+      {
+        "name": "Headingley",
+        "aliases": [
+          "Leeds",
+          "Emerald Headingley"
+        ],
+        "wiki": "Headingley Cricket Ground",
+        "verified": {
+          "wiki": "Headingley Cricket Ground",
+          "date": "2026-12-07",
+          "key": "7ztoze"
+        },
+        "views": 32741,
+        "tier": "two"
+      },
+      {
+        "name": "The Oval",
+        "aliases": [
+          "Kennington"
+        ],
+        "verified": {
+          "wiki": "The Oval",
+          "date": "2026-12-07",
+          "key": "1a0v8p4"
+        },
+        "views": 113122,
+        "tier": "single"
+      },
+      {
+        "name": "Edgbaston",
+        "aliases": [
+          "Birmingham"
+        ],
+        "wiki": "Edgbaston Cricket Ground",
+        "verified": {
+          "wiki": "Edgbaston Cricket Ground",
+          "date": "2026-12-07",
+          "key": "1tkcz8r"
+        },
+        "views": 41539,
+        "tier": "two"
+      },
+      {
+        "name": "County Ground, Derby",
+        "aliases": [
+          "Derby",
+          "Racecourse Ground",
+          "Incora County Ground",
+          "County Cricket Ground, Derby"
+        ],
+        "wiki": "County Cricket Ground, Derby",
+        "verified": {
+          "wiki": "County Cricket Ground, Derby",
+          "date": "2026-12-07",
+          "key": "1qgttew"
+        },
+        "views": 11309,
+        "tier": "four"
+      },
+      {
+        "name": "County Ground, Bristol",
+        "aliases": [
+          "Bristol",
+          "Nevil Road",
+          "Seat Unique Stadium"
+        ],
+        "wiki": "County Cricket Ground, Bristol",
+        "verified": {
+          "wiki": "1983 Cricket World Cup",
+          "date": "2026-12-07",
+          "key": "qojl38"
+        },
+        "views": 218908,
+        "tier": "four",
+        "override": {
+          "tier": "four",
+          "reason": "page views are the source list's (verify matched the list page), not the ground's; a county ground with one match in 1983"
+        }
+      },
+      {
+        "name": "County Ground, Taunton",
+        "aliases": [
+          "Taunton",
+          "Cooper Associates County Ground"
+        ],
+        "verified": {
+          "wiki": "County Ground, Taunton",
+          "date": "2026-12-07",
+          "key": "x7fbmb"
+        },
+        "views": 15254,
+        "tier": "two"
+      },
+      {
+        "name": "County Ground, Chelmsford",
+        "aliases": [
+          "Chelmsford",
+          "Cloud County Ground"
+        ],
+        "wiki": "County Cricket Ground, Chelmsford",
+        "verified": {
+          "wiki": "County Cricket Ground, Chelmsford",
+          "date": "2026-12-07",
+          "key": "16jjd9x"
+        },
+        "views": 10650,
+        "tier": "four"
+      },
+      {
+        "name": "St Helen's",
+        "aliases": [
+          "Swansea",
+          "St Helen's Rugby and Cricket Ground"
+        ],
+        "wiki": "St. Helen's Rugby and Cricket Ground",
+        "verified": {
+          "wiki": "St Helen's Rugby and Cricket Ground",
+          "date": "2026-12-07",
+          "key": "wwyfrs"
+        },
+        "views": 10707,
+        "tier": "four"
+      },
+      {
+        "name": "Grace Road",
+        "aliases": [
+          "Leicester",
+          "Uptonsteel County Ground"
+        ],
+        "verified": {
+          "wiki": "Grace Road",
+          "date": "2026-12-07",
+          "key": "17mvlfc"
+        },
+        "views": 9618,
+        "tier": "four"
+      },
+      {
+        "name": "Old Trafford",
+        "aliases": [
+          "Manchester",
+          "Emirates Old Trafford"
+        ],
+        "wiki": "Old Trafford Cricket Ground",
+        "verified": {
+          "wiki": "Old Trafford Cricket Ground",
+          "date": "2026-12-07",
+          "key": "1lj3z8i"
+        },
+        "views": 63059,
+        "tier": "single"
+      },
+      {
+        "name": "Northlands Road",
+        "aliases": [
+          "Southampton",
+          "County Ground, Southampton"
+        ],
+        "wiki": "County Cricket Ground, Southampton",
+        "verified": {
+          "wiki": "County Ground, Southampton",
+          "date": "2026-12-07",
+          "key": "5iqlfj"
+        },
+        "views": 5868,
+        "tier": "six"
+      },
+      {
+        "name": "New Road",
+        "aliases": [
+          "Worcester"
+        ],
+        "wiki": "New Road, Worcester",
+        "verified": {
+          "wiki": "New Road, Worcester",
+          "date": "2026-12-07",
+          "key": "ym60af"
+        },
+        "views": 9323,
+        "tier": "four"
+      },
+      {
+        "name": "Nevill Ground",
+        "aliases": [
+          "Tunbridge Wells",
+          "Royal Tunbridge Wells"
+        ],
+        "verified": {
+          "wiki": "Nevill Ground",
+          "date": "2026-12-07",
+          "key": "1xz6ek8"
+        },
+        "views": 4336,
+        "tier": "six"
+      },
+      {
+        "name": "Eden Gardens",
+        "aliases": [
+          "Kolkata",
+          "Calcutta"
+        ],
+        "verified": {
+          "wiki": "Eden Gardens",
+          "date": "2026-12-07",
+          "key": "iga78w"
+        },
+        "views": 134054,
+        "tier": "single"
+      },
+      {
+        "name": "Wankhede Stadium",
+        "aliases": [
+          "Mumbai",
+          "Bombay"
+        ],
+        "verified": {
+          "wiki": "Wankhede Stadium",
+          "date": "2026-12-07",
+          "key": "1g4s4zj"
+        },
+        "views": 141938,
+        "tier": "single"
+      },
+      {
+        "name": "M. A. Chidambaram Stadium",
+        "aliases": [
+          "Chepauk",
+          "Chennai",
+          "Madras"
+        ],
+        "verified": {
+          "wiki": "M. A. Chidambaram Stadium",
+          "date": "2026-12-07",
+          "key": "12r1ac7"
+        },
+        "views": 99430,
+        "tier": "single"
+      },
+      {
+        "name": "Lal Bahadur Shastri Stadium",
+        "aliases": [
+          "Hyderabad",
+          "Fateh Maidan"
+        ],
+        "wiki": "Lal Bahadur Shastri Stadium, Hyderabad",
+        "verified": {
+          "wiki": "Lal Bahadur Shastri Stadium, Hyderabad",
+          "date": "2026-12-07",
+          "key": "voypnt"
+        },
+        "views": 14727,
+        "tier": "four"
+      },
+      {
+        "name": "M. Chinnaswamy Stadium",
+        "aliases": [
+          "Chinnaswamy",
+          "Bangalore",
+          "Bengaluru"
+        ],
+        "verified": {
+          "wiki": "M. Chinnaswamy Stadium",
+          "date": "2026-12-07",
+          "key": "eu5re8"
+        },
+        "views": 91403,
+        "tier": "single"
+      },
+      {
+        "name": "Nehru Stadium, Indore",
+        "aliases": [
+          "Indore"
+        ],
+        "verified": {
+          "wiki": "Nehru Stadium, Indore",
+          "date": "2026-12-07",
+          "key": "1t2m75j"
+        },
+        "views": 5304,
+        "tier": "six"
+      },
+      {
+        "name": "Arun Jaitley Stadium",
+        "aliases": [
+          "Feroz Shah Kotla",
+          "Kotla",
+          "Delhi",
+          "New Delhi"
+        ],
+        "wiki": "Arun Jaitley Ground",
+        "verified": {
+          "wiki": "1987 Cricket World Cup",
+          "date": "2026-12-07",
+          "key": "l0htur"
+        },
+        "views": 110003,
+        "tier": "single"
+      },
+      {
+        "name": "Narendra Modi Stadium",
+        "aliases": [
+          "Motera",
+          "Ahmedabad",
+          "Sardar Patel Stadium",
+          "Motera Stadium"
+        ],
+        "wiki": "Sardar Patel Stadium (Gujarat)",
+        "verified": {
+          "wiki": "1987 Cricket World Cup",
+          "date": "2026-12-07",
+          "key": "98m5vj"
+        },
+        "views": 110003,
+        "tier": "single"
+      },
+      {
+        "name": "Sector 16 Stadium",
+        "aliases": [
+          "Chandigarh"
+        ],
+        "verified": {
+          "wiki": "Sector 16 Stadium",
+          "date": "2026-12-07",
+          "key": "1qb4sc5"
+        },
+        "views": 5989,
+        "tier": "six"
+      },
+      {
+        "name": "Barabati Stadium",
+        "aliases": [
+          "Cuttack"
+        ],
+        "verified": {
+          "wiki": "Barabati Stadium",
+          "date": "2026-12-07",
+          "key": "102hsjo"
+        },
+        "views": 35512,
+        "tier": "two"
+      },
+      {
+        "name": "Vidarbha Cricket Association Ground",
+        "aliases": [
+          "VCA Ground",
+          "Nagpur",
+          "Civil Lines"
+        ],
+        "verified": {
+          "wiki": "Vidarbha Cricket Association Ground",
+          "date": "2026-12-07",
+          "key": "1dyzhnc"
+        },
+        "views": 7067,
+        "tier": "four"
+      },
+      {
+        "name": "Green Park",
+        "aliases": [
+          "Kanpur"
+        ],
+        "wiki": "Green Park Stadium",
+        "verified": {
+          "wiki": "Green Park Stadium",
+          "date": "2026-12-07",
+          "key": "1t20yib"
+        },
+        "views": 20203,
+        "tier": "two"
+      },
+      {
+        "name": "Sawai Mansingh Stadium",
+        "aliases": [
+          "Jaipur"
+        ],
+        "verified": {
+          "wiki": "Sawai Mansingh Stadium",
+          "date": "2026-12-07",
+          "key": "6cvcws"
+        },
+        "views": 34426,
+        "tier": "two"
+      },
+      {
+        "name": "Nehru Stadium, Pune",
+        "aliases": [
+          "Pune",
+          "Poona"
+        ],
+        "verified": {
+          "wiki": "Nehru Stadium, Pune",
+          "date": "2026-12-07",
+          "key": "p0ol02"
+        },
+        "views": 5601,
+        "tier": "six"
+      },
+      {
+        "name": "Iqbal Stadium",
+        "aliases": [
+          "Faisalabad"
+        ],
+        "verified": {
+          "wiki": "Iqbal Stadium",
+          "date": "2026-12-07",
+          "key": "1pq3ohc"
+        },
+        "views": 9115,
+        "tier": "four"
+      },
+      {
+        "name": "Jinnah Stadium",
+        "aliases": [
+          "Gujranwala",
+          "Municipal Stadium"
+        ],
+        "wiki": "Jinnah Stadium (Gujranwala)",
+        "verified": {
+          "wiki": "Jinnah Stadium, Gujranwala",
+          "date": "2026-12-07",
+          "key": "ylppj"
+        },
+        "views": 3538,
+        "tier": "six"
+      },
+      {
+        "name": "Niaz Stadium",
+        "verified": {
+          "wiki": "Niaz Stadium",
+          "date": "2026-12-07",
+          "key": "weqwb"
+        },
+        "views": 15103,
+        "tier": "four"
+      },
+      {
+        "name": "National Stadium, Karachi",
+        "aliases": [
+          "Karachi",
+          "National Stadium",
+          "Karachi National Stadium",
+          "National Bank Stadium"
+        ],
+        "verified": {
+          "wiki": "National Stadium, Karachi",
+          "date": "2026-12-07",
+          "key": "sfi9lp"
+        },
+        "views": 17422,
+        "tier": "two"
+      },
+      {
+        "name": "Gaddafi Stadium",
+        "aliases": [
+          "Gaddafi",
+          "Lahore"
+        ],
+        "verified": {
+          "wiki": "Gaddafi Stadium",
+          "date": "2026-12-07",
+          "key": "14le0ho"
+        },
+        "views": 61625,
+        "tier": "two"
+      },
+      {
+        "name": "Arbab Niaz Stadium",
+        "aliases": [
+          "Arbab Niaz",
+          "Peshawar",
+          "Imran Khan Cricket Stadium",
+          "Imran Khan Stadium"
+        ],
+        "verified": {
+          "wiki": "1987 Cricket World Cup",
+          "date": "2026-12-07",
+          "key": "g5p4r3"
+        },
+        "views": 110003,
+        "tier": "two",
+        "override": {
+          "tier": "two",
+          "reason": "page views are the source list's (verify matched the list page), not the ground's; a lesser-known Test ground"
+        }
+      },
+      {
+        "name": "Pindi Club Ground",
+        "aliases": [
+          "Rawalpindi",
+          "Pindi Club"
+        ],
+        "verified": {
+          "wiki": "Pindi Club Ground",
+          "date": "2026-12-07",
+          "key": "1hx0acg"
+        },
+        "views": 1623,
+        "tier": "six"
+      },
+      {
+        "name": "Adelaide Oval",
+        "verified": {
+          "wiki": "Adelaide Oval",
+          "date": "2026-12-07",
+          "key": "1m5hlv5"
+        },
+        "views": 78630,
+        "tier": "single"
+      },
+      {
+        "name": "Lavington Sports Oval",
+        "aliases": [
+          "Albury",
+          "Lavington"
+        ],
+        "verified": {
+          "wiki": "1992 Cricket World Cup",
+          "date": "2026-12-07",
+          "key": "fsyyn0"
+        },
+        "views": 164665,
+        "tier": "six",
+        "override": {
+          "tier": "six",
+          "reason": "page views are the source list's (verify matched the list page), not the ground's; a one-off country ground in Albury"
+        }
+      },
+      {
+        "name": "Eastern Oval",
+        "aliases": [
+          "Ballarat"
+        ],
+        "verified": {
+          "wiki": "Eastern Oval",
+          "date": "2026-12-07",
+          "key": "1pvfvup"
+        },
+        "views": 1390,
+        "tier": "six"
+      },
+      {
+        "name": "Berri Oval",
+        "aliases": [
+          "Berri"
+        ],
+        "verified": {
+          "wiki": "Berri Oval",
+          "date": "2026-12-07",
+          "key": "mheoaa"
+        },
+        "views": 964,
+        "tier": "ootg"
+      },
+      {
+        "name": "The Gabba",
+        "aliases": [
+          "Brisbane Cricket Ground",
+          "Woolloongabba",
+          "Brisbane"
+        ],
+        "verified": {
+          "wiki": "The Gabba",
+          "date": "2026-12-07",
+          "key": "o2xf6y"
+        },
+        "views": 110181,
+        "tier": "single"
+      },
+      {
+        "name": "Manuka Oval",
+        "aliases": [
+          "Manuka",
+          "Canberra"
+        ],
+        "verified": {
+          "wiki": "Manuka Oval",
+          "date": "2026-12-07",
+          "key": "1ofg5ku"
+        },
+        "views": 20637,
+        "tier": "two"
+      },
+      {
+        "name": "Bellerive Oval",
+        "aliases": [
+          "Bellerive",
+          "Blundstone Arena",
+          "Ninja Stadium",
+          "Hobart"
+        ],
+        "verified": {
+          "wiki": "Bellerive Oval",
+          "date": "2026-12-07",
+          "key": "e0zi3w"
+        },
+        "views": 36312,
+        "tier": "two"
+      },
+      {
+        "name": "Ray Mitchell Oval",
+        "aliases": [
+          "Mackay",
+          "Harrup Park",
+          "Great Barrier Reef Arena"
+        ],
+        "wiki": "Harrup Park",
+        "verified": {
+          "wiki": "Harrup Park",
+          "date": "2026-12-07",
+          "key": "1t3gd62"
+        },
+        "views": 14259,
+        "tier": "four"
+      },
+      {
+        "name": "Melbourne Cricket Ground",
+        "aliases": [
+          "MCG",
+          "The G",
+          "Melbourne"
+        ],
+        "verified": {
+          "wiki": "Melbourne Cricket Ground",
+          "date": "2026-12-07",
+          "key": "tgdmjt"
+        },
+        "views": 295181,
+        "tier": "single"
+      },
+      {
+        "name": "WACA Ground",
+        "aliases": [
+          "WACA",
+          "Perth"
+        ],
+        "verified": {
+          "wiki": "WACA Ground",
+          "date": "2026-12-07",
+          "key": "4l415w"
+        },
+        "views": 38440,
+        "tier": "two"
+      },
+      {
+        "name": "Sydney Cricket Ground",
+        "aliases": [
+          "SCG",
+          "Sydney"
+        ],
+        "verified": {
+          "wiki": "Sydney Cricket Ground",
+          "date": "2026-12-07",
+          "key": "1tp2hrp"
+        },
+        "views": 77906,
+        "tier": "single"
+      },
+      {
+        "name": "Eden Park",
+        "aliases": [
+          "Auckland",
+          "Eden Park Outer Oval",
+          "Eden Park & Outer Oval",
+          "Outer Oval"
+        ],
+        "verified": {
+          "wiki": "Eden Park",
+          "date": "2026-12-07",
+          "key": "14d04sa"
+        },
+        "views": 106256,
+        "tier": "single"
+      },
+      {
+        "name": "Lancaster Park",
+        "aliases": [
+          "Christchurch",
+          "Jade Stadium",
+          "AMI Stadium"
+        ],
+        "verified": {
+          "wiki": "Lancaster Park",
+          "date": "2026-12-07",
+          "key": "1er5goc"
+        },
+        "views": 34270,
+        "tier": "two"
+      },
+      {
+        "name": "Carisbrook",
+        "aliases": [
+          "Dunedin",
+          "House of Pain"
+        ],
+        "verified": {
+          "wiki": "Carisbrook",
+          "date": "2026-12-07",
+          "key": "16t0rdh"
+        },
+        "views": 10679,
+        "tier": "four"
+      },
+      {
+        "name": "Seddon Park",
+        "aliases": [
+          "Hamilton",
+          "Seddon",
+          "Westpac Park",
+          "WestpacTrust Park",
+          "Trust Bank Park"
+        ],
+        "verified": {
+          "wiki": "Seddon Park",
+          "date": "2026-12-07",
+          "key": "1q1s9zc"
+        },
+        "views": 12810,
+        "tier": "four"
+      },
+      {
+        "name": "McLean Park",
+        "aliases": [
+          "Napier",
+          "McLean"
+        ],
+        "verified": {
+          "wiki": "McLean Park",
+          "date": "2026-12-07",
+          "key": "bjic6z"
+        },
+        "views": 12848,
+        "tier": "four"
+      },
+      {
+        "name": "Pukekura Park",
+        "aliases": [
+          "New Plymouth",
+          "Pukekura"
+        ],
+        "verified": {
+          "wiki": "Pukekura Park",
+          "date": "2026-12-07",
+          "key": "kbg0he"
+        },
+        "views": 5399,
+        "tier": "six"
+      },
+      {
+        "name": "Basin Reserve",
+        "aliases": [
+          "Basin",
+          "Wellington"
+        ],
+        "verified": {
+          "wiki": "Basin Reserve",
+          "date": "2026-12-07",
+          "key": "1xipljl"
+        },
+        "views": 23162,
+        "tier": "two"
+      }
+    ]
+  }
+]

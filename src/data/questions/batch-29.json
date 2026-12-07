@@ -1,0 +1,4061 @@
+[
+  {
+    "id": "irish-senior-cup-finalists-1982-2026",
+    "prompt": "Name a club that played in the final of the Irish Senior Cup, Ireland's all-island club knockout (1982–2026)",
+    "category": "Irish Senior Cup",
+    "answerType": "team",
+    "tags": [
+      "men",
+      "domestic"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Senior_Cup_(cricket)"
+    ],
+    "metrics": [
+      {
+        "label": "Finals played",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Doosra",
+    "decoys": [
+      "Dublin University",
+      "YMCA",
+      "Eglinton",
+      "Armagh",
+      "Carrickfergus",
+      "Cork County"
+    ],
+    "answers": [
+      {
+        "name": "Waringstown",
+        "wiki": "Waringstown Cricket Club",
+        "values": [
+          9
+        ],
+        "verified": {
+          "wiki": "Waringstown Cricket Club",
+          "date": "2026-12-07",
+          "key": "17i6pch"
+        },
+        "views": 660,
+        "tier": "single"
+      },
+      {
+        "name": "North County",
+        "wiki": "North County Cricket Club",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "North County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1vkaczz"
+        },
+        "views": 385,
+        "tier": "two"
+      },
+      {
+        "name": "Limavady",
+        "wiki": "Limavady Cricket Club",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Limavady Cricket Club",
+          "date": "2026-12-07",
+          "key": "1npkiqj"
+        },
+        "views": 270,
+        "tier": "four"
+      },
+      {
+        "name": "North Down",
+        "wiki": "North Down Cricket Club",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "North Down Cricket Club",
+          "date": "2026-12-07",
+          "key": "exw5cr"
+        },
+        "views": 380,
+        "tier": "two"
+      },
+      {
+        "name": "Lurgan",
+        "wiki": "Lurgan Cricket Club",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Lurgan Cricket Club",
+          "date": "2026-12-07",
+          "key": "11qlomz"
+        },
+        "views": 261,
+        "tier": "six"
+      },
+      {
+        "name": "Merrion",
+        "wiki": "Merrion Cricket Club",
+        "values": [
+          7
+        ],
+        "verified": {
+          "wiki": "Merrion Cricket Club",
+          "date": "2026-12-07",
+          "key": "1hn9izr"
+        },
+        "views": 632,
+        "tier": "single"
+      },
+      {
+        "name": "Brigade",
+        "wiki": "Brigade Cricket Club",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Brigade Cricket Club",
+          "date": "2026-12-07",
+          "key": "1lsu58n"
+        },
+        "views": 686,
+        "tier": "single"
+      },
+      {
+        "name": "Leinster",
+        "aliases": [
+          "Leinster CC"
+        ],
+        "wiki": "Leinster Cricket Club",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Leinster Cricket Club",
+          "date": "2026-12-07",
+          "key": "1i75r27"
+        },
+        "views": 886,
+        "tier": "single"
+      },
+      {
+        "name": "The Hills",
+        "wiki": "The Hills Cricket Club",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "The Hills Cricket Club",
+          "date": "2026-12-07",
+          "key": "1dbfwlt"
+        },
+        "views": 451,
+        "tier": "four"
+      },
+      {
+        "name": "Downpatrick",
+        "wiki": "Downpatrick Cricket Club",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Downpatrick Cricket Club",
+          "date": "2026-12-07",
+          "key": "6lqdnf"
+        },
+        "views": 322,
+        "tier": "six"
+      },
+      {
+        "name": "Phoenix",
+        "wiki": "Phoenix Cricket Club",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Phoenix Cricket Club",
+          "date": "2026-12-07",
+          "key": "1lt0lqh"
+        },
+        "views": 985,
+        "tier": "single"
+      },
+      {
+        "name": "Donemana",
+        "wiki": "Donemana Cricket Club",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Donemana Cricket Club",
+          "date": "2026-12-07",
+          "key": "81mjpj"
+        },
+        "views": 486,
+        "tier": "two"
+      },
+      {
+        "name": "Railway Union",
+        "wiki": "Railway Union Cricket Club",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Irish Senior Cup (cricket)",
+          "date": "2026-12-07",
+          "key": "68npnr"
+        },
+        "views": 1321,
+        "tier": "single"
+      },
+      {
+        "name": "North of Ireland",
+        "wiki": "North of Ireland Cricket Club",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "North of Ireland Cricket Club",
+          "date": "2026-12-07",
+          "key": "19kmtwr"
+        },
+        "views": 624,
+        "tier": "four"
+      },
+      {
+        "name": "Strabane",
+        "wiki": "Strabane Cricket Club",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Strabane Cricket Club",
+          "date": "2026-12-07",
+          "key": "d2t5nr"
+        },
+        "views": 275,
+        "tier": "four"
+      },
+      {
+        "name": "CIYMS",
+        "wiki": "C.I.Y.M.S. Cricket Club",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "C.I.Y.M.S. Cricket Club",
+          "date": "2026-12-07",
+          "key": "60phs7"
+        },
+        "views": 823,
+        "tier": "four"
+      },
+      {
+        "name": "Malahide",
+        "wiki": "Malahide Cricket Club",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Malahide Cricket Club",
+          "date": "2026-12-07",
+          "key": "74j09r"
+        },
+        "views": 1534,
+        "tier": "two"
+      },
+      {
+        "name": "Clontarf",
+        "wiki": "Clontarf Cricket Club",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Clontarf Cricket Club",
+          "date": "2026-12-07",
+          "key": "2km8bv"
+        },
+        "views": 1334,
+        "tier": "single"
+      },
+      {
+        "name": "Pembroke",
+        "wiki": "Pembroke Cricket Club",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Pembroke Cricket Club",
+          "date": "2026-12-07",
+          "key": "1c2eu6j"
+        },
+        "views": 897,
+        "tier": "two"
+      },
+      {
+        "name": "St Johnston",
+        "aliases": [
+          "Saint Johnston"
+        ],
+        "wiki": "St Johnston Cricket Club",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "St Johnston Cricket Club",
+          "date": "2026-12-07",
+          "key": "sv8gg3"
+        },
+        "views": 296,
+        "tier": "ootg"
+      },
+      {
+        "name": "Balbriggan",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Irish Senior Cup (cricket)",
+          "date": "2026-12-07",
+          "key": "1rvx018"
+        },
+        "views": 1321,
+        "tier": "two"
+      },
+      {
+        "name": "Rush",
+        "wiki": "Rush Cricket Club",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Rush Cricket Club",
+          "date": "2026-12-07",
+          "key": "wrs00n"
+        },
+        "views": 840,
+        "tier": "two"
+      },
+      {
+        "name": "Ballymena",
+        "wiki": "Ballymena Cricket Club",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Ballymena Cricket Club",
+          "date": "2026-12-07",
+          "key": "d8gfj9"
+        },
+        "views": 297,
+        "tier": "six"
+      },
+      {
+        "name": "Bready",
+        "wiki": "Bready Cricket Club",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Bready Cricket Club",
+          "date": "2026-12-07",
+          "key": "1m227t7"
+        },
+        "views": 976,
+        "tier": "four"
+      },
+      {
+        "name": "Cliftonville",
+        "wiki": "Cliftonville Cricket Club",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Cliftonville Cricket Club",
+          "date": "2026-12-07",
+          "key": "l15ktj"
+        },
+        "views": 528,
+        "tier": "six"
+      },
+      {
+        "name": "Instonians",
+        "wiki": "Instonians",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Instonians",
+          "date": "2026-12-07",
+          "key": "1k4x5j4"
+        },
+        "views": 2971,
+        "tier": "single"
+      },
+      {
+        "name": "Lisburn",
+        "wiki": "Lisburn Cricket Club",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Lisburn Cricket Club",
+          "date": "2026-12-07",
+          "key": "1lqymmx"
+        },
+        "views": 1474,
+        "tier": "two"
+      },
+      {
+        "name": "Sion Mills",
+        "wiki": "Sion Mills Cricket Club",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Sion Mills Cricket Club",
+          "date": "2026-12-07",
+          "key": "10zmpt3"
+        },
+        "views": 548,
+        "tier": "six"
+      },
+      {
+        "name": "CSNI",
+        "aliases": [
+          "Civil Service North of Ireland",
+          "Civil Service North"
+        ],
+        "wiki": "Civil Service North of Ireland Cricket Club",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Civil Service North of Ireland Cricket Club",
+          "date": "2026-12-07",
+          "key": "1mardz"
+        },
+        "views": 992,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "india-white-ball-finalists-to-2025-26",
+    "prompt": "Name a team that played in the final of India's men's one-day Vijay Hazare Trophy (2002–03 to 2025–26) or T20 Syed Mushtaq Ali Trophy (2006–07 to 2025–26)",
+    "category": "Indian white-ball finals",
+    "answerType": "team",
+    "tags": [
+      "men",
+      "odi",
+      "t20",
+      "domestic",
+      "india"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vijay_Hazare_Trophy",
+      "https://en.wikipedia.org/wiki/Syed_Mushtaq_Ali_Trophy"
+    ],
+    "metrics": [
+      {
+        "label": "Finals played",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Flipper",
+    "decoys": [
+      "Andhra",
+      "Odisha",
+      "Kerala",
+      "Goa"
+    ],
+    "answers": [
+      {
+        "name": "Tamil Nadu",
+        "aliases": [
+          "Madras"
+        ],
+        "wiki": "Tamil Nadu cricket team",
+        "values": [
+          11
+        ],
+        "verified": {
+          "wiki": "Tamil Nadu cricket team",
+          "date": "2026-12-07",
+          "key": "bya31k"
+        },
+        "views": 39436,
+        "tier": "single"
+      },
+      {
+        "name": "Karnataka",
+        "wiki": "Karnataka cricket team",
+        "values": [
+          8
+        ],
+        "verified": {
+          "wiki": "Karnataka cricket team",
+          "date": "2026-12-07",
+          "key": "xf4krk"
+        },
+        "views": 43542,
+        "tier": "single"
+      },
+      {
+        "name": "Mumbai",
+        "aliases": [
+          "Bombay"
+        ],
+        "wiki": "Mumbai cricket team",
+        "values": [
+          7
+        ],
+        "verified": {
+          "wiki": "Mumbai cricket team",
+          "date": "2026-12-07",
+          "key": "6rwifi"
+        },
+        "views": 68059,
+        "tier": "single"
+      },
+      {
+        "name": "Bengal",
+        "wiki": "Bengal cricket team",
+        "values": [
+          7
+        ],
+        "verified": {
+          "wiki": "Bengal cricket team",
+          "date": "2026-12-07",
+          "key": "sz37tc"
+        },
+        "views": 30210,
+        "tier": "two"
+      },
+      {
+        "name": "Punjab",
+        "wiki": "Punjab cricket team (India)",
+        "values": [
+          7
+        ],
+        "verified": {
+          "wiki": "Punjab cricket team (India)",
+          "date": "2026-12-07",
+          "key": "s9uxeq"
+        },
+        "views": 38517,
+        "tier": "single"
+      },
+      {
+        "name": "Uttar Pradesh",
+        "aliases": [
+          "UP"
+        ],
+        "wiki": "Uttar Pradesh cricket team",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Uttar Pradesh cricket team",
+          "date": "2026-12-07",
+          "key": "wvfy6z"
+        },
+        "views": 29696,
+        "tier": "two"
+      },
+      {
+        "name": "Baroda",
+        "aliases": [
+          "Vadodara"
+        ],
+        "wiki": "Baroda cricket team",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Baroda cricket team",
+          "date": "2026-12-07",
+          "key": "q4dyli"
+        },
+        "views": 34223,
+        "tier": "two"
+      },
+      {
+        "name": "Saurashtra",
+        "wiki": "Saurashtra cricket team",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Saurashtra cricket team",
+          "date": "2026-12-07",
+          "key": "10um50w"
+        },
+        "views": 27688,
+        "tier": "two"
+      },
+      {
+        "name": "Delhi",
+        "wiki": "Delhi cricket team",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Delhi cricket team",
+          "date": "2026-12-07",
+          "key": "1527jg"
+        },
+        "views": 41827,
+        "tier": "single"
+      },
+      {
+        "name": "Gujarat",
+        "wiki": "Gujarat cricket team",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Gujarat cricket team",
+          "date": "2026-12-07",
+          "key": "1d67lo0"
+        },
+        "views": 25018,
+        "tier": "four"
+      },
+      {
+        "name": "Rajasthan",
+        "wiki": "Rajasthan cricket team",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Rajasthan cricket team",
+          "date": "2026-12-07",
+          "key": "1ed5g9g"
+        },
+        "views": 22510,
+        "tier": "four"
+      },
+      {
+        "name": "Maharashtra",
+        "wiki": "Maharashtra cricket team",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Maharashtra cricket team",
+          "date": "2026-12-07",
+          "key": "biptig"
+        },
+        "views": 24523,
+        "tier": "four"
+      },
+      {
+        "name": "Railways",
+        "aliases": [
+          "Indian Railways"
+        ],
+        "wiki": "Railways cricket team",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Railways cricket team",
+          "date": "2026-12-07",
+          "key": "hz4yhh"
+        },
+        "views": 24488,
+        "tier": "six"
+      },
+      {
+        "name": "Vidarbha",
+        "wiki": "Vidarbha cricket team",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Vidarbha cricket team",
+          "date": "2026-12-07",
+          "key": "10jp4nk"
+        },
+        "views": 48583,
+        "tier": "two"
+      },
+      {
+        "name": "Jharkhand",
+        "wiki": "Jharkhand cricket team",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Jharkhand cricket team",
+          "date": "2026-12-07",
+          "key": "y5nzyi"
+        },
+        "views": 36648,
+        "tier": "four"
+      },
+      {
+        "name": "Himachal Pradesh",
+        "aliases": [
+          "Himachal"
+        ],
+        "wiki": "Himachal Pradesh cricket team",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Himachal Pradesh cricket team",
+          "date": "2026-12-07",
+          "key": "mgob81"
+        },
+        "views": 8549,
+        "tier": "six"
+      },
+      {
+        "name": "Haryana",
+        "wiki": "Haryana cricket team",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Haryana cricket team",
+          "date": "2026-12-07",
+          "key": "iitd7k"
+        },
+        "views": 17111,
+        "tier": "six"
+      },
+      {
+        "name": "Madhya Pradesh",
+        "aliases": [
+          "MP"
+        ],
+        "wiki": "Madhya Pradesh cricket team",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Madhya Pradesh cricket team",
+          "date": "2026-12-07",
+          "key": "1ojvdor"
+        },
+        "views": 29105,
+        "tier": "four"
+      },
+      {
+        "name": "Hyderabad",
+        "wiki": "Hyderabad cricket team",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Hyderabad cricket team",
+          "date": "2026-12-07",
+          "key": "has3fk"
+        },
+        "views": 28320,
+        "tier": "six"
+      },
+      {
+        "name": "Assam",
+        "wiki": "Assam cricket team",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Assam cricket team",
+          "date": "2026-12-07",
+          "key": "17us2w6"
+        },
+        "views": 15509,
+        "tier": "ootg"
+      }
+    ]
+  },
+  {
+    "id": "birmingham-league-champions-1889-2026",
+    "prompt": "Name a club that won the Birmingham League, the Midlands' top club cricket league (1889–2026)",
+    "category": "Birmingham League",
+    "answerType": "team",
+    "tags": [
+      "men",
+      "domestic",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_%26_District_Premier_Cricket_League"
+    ],
+    "metrics": [
+      {
+        "label": "Titles",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 2,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Bouncer",
+    "decoys": [
+      "West Bromwich Albion",
+      "Worcester",
+      "Lichfield",
+      "Solihull",
+      "Nuneaton",
+      "Leamington"
+    ],
+    "answers": [
+      {
+        "name": "Moseley",
+        "wiki": "Moseley Cricket Club",
+        "values": [
+          22
+        ],
+        "verified": {
+          "wiki": "Moseley Cricket Club",
+          "date": "2026-12-07",
+          "key": "vbwii1"
+        },
+        "mentions": 39,
+        "tier": "single"
+      },
+      {
+        "name": "Walsall",
+        "wiki": "Walsall Cricket Club",
+        "values": [
+          22
+        ],
+        "verified": {
+          "wiki": "Walsall Cricket Club",
+          "date": "2026-12-07",
+          "key": "1ncw83h"
+        },
+        "mentions": 37,
+        "tier": "single"
+      },
+      {
+        "name": "West Bromwich Dartmouth",
+        "aliases": [
+          "West Brom Dartmouth",
+          "West Bromwich"
+        ],
+        "wiki": "West Bromwich Dartmouth Cricket Club",
+        "values": [
+          19
+        ],
+        "verified": {
+          "wiki": "West Bromwich Dartmouth Cricket Club",
+          "date": "2026-12-07",
+          "key": "1eov65q"
+        },
+        "mentions": 121,
+        "tier": "single"
+      },
+      {
+        "name": "Kidderminster",
+        "aliases": [
+          "Kidderminster Victoria"
+        ],
+        "wiki": "Kidderminster Victoria Cricket Club",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "Kidderminster Cricket Club",
+          "date": "2026-12-07",
+          "key": "1bgrs3s"
+        },
+        "mentions": 31,
+        "tier": "single"
+      },
+      {
+        "name": "Mitchells & Butlers",
+        "values": [
+          8
+        ],
+        "verified": {
+          "wiki": "Birmingham & District Premier Cricket League",
+          "date": "2026-12-07",
+          "key": "a16103"
+        },
+        "mentions": 13,
+        "tier": "two"
+      },
+      {
+        "name": "Aston Unity",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Birmingham & District Premier Cricket League",
+          "date": "2026-12-07",
+          "key": "15nw7cv"
+        },
+        "mentions": 18,
+        "tier": "two"
+      },
+      {
+        "name": "Dudley",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Dudley",
+          "date": "2026-12-07",
+          "key": "i7g5l0"
+        },
+        "mentions": 18,
+        "tier": "two"
+      },
+      {
+        "name": "Smethwick",
+        "wiki": "Smethwick Cricket Club",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Smethwick Cricket Club",
+          "date": "2026-12-07",
+          "key": "1wv47mz"
+        },
+        "mentions": 21,
+        "tier": "single"
+      },
+      {
+        "name": "Barnt Green",
+        "wiki": "Barnt Green Cricket Club",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Barnt Green Cricket Club",
+          "date": "2026-12-07",
+          "key": "1se7j11"
+        },
+        "mentions": 19,
+        "tier": "two"
+      },
+      {
+        "name": "Berkswell",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Birmingham & District Premier Cricket League",
+          "date": "2026-12-07",
+          "key": "11r2r16"
+        },
+        "mentions": 11,
+        "tier": "four"
+      },
+      {
+        "name": "Handsworth Wood",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Birmingham & District Premier Cricket League",
+          "date": "2026-12-07",
+          "key": "nmfwie"
+        },
+        "mentions": 10,
+        "tier": "four"
+      },
+      {
+        "name": "Old Hill",
+        "wiki": "Old Hill Cricket Club",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Old Hill Cricket Club",
+          "date": "2026-12-07",
+          "key": "izkeyt"
+        },
+        "mentions": 30,
+        "tier": "two"
+      },
+      {
+        "name": "Knowle & Dorridge",
+        "wiki": "Knowle and Dorridge Cricket Club",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Knowle and Dorridge Cricket Club",
+          "date": "2026-12-07",
+          "key": "1jjiyvc"
+        },
+        "mentions": 7,
+        "tier": "six"
+      },
+      {
+        "name": "Shrewsbury",
+        "wiki": "Shrewsbury Cricket Club",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Birmingham & District Premier Cricket League",
+          "date": "2026-12-07",
+          "key": "h8dgmt"
+        },
+        "mentions": 10,
+        "tier": "four"
+      },
+      {
+        "name": "Stourbridge",
+        "wiki": "Stourbridge Cricket Club",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Stourbridge Cricket Club",
+          "date": "2026-12-07",
+          "key": "vldfoh"
+        },
+        "mentions": 24,
+        "tier": "four"
+      },
+      {
+        "name": "Warwickshire",
+        "wiki": "Warwickshire County Cricket Club",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Warwickshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "prt04z"
+        },
+        "mentions": 31,
+        "tier": "two"
+      },
+      {
+        "name": "Wolverhampton",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Birmingham & District Premier Cricket League",
+          "date": "2026-12-07",
+          "key": "1ebt9dx"
+        },
+        "mentions": 16,
+        "tier": "four"
+      },
+      {
+        "name": "Wellington",
+        "wiki": "Wellington Cricket Club",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Wellington Cricket Club",
+          "date": "2026-12-07",
+          "key": "10hp21"
+        },
+        "mentions": 10,
+        "tier": "six"
+      },
+      {
+        "name": "Coventry and North Warwickshire",
+        "aliases": [
+          "Coventry and North Warwicks",
+          "Coventry"
+        ],
+        "wiki": "Coventry and North Warwickshire Sports Club",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Coventry and North Warwickshire Sports Club",
+          "date": "2026-12-07",
+          "key": "12djkfe"
+        },
+        "mentions": 13,
+        "tier": "six"
+      },
+      {
+        "name": "Halesowen",
+        "wiki": "Halesowen Cricket Club",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Halesowen Cricket Club",
+          "date": "2026-12-07",
+          "key": "b5cov1"
+        },
+        "mentions": 8,
+        "tier": "six"
+      },
+      {
+        "name": "Cannock",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Birmingham & District Premier Cricket League",
+          "date": "2026-12-07",
+          "key": "2c47lu"
+        },
+        "mentions": 5,
+        "tier": "ootg"
+      },
+      {
+        "name": "Stratford upon Avon",
+        "aliases": [
+          "Stratford"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Birmingham & District Premier Cricket League",
+          "date": "2026-12-07",
+          "key": "o6masx"
+        },
+        "mentions": 15,
+        "tier": "four"
+      }
+    ],
+    "popularity": "mentions"
+  },
+  {
+    "id": "surrey-kent-middlesex-league-champions-to-2026",
+    "prompt": "Name a club that won the Surrey Championship (1968–2026), the Kent Cricket League (1971–2026) or the Middlesex County Cricket League (1972–2026)",
+    "category": "Surrey, Kent and Middlesex leagues",
+    "answerType": "team",
+    "tags": [
+      "men",
+      "domestic",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Surrey_Championship",
+      "https://en.wikipedia.org/wiki/Kent_Cricket_League",
+      "https://en.wikipedia.org/wiki/Middlesex_County_Cricket_League"
+    ],
+    "metrics": [
+      {
+        "label": "Titles",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Leg-break",
+    "decoys": [
+      "Kingston",
+      "Croydon",
+      "Twickenham",
+      "Maidstone",
+      "Canterbury",
+      "Hastings",
+      "Woolwich",
+      "Barnes",
+      "Horsham",
+      "Redhill"
+    ],
+    "answers": [
+      {
+        "name": "Wimbledon",
+        "values": [
+          13
+        ],
+        "verified": {
+          "wiki": "Surrey Championship",
+          "date": "2026-12-07",
+          "key": "3302k8"
+        },
+        "views": 3594,
+        "tier": "single"
+      },
+      {
+        "name": "Sunbury",
+        "wiki": "Sunbury Cricket Club",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Sunbury Cricket Club",
+          "date": "2026-12-07",
+          "key": "1irentv"
+        },
+        "views": 669,
+        "tier": "four"
+      },
+      {
+        "name": "Reigate Priory",
+        "aliases": [
+          "Reigate"
+        ],
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Surrey Championship",
+          "date": "2026-12-07",
+          "key": "j1gn4q"
+        },
+        "views": 3594,
+        "tier": "single"
+      },
+      {
+        "name": "East Molesey",
+        "aliases": [
+          "Molesey"
+        ],
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Surrey Championship",
+          "date": "2026-12-07",
+          "key": "1kxjpl8"
+        },
+        "views": 3594,
+        "tier": "single"
+      },
+      {
+        "name": "Weybridge",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Surrey Championship",
+          "date": "2026-12-07",
+          "key": "5dadbr"
+        },
+        "views": 3594,
+        "tier": "single"
+      },
+      {
+        "name": "Sutton",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Surrey Championship",
+          "date": "2026-12-07",
+          "key": "1w3djzs"
+        },
+        "views": 3594,
+        "tier": "single"
+      },
+      {
+        "name": "Mitcham",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Surrey Championship",
+          "date": "2026-12-07",
+          "key": "rfmbu6"
+        },
+        "views": 3594,
+        "tier": "single"
+      },
+      {
+        "name": "Guildford",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Surrey Championship",
+          "date": "2026-12-07",
+          "key": "1dmm4tn"
+        },
+        "views": 3594,
+        "tier": "single"
+      },
+      {
+        "name": "Esher",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Surrey Championship",
+          "date": "2026-12-07",
+          "key": "coi45u"
+        },
+        "views": 3594,
+        "tier": "single"
+      },
+      {
+        "name": "Epsom",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Surrey Championship",
+          "date": "2026-12-07",
+          "key": "7xksy3"
+        },
+        "views": 3594,
+        "tier": "single"
+      },
+      {
+        "name": "Dulwich",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Surrey Championship",
+          "date": "2026-12-07",
+          "key": "1qj4zob"
+        },
+        "views": 3594,
+        "tier": "single"
+      },
+      {
+        "name": "Malden Wanderers",
+        "aliases": [
+          "New Malden"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Surrey Championship",
+          "date": "2026-12-07",
+          "key": "99wjew"
+        },
+        "views": 3594,
+        "tier": "two"
+      },
+      {
+        "name": "Spencer",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Surrey Championship",
+          "date": "2026-12-07",
+          "key": "1fvdlar"
+        },
+        "views": 3594,
+        "tier": "two"
+      },
+      {
+        "name": "Normandy",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Surrey Championship",
+          "date": "2026-12-07",
+          "key": "219hq7"
+        },
+        "views": 3594,
+        "tier": "two"
+      },
+      {
+        "name": "Cheam",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Surrey Championship",
+          "date": "2026-12-07",
+          "key": "1mrnfgd"
+        },
+        "views": 3594,
+        "tier": "four"
+      },
+      {
+        "name": "Banstead",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Surrey Championship",
+          "date": "2026-12-07",
+          "key": "10wdwk5"
+        },
+        "views": 3594,
+        "tier": "four"
+      },
+      {
+        "name": "Bromley",
+        "wiki": "Bromley Cricket Club",
+        "values": [
+          9
+        ],
+        "verified": {
+          "wiki": "Bromley Cricket Club",
+          "date": "2026-12-07",
+          "key": "sjxbt3"
+        },
+        "views": 549,
+        "tier": "two"
+      },
+      {
+        "name": "St Lawrence and Highland Court",
+        "aliases": [
+          "St Lawrence",
+          "Saint Lawrence and Highland Court"
+        ],
+        "values": [
+          7
+        ],
+        "verified": {
+          "wiki": "Kent Cricket League",
+          "date": "2026-12-07",
+          "key": "9plvt7"
+        },
+        "views": 2826,
+        "tier": "single"
+      },
+      {
+        "name": "The Mote",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Mote Park (cricket ground)",
+          "date": "2026-12-07",
+          "key": "1sd8f3n"
+        },
+        "views": 1265,
+        "tier": "two"
+      },
+      {
+        "name": "Hartley Country Club",
+        "aliases": [
+          "Hartley"
+        ],
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Kent Cricket League",
+          "date": "2026-12-07",
+          "key": "dc9jx"
+        },
+        "views": 2826,
+        "tier": "single"
+      },
+      {
+        "name": "Tunbridge Wells",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Kent Cricket League",
+          "date": "2026-12-07",
+          "key": "17qmzta"
+        },
+        "views": 2826,
+        "tier": "two"
+      },
+      {
+        "name": "Sevenoaks Vine",
+        "aliases": [
+          "Sevenoaks"
+        ],
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Kent Cricket League",
+          "date": "2026-12-07",
+          "key": "rdsgpf"
+        },
+        "views": 2826,
+        "tier": "two"
+      },
+      {
+        "name": "Blackheath",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Kent Cricket League",
+          "date": "2026-12-07",
+          "key": "gzmf5u"
+        },
+        "views": 2826,
+        "tier": "two"
+      },
+      {
+        "name": "Beckenham",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Kent Cricket League",
+          "date": "2026-12-07",
+          "key": "178jeh3"
+        },
+        "views": 2826,
+        "tier": "two"
+      },
+      {
+        "name": "Folkestone",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Kent Cricket League",
+          "date": "2026-12-07",
+          "key": "1nwyxyb"
+        },
+        "views": 2826,
+        "tier": "four"
+      },
+      {
+        "name": "Dover",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Kent Cricket League",
+          "date": "2026-12-07",
+          "key": "1wv2roj"
+        },
+        "views": 2826,
+        "tier": "four"
+      },
+      {
+        "name": "Bexley",
+        "wiki": "Bexley Cricket Club",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Bexley Cricket Club",
+          "date": "2026-12-07",
+          "key": "78msh7"
+        },
+        "views": 522,
+        "tier": "six"
+      },
+      {
+        "name": "Ashford",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Kent Cricket League",
+          "date": "2026-12-07",
+          "key": "atgpu4"
+        },
+        "views": 2826,
+        "tier": "four"
+      },
+      {
+        "name": "Lordswood",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Kent Cricket League",
+          "date": "2026-12-07",
+          "key": "uk39dg"
+        },
+        "views": 2826,
+        "tier": "four"
+      },
+      {
+        "name": "Holmesdale",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Kent Cricket League",
+          "date": "2026-12-07",
+          "key": "898zlf"
+        },
+        "views": 2826,
+        "tier": "four"
+      },
+      {
+        "name": "Hayes",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Kent Cricket League",
+          "date": "2026-12-07",
+          "key": "1h92aeb"
+        },
+        "views": 2826,
+        "tier": "four"
+      },
+      {
+        "name": "Gravesend",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Kent Cricket League",
+          "date": "2026-12-07",
+          "key": "9utboy"
+        },
+        "views": 2826,
+        "tier": "four"
+      },
+      {
+        "name": "Ealing",
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "Kent Cricket League",
+          "date": "2026-12-07",
+          "key": "1v15plv"
+        },
+        "views": 2826,
+        "tier": "single"
+      },
+      {
+        "name": "Teddington",
+        "values": [
+          9
+        ],
+        "verified": {
+          "wiki": "Middlesex County Cricket League",
+          "date": "2026-12-07",
+          "key": "1afo4e3"
+        },
+        "views": 2206,
+        "tier": "two"
+      },
+      {
+        "name": "Finchley",
+        "values": [
+          9
+        ],
+        "verified": {
+          "wiki": "Middlesex County Cricket League",
+          "date": "2026-12-07",
+          "key": "1y5mz49"
+        },
+        "views": 2206,
+        "tier": "two"
+      },
+      {
+        "name": "Richmond",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Middlesex County Cricket League",
+          "date": "2026-12-07",
+          "key": "1nb2n2x"
+        },
+        "views": 2206,
+        "tier": "two"
+      },
+      {
+        "name": "North Middlesex",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Middlesex County Cricket League",
+          "date": "2026-12-07",
+          "key": "5tmnpl"
+        },
+        "views": 2206,
+        "tier": "four"
+      },
+      {
+        "name": "Brondesbury",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Middlesex County Cricket League",
+          "date": "2026-12-07",
+          "key": "1jatoay"
+        },
+        "views": 2206,
+        "tier": "four"
+      },
+      {
+        "name": "Stanmore",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Middlesex County Cricket League",
+          "date": "2026-12-07",
+          "key": "xuqmq8"
+        },
+        "views": 2206,
+        "tier": "six"
+      },
+      {
+        "name": "Southgate",
+        "wiki": "Southgate Cricket Club",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Southgate Cricket Club",
+          "date": "2026-12-07",
+          "key": "elwvfj"
+        },
+        "views": 495,
+        "tier": "ootg"
+      },
+      {
+        "name": "South Hampstead",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Middlesex County Cricket League",
+          "date": "2026-12-07",
+          "key": "1txsni1"
+        },
+        "views": 2206,
+        "tier": "six"
+      },
+      {
+        "name": "Hampstead",
+        "wiki": "Hampstead Cricket Club",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Hampstead Cricket Club",
+          "date": "2026-12-07",
+          "key": "6txf7p"
+        },
+        "views": 1605,
+        "tier": "six"
+      },
+      {
+        "name": "Enfield",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Middlesex County Cricket League",
+          "date": "2026-12-07",
+          "key": "19in3eo"
+        },
+        "views": 2206,
+        "tier": "six"
+      },
+      {
+        "name": "Crouch End",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Middlesex County Cricket League",
+          "date": "2026-12-07",
+          "key": "24v9i6"
+        },
+        "views": 2206,
+        "tier": "six"
+      },
+      {
+        "name": "Hornsey",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Middlesex County Cricket League",
+          "date": "2026-12-07",
+          "key": "19bsqtd"
+        },
+        "views": 2206,
+        "tier": "six"
+      },
+      {
+        "name": "Winchmore Hill",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Middlesex County Cricket League",
+          "date": "2026-12-07",
+          "key": "1erjt4q"
+        },
+        "views": 2206,
+        "tier": "six"
+      }
+    ]
+  },
+  {
+    "id": "hawke-cup-holders-1910-2026",
+    "prompt": "Name a team that held New Zealand's Hawke Cup, the minor associations' challenge trophy, from 1910–11 to 2025–26",
+    "category": "Hawke Cup",
+    "answerType": "team",
+    "tags": [
+      "men",
+      "domestic",
+      "new-zealand"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hawke_Cup"
+    ],
+    "metrics": [
+      {
+        "label": "Seasons holding the cup",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Yorker",
+    "decoys": [
+      "Horowhenua",
+      "King Country",
+      "Thames Valley",
+      "Waikato Valley",
+      "Ashburton County",
+      "Franklin",
+      "Counties"
+    ],
+    "answers": [
+      {
+        "name": "Nelson",
+        "wiki": "Nelson cricket team",
+        "values": [
+          29
+        ],
+        "verified": {
+          "wiki": "Nelson cricket team",
+          "date": "2026-12-07",
+          "key": "qx2pt5"
+        },
+        "views": 698,
+        "tier": "single"
+      },
+      {
+        "name": "Manawatu",
+        "aliases": [
+          "Palmerston North"
+        ],
+        "wiki": "Manawatu cricket team",
+        "values": [
+          20
+        ],
+        "verified": {
+          "wiki": "Manawatu cricket team",
+          "date": "2026-12-07",
+          "key": "18q6c83"
+        },
+        "views": 455,
+        "tier": "single"
+      },
+      {
+        "name": "Hawke's Bay",
+        "aliases": [
+          "Napier"
+        ],
+        "wiki": "Hawke's Bay cricket team",
+        "values": [
+          17
+        ],
+        "verified": {
+          "wiki": "Hawke's Bay cricket team",
+          "date": "2026-12-07",
+          "key": "1gwpr8c"
+        },
+        "views": 1017,
+        "tier": "single"
+      },
+      {
+        "name": "Southland",
+        "aliases": [
+          "Invercargill"
+        ],
+        "wiki": "Southland cricket team",
+        "values": [
+          16
+        ],
+        "verified": {
+          "wiki": "Southland cricket team",
+          "date": "2026-12-07",
+          "key": "1m1nygj"
+        },
+        "views": 802,
+        "tier": "single"
+      },
+      {
+        "name": "Wanganui",
+        "aliases": [
+          "Whanganui"
+        ],
+        "wiki": "Whanganui cricket team",
+        "values": [
+          13
+        ],
+        "verified": {
+          "wiki": "Whanganui cricket team",
+          "date": "2026-12-07",
+          "key": "1dqd6v9"
+        },
+        "views": 266,
+        "tier": "two"
+      },
+      {
+        "name": "Taranaki",
+        "aliases": [
+          "New Plymouth"
+        ],
+        "wiki": "Taranaki cricket team",
+        "values": [
+          13
+        ],
+        "verified": {
+          "wiki": "Taranaki cricket team",
+          "date": "2026-12-07",
+          "key": "16p9q79"
+        },
+        "views": 474,
+        "tier": "single"
+      },
+      {
+        "name": "Hamilton",
+        "wiki": "Hamilton cricket team",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "Hamilton cricket team",
+          "date": "2026-12-07",
+          "key": "htr3gp"
+        },
+        "views": 473,
+        "tier": "single"
+      },
+      {
+        "name": "Northland",
+        "aliases": [
+          "Whangarei"
+        ],
+        "wiki": "Northland cricket team",
+        "values": [
+          9
+        ],
+        "verified": {
+          "wiki": "Northland cricket team",
+          "date": "2026-12-07",
+          "key": "14nvf7v"
+        },
+        "views": 408,
+        "tier": "single"
+      },
+      {
+        "name": "Bay of Plenty",
+        "aliases": [
+          "Tauranga"
+        ],
+        "wiki": "Bay of Plenty cricket team",
+        "values": [
+          8
+        ],
+        "verified": {
+          "wiki": "Bay of Plenty cricket team",
+          "date": "2026-12-07",
+          "key": "1twwrts"
+        },
+        "views": 375,
+        "tier": "two"
+      },
+      {
+        "name": "Canterbury Country",
+        "wiki": "Canterbury Country cricket team",
+        "values": [
+          8
+        ],
+        "verified": {
+          "wiki": "Canterbury Country cricket team",
+          "date": "2026-12-07",
+          "key": "hddg9x"
+        },
+        "views": 485,
+        "tier": "single"
+      },
+      {
+        "name": "Waikato",
+        "wiki": "Waikato cricket team",
+        "values": [
+          7
+        ],
+        "verified": {
+          "wiki": "Waikato Valley cricket team",
+          "date": "2026-12-07",
+          "key": "c7fb55"
+        },
+        "views": 348,
+        "tier": "two"
+      },
+      {
+        "name": "Wairarapa",
+        "aliases": [
+          "Masterton"
+        ],
+        "wiki": "Wairarapa cricket team",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Wairarapa cricket team",
+          "date": "2026-12-07",
+          "key": "zcv550"
+        },
+        "views": 230,
+        "tier": "four"
+      },
+      {
+        "name": "South Auckland",
+        "wiki": "South Auckland cricket team",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Waikato Valley cricket team",
+          "date": "2026-12-07",
+          "key": "1jt3r9x"
+        },
+        "views": 348,
+        "tier": "two"
+      },
+      {
+        "name": "Hutt Valley",
+        "aliases": [
+          "Lower Hutt",
+          "Hutt"
+        ],
+        "wiki": "Hutt Valley cricket team",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Hutt Valley cricket team",
+          "date": "2026-12-07",
+          "key": "79yyfo"
+        },
+        "views": 200,
+        "tier": "six"
+      },
+      {
+        "name": "Poverty Bay",
+        "aliases": [
+          "Gisborne"
+        ],
+        "wiki": "Poverty Bay cricket team",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Poverty Bay cricket team",
+          "date": "2026-12-07",
+          "key": "1nkk1ke"
+        },
+        "views": 262,
+        "tier": "four"
+      },
+      {
+        "name": "Marlborough",
+        "aliases": [
+          "Blenheim"
+        ],
+        "wiki": "Marlborough cricket team",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Marlborough cricket team",
+          "date": "2026-12-07",
+          "key": "1a5oc05"
+        },
+        "views": 309,
+        "tier": "four"
+      },
+      {
+        "name": "North Otago",
+        "aliases": [
+          "Oamaru"
+        ],
+        "wiki": "North Otago cricket team",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "North Otago cricket team",
+          "date": "2026-12-07",
+          "key": "pjnmb0"
+        },
+        "views": 265,
+        "tier": "four"
+      },
+      {
+        "name": "Rangitikei",
+        "wiki": "Rangitikei cricket team",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Rangitikei cricket team",
+          "date": "2026-12-07",
+          "key": "1d9i2bl"
+        },
+        "views": 253,
+        "tier": "six"
+      },
+      {
+        "name": "North Canterbury",
+        "wiki": "North Canterbury cricket team",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Canterbury Country cricket team",
+          "date": "2026-12-07",
+          "key": "7d4all"
+        },
+        "views": 485,
+        "tier": "two"
+      },
+      {
+        "name": "Wellington City",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Wellington",
+          "date": "2026-12-07",
+          "key": "w183uu"
+        },
+        "views": 499087,
+        "tier": "four",
+        "override": {
+          "tier": "four",
+          "reason": "Verified against the city article \"Wellington\", whose views say nothing about this little-known club side"
+        }
+      },
+      {
+        "name": "Central Otago",
+        "wiki": "Central Otago cricket team",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Otago Country cricket team",
+          "date": "2026-12-07",
+          "key": "18h9lnn"
+        },
+        "views": 377,
+        "tier": "four"
+      },
+      {
+        "name": "Auckland-Manukau",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Hawke Cup",
+          "date": "2026-12-07",
+          "key": "1nsusfc"
+        },
+        "views": 2835,
+        "tier": "two"
+      },
+      {
+        "name": "Auckland-Waitakere",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Hawke Cup",
+          "date": "2026-12-07",
+          "key": "zonemb"
+        },
+        "views": 2835,
+        "tier": "two"
+      },
+      {
+        "name": "Dunedin Metropolitan",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Hawke Cup",
+          "date": "2026-12-07",
+          "key": "za31ur"
+        },
+        "views": 2835,
+        "tier": "two"
+      },
+      {
+        "name": "South Canterbury",
+        "aliases": [
+          "Timaru"
+        ],
+        "wiki": "South Canterbury cricket team",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "South Canterbury cricket team",
+          "date": "2026-12-07",
+          "key": "112jczd"
+        },
+        "views": 239,
+        "tier": "six"
+      },
+      {
+        "name": "Mid Canterbury",
+        "aliases": [
+          "Ashburton"
+        ],
+        "wiki": "Mid Canterbury cricket team",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Mid Canterbury cricket team",
+          "date": "2026-12-07",
+          "key": "1gngfpz"
+        },
+        "views": 174,
+        "tier": "ootg"
+      },
+      {
+        "name": "Otago Country",
+        "wiki": "Otago Country cricket team",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Otago Country cricket team",
+          "date": "2026-12-07",
+          "key": "yllzcx"
+        },
+        "views": 377,
+        "tier": "four"
+      },
+      {
+        "name": "Buller",
+        "aliases": [
+          "Westport"
+        ],
+        "wiki": "Buller cricket team",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Buller cricket team",
+          "date": "2026-12-07",
+          "key": "3b7o7p"
+        },
+        "views": 256,
+        "tier": "six"
+      },
+      {
+        "name": "Counties Manukau",
+        "wiki": "Counties Manukau cricket team",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Counties Manukau cricket team",
+          "date": "2026-12-07",
+          "key": "d3tvgp"
+        },
+        "views": 269,
+        "tier": "six"
+      }
+    ]
+  },
+  {
+    "id": "pakistan-national-t20-cup-teams-2004-2026",
+    "prompt": "Name a team, under any of its names, that played in Pakistan's domestic National T20 Cup (2004–05 to 2025–26)",
+    "category": "National T20 Cup",
+    "answerType": "team",
+    "tags": [
+      "men",
+      "t20",
+      "domestic",
+      "pakistan"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/National_T20_Cup"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 0
+    },
+    "delivery": "Good length",
+    "answers": [
+      {
+        "name": "Sialkot Stallions",
+        "aliases": [
+          "Sialkot",
+          "Stallions"
+        ],
+        "wiki": "Sialkot Stallions",
+        "verified": {
+          "wiki": "Sialkot Stallions",
+          "date": "2026-12-07",
+          "key": "vykgs6"
+        },
+        "views": 17958,
+        "tier": "single"
+      },
+      {
+        "name": "Faisalabad Wolves",
+        "aliases": [
+          "Faisalabad",
+          "Wolves"
+        ],
+        "wiki": "Faisalabad Wolves",
+        "verified": {
+          "wiki": "Faisalabad Wolves",
+          "date": "2026-12-07",
+          "key": "1hhcnxc"
+        },
+        "views": 2946,
+        "tier": "two"
+      },
+      {
+        "name": "Peshawar Panthers",
+        "aliases": [
+          "Peshawar",
+          "Panthers"
+        ],
+        "wiki": "Peshawar Panthers",
+        "verified": {
+          "wiki": "Peshawar Panthers",
+          "date": "2026-12-07",
+          "key": "1mnny1e"
+        },
+        "views": 1483,
+        "tier": "four"
+      },
+      {
+        "name": "Rawalpindi Rams",
+        "aliases": [
+          "Rawalpindi",
+          "Pindi",
+          "Rams"
+        ],
+        "wiki": "Rawalpindi Rams",
+        "verified": {
+          "wiki": "Rawalpindi Rams",
+          "date": "2026-12-07",
+          "key": "1e8jv4s"
+        },
+        "views": 2130,
+        "tier": "two"
+      },
+      {
+        "name": "Islamabad Leopards",
+        "aliases": [
+          "Islamabad",
+          "Leopards"
+        ],
+        "wiki": "Islamabad Leopards",
+        "verified": {
+          "wiki": "Islamabad Leopards",
+          "date": "2026-12-07",
+          "key": "uig20y"
+        },
+        "views": 1671,
+        "tier": "four"
+      },
+      {
+        "name": "Multan Tigers",
+        "aliases": [
+          "Multan"
+        ],
+        "wiki": "Multan Tigers",
+        "verified": {
+          "wiki": "Multan Tigers",
+          "date": "2026-12-07",
+          "key": "1f21eon"
+        },
+        "views": 772,
+        "tier": "six"
+      },
+      {
+        "name": "Quetta Bears",
+        "aliases": [
+          "Quetta",
+          "Bears"
+        ],
+        "wiki": "Quetta Bears",
+        "verified": {
+          "wiki": "Quetta Bears",
+          "date": "2026-12-07",
+          "key": "8a1mn5"
+        },
+        "views": 2149,
+        "tier": "two"
+      },
+      {
+        "name": "Hyderabad Hawks",
+        "aliases": [
+          "Hyderabad",
+          "Hawks"
+        ],
+        "wiki": "Hyderabad Hawks",
+        "verified": {
+          "wiki": "Hyderabad Hawks",
+          "date": "2026-12-07",
+          "key": "naurjs"
+        },
+        "views": 1607,
+        "tier": "four"
+      },
+      {
+        "name": "Abbottabad Falcons",
+        "aliases": [
+          "Abbottabad",
+          "Falcons"
+        ],
+        "wiki": "Abbottabad Falcons",
+        "verified": {
+          "wiki": "Abbottabad Falcons",
+          "date": "2026-12-07",
+          "key": "ogyg54"
+        },
+        "views": 1401,
+        "tier": "four"
+      },
+      {
+        "name": "Bahawalpur Stags",
+        "aliases": [
+          "Bahawalpur",
+          "Stags"
+        ],
+        "wiki": "Bahawalpur Stags",
+        "verified": {
+          "wiki": "Bahawalpur Stags",
+          "date": "2026-12-07",
+          "key": "1wlz08v"
+        },
+        "views": 480,
+        "tier": "six"
+      },
+      {
+        "name": "Larkana Bulls",
+        "aliases": [
+          "Larkana",
+          "Bulls"
+        ],
+        "wiki": "Larkana Bulls",
+        "verified": {
+          "wiki": "Larkana Bulls",
+          "date": "2026-12-07",
+          "key": "1qq04a"
+        },
+        "views": 530,
+        "tier": "six"
+      },
+      {
+        "name": "Dera Murad Jamali Ibexes",
+        "aliases": [
+          "Dera Murad Jamali",
+          "Ibexes"
+        ],
+        "wiki": "Dera Murad Jamali Ibexes",
+        "verified": {
+          "wiki": "Dera Murad Jamali Ibexes",
+          "date": "2026-12-07",
+          "key": "1lxrulr"
+        },
+        "views": 374,
+        "tier": "six"
+      },
+      {
+        "name": "AJK Jaguars",
+        "aliases": [
+          "Azad Jammu and Kashmir",
+          "AJK",
+          "Jaguars"
+        ],
+        "wiki": "AJK Jaguars",
+        "verified": {
+          "wiki": "AJK Jaguars",
+          "date": "2026-12-07",
+          "key": "rzvwmh"
+        },
+        "views": 479,
+        "tier": "six"
+      },
+      {
+        "name": "FATA Cheetahs",
+        "aliases": [
+          "FATA",
+          "Federally Administered Tribal Areas"
+        ],
+        "wiki": "FATA Cheetahs",
+        "verified": {
+          "wiki": "FATA Cheetas",
+          "date": "2026-12-07",
+          "key": "1r7po5h"
+        },
+        "views": 309,
+        "tier": "ootg"
+      },
+      {
+        "name": "Afghan Cheetahs",
+        "wiki": "Afghan Cheetahs",
+        "verified": {
+          "wiki": "Afghan Cheetahs",
+          "date": "2026-12-07",
+          "key": "njlot8"
+        },
+        "views": 1016,
+        "tier": "four"
+      },
+      {
+        "name": "Karachi Dolphins",
+        "aliases": [
+          "Karachi",
+          "Dolphins"
+        ],
+        "wiki": "Karachi Dolphins",
+        "verified": {
+          "wiki": "Karachi Dolphins",
+          "date": "2026-12-07",
+          "key": "1ognae"
+        },
+        "views": 2077,
+        "tier": "two"
+      },
+      {
+        "name": "Karachi Zebras",
+        "aliases": [
+          "Zebras"
+        ],
+        "wiki": "Karachi Zebras",
+        "verified": {
+          "wiki": "Karachi Zebras",
+          "date": "2026-12-07",
+          "key": "12fpr3f"
+        },
+        "views": 848,
+        "tier": "four"
+      },
+      {
+        "name": "Karachi Blues",
+        "wiki": "Karachi Blues",
+        "verified": {
+          "wiki": "List of Karachi first-class cricket teams",
+          "date": "2026-12-07",
+          "key": "ngfoas"
+        },
+        "views": 2319,
+        "tier": "two"
+      },
+      {
+        "name": "Karachi Whites",
+        "wiki": "Karachi Whites",
+        "verified": {
+          "wiki": "List of Karachi first-class cricket teams",
+          "date": "2026-12-07",
+          "key": "t6m3fg"
+        },
+        "views": 2319,
+        "tier": "two"
+      },
+      {
+        "name": "Lahore Lions",
+        "aliases": [
+          "Lahore"
+        ],
+        "wiki": "Lahore Lions",
+        "verified": {
+          "wiki": "Lahore Lions",
+          "date": "2026-12-07",
+          "key": "1bfkrrh"
+        },
+        "views": 5788,
+        "tier": "single"
+      },
+      {
+        "name": "Lahore Eagles",
+        "aliases": [
+          "Eagles"
+        ],
+        "wiki": "Lahore Eagles",
+        "verified": {
+          "wiki": "Lahore Eagles",
+          "date": "2026-12-07",
+          "key": "1k9i0ah"
+        },
+        "views": 1007,
+        "tier": "four"
+      },
+      {
+        "name": "Lahore Blues",
+        "wiki": "Lahore Blues",
+        "verified": {
+          "wiki": "Lahore cricket teams",
+          "date": "2026-12-07",
+          "key": "s8waqs"
+        },
+        "views": 3133,
+        "tier": "single"
+      },
+      {
+        "name": "Lahore Whites",
+        "wiki": "Lahore Whites",
+        "verified": {
+          "wiki": "Lahore cricket teams",
+          "date": "2026-12-07",
+          "key": "gxvim6"
+        },
+        "views": 3133,
+        "tier": "single"
+      },
+      {
+        "name": "Northern",
+        "wiki": "Northern cricket team",
+        "verified": {
+          "wiki": "Northern cricket team",
+          "date": "2026-12-07",
+          "key": "1hiqozg"
+        },
+        "views": 2543,
+        "tier": "two"
+      },
+      {
+        "name": "Central Punjab",
+        "wiki": "Central Punjab cricket team",
+        "verified": {
+          "wiki": "Central Punjab cricket team",
+          "date": "2026-12-07",
+          "key": "rfa6x0"
+        },
+        "views": 3588,
+        "tier": "single"
+      },
+      {
+        "name": "Southern Punjab",
+        "wiki": "Southern Punjab cricket team (Pakistan)",
+        "verified": {
+          "wiki": "Southern Punjab cricket team (Pakistan)",
+          "date": "2026-12-07",
+          "key": "jsf9fi"
+        },
+        "views": 1933,
+        "tier": "two"
+      },
+      {
+        "name": "Sindh",
+        "wiki": "Sindh cricket team",
+        "verified": {
+          "wiki": "Sindh cricket team",
+          "date": "2026-12-07",
+          "key": "x0dcpg"
+        },
+        "views": 3156,
+        "tier": "single"
+      },
+      {
+        "name": "Balochistan",
+        "aliases": [
+          "Baluchistan"
+        ],
+        "wiki": "Balochistan cricket team",
+        "verified": {
+          "wiki": "Balochistan cricket team",
+          "date": "2026-12-07",
+          "key": "1yhy7vy"
+        },
+        "views": 6528,
+        "tier": "single"
+      },
+      {
+        "name": "Khyber Pakhtunkhwa",
+        "aliases": [
+          "KP",
+          "KPK"
+        ],
+        "wiki": "Khyber Pakhtunkhwa cricket team",
+        "verified": {
+          "wiki": "Khyber Pakhtunkhwa cricket team",
+          "date": "2026-12-07",
+          "key": "1x9vbej"
+        },
+        "views": 4616,
+        "tier": "single"
+      }
+    ]
+  },
+  {
+    "id": "caribbean-t20-teams-2006-2013",
+    "prompt": "Name a team that played in the Stanford 20/20 (2006, 2008) or the Caribbean Twenty20 (2010–2013), the West Indies' T20 tournaments before the franchise league",
+    "category": "Caribbean T20 before franchises",
+    "answerType": "team",
+    "tags": [
+      "men",
+      "t20",
+      "west-indies"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stanford_20/20",
+      "https://en.wikipedia.org/wiki/Caribbean_Twenty20"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 1,
+      "conditions": 0
+    },
+    "delivery": "Full toss",
+    "decoys": [
+      "Cuba",
+      "Puerto Rico",
+      "Haiti",
+      "Belize",
+      "Suriname",
+      "United States",
+      "USA",
+      "Ireland",
+      "Scotland",
+      "Kent",
+      "Essex",
+      "Surrey",
+      "West Indies"
+    ],
+    "answers": [
+      {
+        "name": "Guyana",
+        "wiki": "Guyana national cricket team",
+        "verified": {
+          "wiki": "Guyana national cricket team",
+          "date": "2026-12-07",
+          "key": "1dq97w9"
+        },
+        "views": 15394,
+        "tier": "single"
+      },
+      {
+        "name": "Trinidad and Tobago",
+        "aliases": [
+          "Trinidad",
+          "T&T"
+        ],
+        "wiki": "Trinidad and Tobago national cricket team",
+        "verified": {
+          "wiki": "Trinidad and Tobago national cricket team",
+          "date": "2026-12-07",
+          "key": "1lv8j10"
+        },
+        "views": 18072,
+        "tier": "single"
+      },
+      {
+        "name": "Jamaica",
+        "wiki": "Jamaica national cricket team",
+        "verified": {
+          "wiki": "Jamaica national cricket team",
+          "date": "2026-12-07",
+          "key": "1170u81"
+        },
+        "views": 10424,
+        "tier": "single",
+        "override": {
+          "tier": "single",
+          "reason": "Core West Indies side in every edition of both tournaments, one of the first answers anyone gives"
+        }
+      },
+      {
+        "name": "Barbados",
+        "wiki": "Barbados national cricket team",
+        "verified": {
+          "wiki": "Barbados national cricket team",
+          "date": "2026-12-07",
+          "key": "xar28h"
+        },
+        "views": 14218,
+        "tier": "single",
+        "override": {
+          "tier": "single",
+          "reason": "Core West Indies side in every edition of both tournaments, one of the first answers anyone gives"
+        }
+      },
+      {
+        "name": "Antigua",
+        "aliases": [
+          "Antigua and Barbuda"
+        ],
+        "wiki": "Antigua and Barbuda national cricket team",
+        "verified": {
+          "wiki": "Antigua and Barbuda national cricket team",
+          "date": "2026-12-07",
+          "key": "1q7jkf2"
+        },
+        "views": 3069,
+        "tier": "six"
+      },
+      {
+        "name": "Grenada",
+        "wiki": "Grenada national cricket team",
+        "verified": {
+          "wiki": "Grenada national cricket team",
+          "date": "2026-12-07",
+          "key": "w1xkst"
+        },
+        "views": 1713,
+        "tier": "six"
+      },
+      {
+        "name": "St Lucia",
+        "aliases": [
+          "Saint Lucia"
+        ],
+        "wiki": "Saint Lucia national cricket team",
+        "verified": {
+          "wiki": "Stanford 20/20",
+          "date": "2026-12-07",
+          "key": "12o20t4"
+        },
+        "views": 5885,
+        "tier": "two"
+      },
+      {
+        "name": "St Vincent and the Grenadines",
+        "aliases": [
+          "St Vincent",
+          "Saint Vincent"
+        ],
+        "wiki": "Saint Vincent and the Grenadines national cricket team",
+        "verified": {
+          "wiki": "Stanford 20/20",
+          "date": "2026-12-07",
+          "key": "14oqor1"
+        },
+        "views": 5885,
+        "tier": "two"
+      },
+      {
+        "name": "Dominica",
+        "wiki": "Dominica national cricket team",
+        "verified": {
+          "wiki": "Stanford 20/20",
+          "date": "2026-12-07",
+          "key": "171b9zd"
+        },
+        "views": 5885,
+        "tier": "four"
+      },
+      {
+        "name": "St Kitts",
+        "aliases": [
+          "Saint Kitts"
+        ],
+        "wiki": "St Kitts cricket team",
+        "verified": {
+          "wiki": "Stanford 20/20",
+          "date": "2026-12-07",
+          "key": "z7fkzp"
+        },
+        "views": 5885,
+        "tier": "two"
+      },
+      {
+        "name": "Nevis",
+        "wiki": "Nevis cricket team",
+        "verified": {
+          "wiki": "Stanford 20/20",
+          "date": "2026-12-07",
+          "key": "1v05jkl"
+        },
+        "views": 5885,
+        "tier": "two"
+      },
+      {
+        "name": "Montserrat",
+        "wiki": "Montserrat cricket team",
+        "verified": {
+          "wiki": "Stanford 20/20",
+          "date": "2026-12-07",
+          "key": "1v5j4p3"
+        },
+        "views": 5885,
+        "tier": "four"
+      },
+      {
+        "name": "Anguilla",
+        "wiki": "Anguilla national cricket team",
+        "verified": {
+          "wiki": "Anguilla national cricket team",
+          "date": "2026-12-07",
+          "key": "mypjfd"
+        },
+        "views": 1025,
+        "tier": "ootg"
+      },
+      {
+        "name": "Bermuda",
+        "wiki": "Bermuda national cricket team",
+        "verified": {
+          "wiki": "Bermuda national cricket team",
+          "date": "2026-12-07",
+          "key": "18ej16t"
+        },
+        "views": 18338,
+        "tier": "single"
+      },
+      {
+        "name": "Bahamas",
+        "wiki": "Bahamas national cricket team",
+        "verified": {
+          "wiki": "Bahamas national cricket team",
+          "date": "2026-12-07",
+          "key": "1ehvvyr"
+        },
+        "views": 5394,
+        "tier": "four"
+      },
+      {
+        "name": "Cayman Islands",
+        "aliases": [
+          "Cayman"
+        ],
+        "wiki": "Cayman Islands national cricket team",
+        "verified": {
+          "wiki": "Cayman Islands national cricket team",
+          "date": "2026-12-07",
+          "key": "19vozhc"
+        },
+        "views": 7658,
+        "tier": "two"
+      },
+      {
+        "name": "British Virgin Islands",
+        "aliases": [
+          "BVI"
+        ],
+        "wiki": "British Virgin Islands cricket team",
+        "verified": {
+          "wiki": "Stanford 20/20",
+          "date": "2026-12-07",
+          "key": "zlc35o"
+        },
+        "views": 5885,
+        "tier": "four"
+      },
+      {
+        "name": "United States Virgin Islands",
+        "aliases": [
+          "US Virgin Islands",
+          "USVI"
+        ],
+        "wiki": "United States Virgin Islands cricket team",
+        "verified": {
+          "wiki": "Stanford 20/20",
+          "date": "2026-12-07",
+          "key": "bb4wb7"
+        },
+        "views": 5885,
+        "tier": "two"
+      },
+      {
+        "name": "Sint Maarten",
+        "aliases": [
+          "St Maarten"
+        ],
+        "wiki": "Sint Maarten national cricket team",
+        "verified": {
+          "wiki": "Sint Maarten national cricket team",
+          "date": "2026-12-07",
+          "key": "1n3vye"
+        },
+        "views": 1477,
+        "tier": "six"
+      },
+      {
+        "name": "Turks and Caicos Islands",
+        "aliases": [
+          "Turks and Caicos"
+        ],
+        "wiki": "Turks and Caicos Islands national cricket team",
+        "verified": {
+          "wiki": "Turks and Caicos Islands national cricket team",
+          "date": "2026-12-07",
+          "key": "rubxen"
+        },
+        "views": 2697,
+        "tier": "six"
+      },
+      {
+        "name": "Leeward Islands",
+        "aliases": [
+          "Leewards"
+        ],
+        "wiki": "Leeward Islands cricket team",
+        "verified": {
+          "wiki": "Leeward Islands cricket team",
+          "date": "2026-12-07",
+          "key": "1jepwey"
+        },
+        "views": 14106,
+        "tier": "two"
+      },
+      {
+        "name": "Windward Islands",
+        "aliases": [
+          "Windwards"
+        ],
+        "wiki": "Windward Islands cricket team",
+        "verified": {
+          "wiki": "Windward Islands cricket team",
+          "date": "2026-12-07",
+          "key": "dguna"
+        },
+        "views": 8650,
+        "tier": "two"
+      },
+      {
+        "name": "Combined Campuses and Colleges",
+        "aliases": [
+          "Combined Campuses",
+          "CCC"
+        ],
+        "wiki": "Combined Campuses and Colleges cricket team",
+        "verified": {
+          "wiki": "Combined Campuses and Colleges cricket team",
+          "date": "2026-12-07",
+          "key": "didifi"
+        },
+        "views": 5247,
+        "tier": "six"
+      },
+      {
+        "name": "Canada",
+        "wiki": "Canada national cricket team",
+        "verified": {
+          "wiki": "Canada national cricket team",
+          "date": "2026-12-07",
+          "key": "510y2d"
+        },
+        "views": 52643,
+        "tier": "single"
+      },
+      {
+        "name": "Netherlands",
+        "wiki": "Netherlands national cricket team",
+        "verified": {
+          "wiki": "Netherlands national cricket team",
+          "date": "2026-12-07",
+          "key": "gxs7s5"
+        },
+        "views": 68411,
+        "tier": "single"
+      },
+      {
+        "name": "Hampshire",
+        "aliases": [
+          "Hampshire Royals"
+        ],
+        "wiki": "Hampshire County Cricket Club",
+        "verified": {
+          "wiki": "Hampshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "dkbog7"
+        },
+        "views": 59305,
+        "tier": "four",
+        "override": {
+          "tier": "four",
+          "reason": "Invited county side for one Caribbean Twenty20 only; the county club's views overstate how often it comes to mind here"
+        }
+      },
+      {
+        "name": "Somerset",
+        "wiki": "Somerset County Cricket Club",
+        "verified": {
+          "wiki": "Somerset County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1xcolc8"
+        },
+        "views": 60353,
+        "tier": "four",
+        "override": {
+          "tier": "four",
+          "reason": "Invited county side for one Caribbean Twenty20 only; the county club's views overstate how often it comes to mind here"
+        }
+      },
+      {
+        "name": "Sussex",
+        "aliases": [
+          "Sussex Sharks"
+        ],
+        "wiki": "Sussex County Cricket Club",
+        "verified": {
+          "wiki": "Sussex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "k1ytob"
+        },
+        "views": 45021,
+        "tier": "four",
+        "override": {
+          "tier": "four",
+          "reason": "Invited county side for one Caribbean Twenty20 only; the county club's views overstate how often it comes to mind here"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dhaka-premier-league-clubs-2013-14-to-2025-26",
+    "prompt": "Name a club that played in the Dhaka Premier Division Cricket League, Bangladesh's top one-day club league, in its List A era (2013–14 to 2025–26)",
+    "category": "Dhaka club cricket",
+    "answerType": "team",
+    "tags": [
+      "men",
+      "odi",
+      "domestic",
+      "bangladesh"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dhaka_Premier_Division_Cricket_League"
+    ],
+    "metrics": [
+      {
+        "label": "Seasons played",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 0
+    },
+    "delivery": "Outswinger",
+    "decoys": [
+      "Biman Bangladesh Airlines",
+      "Biman",
+      "Rupganj",
+      "Dhaka Dominators",
+      "Dhaka Capitals",
+      "Dhaka Division"
+    ],
+    "answers": [
+      {
+        "name": "Abahani Limited",
+        "aliases": [
+          "Abahani",
+          "Dhaka Abahani"
+        ],
+        "wiki": "Abahani Limited cricket team",
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "Abahani Limited cricket team",
+          "date": "2026-12-07",
+          "key": "s8aro7"
+        },
+        "views": 3246,
+        "tier": "single"
+      },
+      {
+        "name": "Mohammedan Sporting Club",
+        "aliases": [
+          "Mohammedan",
+          "Mohammedan SC"
+        ],
+        "wiki": "Mohammedan Sporting Club cricket team",
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "Mohammedan Sporting Club cricket team",
+          "date": "2026-12-07",
+          "key": "1xinrei"
+        },
+        "views": 3477,
+        "tier": "single"
+      },
+      {
+        "name": "Prime Bank",
+        "aliases": [
+          "Prime Bank Cricket Club"
+        ],
+        "wiki": "Prime Bank Cricket Club",
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "Prime Bank Cricket Club",
+          "date": "2026-12-07",
+          "key": "rfhnsj"
+        },
+        "views": 1729,
+        "tier": "single"
+      },
+      {
+        "name": "Brothers Union",
+        "wiki": "Brothers Union cricket team",
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "Brothers Union cricket team",
+          "date": "2026-12-07",
+          "key": "9d2sce"
+        },
+        "views": 2054,
+        "tier": "single"
+      },
+      {
+        "name": "Dhanmondi Sports Club",
+        "aliases": [
+          "Sheikh Jamal Dhanmondi Club",
+          "Sheikh Jamal",
+          "Dhanmondi"
+        ],
+        "wiki": "Dhanmondi Sports Club cricket team",
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "Dhanmondi Sports Club cricket team",
+          "date": "2026-12-07",
+          "key": "1nxbfcg"
+        },
+        "views": 1454,
+        "tier": "single"
+      },
+      {
+        "name": "Legends of Rupganj",
+        "wiki": "Legends of Rupganj",
+        "values": [
+          11
+        ],
+        "verified": {
+          "wiki": "Legends of Rupganj",
+          "date": "2026-12-07",
+          "key": "19ame9e"
+        },
+        "views": 944,
+        "tier": "single"
+      },
+      {
+        "name": "Gazi Group Cricketers",
+        "aliases": [
+          "Gazi Group"
+        ],
+        "wiki": "Gazi Group Cricketers",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "Gazi Group Cricketers",
+          "date": "2026-12-07",
+          "key": "9qb1jy"
+        },
+        "views": 818,
+        "tier": "two"
+      },
+      {
+        "name": "Prime Doleshwar Sporting Club",
+        "aliases": [
+          "Prime Doleshwar",
+          "Doleshwar"
+        ],
+        "wiki": "Prime Doleshwar Sporting Club",
+        "values": [
+          7
+        ],
+        "verified": {
+          "wiki": "Prime Doleshwar Sporting Club",
+          "date": "2026-12-07",
+          "key": "12nxhrh"
+        },
+        "views": 668,
+        "tier": "two"
+      },
+      {
+        "name": "Shinepukur Cricket Club",
+        "aliases": [
+          "Shinepukur"
+        ],
+        "wiki": "Shinepukur Cricket Club",
+        "values": [
+          7
+        ],
+        "verified": {
+          "wiki": "Shinepukur Cricket Club",
+          "date": "2026-12-07",
+          "key": "dzkjim"
+        },
+        "views": 744,
+        "tier": "two"
+      },
+      {
+        "name": "Khelaghar Samaj Kallyan Samity",
+        "aliases": [
+          "Khelaghar"
+        ],
+        "wiki": "Khelaghar Samaj Kallyan Samity cricket team",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Khelaghar Samaj Kallyan Samity cricket team",
+          "date": "2026-12-07",
+          "key": "1srblmz"
+        },
+        "views": 580,
+        "tier": "two"
+      },
+      {
+        "name": "Kala Bagan Krira Chakra",
+        "wiki": "Kala Bagan Krira Chakra",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Kala Bagan Krira Chakra",
+          "date": "2026-12-07",
+          "key": "1929m7g"
+        },
+        "views": 517,
+        "tier": "two"
+      },
+      {
+        "name": "Partex Sporting Club",
+        "aliases": [
+          "Partex"
+        ],
+        "wiki": "Partex Sporting Club",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Partex Sporting Club",
+          "date": "2026-12-07",
+          "key": "1vl1mr2"
+        },
+        "views": 438,
+        "tier": "four"
+      },
+      {
+        "name": "Rupganj Tigers",
+        "wiki": "Rupganj Tigers Cricket Club",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Rupganj Tigers Cricket Club",
+          "date": "2026-12-07",
+          "key": "nc0o87"
+        },
+        "views": 389,
+        "tier": "four"
+      },
+      {
+        "name": "Agrani Bank",
+        "aliases": [
+          "Agrani Bank Cricket Club"
+        ],
+        "wiki": "Agrani Bank Cricket Club",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Agrani Bank Cricket Club",
+          "date": "2026-12-07",
+          "key": "fw7jks"
+        },
+        "views": 681,
+        "tier": "two"
+      },
+      {
+        "name": "City Club",
+        "wiki": "City Club (cricket)",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "City Club (cricket)",
+          "date": "2026-12-07",
+          "key": "1lrwvyu"
+        },
+        "views": 595,
+        "tier": "two"
+      },
+      {
+        "name": "Victoria Sporting Club",
+        "aliases": [
+          "Victoria"
+        ],
+        "wiki": "Victoria Sporting Club cricket team",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Victoria Sporting Club cricket team",
+          "date": "2026-12-07",
+          "key": "cqab1x"
+        },
+        "views": 370,
+        "tier": "four"
+      },
+      {
+        "name": "Kala Bagan Cricket Academy",
+        "wiki": "Kala Bagan Cricket Academy",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Kalabagan Cricket Academy",
+          "date": "2026-12-07",
+          "key": "1u3tuei"
+        },
+        "views": 541,
+        "tier": "four"
+      },
+      {
+        "name": "Cricket Coaching School",
+        "aliases": [
+          "CC School"
+        ],
+        "wiki": "Cricket Coaching School",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Cricket Coaching School",
+          "date": "2026-12-07",
+          "key": "15gk496"
+        },
+        "views": 236,
+        "tier": "six"
+      },
+      {
+        "name": "Dhaka Leopards",
+        "wiki": "Dhaka Leopards",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Dhaka Leopards",
+          "date": "2026-12-07",
+          "key": "17i3022"
+        },
+        "views": 504,
+        "tier": "four"
+      },
+      {
+        "name": "Gulshan Cricket Club",
+        "aliases": [
+          "Gulshan"
+        ],
+        "wiki": "Gulshan Cricket Club",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Gulshan Cricket Club",
+          "date": "2026-12-07",
+          "key": "1etjzdq"
+        },
+        "views": 495,
+        "tier": "six"
+      },
+      {
+        "name": "Old DOHS Sports Club",
+        "aliases": [
+          "Old DOHS"
+        ],
+        "wiki": "Old DOHS Sports Club",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Old DOHS Sports Club",
+          "date": "2026-12-07",
+          "key": "1sofm19"
+        },
+        "views": 485,
+        "tier": "six"
+      },
+      {
+        "name": "Bangladesh Krira Shikkha Protishtan",
+        "aliases": [
+          "BKSP"
+        ],
+        "wiki": "Bangladesh Krira Shikkha Protishtan cricket team",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Bangladesh Krira Shikkha Protishtan cricket team",
+          "date": "2026-12-07",
+          "key": "17zl5ow"
+        },
+        "views": 287,
+        "tier": "six"
+      },
+      {
+        "name": "Gazi Tank Cricketers",
+        "aliases": [
+          "Gazi Tank"
+        ],
+        "wiki": "Gazi Tank Cricketers",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Gazi Tank Cricketers",
+          "date": "2026-12-07",
+          "key": "1eg06hz"
+        },
+        "views": 1179,
+        "tier": "four"
+      },
+      {
+        "name": "Gazi Tyres Cricket Academy",
+        "aliases": [
+          "Gazi Tyres"
+        ],
+        "wiki": "Gazi Tyres Cricket Academy",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Gazi Tyres Cricket Academy",
+          "date": "2026-12-07",
+          "key": "ncz80"
+        },
+        "views": 193,
+        "tier": "ootg"
+      },
+      {
+        "name": "Uttara Sporting Club",
+        "aliases": [
+          "Uttara"
+        ],
+        "wiki": "Uttara Sporting Club",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Uttara Sporting Club",
+          "date": "2026-12-07",
+          "key": "13egep9"
+        },
+        "views": 274,
+        "tier": "six"
+      }
+    ]
+  },
+  {
+    "id": "short-lived-t20-franchise-teams-2007-2019",
+    "prompt": "Name a team that played in one of these short-lived T20 franchise leagues: the Indian Cricket League (2007–2009), Sri Lanka Premier League (2012), Hong Kong T20 Blitz (2016–2018), Afghanistan Premier League (2018) or Mzansi Super League (2018–2019)",
+    "category": "Short-lived franchise leagues",
+    "answerType": "team",
+    "tags": [
+      "men",
+      "t20",
+      "franchise"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Indian_Cricket_League",
+      "https://en.wikipedia.org/wiki/Sri_Lanka_Premier_League",
+      "https://en.wikipedia.org/wiki/Hong_Kong_T20_Blitz",
+      "https://en.wikipedia.org/wiki/Afghanistan_Premier_League",
+      "https://en.wikipedia.org/wiki/Mzansi_Super_League"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 0,
+      "conditions": 0
+    },
+    "delivery": "Inswinger",
+    "decoys": [
+      "Kandahar Warriors",
+      "Nangarhar Cosmic",
+      "Team Balkh",
+      "Mis Ainak Knights",
+      "Durban Super Giants",
+      "Paarl Royals",
+      "Joburg Super Kings",
+      "Pretoria Capitals",
+      "Galle Gladiators",
+      "Kandy Warriors",
+      "Kandy Falcons",
+      "Dambulla Giants",
+      "Jaffna Kings",
+      "Chennai Super Kings",
+      "Deccan Chargers"
+    ],
+    "answers": [
+      {
+        "name": "Chandigarh Lions",
+        "verified": {
+          "wiki": "Indian Cricket League",
+          "date": "2026-12-07",
+          "key": "7fljwt"
+        },
+        "views": 113282,
+        "mentions": 3,
+        "tier": "six"
+      },
+      {
+        "name": "Chennai Superstars",
+        "verified": {
+          "wiki": "Indian Cricket League",
+          "date": "2026-12-07",
+          "key": "5mbekr"
+        },
+        "views": 113282,
+        "mentions": 6,
+        "tier": "two"
+      },
+      {
+        "name": "Delhi Giants",
+        "aliases": [
+          "Delhi Jets"
+        ],
+        "verified": {
+          "wiki": "Indian Cricket League",
+          "date": "2026-12-07",
+          "key": "7c88r9"
+        },
+        "views": 113282,
+        "mentions": 4,
+        "tier": "four"
+      },
+      {
+        "name": "Hyderabad Heroes",
+        "verified": {
+          "wiki": "Indian Cricket League",
+          "date": "2026-12-07",
+          "key": "1j6hf2f"
+        },
+        "views": 113282,
+        "mentions": 5,
+        "tier": "two"
+      },
+      {
+        "name": "Royal Bengal Tigers",
+        "aliases": [
+          "Kolkata Tigers"
+        ],
+        "verified": {
+          "wiki": "Indian Cricket League",
+          "date": "2026-12-07",
+          "key": "nklas6"
+        },
+        "views": 113282,
+        "mentions": 4,
+        "tier": "four"
+      },
+      {
+        "name": "Mumbai Champs",
+        "verified": {
+          "wiki": "Indian Cricket League",
+          "date": "2026-12-07",
+          "key": "f5171q"
+        },
+        "views": 113282,
+        "mentions": 3,
+        "tier": "four"
+      },
+      {
+        "name": "Ahmedabad Rockets",
+        "verified": {
+          "wiki": "Indian Cricket League",
+          "date": "2026-12-07",
+          "key": "11j3i91"
+        },
+        "views": 113282,
+        "mentions": 3,
+        "tier": "six"
+      },
+      {
+        "name": "Lahore Badshahs",
+        "verified": {
+          "wiki": "Indian Cricket League",
+          "date": "2026-12-07",
+          "key": "10esxso"
+        },
+        "views": 113282,
+        "mentions": 5,
+        "tier": "two"
+      },
+      {
+        "name": "Dhaka Warriors",
+        "verified": {
+          "wiki": "Indian Cricket League",
+          "date": "2026-12-07",
+          "key": "tx3wnt"
+        },
+        "views": 113282,
+        "mentions": 3,
+        "tier": "six"
+      },
+      {
+        "name": "ICL World XI",
+        "aliases": [
+          "World XI"
+        ],
+        "verified": {
+          "wiki": "Indian Cricket League",
+          "date": "2026-12-07",
+          "key": "m4ira3"
+        },
+        "mentions": 9,
+        "tier": "single"
+      },
+      {
+        "name": "ICL India XI",
+        "aliases": [
+          "India XI"
+        ],
+        "verified": {
+          "wiki": "Indian Cricket League",
+          "date": "2026-12-07",
+          "key": "ay07kz"
+        },
+        "mentions": 12,
+        "tier": "single"
+      },
+      {
+        "name": "ICL Pakistan XI",
+        "aliases": [
+          "Pakistan XI"
+        ],
+        "verified": {
+          "wiki": "Indian Cricket League",
+          "date": "2026-12-07",
+          "key": "1u9m5m9"
+        },
+        "mentions": 6,
+        "tier": "two"
+      },
+      {
+        "name": "ICL Bangladesh XI",
+        "aliases": [
+          "Bangladesh XI"
+        ],
+        "verified": {
+          "wiki": "Indian Cricket League",
+          "date": "2026-12-07",
+          "key": "1edpyl9"
+        },
+        "mentions": 6,
+        "tier": "two"
+      },
+      {
+        "name": "Basnahira Cricket Dundee",
+        "aliases": [
+          "Basnahira"
+        ],
+        "wiki": "Basnahira Cricket Dundee",
+        "verified": {
+          "wiki": "Basnahira Cricket Dundee",
+          "date": "2026-12-07",
+          "key": "m8y34h"
+        },
+        "views": 1004,
+        "mentions": 9,
+        "tier": "single"
+      },
+      {
+        "name": "Kandurata Warriors",
+        "wiki": "Kandurata Warriors",
+        "verified": {
+          "wiki": "Kandurata Warriors",
+          "date": "2026-12-07",
+          "key": "byrhd0"
+        },
+        "views": 1047,
+        "mentions": 4,
+        "tier": "four"
+      },
+      {
+        "name": "Nagenahira Nagas",
+        "wiki": "Nagenahira Nagas",
+        "verified": {
+          "wiki": "Nagenahira Nagas",
+          "date": "2026-12-07",
+          "key": "15r40rs"
+        },
+        "views": 1616,
+        "mentions": 6,
+        "tier": "two"
+      },
+      {
+        "name": "Ruhuna Royals",
+        "wiki": "Ruhuna Royals",
+        "verified": {
+          "wiki": "Ruhuna Royals",
+          "date": "2026-12-07",
+          "key": "o2u5de"
+        },
+        "views": 2095,
+        "mentions": 4,
+        "tier": "four"
+      },
+      {
+        "name": "Uthura Rudras",
+        "wiki": "Uthura Rudras",
+        "verified": {
+          "wiki": "Uthura Rudras",
+          "date": "2026-12-07",
+          "key": "i17y9g"
+        },
+        "views": 1072,
+        "mentions": 4,
+        "tier": "two"
+      },
+      {
+        "name": "Uva Next",
+        "wiki": "Uva Next",
+        "verified": {
+          "wiki": "Uva Next",
+          "date": "2026-12-07",
+          "key": "piadcw"
+        },
+        "views": 2155,
+        "mentions": 8,
+        "tier": "single"
+      },
+      {
+        "name": "Wayamba United",
+        "wiki": "Wayamba United",
+        "verified": {
+          "wiki": "Wayamba United",
+          "date": "2026-12-07",
+          "key": "1ct056c"
+        },
+        "views": 937,
+        "mentions": 4,
+        "tier": "two"
+      },
+      {
+        "name": "Kowloon Cantons",
+        "verified": {
+          "wiki": "Hong Kong T20 Blitz",
+          "date": "2026-12-07",
+          "key": "14x6qw4"
+        },
+        "views": 1697,
+        "mentions": 7,
+        "tier": "single"
+      },
+      {
+        "name": "Hung Hom Jaguars",
+        "aliases": [
+          "Hung Hom JD Jaguars"
+        ],
+        "verified": {
+          "wiki": "Hong Kong T20 Blitz",
+          "date": "2026-12-07",
+          "key": "1lxzv3t"
+        },
+        "views": 1697,
+        "mentions": 3,
+        "tier": "four"
+      },
+      {
+        "name": "Galaxy Gladiators Lantau",
+        "aliases": [
+          "Lantau Galaxy Gladiators",
+          "Galaxy Gladiators"
+        ],
+        "verified": {
+          "wiki": "Hong Kong T20 Blitz",
+          "date": "2026-12-07",
+          "key": "1pjax4p"
+        },
+        "views": 1697,
+        "mentions": 6,
+        "tier": "two"
+      },
+      {
+        "name": "Hong Kong Island United",
+        "aliases": [
+          "HK Island United",
+          "Island United",
+          "Island Warriors",
+          "Hong Kong Island Warriors",
+          "HK Island Warriors"
+        ],
+        "verified": {
+          "wiki": "Hong Kong T20 Blitz",
+          "date": "2026-12-07",
+          "key": "my3527"
+        },
+        "views": 1697,
+        "mentions": 10,
+        "tier": "single"
+      },
+      {
+        "name": "City Kai Tak",
+        "verified": {
+          "wiki": "Hong Kong T20 Blitz",
+          "date": "2026-12-07",
+          "key": "up90y7"
+        },
+        "views": 1697,
+        "mentions": 4,
+        "tier": "four"
+      },
+      {
+        "name": "Balkh Legends",
+        "verified": {
+          "wiki": "Afghanistan Premier League",
+          "date": "2026-12-07",
+          "key": "1p83tcx"
+        },
+        "views": 46056,
+        "mentions": 17,
+        "tier": "single"
+      },
+      {
+        "name": "Kabul Zwanan",
+        "verified": {
+          "wiki": "Afghanistan Premier League",
+          "date": "2026-12-07",
+          "key": "19nh5fp"
+        },
+        "views": 46056,
+        "mentions": 11,
+        "tier": "single"
+      },
+      {
+        "name": "Kandahar Knights",
+        "verified": {
+          "wiki": "Afghanistan Premier League",
+          "date": "2026-12-07",
+          "key": "k71evt"
+        },
+        "views": 46056,
+        "mentions": 6,
+        "tier": "two"
+      },
+      {
+        "name": "Nangarhar Leopards",
+        "verified": {
+          "wiki": "Afghanistan Premier League",
+          "date": "2026-12-07",
+          "key": "gxufo1"
+        },
+        "views": 46056,
+        "mentions": 9,
+        "tier": "single"
+      },
+      {
+        "name": "Paktia Panthers",
+        "verified": {
+          "wiki": "Afghanistan Premier League",
+          "date": "2026-12-07",
+          "key": "1p2x6uk"
+        },
+        "views": 46056,
+        "mentions": 6,
+        "tier": "single"
+      },
+      {
+        "name": "Cape Town Blitz",
+        "wiki": "Cape Town Blitz",
+        "verified": {
+          "wiki": "Cape Town Blitz",
+          "date": "2026-12-07",
+          "key": "148nfzo"
+        },
+        "views": 3084,
+        "mentions": 2,
+        "tier": "six"
+      },
+      {
+        "name": "Durban Heat",
+        "wiki": "Durban Heat",
+        "verified": {
+          "wiki": "Durban Heat",
+          "date": "2026-12-07",
+          "key": "1vumsmo"
+        },
+        "views": 3709,
+        "mentions": 1,
+        "tier": "ootg"
+      },
+      {
+        "name": "Jozi Stars",
+        "wiki": "Jozi Stars",
+        "verified": {
+          "wiki": "Jozi Stars",
+          "date": "2026-12-07",
+          "key": "14eu9xs"
+        },
+        "views": 5431,
+        "mentions": 4,
+        "tier": "four"
+      },
+      {
+        "name": "Nelson Mandela Bay Giants",
+        "aliases": [
+          "Nelson Mandela Bay"
+        ],
+        "wiki": "Nelson Mandela Bay Giants",
+        "verified": {
+          "wiki": "Nelson Mandela Bay Giants",
+          "date": "2026-12-07",
+          "key": "9ld5ll"
+        },
+        "views": 3748,
+        "mentions": 2,
+        "tier": "six"
+      },
+      {
+        "name": "Paarl Rocks",
+        "wiki": "Paarl Rocks",
+        "verified": {
+          "wiki": "Paarl Rocks",
+          "date": "2026-12-07",
+          "key": "1ll5lpg"
+        },
+        "views": 4040,
+        "mentions": 4,
+        "tier": "four"
+      },
+      {
+        "name": "Tshwane Spartans",
+        "wiki": "Tshwane Spartans",
+        "verified": {
+          "wiki": "Tshwane Spartans",
+          "date": "2026-12-07",
+          "key": "1bcnxfw"
+        },
+        "views": 3935,
+        "mentions": 2,
+        "tier": "six"
+      }
+    ],
+    "popularity": "mentions"
+  }
+]

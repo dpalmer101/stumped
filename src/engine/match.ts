@@ -107,10 +107,17 @@ function acronym(name: string, answerType: Question["answerType"]): string | nul
 
 /**
  * Extra forms worked out from the name: short form without generic words, acronym and, for
- * players, surname. Each is accepted only if no other answer in the question produces it too.
+ * players, surname. Each is accepted only if no other answer in the question produces it too,
+ * and a surname only if no decoy shares it ("Curran" could be Sam or Tom).
  */
 export function generatedForms(question: Matchable): Map<string, Answer> {
   const exact = new Set(question.answers.flatMap(answerKeys));
+  const decoySurnames = new Set(
+    (question.decoys ?? [])
+      .filter((d) => !exact.has(normalise(d)))
+      .map(words)
+      .flatMap((p) => (p.length > 1 ? [p[p.length - 1]] : [])),
+  );
   const counts = new Map<string, number>();
   const owner = new Map<string, Answer>();
   for (const answer of question.answers) {
@@ -119,7 +126,11 @@ export function generatedForms(question: Matchable): Map<string, Answer> {
       [
         shortForm(answer.name),
         acronym(answer.name, question.answerType),
-        question.answerType === "player" && parts.length > 1 ? parts[parts.length - 1] : null,
+        question.answerType === "player" &&
+        parts.length > 1 &&
+        !decoySurnames.has(parts[parts.length - 1] ?? "")
+          ? parts[parts.length - 1]
+          : null,
       ].filter((f): f is string => !!f && !answerKeys(answer).includes(f)),
     );
     for (const f of forms) {

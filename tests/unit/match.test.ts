@@ -211,6 +211,23 @@ describe("decoys", () => {
     expect(m("Akrma")?.name).toBe("Wasim Akram");
   });
 
+  it("drops the surname form when a decoy shares the surname", () => {
+    const m = createMatcher({
+      answerType: "player",
+      answers: answers("Tom Curran", "Wasim Akram"),
+      decoys: ["Sam Curran"],
+    });
+    expect(m("Curran")).toBeNull();
+    expect(m("Tom Curran")?.name).toBe("Tom Curran");
+    expect(m("Akram")?.name).toBe("Wasim Akram");
+    const same = createMatcher({
+      answerType: "player",
+      answers: answers("Tom Curran"),
+      decoys: ["Tom Curran"],
+    });
+    expect(same("Curran")?.name).toBe("Tom Curran");
+  });
+
   it("finds bank names of the same type that would match a different answer", () => {
     const find = decoyFinder([
       pakistan,

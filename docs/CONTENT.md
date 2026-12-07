@@ -139,7 +139,8 @@ Rules for the question:
   "List of …" article or the relevant section. Every answer must be checkable from them.
 - **Aliases** for the names players will really type: short names, old names, abbreviations,
   sponsor and non-sponsor names of grounds. Surname-only matching for players is automatic when the
-  surname is unique within the question.
+  surname is unique within the question and no decoy shares it, so list a same-surname player
+  who isn't an answer ("Sam Curran" next to "Tom Curran") as a decoy.
 - **Real names are allowed in answers only.** Prompts, categories and the rest of the game stay
   free of brand names (see CRITERIA.md, Content and licensing).
 

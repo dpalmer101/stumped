@@ -46,7 +46,7 @@ Items marked 🤖 must be enforced by an automated test.
 ## Answer matching
 
 - [ ] Case, accents, punctuation, leading "the", `&`/`and` don't affect matching. 🤖
-- [ ] Aliases match. Surnames match only when unique within the question. 🤖
+- [ ] Aliases match. Surnames match only when unique within the question and not shared by a decoy. 🤖
 - [ ] Short forms, acronyms and listed misspellings match; a generated form shared by two answers matches neither. 🤖
 - [ ] Well-known nicknames for players, teams and grounds are accepted as aliases when they point to a single answer in the question. 🤖
 - [ ] Every answer's accepted forms are reviewed with `content:spellings` (aliases and misspellings added where people would type something else).

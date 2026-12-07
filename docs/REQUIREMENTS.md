@@ -108,6 +108,9 @@ Run out, Hit wicket.
   otherwise the player needs a fuller name (e.g. "M Waugh" vs "S Waugh").
 - **Typos**: a guess within edit distance 1 (names 5–8 chars) or 2 (9+ chars) of exactly one
   answer or alias is accepted. Ambiguous or short guesses must match exactly.
+  From day 17, a typo guess is refused when it's at least as close to another real name (from
+  the question bank, same kind of answer, different person or place; or listed on the question)
+  as to the answer: "Mohammad Asif" isn't "Mohammad Amir", "Yorkshire" isn't "Berkshire".
 - No autocomplete or suggestions (they would give answers away).
 
 ## 8. Timer and sound
@@ -283,3 +286,4 @@ the anonymous counts in §1.
 - 2026-11-28: Easy questions, where nearly any sensible guess is right and the challenge is a rare answer, can have up to about 110 answers when a source keeps a complete list. One goes on each day that hasn't started, from day 7.
 - 2026-11-30: Seasonal home screens for 24–26 December (UK only) and 31 December–1 January (§9), with a `?theme=` override for testing.
 - 2026-12-04: After a minute on the home screen a short pixel scene crosses it, one of five in turn (§9); never with reduced motion.
+- 2026-12-07: From day 17, typo tolerance won't turn another real name into an answer: a guess at least as close to a different name of the same kind elsewhere in the bank, or listed on the question ("Mohammad Asif" for "Mohammad Amir", "Women's T20 World Cup" in a men's question), is refused. The day files carry these decoys; days 1–16 had started, so they match as before.

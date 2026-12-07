@@ -1,4 +1,5 @@
 import { hash } from "./hash";
+import { decoyFinder } from "./match";
 import { dayIndex } from "./puzzle";
 import type { PlayableQuestion, Question, Schedule, Segment } from "./types";
 
@@ -46,13 +47,33 @@ export const playable = (q: Question): PlayableQuestion => ({
   })),
 });
 
-export function buildDays(pool: Question[], schedule: Schedule): PlayableQuestion[][] {
+/** Days 1–16 started before decoys existed, so they keep matching as they did. */
+export const DECOYS_FROM_DAY = 17;
+
+/**
+ * Each scheduled day's playable questions. `withDecoys` adds decoys (found in the bank, plus any
+ * written on the question) for the day files; finding them is slow, and fingerprints leave them
+ * out, so locks don't need it.
+ */
+export function buildDays(
+  pool: Question[],
+  schedule: Schedule,
+  { withDecoys = false } = {},
+): PlayableQuestion[][] {
   const byId = new Map(pool.map((q) => [q.id, q]));
+  const findDecoys = withDecoys ? decoyFinder(pool) : () => [];
+  const found = new Map<string, string[]>();
   return schedule.days.map((ids, i) =>
     ids.map((id) => {
       const q = byId.get(id);
       if (!q) throw new Error(`Day ${i + 1} uses unknown question ${id}`);
-      return playable(q);
+      if (!withDecoys || i + 1 < DECOYS_FROM_DAY) return playable(q);
+      let decoys = found.get(id);
+      if (!decoys) {
+        decoys = [...new Set([...(q.decoys ?? []), ...findDecoys(q)])].sort();
+        found.set(id, decoys);
+      }
+      return { ...playable(q), ...(decoys.length ? { decoys } : {}) };
     }),
   );
 }

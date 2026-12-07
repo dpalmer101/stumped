@@ -1,5 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { createMatcher, editDistance, generatedForms, normalise } from "../../src/engine/match";
+import {
+  createMatcher,
+  decoyFinder,
+  editDistance,
+  generatedForms,
+  normalise,
+} from "../../src/engine/match";
 import type { Answer, Question } from "../../src/engine/types";
 import { groundsQuestion, playersQuestion } from "./fixtures";
 
@@ -176,5 +182,50 @@ describe("nicknames", () => {
     });
     expect(m("the proteas")?.name).toBe("South Africa");
     expect(m("blackcaps")?.name).toBe("New Zealand");
+  });
+});
+
+describe("decoys", () => {
+  const answers = (...names: string[]): Answer[] =>
+    names.map((name) => ({ name, tier: "four", verified: { wiki: name, date: "", key: "" } }));
+  const pakistan = {
+    answerType: "player" as const,
+    answers: answers("Mohammad Amir", "Wasim Akram"),
+  };
+  const counties = { answerType: "county" as const, answers: answers("Berkshire", "Devon") };
+
+  it("refuses a guess at least as close to another real name as to the answer", () => {
+    const m = createMatcher({ ...pakistan, decoys: ["Mohammad Asif"] });
+    expect(m("Mohammad Asif")).toBeNull();
+    expect(m("Mohamad Asif")).toBeNull();
+    // Real typos of the answer still count.
+    expect(m("Mohamad Amir")?.name).toBe("Mohammad Amir");
+    expect(m("Muhammad Amir")?.name).toBe("Mohammad Amir");
+    expect(createMatcher(pakistan)("Mohammad Asif")?.name).toBe("Mohammad Amir");
+  });
+
+  it("never blocks an exact answer or a generated short form", () => {
+    const m = createMatcher({ ...pakistan, decoys: ["Mohammad Amir", "Akram"] });
+    expect(m("Mohammad Amir")?.name).toBe("Mohammad Amir");
+    expect(m("Akram")?.name).toBe("Wasim Akram");
+    expect(m("Akrma")?.name).toBe("Wasim Akram");
+  });
+
+  it("finds bank names of the same type that would match a different answer", () => {
+    const find = decoyFinder([
+      pakistan,
+      counties,
+      { answerType: "player", answers: answers("Mohammad Asif", "Wasim Akram") },
+      { answerType: "county", answers: answers("Yorkshire") },
+      // A near name of another answer type is no decoy.
+      { answerType: "ground", answers: answers("Mohammad Amin") },
+      // Nor is the same player recorded under another spelling.
+      {
+        answerType: "player",
+        answers: [{ name: "Muhammad Amir", tier: "four", aliases: ["Mohammad Amir"] }],
+      },
+    ]);
+    expect(find(pakistan)).toEqual(["Mohammad Asif"]);
+    expect(find(counties)).toEqual(["Yorkshire"]);
   });
 });

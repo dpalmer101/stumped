@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   appendDays,
   buildDays,
+  DECOYS_FROM_DAY,
   latestStartedPuzzle,
   lockDays,
   lockProblems,
@@ -181,6 +182,45 @@ describe("adding days", () => {
     expect(lockProblems(locked, LAUNCH, asDays(byHand), now, byHand.segments).join()).toMatch(
       /without content:schedule/,
     );
+  });
+});
+
+describe("decoys in the day files", () => {
+  const pool = [
+    { ...playersQuestion, id: "a", decoys: ["Not In The Bank"] },
+    {
+      ...playersQuestion,
+      id: "b",
+      answerType: "other" as const,
+      answers: [{ name: "Mark Butcher", tier: "four" as const }],
+    },
+    {
+      ...playersQuestion,
+      id: "c",
+      answers: [{ name: "Mark Boucher", tier: "four" as const }],
+    },
+  ];
+  const schedule = {
+    launchDate: LAUNCH,
+    days: Array.from({ length: DECOYS_FROM_DAY }, () => ["a", "b", "c"]),
+  };
+  const built = buildDays(pool, schedule, { withDecoys: true });
+
+  it("start on day 17, so started days keep matching as they did", () => {
+    expect(built[DECOYS_FROM_DAY - 2]?.some((q) => q.decoys)).toBe(false);
+    expect(built[DECOYS_FROM_DAY - 1]?.map((q) => q.decoys)).toEqual([
+      ["Not In The Bank"],
+      ["Mark Boucher"],
+      ["Mark Butcher"],
+    ]);
+  });
+
+  it("are left out unless asked for", () => {
+    expect(
+      buildDays(pool, schedule)
+        .flat()
+        .some((q) => q.decoys),
+    ).toBe(false);
   });
 });
 

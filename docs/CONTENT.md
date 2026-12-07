@@ -153,6 +153,13 @@ The matcher handles some of this automatically:
   and doubled or missing double letters are forgiven ("Flintof", "Traford").
   A short word (three letters or fewer) can take at most one slip, so "mid-on" never passes for
   "mid-off", nor "leg" for "off".
+- **Decoys:** a typo is refused when the guess is at least as close to a real name of the same
+  kind elsewhere in the bank (a different Wikipedia article) as to the answer, so "Yorkshire"
+  never passes for "Berkshire". Players and `other` answers (coaches, umpires) count as one kind.
+  The build works these out from day 17 on (earlier days had started). For a likely wrong name
+  that isn't in the bank, list it in the question's `decoys` ("Mohammad Asif" next to "Mohammad
+  Amir"). A decoy as close as the answer refuses a real typo too, so add that typo as a
+  misspelling ("Mohammed Sami" for "Mohammad Sami", next to "Mohammed Shami").
 - **Short forms:** generic words are dropped ("Lancashire" for "Lancashire County Cricket Club",
   "Wankhede" for "Wankhede Stadium").
 - **Acronyms:** three or more letters ("MCG", "CSK"), or two for teams ("MI").
@@ -176,6 +183,8 @@ Add the rest to each answer by hand:
   share it (two players called "Smudge"), leave it out. The bank tests reject collisions.
 - `misspellings`: common wrong spellings that typo tolerance won't catch, e.g. "Muralidaran",
   "Saklain Mustak", "Brian Lara" spelt "Bryan Lara".
+- `decoys` (on the question): likely wrong real names that aren't in the bank, for the matcher
+  to refuse rather than take as a typo (see Matching).
 
 Run `npm run content:spellings -- <id>` to see every accepted form per answer. Answers marked
 "name only" need a look. Aliases and misspellings may not collide with another answer; the bank
@@ -293,6 +302,10 @@ it, and finished days are someone's scorecard.
 - **Still allowed:** new aliases and misspellings (more ways to get a right answer), and format
   changes such as file layout or ids. Don't remove an alias or misspelling from a started day:
   that turns a right answer wrong (not checked automatically).
+- **Decoys aren't locked:** a new name in the bank can add a decoy to a started day (day 17 on),
+  which can refuse a typo that counted before. If a new question's answers sit close to a started
+  day's answers, check `public/days/<n>.json` after `npm run days` and add misspellings for
+  typos the new decoys would refuse.
 - `src/data/locked-days.json` holds a fingerprint of each scheduled day. `content:schedule` locks
   new days automatically; after editing a future day, run `npm run content:lock`, which refuses
   if a started day would change. Never edit the lock file by hand.

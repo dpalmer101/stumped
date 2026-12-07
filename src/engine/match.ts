@@ -135,7 +135,7 @@ export function generatedForms(question: Matchable): Map<string, Answer> {
 }
 
 export type Matcher = (guess: string) => Answer | null;
-type Matchable = Pick<Question, "answerType" | "answers">;
+type Matchable = Pick<Question, "answerType" | "answers"> & { decoys?: string[] };
 
 /**
  * A short word swapped for another ("mid-on" for "mid-off", "leg" for "off") is a different
@@ -169,6 +169,12 @@ export function createMatcher(question: Matchable): Matcher {
       .map(([key, answer]) => ({ key, parts: [key], answer })),
   ].filter((t) => t.key);
 
+  const decoys = [...new Set((question.decoys ?? []).map(normalise))].filter(
+    (k) => k && !exact.has(k) && !generated.has(k),
+  );
+  const closeness = (a: string, b: string) =>
+    Math.min(editDistance(a, b), editDistance(undouble(a), undouble(b)));
+
   return (guess: string) => {
     const key = normalise(guess);
     if (!key) return null;
@@ -177,18 +183,100 @@ export function createMatcher(question: Matchable): Matcher {
 
     const allowance = typoAllowance(key);
     if (allowance === 0) return null;
-    const near = new Set<Answer>();
+    const near = new Map<Answer, number>();
     const guessParts = words(guess);
     for (const { key: candidate, parts, answer } of fuzzyTargets) {
       if (Math.abs(candidate.length - key.length) > allowance + 2) continue;
       if (changesShortWord(guessParts, parts)) continue;
       const limit = Math.min(allowance, typoAllowance(candidate));
-      const distance = Math.min(
-        editDistance(key, candidate),
-        editDistance(undouble(key), undouble(candidate)),
-      );
-      if (distance <= limit) near.add(answer);
+      const distance = closeness(key, candidate);
+      if (distance <= limit) near.set(answer, Math.min(distance, near.get(answer) ?? distance));
     }
-    return near.size === 1 ? ([...near][0] ?? null) : null;
+    const only = near.size === 1 ? [...near][0] : undefined;
+    if (!only) return null;
+    const [answer, distance] = only;
+    // A guess as close to another real name as to the answer is most likely that other name
+    // ("Mohammad Asif" for "Mohammad Amir"), not a typo.
+    if (decoys.some((d) => closeness(key, d) <= distance)) return null;
+    return answer;
+  };
+}
+
+const entity = (a: Answer) => a.verified?.wiki ?? a.wiki ?? a.name;
+// Coaches, umpires and commentators ("other") are people, so they and players decoy each other.
+const decoyKind = (type: Question["answerType"]) => (type === "other" ? "player" : type);
+
+/** The key with up to `depth` letters deleted, every way: keys within that many slips share one. */
+function deletions(key: string, depth: number): string[] {
+  let level = [key];
+  const out = new Set(level);
+  for (let d = 0; d < depth; d++) {
+    const next: string[] = [];
+    for (const k of level)
+      for (let i = 0; i < k.length; i++) {
+        const v = k.slice(0, i) + k.slice(i + 1);
+        if (!out.has(v)) {
+          out.add(v);
+          next.push(v);
+        }
+      }
+    level = next;
+  }
+  return [...out];
+}
+
+/**
+ * Finds, for a question, the names of the same kind of answer elsewhere in the bank that its typo
+ * tolerance would take for one of its answers though they're something else (a different
+ * Wikipedia article): "Yorkshire" for "Berkshire", "Women's T20 World Cup" for "Men's T20 World
+ * Cup". The game refuses guesses as close to one of these as to the answer.
+ */
+export function decoyFinder(bank: Matchable[]): (question: Matchable) => string[] {
+  const forms = bank.flatMap((q) =>
+    q.answers.flatMap((other) =>
+      [other.name, ...(other.aliases ?? [])].map((form) => ({
+        form,
+        key: normalise(form),
+        other,
+        type: decoyKind(q.answerType),
+      })),
+    ),
+  );
+  // Only names sharing a deletion variant with an answer can be within its typo allowance, so
+  // this index saves trying every name in the bank on every question. Two slips need nine
+  // letters on both sides; one needs five.
+  const index = new Map<string, number[]>();
+  const variants = (key: string, type: string) =>
+    [key, undouble(key)].flatMap((k) => [
+      ...(key.length >= 5 ? deletions(k, 1).map((v) => `${type}:1:${v}`) : []),
+      ...(key.length >= 9 ? deletions(k, 2).map((v) => `${type}:2:${v}`) : []),
+    ]);
+  forms.forEach(({ key, type }, n) => {
+    for (const v of new Set(variants(key, type))) {
+      const list = index.get(v);
+      if (list) list.push(n);
+      else index.set(v, [n]);
+    }
+  });
+  return (question) => {
+    const generated = generatedForms(question);
+    const own = new Set([...question.answers.flatMap(answerKeys), ...generated.keys()]);
+    const candidates = new Set<number>();
+    for (const t of own)
+      for (const v of variants(t, decoyKind(question.answerType)))
+        for (const n of index.get(v) ?? []) candidates.add(n);
+    const match = createMatcher({ answerType: question.answerType, answers: question.answers });
+    const out = new Map<string, string>();
+    for (const n of candidates) {
+      const { form, key, other } = forms[n] as (typeof forms)[number];
+      if (own.has(key) || out.has(key)) continue;
+      const answer = match(form);
+      if (!answer || entity(answer) === entity(other)) continue;
+      // The same thing under another spelling, e.g. with no article recorded in one question.
+      const otherKeys = answerKeys(other);
+      if (answerKeys(answer).some((k) => otherKeys.includes(k))) continue;
+      out.set(key, form);
+    }
+    return [...out.values()].sort();
   };
 }

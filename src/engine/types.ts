@@ -88,7 +88,10 @@ export interface Answer {
 export type PlayableQuestion = Pick<
   Question,
   "id" | "prompt" | "category" | "answerType" | "answers" | "delivery"
->;
+> & {
+  /** Real names from elsewhere in the bank that typo tolerance would take for an answer. */
+  decoys?: string[];
+};
 
 export interface Question {
   id: string;
@@ -98,6 +101,8 @@ export interface Question {
   tags: Tag[];
   /** English Wikipedia pages that list the answers. */
   sources: string[];
+  /** Wrong real names a typo of an answer could be, that aren't in the bank (see CONTENT.md). */
+  decoys?: string[];
   /** Only when the prompt can't be bounded in time (ISO date). */
   asOf?: string;
   /** How general obscurity is measured; "mentions" when answers share one Wikipedia article. */

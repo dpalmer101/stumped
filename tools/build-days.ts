@@ -10,7 +10,7 @@ import { publishLocks, readDays } from "./days";
 const { pool, schedule } = readDays();
 rmSync("public/days", { recursive: true, force: true });
 mkdirSync("public/days", { recursive: true });
-buildDays(pool, schedule).forEach((questions, i) => {
+buildDays(pool, schedule, { withDecoys: true }).forEach((questions, i) => {
   const file: DayFile = { questions };
   writeFileSync(`public/${dayFileName(i)}`, JSON.stringify(file));
 });

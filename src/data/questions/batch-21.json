@@ -1,0 +1,977 @@
+[
+  {
+    "id": "icc-mens-global-events-names-1975-2026",
+    "prompt": "Name a men's global tournament or league run by the ICC (qualifiers and under-19s included), or a title one went by, 1975–2026 (sponsor names count)",
+    "category": "ICC men's events",
+    "answerType": "tournament",
+    "tags": [
+      "men",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/International_Cricket_Council",
+      "https://en.wikipedia.org/wiki/Cricket_World_Cup",
+      "https://en.wikipedia.org/wiki/ICC_Champions_Trophy",
+      "https://en.wikipedia.org/wiki/ICC_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Men%27s_T20_World_Cup",
+      "https://en.wikipedia.org/wiki/Six_Nations_Challenge"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Off cutter",
+    "answers": [
+      {
+        "name": "Cricket World Cup",
+        "aliases": [
+          "ODI World Cup",
+          "World Cup",
+          "Men's Cricket World Cup",
+          "ICC Cricket World Cup",
+          "50-over World Cup"
+        ],
+        "verified": {
+          "wiki": "Cricket World Cup",
+          "date": "2026-12-07",
+          "key": "ponp2f"
+        },
+        "views": 1756373,
+        "tier": "single"
+      },
+      {
+        "name": "Prudential Cup",
+        "aliases": [
+          "Prudential World Cup"
+        ],
+        "wiki": "1975 Cricket World Cup",
+        "verified": {
+          "wiki": "1975 Cricket World Cup",
+          "date": "2026-12-07",
+          "key": "1qmm03d"
+        },
+        "views": 94078,
+        "tier": "two"
+      },
+      {
+        "name": "Reliance Cup",
+        "aliases": [
+          "Reliance World Cup"
+        ],
+        "wiki": "1987 Cricket World Cup",
+        "verified": {
+          "wiki": "1987 Cricket World Cup",
+          "date": "2026-12-07",
+          "key": "pfbqrg"
+        },
+        "views": 110003,
+        "tier": "two"
+      },
+      {
+        "name": "Benson & Hedges World Cup",
+        "aliases": [
+          "B&H World Cup"
+        ],
+        "wiki": "1992 Cricket World Cup",
+        "verified": {
+          "wiki": "1992 Cricket World Cup",
+          "date": "2026-12-07",
+          "key": "54e3k7"
+        },
+        "views": 164665,
+        "tier": "two"
+      },
+      {
+        "name": "Wills World Cup",
+        "wiki": "1996 Cricket World Cup",
+        "verified": {
+          "wiki": "1996 Cricket World Cup",
+          "date": "2026-12-07",
+          "key": "3srkhv"
+        },
+        "views": 172830,
+        "tier": "two"
+      },
+      {
+        "name": "ICC KnockOut Trophy",
+        "aliases": [
+          "ICC KnockOut",
+          "KnockOut Trophy",
+          "Knockout"
+        ],
+        "wiki": "1998 ICC KnockOut Trophy",
+        "verified": {
+          "wiki": "1998 KnockOut Trophy",
+          "date": "2026-12-07",
+          "key": "1h7jjbc"
+        },
+        "views": 4674,
+        "tier": "six"
+      },
+      {
+        "name": "ICC Champions Trophy",
+        "aliases": [
+          "Champions Trophy",
+          "Mini World Cup"
+        ],
+        "verified": {
+          "wiki": "ICC Champions Trophy",
+          "date": "2026-12-07",
+          "key": "1mpth4f"
+        },
+        "views": 526920,
+        "tier": "single"
+      },
+      {
+        "name": "ICC World Twenty20",
+        "aliases": [
+          "World Twenty20",
+          "World T20"
+        ],
+        "wiki": "2007 World Twenty20",
+        "verified": {
+          "wiki": "2007 World Twenty20",
+          "date": "2026-12-07",
+          "key": "18ybtg9"
+        },
+        "views": 165573,
+        "tier": "two"
+      },
+      {
+        "name": "Men's T20 World Cup",
+        "aliases": [
+          "T20 World Cup",
+          "ICC T20 World Cup",
+          "Twenty20 World Cup",
+          "ICC Men's T20 World Cup"
+        ],
+        "verified": {
+          "wiki": "Men's T20 World Cup",
+          "date": "2026-12-07",
+          "key": "1pizux6"
+        },
+        "views": 4153240,
+        "tier": "single"
+      },
+      {
+        "name": "World Test Championship",
+        "aliases": [
+          "WTC",
+          "ICC World Test Championship",
+          "World Test Championship final",
+          "WTC final"
+        ],
+        "verified": {
+          "wiki": "World Test Championship",
+          "date": "2026-12-07",
+          "key": "5u6j3n"
+        },
+        "views": 466232,
+        "tier": "single"
+      },
+      {
+        "name": "ICC Trophy",
+        "wiki": "1979 ICC Trophy",
+        "verified": {
+          "wiki": "1979 ICC Trophy",
+          "date": "2026-12-07",
+          "key": "jtg3eo"
+        },
+        "views": 7386,
+        "tier": "six"
+      },
+      {
+        "name": "Cricket World Cup Qualifier",
+        "aliases": [
+          "World Cup Qualifier",
+          "CWC Qualifier"
+        ],
+        "verified": {
+          "wiki": "Cricket World Cup Qualifier",
+          "date": "2026-12-07",
+          "key": "g9jecn"
+        },
+        "views": 13903,
+        "tier": "four"
+      },
+      {
+        "name": "Cricket World Cup Qualifier Play-off",
+        "aliases": [
+          "World Cup Qualifier Play-off",
+          "Qualifier Play-off",
+          "CWC Qualifier Play-off"
+        ],
+        "verified": {
+          "wiki": "Cricket World Cup Qualifier Play-off",
+          "date": "2026-12-07",
+          "key": "wdlvs3"
+        },
+        "views": 9906,
+        "tier": "four"
+      },
+      {
+        "name": "World Cricket League",
+        "aliases": [
+          "WCL",
+          "ICC World Cricket League",
+          "World Cricket League Championship"
+        ],
+        "verified": {
+          "wiki": "World Cricket League",
+          "date": "2026-12-07",
+          "key": "33srqj"
+        },
+        "views": 17100,
+        "tier": "four"
+      },
+      {
+        "name": "Cricket World Cup Super League",
+        "aliases": [
+          "Super League",
+          "CWC Super League",
+          "World Cup Super League"
+        ],
+        "verified": {
+          "wiki": "Cricket World Cup Super League",
+          "date": "2026-12-07",
+          "key": "18lnpsp"
+        },
+        "views": 5252,
+        "tier": "six"
+      },
+      {
+        "name": "Cricket World Cup League 2",
+        "aliases": [
+          "League 2",
+          "League Two",
+          "CWC League 2",
+          "World Cup League 2"
+        ],
+        "verified": {
+          "wiki": "Cricket World Cup League 2",
+          "date": "2026-12-07",
+          "key": "lajafk"
+        },
+        "views": 107700,
+        "tier": "two"
+      },
+      {
+        "name": "Cricket World Cup Challenge League",
+        "aliases": [
+          "Challenge League",
+          "CWC Challenge League",
+          "World Cup Challenge League"
+        ],
+        "verified": {
+          "wiki": "Cricket World Cup Challenge League",
+          "date": "2026-12-07",
+          "key": "1wmtdml"
+        },
+        "views": 15775,
+        "tier": "four"
+      },
+      {
+        "name": "Men's T20 World Cup Global Qualifier",
+        "aliases": [
+          "T20 World Cup Qualifier",
+          "World Twenty20 Qualifier",
+          "ICC World Twenty20 Qualifier",
+          "T20 World Cup Global Qualifier"
+        ],
+        "verified": {
+          "wiki": "Men's T20 World Cup Global Qualifier",
+          "date": "2026-12-07",
+          "key": "nltbgo"
+        },
+        "views": 5032,
+        "tier": "six"
+      },
+      {
+        "name": "ICC Six Nations Challenge",
+        "aliases": [
+          "Six Nations Challenge",
+          "ICC 6 Nations Challenge",
+          "6 Nations Challenge"
+        ],
+        "wiki": "Six Nations Challenge",
+        "verified": {
+          "wiki": "International Cricket Council",
+          "date": "2026-12-07",
+          "key": "1qkzi0b"
+        },
+        "views": 518494,
+        "tier": "single"
+      },
+      {
+        "name": "ICC Intercontinental Cup",
+        "aliases": [
+          "Intercontinental Cup",
+          "I-Cup"
+        ],
+        "verified": {
+          "wiki": "ICC Intercontinental Cup",
+          "date": "2026-12-07",
+          "key": "1aak3sq"
+        },
+        "views": 11310,
+        "tier": "four"
+      },
+      {
+        "name": "ICC Intercontinental Shield",
+        "aliases": [
+          "Intercontinental Shield"
+        ],
+        "wiki": "2009–10 ICC Intercontinental Shield",
+        "verified": {
+          "wiki": "2009–10 ICC Intercontinental Shield",
+          "date": "2026-12-07",
+          "key": "1xurdu1"
+        },
+        "views": 256,
+        "tier": "ootg"
+      },
+      {
+        "name": "Under-19 Men's Cricket World Cup",
+        "aliases": [
+          "Under-19 World Cup",
+          "U19 World Cup",
+          "Under-19 Cricket World Cup",
+          "Youth World Cup"
+        ],
+        "verified": {
+          "wiki": "Under-19 Men's Cricket World Cup",
+          "date": "2026-12-07",
+          "key": "p8n5qy"
+        },
+        "views": 1186635,
+        "tier": "single"
+      },
+      {
+        "name": "ICC Super Series",
+        "aliases": [
+          "Super Series",
+          "Super Series 2005"
+        ],
+        "wiki": "2005 ICC Super Series",
+        "verified": {
+          "wiki": "2005 ICC Super Series",
+          "date": "2026-12-07",
+          "key": "qv23u2"
+        },
+        "views": 16295,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "womens-international-tournaments-1973-2026",
+    "prompt": "Name an international tournament for women's national teams, run by the ICC or a regional body or held at a multi-sport Games, 1973–2026",
+    "category": "Women's tournaments",
+    "answerType": "tournament",
+    "tags": [
+      "women",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Women%27s_cricket",
+      "https://en.wikipedia.org/wiki/International_Cricket_Council",
+      "https://en.wikipedia.org/wiki/Asian_Cricket_Council",
+      "https://en.wikipedia.org/wiki/ICC_Women%27s_Emerging_Nations_Trophy"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Reverse swing",
+    "answers": [
+      {
+        "name": "Women's Cricket World Cup",
+        "aliases": [
+          "Women's World Cup",
+          "Women's ODI World Cup",
+          "ICC Women's Cricket World Cup"
+        ],
+        "verified": {
+          "wiki": "Women's Cricket World Cup",
+          "date": "2026-12-07",
+          "key": "vixwmg"
+        },
+        "views": 454270,
+        "tier": "single"
+      },
+      {
+        "name": "Women's T20 World Cup",
+        "aliases": [
+          "Women's World Twenty20",
+          "Women's World T20",
+          "Women's Twenty20 World Cup",
+          "ICC Women's T20 World Cup"
+        ],
+        "verified": {
+          "wiki": "Women's T20 World Cup",
+          "date": "2026-12-07",
+          "key": "dnzkm0"
+        },
+        "views": 676418,
+        "tier": "single"
+      },
+      {
+        "name": "ICC Women's Championship",
+        "aliases": [
+          "Women's Championship"
+        ],
+        "verified": {
+          "wiki": "ICC Women's Championship",
+          "date": "2026-12-07",
+          "key": "1nifwbg"
+        },
+        "views": 13494,
+        "tier": "two"
+      },
+      {
+        "name": "Women's Cricket World Cup Qualifier",
+        "aliases": [
+          "Women's World Cup Qualifier",
+          "IWCC Trophy"
+        ],
+        "verified": {
+          "wiki": "Women's Cricket World Cup Qualifier",
+          "date": "2026-12-07",
+          "key": "17legh8"
+        },
+        "views": 2029,
+        "tier": "four"
+      },
+      {
+        "name": "Women's T20 World Cup Global Qualifier",
+        "aliases": [
+          "Women's T20 World Cup Qualifier",
+          "Women's World Twenty20 Qualifier"
+        ],
+        "verified": {
+          "wiki": "Women's T20 World Cup Global Qualifier",
+          "date": "2026-12-07",
+          "key": "1euml77"
+        },
+        "views": 1310,
+        "tier": "six"
+      },
+      {
+        "name": "Under-19 Women's T20 World Cup",
+        "aliases": [
+          "Women's Under-19 World Cup",
+          "Under-19 Women's World Cup",
+          "U19 Women's World Cup",
+          "Women's U19 World Cup"
+        ],
+        "verified": {
+          "wiki": "Under-19 Women's T20 World Cup",
+          "date": "2026-12-07",
+          "key": "166yww8"
+        },
+        "views": 92816,
+        "tier": "single"
+      },
+      {
+        "name": "ICC Women's Emerging Nations Trophy",
+        "aliases": [
+          "Emerging Nations Trophy",
+          "Women's Emerging Nations Trophy"
+        ],
+        "verified": {
+          "wiki": "ICC Women's Emerging Nations Trophy",
+          "date": "2026-12-07",
+          "key": "1b1qaei"
+        },
+        "views": 3765,
+        "tier": "four"
+      },
+      {
+        "name": "Women's Asia Cup",
+        "aliases": [
+          "Asia Cup",
+          "Women's T20 Asia Cup",
+          "Women's Twenty20 Asia Cup"
+        ],
+        "verified": {
+          "wiki": "Women's Asia Cup",
+          "date": "2026-12-07",
+          "key": "pe2lme"
+        },
+        "views": 209538,
+        "tier": "single"
+      },
+      {
+        "name": "ACC Women's Premier Cup",
+        "aliases": [
+          "Women's Premier Cup"
+        ],
+        "verified": {
+          "wiki": "ACC Women's Premier Cup",
+          "date": "2026-12-07",
+          "key": "1xamkzu"
+        },
+        "views": 5434,
+        "tier": "two"
+      },
+      {
+        "name": "Women's Asia Cup Rising Stars",
+        "aliases": [
+          "Rising Stars",
+          "Women's Emerging Teams Asia Cup",
+          "ACC Women's Emerging Teams Asia Cup"
+        ],
+        "verified": {
+          "wiki": "Women's Asia Cup Rising Stars",
+          "date": "2026-12-07",
+          "key": "4h63m4"
+        },
+        "views": 13759,
+        "tier": "two"
+      },
+      {
+        "name": "Under-19 Women's T20 Asia Cup",
+        "aliases": [
+          "Women's Under-19 Asia Cup",
+          "U19 Women's Asia Cup",
+          "Under-19 Women's Asia Cup"
+        ],
+        "verified": {
+          "wiki": "Under-19 Women's T20 Asia Cup",
+          "date": "2026-12-07",
+          "key": "1skt8xx"
+        },
+        "views": 19345,
+        "tier": "two"
+      },
+      {
+        "name": "Women's European Cricket Championship",
+        "aliases": [
+          "European Championship",
+          "Women's European Championship",
+          "European Cricket Championship"
+        ],
+        "verified": {
+          "wiki": "Women's European Cricket Championship",
+          "date": "2026-12-07",
+          "key": "i8g3if"
+        },
+        "views": 1431,
+        "tier": "six"
+      },
+      {
+        "name": "Kwibuka T20 Tournament",
+        "aliases": [
+          "Kwibuka",
+          "Kwibuka Cricket for Peace"
+        ],
+        "verified": {
+          "wiki": "Kwibuka T20 Tournament",
+          "date": "2026-12-07",
+          "key": "1mt93ns"
+        },
+        "views": 1529,
+        "tier": "four"
+      },
+      {
+        "name": "Twenty20 East Asia Cup",
+        "aliases": [
+          "East Asia Cup",
+          "Women's East Asia Cup"
+        ],
+        "verified": {
+          "wiki": "Twenty20 East Asia Cup",
+          "date": "2026-12-07",
+          "key": "12rf1nj"
+        },
+        "views": 1290,
+        "tier": "six"
+      },
+      {
+        "name": "Commonwealth Games",
+        "wiki": "Cricket at the Commonwealth Games",
+        "verified": {
+          "wiki": "Cricket at the Commonwealth Games",
+          "date": "2026-12-07",
+          "key": "1ey0877"
+        },
+        "views": 19118,
+        "tier": "two"
+      },
+      {
+        "name": "Asian Games",
+        "wiki": "Cricket at the Asian Games",
+        "verified": {
+          "wiki": "Cricket at the Asian Games",
+          "date": "2026-12-07",
+          "key": "1psrghv"
+        },
+        "views": 120846,
+        "tier": "single"
+      },
+      {
+        "name": "Pacific Games",
+        "wiki": "Cricket at the Pacific Games",
+        "verified": {
+          "wiki": "Cricket at the Pacific Games",
+          "date": "2026-12-07",
+          "key": "cucal7"
+        },
+        "views": 1364,
+        "tier": "six"
+      },
+      {
+        "name": "South Asian Games",
+        "wiki": "Cricket at the South Asian Games",
+        "verified": {
+          "wiki": "Cricket at the South Asian Games",
+          "date": "2026-12-07",
+          "key": "3u9u23"
+        },
+        "views": 2997,
+        "tier": "four"
+      },
+      {
+        "name": "Southeast Asian Games",
+        "aliases": [
+          "SEA Games"
+        ],
+        "wiki": "Cricket at the 2017 SEA Games – Women's twenty20 tournament",
+        "verified": {
+          "wiki": "Cricket at the 2017 SEA Games – Women's twenty20 tournament",
+          "date": "2026-12-07",
+          "key": "tvvt5p"
+        },
+        "views": 306,
+        "tier": "ootg"
+      },
+      {
+        "name": "African Games",
+        "wiki": "Cricket at the African Games",
+        "verified": {
+          "wiki": "Cricket at the African Games",
+          "date": "2026-12-07",
+          "key": "161557n"
+        },
+        "views": 2122,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "first-class-competitions-eng-ind-pak-ban-zim-afg-ire-to-2025-26",
+    "prompt": "Name a domestic competition held in England, India, Pakistan, Bangladesh, Zimbabwe, Afghanistan or Ireland that had first-class status, or a former name of one, up to 2025–26",
+    "category": "First-class competitions",
+    "answerType": "tournament",
+    "tags": [
+      "men",
+      "women",
+      "domestic"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/First-class_cricket",
+      "https://en.wikipedia.org/wiki/County_Championship",
+      "https://en.wikipedia.org/wiki/List_of_BCCI_domestic_tournaments_and_teams",
+      "https://en.wikipedia.org/wiki/Quaid-e-Azam_Trophy",
+      "https://en.wikipedia.org/wiki/President%27s_Trophy_(cricket)",
+      "https://en.wikipedia.org/wiki/Bombay_Tournament_(cricket)",
+      "https://en.wikipedia.org/wiki/Lahore_Tournament",
+      "https://en.wikipedia.org/wiki/Moin-ud-Dowlah_Gold_Cup_Tournament",
+      "https://en.wikipedia.org/wiki/Inter-Provincial_Championship"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Knuckle ball",
+    "answers": [
+      {
+        "name": "County Championship",
+        "aliases": [
+          "Schweppes County Championship",
+          "Britannic Assurance County Championship",
+          "PPP Healthcare County Championship",
+          "Cricinfo County Championship",
+          "Frizzell County Championship",
+          "Liverpool Victoria County Championship",
+          "LV= County Championship",
+          "Specsavers County Championship",
+          "LV= Insurance County Championship",
+          "Rothesay County Championship",
+          "Championship"
+        ],
+        "verified": {
+          "wiki": "County Championship",
+          "date": "2026-12-07",
+          "key": "1xr5j5k"
+        },
+        "views": 135666,
+        "tier": "single"
+      },
+      {
+        "name": "Bob Willis Trophy",
+        "verified": {
+          "wiki": "Bob Willis Trophy",
+          "date": "2026-12-07",
+          "key": "xgqxmx"
+        },
+        "views": 2857,
+        "tier": "four"
+      },
+      {
+        "name": "Ranji Trophy",
+        "verified": {
+          "wiki": "Ranji Trophy",
+          "date": "2026-12-07",
+          "key": "1xt8vke"
+        },
+        "views": 343641,
+        "tier": "single"
+      },
+      {
+        "name": "Duleep Trophy",
+        "verified": {
+          "wiki": "Duleep Trophy",
+          "date": "2026-12-07",
+          "key": "1kxyqu5"
+        },
+        "views": 101559,
+        "tier": "single"
+      },
+      {
+        "name": "Irani Cup",
+        "aliases": [
+          "Irani Trophy",
+          "Z R Irani Trophy"
+        ],
+        "wiki": "Irani Trophy",
+        "verified": {
+          "wiki": "Irani Trophy",
+          "date": "2026-12-07",
+          "key": "1hz3bc5"
+        },
+        "views": 29344,
+        "tier": "single"
+      },
+      {
+        "name": "Moin-ud-Dowlah Gold Cup Tournament",
+        "aliases": [
+          "Moin-ud-Dowlah Gold Cup",
+          "Moin-ud-Dowlah Trophy",
+          "Moin-ud-Dowlah"
+        ],
+        "misspellings": [
+          "Moin-ud-Daula Gold Cup",
+          "Moin ud Doula"
+        ],
+        "verified": {
+          "wiki": "Moin-ud-Dowlah Gold Cup Tournament",
+          "date": "2026-12-07",
+          "key": "gws9nh"
+        },
+        "views": 1526,
+        "tier": "six"
+      },
+      {
+        "name": "Bombay Tournament",
+        "aliases": [
+          "Bombay Quadrangular",
+          "Bombay Pentangular",
+          "Bombay Triangular",
+          "Bombay Presidency Matches"
+        ],
+        "wiki": "Bombay Tournament (cricket)",
+        "verified": {
+          "wiki": "Bombay Tournament (cricket)",
+          "date": "2026-12-07",
+          "key": "1t01ldv"
+        },
+        "views": 5877,
+        "tier": "two"
+      },
+      {
+        "name": "Lahore Tournament",
+        "verified": {
+          "wiki": "Lahore Tournament",
+          "date": "2026-12-07",
+          "key": "utulyi"
+        },
+        "views": 450,
+        "tier": "ootg"
+      },
+      {
+        "name": "Senior Women's Inter Zonal Multi-Day Trophy",
+        "aliases": [
+          "Women's Inter Zonal Multi-Day Trophy",
+          "Senior Women's Multi-Day Trophy",
+          "Women's Multi-Day Trophy"
+        ],
+        "verified": {
+          "wiki": "Senior Women's Inter Zonal Multi-Day Trophy",
+          "date": "2026-12-07",
+          "key": "2tn1jm"
+        },
+        "views": 1797,
+        "tier": "six"
+      },
+      {
+        "name": "Quaid-e-Azam Trophy",
+        "aliases": [
+          "Quaid-i-Azam Trophy",
+          "Qaid-i-Azam Trophy",
+          "QeA Trophy"
+        ],
+        "verified": {
+          "wiki": "Quaid-e-Azam Trophy",
+          "date": "2026-12-07",
+          "key": "b3zgfg"
+        },
+        "views": 18184,
+        "tier": "single"
+      },
+      {
+        "name": "Ayub Trophy",
+        "wiki": "President's Trophy (cricket)",
+        "verified": {
+          "wiki": "President's Trophy (cricket)",
+          "date": "2026-12-07",
+          "key": "1f9fovc"
+        },
+        "views": 5825,
+        "tier": "two"
+      },
+      {
+        "name": "BCCP Trophy",
+        "wiki": "President's Trophy (cricket)",
+        "verified": {
+          "wiki": "President's Trophy (cricket)",
+          "date": "2026-12-07",
+          "key": "1xvctfz"
+        },
+        "views": 5825,
+        "tier": "two"
+      },
+      {
+        "name": "Patron's Trophy",
+        "aliases": [
+          "BCCP Patron's Trophy",
+          "PCB Patron's Trophy"
+        ],
+        "wiki": "President's Trophy (cricket)",
+        "verified": {
+          "wiki": "President's Trophy (cricket)",
+          "date": "2026-12-07",
+          "key": "1pdl3ck"
+        },
+        "views": 5825,
+        "tier": "two"
+      },
+      {
+        "name": "President's Trophy",
+        "wiki": "President's Trophy (cricket)",
+        "verified": {
+          "wiki": "President's Trophy (cricket)",
+          "date": "2026-12-07",
+          "key": "1dx3xo5"
+        },
+        "views": 5825,
+        "tier": "two"
+      },
+      {
+        "name": "Pentangular Trophy",
+        "aliases": [
+          "Pentangular Cup",
+          "Pentangular"
+        ],
+        "verified": {
+          "wiki": "Pentangular Trophy",
+          "date": "2026-12-07",
+          "key": "1tirakp"
+        },
+        "views": 551,
+        "tier": "six"
+      },
+      {
+        "name": "Champions Pentagular",
+        "aliases": [
+          "Champions Pentangular"
+        ],
+        "verified": {
+          "wiki": "Champions Pentagular",
+          "date": "2026-12-07",
+          "key": "auwxhu"
+        },
+        "views": 965,
+        "tier": "six"
+      },
+      {
+        "name": "National Cricket League",
+        "aliases": [
+          "NCL",
+          "Bangladesh National Cricket League"
+        ],
+        "verified": {
+          "wiki": "National Cricket League",
+          "date": "2026-12-07",
+          "key": "1cjia5a"
+        },
+        "views": 6771,
+        "tier": "two"
+      },
+      {
+        "name": "Bangladesh Cricket League",
+        "aliases": [
+          "BCL"
+        ],
+        "verified": {
+          "wiki": "Bangladesh Cricket League",
+          "date": "2026-12-07",
+          "key": "k2fan6"
+        },
+        "views": 5227,
+        "tier": "four"
+      },
+      {
+        "name": "Logan Cup",
+        "verified": {
+          "wiki": "Logan Cup",
+          "date": "2026-12-07",
+          "key": "1f264bp"
+        },
+        "views": 5367,
+        "tier": "four"
+      },
+      {
+        "name": "Ahmad Shah Abdali 4-day Tournament",
+        "aliases": [
+          "Ahmad Shah Abdali Trophy",
+          "Ahmad Shah Abdali",
+          "Ahmad Shah Abdali Four-Day Tournament"
+        ],
+        "verified": {
+          "wiki": "Ahmad Shah Abdali 4-day Tournament",
+          "date": "2026-12-07",
+          "key": "1gb59fm"
+        },
+        "views": 3786,
+        "tier": "four"
+      },
+      {
+        "name": "Inter-Provincial Championship",
+        "aliases": [
+          "Irish Inter-Provincial Championship"
+        ],
+        "verified": {
+          "wiki": "Inter-Provincial Championship",
+          "date": "2026-12-07",
+          "key": "1qb4jt5"
+        },
+        "views": 3505,
+        "tier": "four"
+      }
+    ]
+  }
+]

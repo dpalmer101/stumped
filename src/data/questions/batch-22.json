@@ -1,0 +1,2327 @@
+[
+  {
+    "id": "national-counties-trophy-finalists-1983-2026",
+    "prompt": "Name a county that reached the final of the Minor/National Counties one-day trophy between 1983 and 2026",
+    "category": "National Counties Trophy finals",
+    "answerType": "county",
+    "tags": [
+      "men",
+      "odi",
+      "domestic",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/National_Counties_Trophy"
+    ],
+    "metrics": [
+      {
+        "label": "Finals reached",
+        "rarerWhen": "lower"
+      },
+      {
+        "label": "Titles",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Googly",
+    "answers": [
+      {
+        "name": "Berkshire",
+        "aliases": [
+          "Berks"
+        ],
+        "wiki": "Berkshire County Cricket Club",
+        "values": [
+          10,
+          9
+        ],
+        "verified": {
+          "wiki": "Berkshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "igsy3o"
+        },
+        "views": 3687,
+        "tier": "single"
+      },
+      {
+        "name": "Devon",
+        "wiki": "Devon County Cricket Club",
+        "values": [
+          9,
+          5
+        ],
+        "verified": {
+          "wiki": "Devon County Cricket Club",
+          "date": "2026-12-07",
+          "key": "18ie405"
+        },
+        "views": 4243,
+        "tier": "single"
+      },
+      {
+        "name": "Cheshire",
+        "wiki": "Cheshire County Cricket Club",
+        "values": [
+          8,
+          4
+        ],
+        "verified": {
+          "wiki": "Cheshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1ah5xgl"
+        },
+        "views": 2999,
+        "tier": "single"
+      },
+      {
+        "name": "Norfolk",
+        "wiki": "Norfolk County Cricket Club",
+        "values": [
+          7,
+          6
+        ],
+        "verified": {
+          "wiki": "Norfolk County Cricket Club",
+          "date": "2026-12-07",
+          "key": "4eoqzn"
+        },
+        "views": 3859,
+        "tier": "single"
+      },
+      {
+        "name": "Shropshire",
+        "aliases": [
+          "Salop"
+        ],
+        "wiki": "Shropshire County Cricket Club",
+        "values": [
+          6,
+          1
+        ],
+        "verified": {
+          "wiki": "Shropshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1yxei2s"
+        },
+        "views": 2539,
+        "tier": "four"
+      },
+      {
+        "name": "Staffordshire",
+        "aliases": [
+          "Staffs"
+        ],
+        "wiki": "Staffordshire County Cricket Club",
+        "values": [
+          5,
+          2
+        ],
+        "verified": {
+          "wiki": "Staffordshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "hmc4su"
+        },
+        "views": 3936,
+        "tier": "single"
+      },
+      {
+        "name": "Hertfordshire",
+        "aliases": [
+          "Herts"
+        ],
+        "wiki": "Hertfordshire County Cricket Club",
+        "values": [
+          4,
+          1
+        ],
+        "verified": {
+          "wiki": "Hertfordshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "10b0y3h"
+        },
+        "views": 3035,
+        "tier": "two"
+      },
+      {
+        "name": "Dorset",
+        "wiki": "Dorset County Cricket Club",
+        "values": [
+          4,
+          2
+        ],
+        "verified": {
+          "wiki": "Dorset County Cricket Club",
+          "date": "2026-12-07",
+          "key": "7nwknd"
+        },
+        "views": 2391,
+        "tier": "four"
+      },
+      {
+        "name": "Cambridgeshire",
+        "aliases": [
+          "Cambs"
+        ],
+        "wiki": "Cambridgeshire County Cricket Club",
+        "values": [
+          4,
+          2
+        ],
+        "verified": {
+          "wiki": "Cambridgeshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1er62o9"
+        },
+        "views": 2920,
+        "tier": "two"
+      },
+      {
+        "name": "Lincolnshire",
+        "aliases": [
+          "Lincs"
+        ],
+        "wiki": "Lincolnshire County Cricket Club",
+        "values": [
+          4,
+          0
+        ],
+        "verified": {
+          "wiki": "Lincolnshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "16h3dus"
+        },
+        "views": 2667,
+        "tier": "six"
+      },
+      {
+        "name": "Bedfordshire",
+        "aliases": [
+          "Beds"
+        ],
+        "wiki": "Bedfordshire County Cricket Club",
+        "values": [
+          3,
+          1
+        ],
+        "verified": {
+          "wiki": "Bedfordshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "q2tzmp"
+        },
+        "views": 3002,
+        "tier": "four"
+      },
+      {
+        "name": "Wiltshire",
+        "aliases": [
+          "Wilts"
+        ],
+        "wiki": "Wiltshire County Cricket Club",
+        "values": [
+          3,
+          0
+        ],
+        "verified": {
+          "wiki": "Wiltshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "6pfx4a"
+        },
+        "views": 2831,
+        "tier": "six"
+      },
+      {
+        "name": "Herefordshire",
+        "aliases": [
+          "Hereford"
+        ],
+        "wiki": "Herefordshire County Cricket Club",
+        "values": [
+          3,
+          2
+        ],
+        "verified": {
+          "wiki": "Herefordshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "swfxka"
+        },
+        "views": 1717,
+        "tier": "six"
+      },
+      {
+        "name": "Northumberland",
+        "wiki": "Northumberland County Cricket Club",
+        "values": [
+          3,
+          1
+        ],
+        "verified": {
+          "wiki": "Northumberland County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1ad376t"
+        },
+        "views": 3516,
+        "tier": "two"
+      },
+      {
+        "name": "Durham",
+        "wiki": "Durham County Cricket Club",
+        "values": [
+          1,
+          1
+        ],
+        "verified": {
+          "wiki": "Durham County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1a0qt0x"
+        },
+        "views": 50017,
+        "tier": "two"
+      },
+      {
+        "name": "Buckinghamshire",
+        "aliases": [
+          "Bucks"
+        ],
+        "wiki": "Buckinghamshire County Cricket Club",
+        "values": [
+          1,
+          1
+        ],
+        "verified": {
+          "wiki": "Buckinghamshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1scye8f"
+        },
+        "views": 3959,
+        "tier": "two"
+      },
+      {
+        "name": "Suffolk",
+        "wiki": "Suffolk County Cricket Club",
+        "values": [
+          1,
+          1
+        ],
+        "verified": {
+          "wiki": "Suffolk County Cricket Club",
+          "date": "2026-12-07",
+          "key": "hekxp1"
+        },
+        "views": 2918,
+        "tier": "four"
+      },
+      {
+        "name": "Oxfordshire",
+        "aliases": [
+          "Oxon"
+        ],
+        "wiki": "Oxfordshire County Cricket Club",
+        "values": [
+          1,
+          0
+        ],
+        "verified": {
+          "wiki": "Oxfordshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "g9ldzx"
+        },
+        "views": 2903,
+        "tier": "six"
+      },
+      {
+        "name": "Cornwall",
+        "wiki": "Cornwall County Cricket Club",
+        "values": [
+          1,
+          1
+        ],
+        "verified": {
+          "wiki": "Cornwall County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1y84dv5"
+        },
+        "views": 2968,
+        "tier": "four"
+      },
+      {
+        "name": "Cumberland",
+        "aliases": [
+          "Cumbria"
+        ],
+        "wiki": "Cumberland County Cricket Club",
+        "values": [
+          7,
+          2
+        ],
+        "verified": {
+          "wiki": "Cumbria County Cricket Club",
+          "date": "2026-12-07",
+          "key": "4o2f6i"
+        },
+        "views": 2739,
+        "tier": "two"
+      },
+      {
+        "name": "Warwickshire Cricket Board",
+        "aliases": [
+          "Warwickshire",
+          "Warks",
+          "Warwickshire CB"
+        ],
+        "wiki": "Warwickshire Cricket Board",
+        "values": [
+          1,
+          1
+        ],
+        "verified": {
+          "wiki": "Warwickshire Cricket Board",
+          "date": "2026-12-07",
+          "key": "ckfgep"
+        },
+        "views": 414,
+        "tier": "ootg"
+      }
+    ]
+  },
+  {
+    "id": "county-sunday-league-winners-1969-2009",
+    "prompt": "Name a county that won England's county one-day league (the Sunday League, later the National League and Pro40) between 1969 and 2009",
+    "category": "Sunday League winners",
+    "answerType": "county",
+    "tags": [
+      "men",
+      "odi",
+      "domestic",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pro40"
+    ],
+    "metrics": [
+      {
+        "label": "League titles 1969–2009",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 2,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Doosra",
+    "answers": [
+      {
+        "name": "Essex",
+        "wiki": "Essex County Cricket Club",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Essex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "bzkp16"
+        },
+        "views": 39137,
+        "tier": "two"
+      },
+      {
+        "name": "Kent",
+        "wiki": "Kent County Cricket Club",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Kent County Cricket Club",
+          "date": "2026-12-07",
+          "key": "l6euy2"
+        },
+        "views": 43110,
+        "tier": "two"
+      },
+      {
+        "name": "Lancashire",
+        "aliases": [
+          "Lancs"
+        ],
+        "wiki": "Lancashire County Cricket Club",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Lancashire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "orfhpl"
+        },
+        "views": 61400,
+        "tier": "single"
+      },
+      {
+        "name": "Worcestershire",
+        "aliases": [
+          "Worcs"
+        ],
+        "wiki": "Worcestershire County Cricket Club",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Worcestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "4yen7c"
+        },
+        "views": 33199,
+        "tier": "four"
+      },
+      {
+        "name": "Glamorgan",
+        "aliases": [
+          "Glam"
+        ],
+        "wiki": "Glamorgan County Cricket Club",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Glamorgan County Cricket Club",
+          "date": "2026-12-07",
+          "key": "qc3xbx"
+        },
+        "views": 56554,
+        "tier": "single"
+      },
+      {
+        "name": "Hampshire",
+        "aliases": [
+          "Hants"
+        ],
+        "wiki": "Hampshire County Cricket Club",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Hampshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "z4g7re"
+        },
+        "views": 59305,
+        "tier": "single"
+      },
+      {
+        "name": "Sussex",
+        "wiki": "Sussex County Cricket Club",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Sussex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1g96oxu"
+        },
+        "views": 45021,
+        "tier": "four"
+      },
+      {
+        "name": "Warwickshire",
+        "aliases": [
+          "Warks"
+        ],
+        "wiki": "Warwickshire County Cricket Club",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Warwickshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "emq0xy"
+        },
+        "views": 54426,
+        "tier": "two"
+      },
+      {
+        "name": "Leicestershire",
+        "aliases": [
+          "Leics"
+        ],
+        "wiki": "Leicestershire County Cricket Club",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Leicestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1ka63y6"
+        },
+        "views": 33236,
+        "tier": "six"
+      },
+      {
+        "name": "Surrey",
+        "wiki": "Surrey County Cricket Club",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Surrey County Cricket Club",
+          "date": "2026-12-07",
+          "key": "g86opy"
+        },
+        "views": 69472,
+        "tier": "single"
+      },
+      {
+        "name": "Derbyshire",
+        "aliases": [
+          "Derbys"
+        ],
+        "wiki": "Derbyshire County Cricket Club",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Derbyshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1jue82p"
+        },
+        "views": 32483,
+        "tier": "ootg"
+      },
+      {
+        "name": "Gloucestershire",
+        "aliases": [
+          "Glos",
+          "Gloucs"
+        ],
+        "wiki": "Gloucestershire County Cricket Club",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Gloucestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "orj42q"
+        },
+        "views": 40101,
+        "tier": "six"
+      },
+      {
+        "name": "Middlesex",
+        "aliases": [
+          "Middx"
+        ],
+        "wiki": "Middlesex County Cricket Club",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Middlesex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1d6671a"
+        },
+        "views": 48247,
+        "tier": "six"
+      },
+      {
+        "name": "Nottinghamshire",
+        "aliases": [
+          "Notts"
+        ],
+        "wiki": "Nottinghamshire County Cricket Club",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Nottinghamshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "66xs60"
+        },
+        "views": 50492,
+        "tier": "four"
+      },
+      {
+        "name": "Somerset",
+        "wiki": "Somerset County Cricket Club",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Somerset County Cricket Club",
+          "date": "2026-12-07",
+          "key": "wzy8re"
+        },
+        "views": 60353,
+        "tier": "four"
+      },
+      {
+        "name": "Yorkshire",
+        "aliases": [
+          "Yorks"
+        ],
+        "wiki": "Yorkshire County Cricket Club",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Yorkshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "ms1fyw"
+        },
+        "views": 69567,
+        "tier": "two"
+      }
+    ]
+  },
+  {
+    "id": "second-xi-championship-winners-1959-2025",
+    "prompt": "Name a county whose second XI won or shared the Second XI Championship between 1959 and 2025",
+    "category": "Second XI champions",
+    "answerType": "county",
+    "tags": [
+      "men",
+      "domestic",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Second_XI_Championship"
+    ],
+    "metrics": [
+      {
+        "label": "Second XI titles",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Flipper",
+    "answers": [
+      {
+        "name": "Kent",
+        "aliases": [
+          "Kent II",
+          "Kent Second XI"
+        ],
+        "wiki": "Kent County Cricket Club",
+        "values": [
+          9
+        ],
+        "verified": {
+          "wiki": "Kent County Cricket Club",
+          "date": "2026-12-07",
+          "key": "lptoqw"
+        },
+        "views": 43110,
+        "tier": "two"
+      },
+      {
+        "name": "Surrey",
+        "aliases": [
+          "Surrey II",
+          "Surrey Second XI"
+        ],
+        "wiki": "Surrey County Cricket Club",
+        "values": [
+          8
+        ],
+        "verified": {
+          "wiki": "Surrey County Cricket Club",
+          "date": "2026-12-07",
+          "key": "284d0c"
+        },
+        "views": 69472,
+        "tier": "single"
+      },
+      {
+        "name": "Hampshire",
+        "aliases": [
+          "Hants",
+          "Hampshire II",
+          "Hampshire Second XI"
+        ],
+        "wiki": "Hampshire County Cricket Club",
+        "values": [
+          7
+        ],
+        "verified": {
+          "wiki": "Hampshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1a28ss"
+        },
+        "views": 59305,
+        "tier": "single"
+      },
+      {
+        "name": "Middlesex",
+        "aliases": [
+          "Middx",
+          "Middlesex II",
+          "Middlesex Second XI"
+        ],
+        "wiki": "Middlesex County Cricket Club",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Middlesex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "szpag"
+        },
+        "views": 48247,
+        "tier": "two"
+      },
+      {
+        "name": "Yorkshire",
+        "aliases": [
+          "Yorks",
+          "Yorkshire II",
+          "Yorkshire Second XI"
+        ],
+        "wiki": "Yorkshire County Cricket Club",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Yorkshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "y7cu22"
+        },
+        "views": 69567,
+        "tier": "single"
+      },
+      {
+        "name": "Lancashire",
+        "aliases": [
+          "Lancs",
+          "Lancashire II",
+          "Lancashire Second XI"
+        ],
+        "wiki": "Lancashire County Cricket Club",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Lancashire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1x5dy81"
+        },
+        "views": 61400,
+        "tier": "single"
+      },
+      {
+        "name": "Nottinghamshire",
+        "aliases": [
+          "Notts",
+          "Nottinghamshire II",
+          "Nottinghamshire Second XI"
+        ],
+        "wiki": "Nottinghamshire County Cricket Club",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Nottinghamshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "6v6bta"
+        },
+        "views": 50492,
+        "tier": "two"
+      },
+      {
+        "name": "Worcestershire",
+        "aliases": [
+          "Worcs",
+          "Worcestershire II",
+          "Worcestershire Second XI"
+        ],
+        "wiki": "Worcestershire County Cricket Club",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Worcestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "17641c6"
+        },
+        "views": 33199,
+        "tier": "six"
+      },
+      {
+        "name": "Sussex",
+        "aliases": [
+          "Sussex II",
+          "Sussex Second XI"
+        ],
+        "wiki": "Sussex County Cricket Club",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Sussex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1qwt6r4"
+        },
+        "views": 45021,
+        "tier": "four"
+      },
+      {
+        "name": "Warwickshire",
+        "aliases": [
+          "Warks",
+          "Warwickshire II",
+          "Warwickshire Second XI"
+        ],
+        "wiki": "Warwickshire County Cricket Club",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Warwickshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "watfvo"
+        },
+        "views": 54426,
+        "tier": "two"
+      },
+      {
+        "name": "Leicestershire",
+        "aliases": [
+          "Leics",
+          "Leicestershire II",
+          "Leicestershire Second XI"
+        ],
+        "wiki": "Leicestershire County Cricket Club",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Leicestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1spgydc"
+        },
+        "views": 33236,
+        "tier": "six"
+      },
+      {
+        "name": "Durham",
+        "aliases": [
+          "Durham II",
+          "Durham Second XI"
+        ],
+        "wiki": "Durham County Cricket Club",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Durham County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1a1nmwk"
+        },
+        "views": 50017,
+        "tier": "four"
+      },
+      {
+        "name": "Northamptonshire",
+        "aliases": [
+          "Northants",
+          "Northamptonshire II",
+          "Northamptonshire Second XI"
+        ],
+        "wiki": "Northamptonshire County Cricket Club",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Northamptonshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1lo3hzx"
+        },
+        "views": 44582,
+        "tier": "four"
+      },
+      {
+        "name": "Glamorgan",
+        "aliases": [
+          "Glam",
+          "Glamorgan II",
+          "Glamorgan Second XI"
+        ],
+        "wiki": "Glamorgan County Cricket Club",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Glamorgan County Cricket Club",
+          "date": "2026-12-07",
+          "key": "e0j06f"
+        },
+        "views": 56554,
+        "tier": "four"
+      },
+      {
+        "name": "Somerset",
+        "aliases": [
+          "Somerset II",
+          "Somerset Second XI"
+        ],
+        "wiki": "Somerset County Cricket Club",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Somerset County Cricket Club",
+          "date": "2026-12-07",
+          "key": "8tzhl4"
+        },
+        "views": 60353,
+        "tier": "two"
+      },
+      {
+        "name": "Gloucestershire",
+        "aliases": [
+          "Glos",
+          "Gloucs",
+          "Gloucestershire II",
+          "Gloucestershire Second XI"
+        ],
+        "wiki": "Gloucestershire County Cricket Club",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Gloucestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1n0cccg"
+        },
+        "views": 40101,
+        "tier": "six"
+      },
+      {
+        "name": "Essex",
+        "aliases": [
+          "Essex II",
+          "Essex Second XI"
+        ],
+        "wiki": "Essex County Cricket Club",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Essex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "15owvje"
+        },
+        "views": 39137,
+        "tier": "ootg"
+      }
+    ]
+  },
+  {
+    "id": "county-champions-incl-unofficial-1864-2026",
+    "prompt": "Name a county that won or shared the County Championship between 1864 and 2026 (the unofficial titles before 1890 count)",
+    "category": "County champions",
+    "answerType": "county",
+    "tags": [
+      "men",
+      "domestic",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_official_County_Championship_winners",
+      "https://en.wikipedia.org/wiki/County_Championship"
+    ],
+    "metrics": [
+      {
+        "label": "Titles won or shared, 1864–2026",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 0
+    },
+    "delivery": "Bouncer",
+    "answers": [
+      {
+        "name": "Yorkshire",
+        "aliases": [
+          "Yorks"
+        ],
+        "wiki": "Yorkshire County Cricket Club",
+        "values": [
+          38
+        ],
+        "verified": {
+          "wiki": "Yorkshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "100x1rs"
+        },
+        "views": 69567,
+        "tier": "single"
+      },
+      {
+        "name": "Surrey",
+        "wiki": "Surrey County Cricket Club",
+        "values": [
+          27
+        ],
+        "verified": {
+          "wiki": "Surrey County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1psg7m2"
+        },
+        "views": 69472,
+        "tier": "single"
+      },
+      {
+        "name": "Nottinghamshire",
+        "aliases": [
+          "Notts"
+        ],
+        "wiki": "Nottinghamshire County Cricket Club",
+        "values": [
+          22
+        ],
+        "verified": {
+          "wiki": "Nottinghamshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "oieg3c"
+        },
+        "views": 50492,
+        "tier": "single"
+      },
+      {
+        "name": "Middlesex",
+        "aliases": [
+          "Middx"
+        ],
+        "wiki": "Middlesex County Cricket Club",
+        "values": [
+          14
+        ],
+        "verified": {
+          "wiki": "Middlesex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "15tdreq"
+        },
+        "views": 48247,
+        "tier": "two"
+      },
+      {
+        "name": "Lancashire",
+        "aliases": [
+          "Lancs"
+        ],
+        "wiki": "Lancashire County Cricket Club",
+        "values": [
+          13
+        ],
+        "verified": {
+          "wiki": "Lancashire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "lupryj"
+        },
+        "views": 61400,
+        "tier": "single"
+      },
+      {
+        "name": "Warwickshire",
+        "aliases": [
+          "Warks"
+        ],
+        "wiki": "Warwickshire County Cricket Club",
+        "values": [
+          9
+        ],
+        "verified": {
+          "wiki": "Warwickshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1q1czhm"
+        },
+        "views": 54426,
+        "tier": "two"
+      },
+      {
+        "name": "Essex",
+        "wiki": "Essex County Cricket Club",
+        "values": [
+          8
+        ],
+        "verified": {
+          "wiki": "Essex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "wadvpa"
+        },
+        "views": 39137,
+        "tier": "four"
+      },
+      {
+        "name": "Kent",
+        "wiki": "Kent County Cricket Club",
+        "values": [
+          7
+        ],
+        "verified": {
+          "wiki": "Kent County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1m0f2ku"
+        },
+        "views": 43110,
+        "tier": "two"
+      },
+      {
+        "name": "Worcestershire",
+        "aliases": [
+          "Worcs"
+        ],
+        "wiki": "Worcestershire County Cricket Club",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Worcestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "6yo36g"
+        },
+        "views": 33199,
+        "tier": "six"
+      },
+      {
+        "name": "Gloucestershire",
+        "aliases": [
+          "Glos",
+          "Gloucs"
+        ],
+        "wiki": "Gloucestershire County Cricket Club",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Gloucestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "gyhkx2"
+        },
+        "views": 40101,
+        "tier": "four"
+      },
+      {
+        "name": "Glamorgan",
+        "aliases": [
+          "Glam"
+        ],
+        "wiki": "Glamorgan County Cricket Club",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Glamorgan County Cricket Club",
+          "date": "2026-12-07",
+          "key": "pzknz3"
+        },
+        "views": 56554,
+        "tier": "two"
+      },
+      {
+        "name": "Leicestershire",
+        "aliases": [
+          "Leics"
+        ],
+        "wiki": "Leicestershire County Cricket Club",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Leicestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1c557j6"
+        },
+        "views": 33236,
+        "tier": "six"
+      },
+      {
+        "name": "Sussex",
+        "wiki": "Sussex County Cricket Club",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Sussex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "11kfjba"
+        },
+        "views": 45021,
+        "tier": "six"
+      },
+      {
+        "name": "Durham",
+        "wiki": "Durham County Cricket Club",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Durham County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1mm9eay"
+        },
+        "views": 50017,
+        "tier": "four"
+      },
+      {
+        "name": "Hampshire",
+        "aliases": [
+          "Hants"
+        ],
+        "wiki": "Hampshire County Cricket Club",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Hampshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "yf3my6"
+        },
+        "views": 59305,
+        "tier": "four"
+      },
+      {
+        "name": "Derbyshire",
+        "aliases": [
+          "Derbys"
+        ],
+        "wiki": "Derbyshire County Cricket Club",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Derbyshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "ox8oo3"
+        },
+        "views": 32483,
+        "tier": "ootg"
+      }
+    ]
+  },
+  {
+    "id": "county-group-cup-finalists-1972-2002",
+    "prompt": "Name a county that reached the final of the English county one-day cup with a group stage that ran from 1972 to 2002 (not the 60-over knockout)",
+    "category": "1972–2002 cup finalists",
+    "answerType": "county",
+    "tags": [
+      "men",
+      "odi",
+      "domestic",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Benson_%26_Hedges_Cup"
+    ],
+    "metrics": [
+      {
+        "label": "Finals reached",
+        "rarerWhen": "lower"
+      },
+      {
+        "label": "Titles",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 2,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Yorker",
+    "answers": [
+      {
+        "name": "Kent",
+        "wiki": "Kent County Cricket Club",
+        "values": [
+          8,
+          3
+        ],
+        "verified": {
+          "wiki": "Kent County Cricket Club",
+          "date": "2026-12-07",
+          "key": "ez6i1o"
+        },
+        "views": 43110,
+        "tier": "single"
+      },
+      {
+        "name": "Essex",
+        "wiki": "Essex County Cricket Club",
+        "values": [
+          7,
+          2
+        ],
+        "verified": {
+          "wiki": "Essex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "5iey4s"
+        },
+        "views": 39137,
+        "tier": "four"
+      },
+      {
+        "name": "Lancashire",
+        "aliases": [
+          "Lancs"
+        ],
+        "wiki": "Lancashire County Cricket Club",
+        "values": [
+          6,
+          4
+        ],
+        "verified": {
+          "wiki": "Lancashire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1skf423"
+        },
+        "views": 61400,
+        "tier": "single"
+      },
+      {
+        "name": "Leicestershire",
+        "aliases": [
+          "Leics"
+        ],
+        "wiki": "Leicestershire County Cricket Club",
+        "values": [
+          5,
+          3
+        ],
+        "verified": {
+          "wiki": "Leicestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "mpxvn4"
+        },
+        "views": 33236,
+        "tier": "four"
+      },
+      {
+        "name": "Worcestershire",
+        "aliases": [
+          "Worcs"
+        ],
+        "wiki": "Worcestershire County Cricket Club",
+        "values": [
+          5,
+          1
+        ],
+        "verified": {
+          "wiki": "Worcestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "k0xjie"
+        },
+        "views": 33199,
+        "tier": "six"
+      },
+      {
+        "name": "Surrey",
+        "wiki": "Surrey County Cricket Club",
+        "values": [
+          5,
+          3
+        ],
+        "verified": {
+          "wiki": "Surrey County Cricket Club",
+          "date": "2026-12-07",
+          "key": "an60xk"
+        },
+        "views": 69472,
+        "tier": "single"
+      },
+      {
+        "name": "Gloucestershire",
+        "aliases": [
+          "Glos",
+          "Gloucs"
+        ],
+        "wiki": "Gloucestershire County Cricket Club",
+        "values": [
+          4,
+          3
+        ],
+        "verified": {
+          "wiki": "Gloucestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1vnwdmc"
+        },
+        "views": 40101,
+        "tier": "two"
+      },
+      {
+        "name": "Yorkshire",
+        "aliases": [
+          "Yorks"
+        ],
+        "wiki": "Yorkshire County Cricket Club",
+        "values": [
+          3,
+          1
+        ],
+        "verified": {
+          "wiki": "Yorkshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "bobxba"
+        },
+        "views": 69567,
+        "tier": "single"
+      },
+      {
+        "name": "Middlesex",
+        "aliases": [
+          "Middx"
+        ],
+        "wiki": "Middlesex County Cricket Club",
+        "values": [
+          3,
+          2
+        ],
+        "verified": {
+          "wiki": "Middlesex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1diz4gg"
+        },
+        "views": 48247,
+        "tier": "four"
+      },
+      {
+        "name": "Derbyshire",
+        "aliases": [
+          "Derbys"
+        ],
+        "wiki": "Derbyshire County Cricket Club",
+        "values": [
+          3,
+          1
+        ],
+        "verified": {
+          "wiki": "Derbyshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "we8i8z"
+        },
+        "views": 32483,
+        "tier": "ootg"
+      },
+      {
+        "name": "Northamptonshire",
+        "aliases": [
+          "Northants"
+        ],
+        "wiki": "Northamptonshire County Cricket Club",
+        "values": [
+          3,
+          1
+        ],
+        "verified": {
+          "wiki": "Northamptonshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "k23snt"
+        },
+        "views": 44582,
+        "tier": "four"
+      },
+      {
+        "name": "Warwickshire",
+        "aliases": [
+          "Warks"
+        ],
+        "wiki": "Warwickshire County Cricket Club",
+        "values": [
+          3,
+          2
+        ],
+        "verified": {
+          "wiki": "Warwickshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "hb5no8"
+        },
+        "views": 54426,
+        "tier": "two"
+      },
+      {
+        "name": "Somerset",
+        "wiki": "Somerset County Cricket Club",
+        "values": [
+          2,
+          2
+        ],
+        "verified": {
+          "wiki": "Somerset County Cricket Club",
+          "date": "2026-12-07",
+          "key": "117nj58"
+        },
+        "views": 60353,
+        "tier": "two"
+      },
+      {
+        "name": "Nottinghamshire",
+        "aliases": [
+          "Notts"
+        ],
+        "wiki": "Nottinghamshire County Cricket Club",
+        "values": [
+          2,
+          1
+        ],
+        "verified": {
+          "wiki": "Nottinghamshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "r80t5y"
+        },
+        "views": 50492,
+        "tier": "six"
+      },
+      {
+        "name": "Hampshire",
+        "aliases": [
+          "Hants"
+        ],
+        "wiki": "Hampshire County Cricket Club",
+        "values": [
+          2,
+          2
+        ],
+        "verified": {
+          "wiki": "Hampshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1w2i7ng"
+        },
+        "views": 59305,
+        "tier": "two"
+      },
+      {
+        "name": "Glamorgan",
+        "aliases": [
+          "Glam"
+        ],
+        "wiki": "Glamorgan County Cricket Club",
+        "values": [
+          1,
+          0
+        ],
+        "verified": {
+          "wiki": "Glamorgan County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1aytk0f"
+        },
+        "views": 56554,
+        "tier": "six"
+      }
+    ]
+  },
+  {
+    "id": "former-minor-counties-championship-sides-to-2026",
+    "prompt": "Name a county whose first or second XI played in the Minor Counties Championship but had left it for good before 2026",
+    "category": "Ex-Minor Counties sides",
+    "answerType": "county",
+    "tags": [
+      "men",
+      "domestic",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/National_Counties_(cricket)"
+    ],
+    "metrics": [
+      {
+        "label": "Last season in the Minor Counties Championship",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 2,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Reverse swing",
+    "answers": [
+      {
+        "name": "Carmarthenshire",
+        "wiki": "Carmarthenshire County Cricket Club",
+        "values": [
+          1911
+        ],
+        "verified": {
+          "wiki": "Carmarthenshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1lt1n03"
+        },
+        "views": 581,
+        "tier": "ootg"
+      },
+      {
+        "name": "Monmouthshire",
+        "wiki": "Monmouthshire County Cricket Club",
+        "values": [
+          1934
+        ],
+        "verified": {
+          "wiki": "Monmouthshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1i0t73v"
+        },
+        "views": 648,
+        "tier": "six"
+      },
+      {
+        "name": "Denbighshire",
+        "wiki": "Denbighshire County Cricket Club",
+        "values": [
+          1935
+        ],
+        "verified": {
+          "wiki": "Denbighshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "g9k4y3"
+        },
+        "views": 575,
+        "tier": "six"
+      },
+      {
+        "name": "Glamorgan",
+        "aliases": [
+          "Glam",
+          "Glamorgan II",
+          "Glamorgan Second XI"
+        ],
+        "wiki": "Glamorgan County Cricket Club",
+        "values": [
+          1950
+        ],
+        "verified": {
+          "wiki": "Glamorgan County Cricket Club",
+          "date": "2026-12-07",
+          "key": "12eeapf"
+        },
+        "views": 56554,
+        "tier": "four"
+      },
+      {
+        "name": "Worcestershire",
+        "aliases": [
+          "Worcs",
+          "Worcestershire II",
+          "Worcestershire Second XI"
+        ],
+        "wiki": "Worcestershire County Cricket Club",
+        "values": [
+          1951
+        ],
+        "verified": {
+          "wiki": "Worcestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1lch0w8"
+        },
+        "views": 33199,
+        "tier": "six"
+      },
+      {
+        "name": "Sussex",
+        "aliases": [
+          "Sussex II",
+          "Sussex Second XI"
+        ],
+        "wiki": "Sussex County Cricket Club",
+        "values": [
+          1951
+        ],
+        "verified": {
+          "wiki": "Sussex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "cmo1k2"
+        },
+        "views": 45021,
+        "tier": "four"
+      },
+      {
+        "name": "Hampshire",
+        "aliases": [
+          "Hants",
+          "Hampshire II",
+          "Hampshire Second XI"
+        ],
+        "wiki": "Hampshire County Cricket Club",
+        "values": [
+          1952
+        ],
+        "verified": {
+          "wiki": "Hampshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "19zxz66"
+        },
+        "views": 59305,
+        "tier": "two"
+      },
+      {
+        "name": "Derbyshire",
+        "aliases": [
+          "Derbys",
+          "Derbyshire II",
+          "Derbyshire Second XI"
+        ],
+        "wiki": "Derbyshire County Cricket Club",
+        "values": [
+          1958
+        ],
+        "verified": {
+          "wiki": "Derbyshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1lehszf"
+        },
+        "views": 32483,
+        "tier": "six"
+      },
+      {
+        "name": "Kent",
+        "aliases": [
+          "Kent II",
+          "Kent Second XI"
+        ],
+        "wiki": "Kent County Cricket Club",
+        "values": [
+          1958
+        ],
+        "verified": {
+          "wiki": "Kent County Cricket Club",
+          "date": "2026-12-07",
+          "key": "d93sze"
+        },
+        "views": 43110,
+        "tier": "four"
+      },
+      {
+        "name": "Middlesex",
+        "aliases": [
+          "Middx",
+          "Middlesex II",
+          "Middlesex Second XI"
+        ],
+        "wiki": "Middlesex County Cricket Club",
+        "values": [
+          1958
+        ],
+        "verified": {
+          "wiki": "Middlesex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "123jfsq"
+        },
+        "views": 48247,
+        "tier": "two"
+      },
+      {
+        "name": "Surrey",
+        "aliases": [
+          "Surrey II",
+          "Surrey Second XI"
+        ],
+        "wiki": "Surrey County Cricket Club",
+        "values": [
+          1958
+        ],
+        "verified": {
+          "wiki": "Surrey County Cricket Club",
+          "date": "2026-12-07",
+          "key": "7dra6"
+        },
+        "views": 69472,
+        "tier": "two"
+      },
+      {
+        "name": "Northamptonshire",
+        "aliases": [
+          "Northants",
+          "Northamptonshire II",
+          "Northamptonshire Second XI"
+        ],
+        "wiki": "Northamptonshire County Cricket Club",
+        "values": [
+          1959
+        ],
+        "verified": {
+          "wiki": "Northamptonshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "181xf89"
+        },
+        "views": 44582,
+        "tier": "two"
+      },
+      {
+        "name": "Essex",
+        "aliases": [
+          "Essex II",
+          "Essex Second XI"
+        ],
+        "wiki": "Essex County Cricket Club",
+        "values": [
+          1959
+        ],
+        "verified": {
+          "wiki": "Essex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "amsf0c"
+        },
+        "views": 39137,
+        "tier": "four"
+      },
+      {
+        "name": "Gloucestershire",
+        "aliases": [
+          "Glos",
+          "Gloucs",
+          "Gloucestershire II",
+          "Gloucestershire Second XI"
+        ],
+        "wiki": "Gloucestershire County Cricket Club",
+        "values": [
+          1959
+        ],
+        "verified": {
+          "wiki": "Gloucestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1uqd0mq"
+        },
+        "views": 40101,
+        "tier": "two"
+      },
+      {
+        "name": "Leicestershire",
+        "aliases": [
+          "Leics",
+          "Leicestershire II",
+          "Leicestershire Second XI"
+        ],
+        "wiki": "Leicestershire County Cricket Club",
+        "values": [
+          1959
+        ],
+        "verified": {
+          "wiki": "Leicestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1241tde"
+        },
+        "views": 33236,
+        "tier": "four"
+      },
+      {
+        "name": "Nottinghamshire",
+        "aliases": [
+          "Notts",
+          "Nottinghamshire II",
+          "Nottinghamshire Second XI"
+        ],
+        "wiki": "Nottinghamshire County Cricket Club",
+        "values": [
+          1960
+        ],
+        "verified": {
+          "wiki": "Nottinghamshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "uih92o"
+        },
+        "views": 50492,
+        "tier": "two"
+      },
+      {
+        "name": "Warwickshire",
+        "aliases": [
+          "Warks",
+          "Warwickshire II",
+          "Warwickshire Second XI"
+        ],
+        "wiki": "Warwickshire County Cricket Club",
+        "values": [
+          1968
+        ],
+        "verified": {
+          "wiki": "Warwickshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "5fbs12"
+        },
+        "views": 54426,
+        "tier": "single"
+      },
+      {
+        "name": "Yorkshire",
+        "aliases": [
+          "Yorks",
+          "Yorkshire II",
+          "Yorkshire Second XI"
+        ],
+        "wiki": "Yorkshire County Cricket Club",
+        "values": [
+          1974
+        ],
+        "verified": {
+          "wiki": "Yorkshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "12ayyd8"
+        },
+        "views": 69567,
+        "tier": "single"
+      },
+      {
+        "name": "Lancashire",
+        "aliases": [
+          "Lancs",
+          "Lancashire II",
+          "Lancashire Second XI"
+        ],
+        "wiki": "Lancashire County Cricket Club",
+        "values": [
+          1982
+        ],
+        "verified": {
+          "wiki": "Lancashire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1exsact"
+        },
+        "views": 61400,
+        "tier": "single"
+      },
+      {
+        "name": "Somerset",
+        "aliases": [
+          "Somerset II",
+          "Somerset Second XI"
+        ],
+        "wiki": "Somerset County Cricket Club",
+        "values": [
+          1987
+        ],
+        "verified": {
+          "wiki": "Somerset County Cricket Club",
+          "date": "2026-12-07",
+          "key": "ex2bi2"
+        },
+        "views": 60353,
+        "tier": "single"
+      },
+      {
+        "name": "Durham",
+        "wiki": "Durham County Cricket Club",
+        "values": [
+          1991
+        ],
+        "verified": {
+          "wiki": "Durham County Cricket Club",
+          "date": "2026-12-07",
+          "key": "w2ze5z"
+        },
+        "views": 50017,
+        "tier": "single"
+      }
+    ]
+  },
+  {
+    "id": "championship-top-wicket-taker-counties-1946-2026",
+    "prompt": "Name a county whose bowler took the most wickets in a County Championship season between 1946 and 2026",
+    "category": "Top wicket-taker's county",
+    "answerType": "county",
+    "tags": [
+      "men",
+      "domestic",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_official_County_Championship_winners"
+    ],
+    "metrics": [
+      {
+        "label": "Seasons with the leading wicket-taker, 1946–2026",
+        "rarerWhen": "lower"
+      },
+      {
+        "label": "Most recent such season",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Knuckle ball",
+    "answers": [
+      {
+        "name": "Gloucestershire",
+        "aliases": [
+          "Glos",
+          "Gloucs"
+        ],
+        "wiki": "Gloucestershire County Cricket Club",
+        "values": [
+          10,
+          1998
+        ],
+        "verified": {
+          "wiki": "Gloucestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1j2telb"
+        },
+        "views": 40101,
+        "tier": "four"
+      },
+      {
+        "name": "Hampshire",
+        "aliases": [
+          "Hants"
+        ],
+        "wiki": "Hampshire County Cricket Club",
+        "values": [
+          10,
+          2008
+        ],
+        "verified": {
+          "wiki": "Hampshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1jvaj07"
+        },
+        "views": 59305,
+        "tier": "single"
+      },
+      {
+        "name": "Nottinghamshire",
+        "aliases": [
+          "Notts"
+        ],
+        "wiki": "Nottinghamshire County Cricket Club",
+        "values": [
+          9,
+          2023
+        ],
+        "verified": {
+          "wiki": "Nottinghamshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "19l7pt5"
+        },
+        "views": 50492,
+        "tier": "single"
+      },
+      {
+        "name": "Essex",
+        "wiki": "Essex County Cricket Club",
+        "values": [
+          7,
+          2024
+        ],
+        "verified": {
+          "wiki": "Essex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "nsh8nb"
+        },
+        "views": 39137,
+        "tier": "four"
+      },
+      {
+        "name": "Warwickshire",
+        "aliases": [
+          "Warks"
+        ],
+        "wiki": "Warwickshire County Cricket Club",
+        "values": [
+          6,
+          2026
+        ],
+        "verified": {
+          "wiki": "Warwickshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1igjn97"
+        },
+        "views": 54426,
+        "tier": "single"
+      },
+      {
+        "name": "Sussex",
+        "wiki": "Sussex County Cricket Club",
+        "values": [
+          6,
+          2007
+        ],
+        "verified": {
+          "wiki": "Sussex County Cricket Club",
+          "date": "2026-12-07",
+          "key": "75ehxb"
+        },
+        "views": 45021,
+        "tier": "two"
+      },
+      {
+        "name": "Worcestershire",
+        "aliases": [
+          "Worcs"
+        ],
+        "wiki": "Worcestershire County Cricket Club",
+        "values": [
+          5,
+          2025
+        ],
+        "verified": {
+          "wiki": "Worcestershire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1bkjz9l"
+        },
+        "views": 33199,
+        "tier": "four"
+      },
+      {
+        "name": "Lancashire",
+        "aliases": [
+          "Lancs"
+        ],
+        "wiki": "Lancashire County Cricket Club",
+        "values": [
+          4,
+          2018
+        ],
+        "verified": {
+          "wiki": "Lancashire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1e1aoj2"
+        },
+        "views": 61400,
+        "tier": "single"
+      },
+      {
+        "name": "Kent",
+        "wiki": "Kent County Cricket Club",
+        "values": [
+          4,
+          1983
+        ],
+        "verified": {
+          "wiki": "Kent County Cricket Club",
+          "date": "2026-12-07",
+          "key": "g2n93r"
+        },
+        "views": 43110,
+        "tier": "six"
+      },
+      {
+        "name": "Northamptonshire",
+        "aliases": [
+          "Northants"
+        ],
+        "wiki": "Northamptonshire County Cricket Club",
+        "values": [
+          3,
+          1995
+        ],
+        "verified": {
+          "wiki": "Northamptonshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "4p8h58"
+        },
+        "views": 44582,
+        "tier": "six"
+      },
+      {
+        "name": "Surrey",
+        "wiki": "Surrey County Cricket Club",
+        "values": [
+          3,
+          1991
+        ],
+        "verified": {
+          "wiki": "Surrey County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1in5iqj"
+        },
+        "views": 69472,
+        "tier": "two"
+      },
+      {
+        "name": "Derbyshire",
+        "aliases": [
+          "Derbys"
+        ],
+        "wiki": "Derbyshire County Cricket Club",
+        "values": [
+          3,
+          2014
+        ],
+        "verified": {
+          "wiki": "Derbyshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "1hsqtue"
+        },
+        "views": 32483,
+        "tier": "ootg"
+      },
+      {
+        "name": "Somerset",
+        "wiki": "Somerset County Cricket Club",
+        "values": [
+          3,
+          1993
+        ],
+        "verified": {
+          "wiki": "Somerset County Cricket Club",
+          "date": "2026-12-07",
+          "key": "9fxunb"
+        },
+        "views": 60353,
+        "tier": "two"
+      },
+      {
+        "name": "Durham",
+        "wiki": "Durham County Cricket Club",
+        "values": [
+          3,
+          2015
+        ],
+        "verified": {
+          "wiki": "Durham County Cricket Club",
+          "date": "2026-12-07",
+          "key": "118ppx7"
+        },
+        "views": 50017,
+        "tier": "four"
+      },
+      {
+        "name": "Yorkshire",
+        "aliases": [
+          "Yorks"
+        ],
+        "wiki": "Yorkshire County Cricket Club",
+        "values": [
+          2,
+          1952
+        ],
+        "verified": {
+          "wiki": "Yorkshire County Cricket Club",
+          "date": "2026-12-07",
+          "key": "16vqzl5"
+        },
+        "views": 69567,
+        "tier": "two"
+      },
+      {
+        "name": "Glamorgan",
+        "aliases": [
+          "Glam"
+        ],
+        "wiki": "Glamorgan County Cricket Club",
+        "values": [
+          2,
+          1970
+        ],
+        "verified": {
+          "wiki": "Glamorgan County Cricket Club",
+          "date": "2026-12-07",
+          "key": "qjddui"
+        },
+        "views": 56554,
+        "tier": "six"
+      }
+    ]
+  }
+]

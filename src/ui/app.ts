@@ -387,9 +387,18 @@ export class App {
     style.setProperty("--vv-top", `${vv?.offsetTop ?? 0}px`);
   }
 
+  /** Replaces the whole screen. The old pitch's animations go with it. */
+  private screen(html: string) {
+    this.pitch?.stop();
+    this.pitch = null;
+    this.root.innerHTML = html;
+  }
+
   private async boot() {
     this.archive = false;
-    this.root.innerHTML = `<main class="home"><p class="loading" role="status">Loading today's over…</p></main>`;
+    this.screen(
+      `<main class="home"><p class="loading" role="status">Loading today's over…</p></main>`,
+    );
     try {
       await this.ensureDay(this.todayPuzzle());
       this.startDay();
@@ -520,8 +529,8 @@ export class App {
       puzzle === undefined ? 'data-act="retry"' : `data-act="play-day" data-day="${puzzle}"`;
     this.root.classList.remove("live");
     this.idle.stop();
-    this.root.innerHTML = `<main class="home"><p class="loading" role="alert">Couldn't load ${what}. Check your connection.</p>
-      <button class="btn wide" ${retry}>Try again</button></main>`;
+    this.screen(`<main class="home"><p class="loading" role="alert">Couldn't load ${what}. Check your connection.</p>
+      <button class="btn wide" ${retry}>Try again</button></main>`);
   }
 
   /** Needs the day's questions loaded (ensureDay) first. */
@@ -672,7 +681,7 @@ export class App {
     if (!this.redraw) window.scrollTo(0, 0);
     this.renderedView = this.view;
     if (this.view === "home") {
-      this.root.innerHTML = this.homeHtml();
+      this.screen(this.homeHtml());
       // The sheet is modal: keep keyboard focus inside it and the page behind out of reach.
       const sheet = this.root.querySelector(".sheet");
       if (sheet) {
@@ -681,8 +690,8 @@ export class App {
       }
     } else if (this.view === "play") this.renderPlay();
     else if (this.view === "scorecard") this.renderScorecard();
-    else if (this.view === "archive") this.root.innerHTML = this.archiveHtml();
-    else this.root.innerHTML = this.answersHtml();
+    else if (this.view === "archive") this.screen(this.archiveHtml());
+    else this.screen(this.answersHtml());
     // A sheet over home stops the wait; closing it starts a fresh one.
     if (this.view === "home" && !this.root.querySelector(".sheet")) this.idle.start();
     else this.idle.stop();
@@ -834,7 +843,9 @@ export class App {
     const nav = ++this.navigation;
     if (this.loadedPuzzle !== puzzle) {
       this.root.classList.remove("live");
-      this.root.innerHTML = `<main class="home"><p class="loading" role="status">Loading #${puzzle}…</p></main>`;
+      this.screen(
+        `<main class="home"><p class="loading" role="status">Loading #${puzzle}…</p></main>`,
+      );
     }
     try {
       await this.ensureDay(puzzle);
@@ -902,12 +913,12 @@ export class App {
     // only once: redrawing that screen keeps them on.
     const dark =
       night && !this.redraw && idx === 0 && this.showing === null && ball.startedAt === undefined;
-    this.root.innerHTML = `${this.topBar(true, !live)}${this.pips(this.showing === null ? idx : -1)}
+    this.screen(`${this.topBar(true, !live)}${this.pips(this.showing === null ? idx : -1)}
       <div class="scene">${sceneSvg(this.saved.theme, dark ? "dark" : night ? "lit" : undefined)}
         <div class="track" id="track" aria-hidden="true"><div class="bar" id="bar"></div></div>
         <div class="callout" id="callout" aria-hidden="true"></div></div>
       <section class="panel" id="panel" aria-live="polite"></section>
-      <div class="sr-only" id="announce" aria-live="assertive"></div>`;
+      <div class="sr-only" id="announce" aria-live="assertive"></div>`);
     const svg = this.root.querySelector<SVGSVGElement>(".scene svg");
     this.pitch = svg ? new Pitch(svg) : null;
     if (dark) this.pitch?.lightsOn(LIGHTS_ON_MS);
@@ -1051,7 +1062,7 @@ export class App {
       ? `<button class="btn wide scorecard-archive" data-act="to-archive">Back to the archive</button>`
       : `<div class="next">Next innings in <span id="countdown">${formatCountdown(msUntilNextPuzzle(new Date()))}</span></div>
         <button class="btn ghost wide scorecard-archive" data-act="to-archive">Archive</button>`;
-    this.root.innerHTML = `${this.topBar(false)}<main class="card">${this.newDayBanner()}${archiveHead}
+    this.screen(`${this.topBar(false)}<main class="card">${this.newDayBanner()}${archiveHead}
       <div class="total flip" id="flip"><div class="flip-inner">
         <div class="face"><div class="lbl">Innings total</div><div class="big" id="total">${runs}/${wickets}</div>
         <div class="lbl">1 over · ${plural(boundaries, "boundary", "boundaries")}</div></div>
@@ -1062,7 +1073,7 @@ export class App {
       <div class="toast" id="toast" role="status"></div>
       ${next}
       ${statsHtml(stats)}
-      </main>`;
+      </main>`);
     this.armSecretReset();
     if (this.archive) return;
     this.countdown = window.setInterval(() => {
@@ -1173,6 +1184,11 @@ export class App {
       ],
       { duration: 260, easing: "linear", fill: "forwards" },
     );
+    const gone = () => {
+      // Held last frames would keep the ball alive after it's gone.
+      for (const a of ball.getAnimations()) a.cancel();
+      ball.remove();
+    };
     void flight.finished.then(() => {
       this.sound.crack();
       ball
@@ -1183,10 +1199,7 @@ export class App {
           ],
           { duration: 300, fill: "forwards" },
         )
-        .finished.then(
-          () => ball.remove(),
-          () => ball.remove(),
-        );
+        .finished.then(gone, gone);
       const flying = letters.map((el, i) => {
         // Letters nearer the impact fly harder; each side flies its own way.
         const centre = el.offsetLeft + el.offsetWidth / 2;

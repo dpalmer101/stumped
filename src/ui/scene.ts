@@ -280,6 +280,17 @@ export class Pitch {
     );
   }
 
+  /**
+   * Stops every animation on the pitch, for when the screen it's on is replaced. A finished
+   * animation that holds its last frame stays alive, with what it animated, until it's cancelled.
+   */
+  stop(): void {
+    this.gen += 1;
+    for (const a of this.svg.getAnimations({ subtree: true })) a.cancel();
+    for (const a of this.anims) a.cancel();
+    this.anims = [];
+  }
+
   private clear(): number {
     this.gen += 1;
     for (const a of this.anims) a.cancel();

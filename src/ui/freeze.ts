@@ -4,6 +4,8 @@ import { FREEZE_MS, isWinter } from "../engine/freeze";
 const FORM_MS = 4500;
 /** From the tap to the shards starting to fall, while the cracks spread. */
 const CRACK_MS = 120;
+/** The longest a fall can take, delay included, plus slack. */
+const FALL_MS = 1800;
 
 type Pt = [number, number];
 interface Seg {
@@ -409,7 +411,10 @@ export class WinterFreeze {
       );
     }
     document.body.append(layer);
-    return Promise.all(anims.map((a) => a.finished.catch(() => undefined)))
+    const fallen = Promise.all(anims.map((a) => a.finished.catch(() => undefined)));
+    // A slow renderer can drag the fall out: never leave the page locked for longer than it should take.
+    const late = new Promise((r) => setTimeout(r, FALL_MS));
+    return Promise.race([fallen, late])
       .finally(() => {
         layer.remove();
         URL.revokeObjectURL(url);

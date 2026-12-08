@@ -27,7 +27,8 @@ test.describe("with motion", () => {
     await expect(ice(page)).toBeVisible();
     // Frozen: the page underneath can't be used.
     await expect(page.locator("#app")).toHaveJSProperty("inert", true);
-    await ice(page).click({ position: { x: 120, y: 300 } });
+    // The frost is still growing, so it's never "stable" for a locator click.
+    await page.mouse.click(120, 300);
     await expect(ice(page)).toHaveCount(0);
     await expect(page.locator(".shard").first()).toBeAttached();
     // Still locked while the shards fall, then usable again.

@@ -662,7 +662,7 @@ export class App {
     else if (this.view === "scorecard") this.renderScorecard();
     else if (this.view === "archive") this.root.innerHTML = this.archiveHtml();
     else this.root.innerHTML = this.answersHtml();
-    // A sheet over home stops the minute; closing it starts a fresh one.
+    // A sheet over home stops the wait; closing it starts a fresh one.
     if (this.view === "home" && !this.root.querySelector(".sheet")) this.idle.start();
     else this.idle.stop();
   }

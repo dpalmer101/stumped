@@ -528,7 +528,7 @@ button {
 .home.season-christmas {
   position: relative;
 }
-/* The minute-on-home scenes (src/ui/idle.ts): over the page, under any sheet. */
+/* The idle-on-home scenes (src/ui/idle.ts): over the page, under any sheet. */
 .idle {
   position: fixed;
   inset: 0;

@@ -343,7 +343,7 @@ function doc(): string {
     ...SCORES.map((s) => row(s.label, s.tier, "gif")),
     row("Floodlights on", "floodlights", "gif"),
     "",
-    "## On the home screen, a minute in",
+    "## On the home screen, half a minute in",
     "",
     head,
     ...IDLE_KINDS.map((k) => row(IDLES[k], `idle-${k}`, "gif")),

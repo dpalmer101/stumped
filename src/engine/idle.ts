@@ -1,9 +1,9 @@
-/** Little scenes that cross the home screen after a minute sitting on it. */
+/** Little scenes that cross the home screen after half a minute sitting on it. */
 export const IDLE_KINDS = ["pigeons", "roller", "ball", "wave", "dog"] as const;
 export type IdleKind = (typeof IDLE_KINDS)[number];
 
 /** How long the home screen has to sit there before each one. */
-export const IDLE_MS = 60_000;
+export const IDLE_MS = 30_000;
 
 /**
  * Deals the scenes in shuffled rounds, so every one shows before any shows again, and a new round

@@ -35,7 +35,7 @@ Every screen and animation in every format, side by side. Made from the built si
 | **Out**               | <img src="gallery/hundred-out.gif" width="200" alt="Out, 100">                    | <img src="gallery/village-out.gif" width="200" alt="Out, Village">                    | <img src="gallery/test-out.gif" width="200" alt="Out, Test">                    | <img src="gallery/oneday-out.gif" width="200" alt="Out, One Day">                    |
 | **Floodlights on**    | <img src="gallery/hundred-floodlights.gif" width="200" alt="Floodlights on, 100"> | <img src="gallery/village-floodlights.gif" width="200" alt="Floodlights on, Village"> | <img src="gallery/test-floodlights.gif" width="200" alt="Floodlights on, Test"> | <img src="gallery/oneday-floodlights.gif" width="200" alt="Floodlights on, One Day"> |
 
-## On the home screen, a minute in
+## On the home screen, half a minute in
 
 |                             | 100                                                                                        | Village                                                                                        | Test                                                                                     | One Day                                                                                       |
 | --------------------------- | ------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |

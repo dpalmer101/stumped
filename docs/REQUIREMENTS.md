@@ -162,12 +162,12 @@ Run out, Hit wicket.
     its floodlights, a gold banner naming the year ending or starting, and a New Year quote.
   - `?theme=christmas-eve|christmas|boxing-day|newyear-eve|newyear` shows one on any day, `?theme=none` hides
     it, for testing.
-- **A minute on the home screen:** after a full minute on it (tab in front, no sheet open), a
-  short pixel scene of 2–4 seconds crosses the screen, then another each minute after: pigeons
-  drop in, the groundsman's roller, a ball comes back, a Mexican wave, a dog on the pitch. Every
+- **Half a minute on the home screen:** after a full 30 seconds on it (tab in front, no sheet
+  open), a short pixel scene of 2–4 seconds crosses the screen, then another every 30 seconds:
+  pigeons drop in, the groundsman's roller, a ball comes back, a Mexican wave, a dog on the pitch. Every
   format gets all five in its own colours. They come round in a shuffled order, each once before any
   repeats, and never the same one twice running. Leaving home or putting the tab in the background
-  starts the minute again. Looks only; never in the way of a tap.
+  starts the 30 seconds again. Looks only; never in the way of a tap.
 - `prefers-reduced-motion`: replace motion with a short fade + text result. Landing scenes show
   their last frame with no wipe; at night the floodlights are simply on. Seasonal snow is hidden and fireworks
   hold still. Nothing crosses the home screen.
@@ -290,3 +290,4 @@ the anonymous counts in §1.
 - 2026-12-07: From day 17, typo tolerance won't turn another real name into an answer: a guess at least as close to a different name of the same kind elsewhere in the bank, or listed on the question ("Mohammad Asif" for "Mohammad Amir", "Women's T20 World Cup" in a men's question), is refused. The day files carry these decoys; days 1–16 had started, so they match as before.
 - 2026-12-07: A surname alone no longer counts when a decoy shares it ("Curran" when Tom is the answer and Sam is a decoy). Days 17 on run to 31 December (day 38).
 - 2026-12-07: England may have two questions a day (other countries still one), as the quiz leans towards English cricket. Days 17 on were re-dealt with the rule, running to day 29.
+- 2026-12-08: The home screen scenes come after 30 seconds instead of a minute, and every 30 seconds after.

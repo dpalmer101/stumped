@@ -411,13 +411,13 @@ export function dryRun(kind: IdleKind, theme: ThemeKey, w = 390, h = 780) {
 }
 
 /**
- * After a minute on the home screen, a little scene crosses it, then another a minute later, and
- * so on. Leaving home, or the tab going to the background, starts the minute again.
+ * After half a minute on the home screen, a little scene crosses it, then another half a minute
+ * later, and so on. Leaving home, or the tab going to the background, starts the wait again.
  */
 export class HomeIdle {
   private timer = 0;
   private overlay: HTMLElement | null = null;
-  /** Bumped by stop(), so a scene that was playing doesn't start the next minute. */
+  /** Bumped by stop(), so a scene that was playing doesn't start the next wait. */
   private gen = 0;
   private readonly cycle = new IdleCycle();
 
@@ -427,7 +427,7 @@ export class HomeIdle {
     private readonly onHome: () => boolean,
   ) {}
 
-  /** Starts the minute, unless it's already counting or a scene is playing. */
+  /** Starts the wait, unless it's already counting or a scene is playing. */
   start(): void {
     if (this.timer || this.overlay) return;
     // Read each time: the setting can change with the page open.

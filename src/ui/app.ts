@@ -38,6 +38,7 @@ import {
 } from "../engine/types";
 import { browserStore, load, readRaw, type Saved, STORAGE_KEY, save, THEME_KEYS } from "../storage";
 import { Sound } from "./audio";
+import { WinterFreeze } from "./freeze";
 import { HomeIdle } from "./idle";
 import { bowledBall } from "./pixels";
 import { pickQuote } from "./quotes";
@@ -280,9 +281,29 @@ export class App {
     () =>
       this.view === "home" &&
       document.visibilityState === "visible" &&
+      !this.freeze?.frozen &&
       // The loading and error screens are "home" too, without the home screen's content.
       !!this.root.querySelector(".home .formats") &&
       !this.root.querySelector(".sheet"),
+  );
+  private readonly freeze = new WinterFreeze(
+    {
+      canFreeze: () => !this.root.classList.contains("live") && !this.busy,
+      onFreeze: () => {
+        this.idle.stop();
+        this.root.inert = true;
+      },
+      onSmash: () => {
+        this.sound.unlock();
+        this.sound.smash();
+      },
+      onThaw: () => {
+        this.root.inert = false;
+        if (this.view === "home" && !this.root.querySelector(".sheet")) this.idle.start();
+      },
+    },
+    // `?freeze` freezes outside winter too, for testing.
+    new URLSearchParams(location.search).has("freeze"),
   );
 
   constructor(
@@ -951,6 +972,8 @@ export class App {
       <div class="misses" id="misses" aria-label="Misses">${ball.misses.map((m) => `<span>${esc(m)}</span>`).join("")}</div>
       <div class="hint" id="hint"></div>`;
     this.root.classList.add("live");
+    // Never a live ball under the ice (one started in another tab, say).
+    this.freeze.thaw();
     this.pitch?.bowl(Date.now() - (ball.startedAt ?? Date.now()), ballMs(ball));
     this.root.querySelector<HTMLInputElement>("#guess")?.focus();
     this.startLoop(ball);

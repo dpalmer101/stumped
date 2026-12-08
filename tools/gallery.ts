@@ -17,6 +17,7 @@ import {
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { type Browser, chromium, type Page } from "@playwright/test";
+import { FREEZE_MS } from "../src/engine/freeze";
 import { IDLE_KINDS, IDLE_MS, type IdleKind } from "../src/engine/idle";
 import type { Question, Tier } from "../src/engine/types";
 import { THEME_KEYS, type ThemeKey } from "../src/storage";
@@ -232,9 +233,10 @@ async function record(page: Page, act: () => Promise<void>, ms: number): Promise
 
 /**
  * Turns frames into a GIF of the scene, keeping each frame's real timing. `whole` takes the whole
- * screen at half size instead, for the scenes that cross the home screen.
+ * screen at half size instead, for the scenes that cross the home screen. `fps` caps the frame rate,
+ * for the frost, whose blur and soft edges make every frame big.
  */
-async function gif(page: Page, frames: Frame[], out: string, whole = false) {
+async function gif(page: Page, frames: Frame[], out: string, whole = false, fps?: number) {
   const box = whole ? { y: 0, height: SIZE.height } : await page.locator(".scene").boundingBox();
   if (!box || !frames[0]) throw new Error(`Nothing to record for ${out}`);
   const tmp = mkdtempSync(join(tmpdir(), "stumped-gif-"));
@@ -254,12 +256,13 @@ async function gif(page: Page, frames: Frame[], out: string, whole = false) {
     const top = Math.max(0, box.y + box.height / 2 - h / 2);
     const crop = [SIZE.width, h, 0, top].map((n) => Math.round(n * scale)).join(":");
     const half = whole ? `,scale=${SIZE.width / 2}:${SIZE.height / 2}:flags=neighbor` : "";
+    const rate = fps ? `,fps=${fps}` : "";
     ffmpeg(
       ...["-f", "concat", "-safe", "0"],
       ...["-i", join(tmp, "list.txt")],
       "-vf",
-      `crop=${crop}${half},split[a][b];[a]palettegen=stats_mode=diff[p];[b][p]paletteuse=dither=none`,
-      ...["-fps_mode", "vfr", out],
+      `crop=${crop}${half}${rate},split[a][b];[a]palettegen=stats_mode=diff[p];[b][p]paletteuse=dither=none`,
+      ...(fps ? [out] : ["-fps_mode", "vfr", out]),
     );
   } finally {
     rmSync(tmp, { recursive: true, force: true });
@@ -319,6 +322,27 @@ async function idles(browser: Browser, theme: ThemeKey) {
   await page.context().close();
 }
 
+/** A screen left for a minute frosts over, then a tap smashes the ice. */
+async function freeze(browser: Browser, theme: ThemeKey) {
+  const page = await open(browser, theme, { size: SIZE, motion: "no-preference" });
+  // The gallery's day is in November: ?freeze lets it freeze anyway.
+  await page.goto(`${page.url()}?freeze`);
+  await page.getByRole("heading", { name: "Stumped" }).waitFor();
+  const frames = await record(
+    page,
+    async () => {
+      await page.clock.fastForward(FREEZE_MS);
+      await page.waitForTimeout(5000);
+      await page
+        .locator(".freeze")
+        .click({ position: { x: SIZE.width / 2, y: SIZE.height * 0.4 } });
+    },
+    2200,
+  );
+  await gif(page, frames, join(DIR, file(theme, "freeze", "gif")), true, 10);
+  await page.context().close();
+}
+
 function doc(): string {
   const row = (label: string, name: string, ext: "png" | "gif") =>
     `| **${label}** | ${THEME_KEYS.map(
@@ -348,6 +372,11 @@ function doc(): string {
     head,
     ...IDLE_KINDS.map((k) => row(IDLES[k], `idle-${k}`, "gif")),
     "",
+    "## In winter, left alone for a minute",
+    "",
+    head,
+    row("Freeze and smash", "freeze", "gif"),
+    "",
   ].join("\n");
 }
 
@@ -374,6 +403,7 @@ try {
         for (const { tier } of SCORES) await score(browser, theme, tier);
         await floodlights(browser, theme);
         await idles(browser, theme);
+        await freeze(browser, theme);
       }
       console.log(`Captured ${theme}`);
     }

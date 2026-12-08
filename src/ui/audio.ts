@@ -289,6 +289,21 @@ export class Sound {
     this.noise(0, 0.06, 0.4, 4000);
   }
 
+  /** Ice smashing: a sharp crack, then bits tinkling down. */
+  smash(): void {
+    this.noise(0, 0.18, 0.5, 9000);
+    this.noise(0.04, 0.35, 0.2, 5000);
+    for (let i = 0; i < 9; i++) {
+      this.tone(
+        2200 + Math.random() * 2600,
+        0.08 + i * 0.06 + Math.random() * 0.05,
+        0.09,
+        "sine",
+        0.025,
+      );
+    }
+  }
+
   /** A short burst of crowd delight, for the easter eggs. */
   cheer(): void {
     this.applause(0, 1.2, 12, 0.5);

@@ -87,9 +87,10 @@ Follow [CONTENT.md](CONTENT.md): write → verify → rank → schedule.
 - [ ] Each outcome (Single, Two, Four, Six, OOTG, Miss, Out) has a distinct animation. 🤖 (outcome → animation mapping)
 - [ ] Four, Six and OOTG cut to a landing scene for each theme (where the ball lands), each with its own art. 🤖
 - [ ] From 9pm to 5am local time the scene is floodlit; ball one's scene starts dark and the floodlights come on after 1 s, never during a timed ball; landing scenes get the same night sky. 🤖
-- [ ] `prefers-reduced-motion` disables motion-heavy animation; landing scenes show their last frame; floodlights are on with no switch-on; seasonal snow is hidden and fireworks hold still; nothing crosses the home screen. 🤖
+- [ ] `prefers-reduced-motion` disables motion-heavy animation; landing scenes show their last frame; floodlights are on with no switch-on; seasonal snow is hidden and fireworks hold still; nothing crosses the home screen; nothing freezes. 🤖
 - [ ] On 24–26 December UK players (browser language with region GB, or time zone Europe/London) get the Christmas look; on 31 December–1 January everyone gets the New Year look (local date), in every format; other days have neither. `?theme=<season day>` or `?theme=none` overrides the date. 🤖
 - [ ] After a full 30 s on the home screen a 2–4 s pixel scene crosses it, then another every 30 s: five scenes, all in every format, each once before any repeats and never the same twice running; none away from home. 🤖
+- [ ] From December to February (local date), a screen untouched for a full minute frosts over and can't be used; a tap (or Enter, Space, Escape) cracks and shatters the ice, and the page unlocks once the shards have fallen. Any input restarts the minute; never during a live ball; never outside winter unless `?freeze`. 🤖
 - [ ] Animations never block input for longer than 2 s.
 
 ## Accessibility and UX

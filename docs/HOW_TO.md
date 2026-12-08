@@ -26,6 +26,8 @@ Open http://localhost:5173/stumped/. Useful URL parameters (local only unless no
 - `?reset`: clears saved progress.
 - `?theme=christmas` (or another season day, or `none`): a seasonal home screen on any day. Works
   on the live site too.
+- `?freeze`: the winter freeze outside winter (a screen left a minute frosts over). Works on the
+  live site too.
 
 ## Add more questions
 

@@ -168,9 +168,16 @@ Run out, Hit wicket.
   format gets all five in its own colours. They come round in a shuffled order, each once before any
   repeats, and never the same one twice running. Leaving home or putting the tab in the background
   starts the 30 seconds again. Looks only; never in the way of a tap.
+- **Winter freeze:** from 1 December to the end of February (player's local date), any screen
+  left untouched for a full minute frosts over: feathery frost creeps in from the edges over a few
+  seconds and blurs the page behind it, which can't be used until the ice is broken. Never during a
+  live ball. A tap anywhere on the ice cracks it from that point and it shatters into shards that
+  fall away; Enter, Space or Escape do the same. The page unlocks once the shards are gone. Any tap,
+  key, scroll or swipe starts the minute again, and so does coming back to the tab. No hint is shown.
+  `?freeze` freezes outside winter, for testing.
 - `prefers-reduced-motion`: replace motion with a short fade + text result. Landing scenes show
   their last frame with no wipe; at night the floodlights are simply on. Seasonal snow is hidden and fireworks
-  hold still. Nothing crosses the home screen.
+  hold still. Nothing crosses the home screen, and nothing freezes.
 
 ## 10. Persistence and stats (localStorage)
 
@@ -291,3 +298,4 @@ the anonymous counts in §1.
 - 2026-12-07: A surname alone no longer counts when a decoy shares it ("Curran" when Tom is the answer and Sam is a decoy). Days 17 on run to 31 December (day 38).
 - 2026-12-07: England may have two questions a day (other countries still one), as the quiz leans towards English cricket. Days 17 on were re-dealt with the rule, running to day 29.
 - 2026-12-08: The home screen scenes come after 30 seconds instead of a minute, and every 30 seconds after.
+- 2026-12-08: In winter (December to February) a screen left alone for a minute freezes over until the player taps to smash the ice (§9). No What's new item: it finds the player.

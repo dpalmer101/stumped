@@ -292,7 +292,7 @@ export class WinterFreeze {
       }
       const url = await picture;
       if (this.el !== el) return;
-      const fallen = url ? this.shatter(url, mesh, h) : Promise.resolve();
+      const fallen = url ? this.shatter(url, mesh, w, h) : Promise.resolve();
       el.remove();
       // The page stays locked until the last shard is gone.
       await fallen;
@@ -371,7 +371,7 @@ export class WinterFreeze {
    * Swaps the ice for shards cut along the cracks, which pop out from the tap and fall away.
    * Resolves once they're all gone.
    */
-  private shatter(url: string, mesh: Pt[][], h: number): Promise<void> {
+  private shatter(url: string, mesh: Pt[][], w: number, h: number): Promise<void> {
     const tap = mesh[0]?.[0] as Pt;
     const layer = document.createElement("div");
     layer.className = "shards";
@@ -379,11 +379,28 @@ export class WinterFreeze {
     for (const poly of shards(mesh)) {
       const cx = poly.reduce((s, p) => s + p[0], 0) / poly.length;
       const cy = poly.reduce((s, p) => s + p[1], 0) / poly.length;
+      // Each shard is only as big as its piece of glass, on screen. A full-screen box per shard
+      // costs a full-screen backing (and blur) each, and iOS kills the page for the memory.
+      const xs = poly.map((p) => p[0]);
+      const ys = poly.map((p) => p[1]);
+      const left = Math.max(0, Math.floor(Math.min(...xs)));
+      const top = Math.max(0, Math.floor(Math.min(...ys)));
+      const right = Math.min(w, Math.ceil(Math.max(...xs)));
+      const bottom = Math.min(h, Math.ceil(Math.max(...ys)));
+      if (right <= left || bottom <= top) continue;
       const piece = document.createElement("div");
       piece.className = "shard";
-      piece.style.backgroundImage = `url(${url})`;
-      piece.style.clipPath = `polygon(${poly.map(([x, y]) => `${x.toFixed(1)}px ${y.toFixed(1)}px`).join(",")})`;
-      piece.style.transformOrigin = `${cx}px ${cy}px`;
+      Object.assign(piece.style, {
+        left: `${left}px`,
+        top: `${top}px`,
+        width: `${right - left}px`,
+        height: `${bottom - top}px`,
+        backgroundImage: `url(${url})`,
+        backgroundSize: `${w}px ${h}px`,
+        backgroundPosition: `${-left}px ${-top}px`,
+        clipPath: `polygon(${poly.map(([x, y]) => `${(x - left).toFixed(1)}px ${(y - top).toFixed(1)}px`).join(",")})`,
+        transformOrigin: `${cx - left}px ${cy - top}px`,
+      });
       layer.append(piece);
       const d = Math.hypot(cx - tap[0], cy - tap[1]) || 1;
       const [dx, dy] = [(cx - tap[0]) / d, (cy - tap[1]) / d];

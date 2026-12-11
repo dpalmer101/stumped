@@ -1,0 +1,4843 @@
+[
+  {
+    "id": "ipl-five-wicket-hauls-2008-2026",
+    "prompt": "Name a bowler who took five wickets in an innings in an IPL match (2008 to 2026 seasons)",
+    "category": "IPL five-fors",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "t20",
+      "franchise",
+      "india"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Indian_Premier_League_five-wicket_hauls"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Good length",
+    "decoys": [
+      "Krunal Pandya",
+      "Shardul Thakur",
+      "Praveen Kumar",
+      "Shoaib Malik",
+      "Luke Wood",
+      "Axar Patel"
+    ],
+    "answers": [
+      {
+        "name": "Sohail Tanvir",
+        "verified": {
+          "wiki": "Sohail Tanvir",
+          "date": "2026-12-11",
+          "key": "2q3b8j"
+        },
+        "views": 30738,
+        "tier": "six"
+      },
+      {
+        "name": "Lakshmipathy Balaji",
+        "aliases": [
+          "L Balaji"
+        ],
+        "verified": {
+          "wiki": "Lakshmipathy Balaji",
+          "date": "2026-12-11",
+          "key": "vmnxgw"
+        },
+        "views": 70738,
+        "tier": "two"
+      },
+      {
+        "name": "Amit Mishra",
+        "verified": {
+          "wiki": "Amit Mishra",
+          "date": "2026-12-11",
+          "key": "d513ua"
+        },
+        "views": 46851,
+        "tier": "four"
+      },
+      {
+        "name": "Anil Kumble",
+        "verified": {
+          "wiki": "Anil Kumble",
+          "date": "2026-12-11",
+          "key": "twvt35"
+        },
+        "views": 212770,
+        "tier": "two"
+      },
+      {
+        "name": "Lasith Malinga",
+        "verified": {
+          "wiki": "Lasith Malinga",
+          "date": "2026-12-11",
+          "key": "1ks7259"
+        },
+        "views": 156614,
+        "tier": "two"
+      },
+      {
+        "name": "Harbhajan Singh",
+        "aliases": [
+          "Bhajji"
+        ],
+        "verified": {
+          "wiki": "Harbhajan Singh",
+          "date": "2026-12-11",
+          "key": "vbtb73"
+        },
+        "views": 291155,
+        "tier": "single"
+      },
+      {
+        "name": "Ishant Sharma",
+        "verified": {
+          "wiki": "Ishant Sharma",
+          "date": "2026-12-11",
+          "key": "d4c09i"
+        },
+        "views": 120639,
+        "tier": "two"
+      },
+      {
+        "name": "Munaf Patel",
+        "verified": {
+          "wiki": "Munaf Patel",
+          "date": "2026-12-11",
+          "key": "1shvrc8"
+        },
+        "views": 88331,
+        "tier": "two"
+      },
+      {
+        "name": "Ravindra Jadeja",
+        "aliases": [
+          "Jaddu"
+        ],
+        "verified": {
+          "wiki": "Ravindra Jadeja",
+          "date": "2026-12-11",
+          "key": "7ixitf"
+        },
+        "views": 460111,
+        "tier": "single"
+      },
+      {
+        "name": "Dimitri Mascarenhas",
+        "verified": {
+          "wiki": "Dimitri Mascarenhas",
+          "date": "2026-12-11",
+          "key": "1u7aix"
+        },
+        "views": 16929,
+        "tier": "six"
+      },
+      {
+        "name": "Sunil Narine",
+        "verified": {
+          "wiki": "Sunil Narine",
+          "date": "2026-12-11",
+          "key": "t535pv"
+        },
+        "views": 210002,
+        "tier": "two"
+      },
+      {
+        "name": "James Faulkner",
+        "verified": {
+          "wiki": "James Faulkner (cricketer)",
+          "date": "2026-12-11",
+          "key": "89iqm5"
+        },
+        "views": 47489,
+        "tier": "four"
+      },
+      {
+        "name": "Jaydev Unadkat",
+        "verified": {
+          "wiki": "Jaydev Unadkat",
+          "date": "2026-12-11",
+          "key": "r4i6ei"
+        },
+        "views": 49122,
+        "tier": "four"
+      },
+      {
+        "name": "Adam Zampa",
+        "verified": {
+          "wiki": "Adam Zampa",
+          "date": "2026-12-11",
+          "key": "m6fnnj"
+        },
+        "views": 89444,
+        "tier": "two"
+      },
+      {
+        "name": "Andrew Tye",
+        "aliases": [
+          "AJ Tye"
+        ],
+        "verified": {
+          "wiki": "Andrew Tye",
+          "date": "2026-12-11",
+          "key": "1arnlul"
+        },
+        "views": 30223,
+        "tier": "six"
+      },
+      {
+        "name": "Bhuvneshwar Kumar",
+        "aliases": [
+          "Bhuvi"
+        ],
+        "verified": {
+          "wiki": "Bhuvneshwar Kumar",
+          "date": "2026-12-11",
+          "key": "1a176k4"
+        },
+        "views": 406036,
+        "tier": "single"
+      },
+      {
+        "name": "Ankit Rajpoot",
+        "verified": {
+          "wiki": "Ankit Rajpoot",
+          "date": "2026-12-11",
+          "key": "cur8sd"
+        },
+        "views": 7667,
+        "tier": "ootg"
+      },
+      {
+        "name": "Alzarri Joseph",
+        "verified": {
+          "wiki": "Alzarri Joseph",
+          "date": "2026-12-11",
+          "key": "icjj2l"
+        },
+        "views": 36946,
+        "tier": "six"
+      },
+      {
+        "name": "Varun Chakravarthy",
+        "misspellings": [
+          "Varun Chakravarty"
+        ],
+        "verified": {
+          "wiki": "Varun Chakravarthy",
+          "date": "2026-12-11",
+          "key": "1gijag7"
+        },
+        "views": 486612,
+        "tier": "single"
+      },
+      {
+        "name": "Harshal Patel",
+        "verified": {
+          "wiki": "Harshal Patel",
+          "date": "2026-12-11",
+          "key": "j7ajwm"
+        },
+        "views": 44069,
+        "tier": "four"
+      },
+      {
+        "name": "Andre Russell",
+        "verified": {
+          "wiki": "Andre Russell",
+          "date": "2026-12-11",
+          "key": "1uqnasl"
+        },
+        "views": 98494,
+        "tier": "two"
+      },
+      {
+        "name": "Arshdeep Singh",
+        "verified": {
+          "wiki": "Arshdeep Singh",
+          "date": "2026-12-11",
+          "key": "32mqsc"
+        },
+        "views": 310850,
+        "tier": "single"
+      },
+      {
+        "name": "Yuzvendra Chahal",
+        "verified": {
+          "wiki": "Yuzvendra Chahal",
+          "date": "2026-12-11",
+          "key": "1ad8phi"
+        },
+        "views": 281150,
+        "tier": "single"
+      },
+      {
+        "name": "Umran Malik",
+        "verified": {
+          "wiki": "Umran Malik",
+          "date": "2026-12-11",
+          "key": "1tsu752"
+        },
+        "views": 64692,
+        "tier": "four"
+      },
+      {
+        "name": "Wanindu Hasaranga",
+        "verified": {
+          "wiki": "Wanindu Hasaranga",
+          "date": "2026-12-11",
+          "key": "1k9dorh"
+        },
+        "views": 37218,
+        "tier": "six"
+      },
+      {
+        "name": "Jasprit Bumrah",
+        "verified": {
+          "wiki": "Jasprit Bumrah",
+          "date": "2026-12-11",
+          "key": "xr4l7b"
+        },
+        "views": 1003331,
+        "tier": "single"
+      },
+      {
+        "name": "Mark Wood",
+        "verified": {
+          "wiki": "Mark Wood (cricketer)",
+          "date": "2026-12-11",
+          "key": "1pbk2f9"
+        },
+        "views": 112156,
+        "tier": "two"
+      },
+      {
+        "name": "Akash Madhwal",
+        "verified": {
+          "wiki": "Akash Madhwal",
+          "date": "2026-12-11",
+          "key": "1w5ddbt"
+        },
+        "views": 29477,
+        "tier": "six"
+      },
+      {
+        "name": "Mohit Sharma",
+        "verified": {
+          "wiki": "Mohit Sharma",
+          "date": "2026-12-11",
+          "key": "1625o7e"
+        },
+        "views": 45656,
+        "tier": "four"
+      },
+      {
+        "name": "Yash Thakur",
+        "verified": {
+          "wiki": "Yash Thakur",
+          "date": "2026-12-11",
+          "key": "1hzuolz"
+        },
+        "views": 56948,
+        "tier": "four"
+      },
+      {
+        "name": "Sandeep Sharma",
+        "verified": {
+          "wiki": "Sandeep Sharma",
+          "date": "2026-12-11",
+          "key": "lz3st5"
+        },
+        "views": 42842,
+        "tier": "four"
+      },
+      {
+        "name": "Mitchell Starc",
+        "verified": {
+          "wiki": "Mitchell Starc",
+          "date": "2026-12-11",
+          "key": "16wgcte"
+        },
+        "views": 557602,
+        "tier": "single"
+      },
+      {
+        "name": "Hardik Pandya",
+        "verified": {
+          "wiki": "Hardik Pandya",
+          "date": "2026-12-11",
+          "key": "1r7xr3r"
+        },
+        "views": 905804,
+        "tier": "single"
+      },
+      {
+        "name": "Mohsin Khan",
+        "wiki": "Mohsin Khan (Indian cricketer)",
+        "verified": {
+          "wiki": "Mohsin Khan (Indian cricketer)",
+          "date": "2026-12-11",
+          "key": "iviury"
+        },
+        "views": 50438,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "bbl-five-wicket-hauls-to-2025-26",
+    "prompt": "Name a bowler who took five wickets in an innings in a men's Big Bash League match (2011–12 to 2025–26 seasons)",
+    "category": "Big Bash five-fors",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "t20",
+      "franchise",
+      "australia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Big_Bash_League_five-wicket_hauls"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Full toss",
+    "decoys": [
+      "Mark Wood",
+      "Matthew Short",
+      "Chris Rogers",
+      "Kyle Abbott",
+      "Darren Bravo",
+      "Chris Morris",
+      "Laurie Evans",
+      "Darren Pattinson",
+      "Mustafizur Rahman"
+    ],
+    "answers": [
+      {
+        "name": "Peter Siddle",
+        "verified": {
+          "wiki": "Peter Siddle",
+          "date": "2026-12-11",
+          "key": "w9n1cj"
+        },
+        "views": 113922,
+        "tier": "single"
+      },
+      {
+        "name": "Dan Christian",
+        "verified": {
+          "wiki": "Dan Christian",
+          "date": "2026-12-11",
+          "key": "1skyz7q"
+        },
+        "views": 11271,
+        "tier": "four"
+      },
+      {
+        "name": "Ben Dwarshuis",
+        "verified": {
+          "wiki": "Ben Dwarshuis",
+          "date": "2026-12-11",
+          "key": "e3s7iz"
+        },
+        "views": 43791,
+        "tier": "two"
+      },
+      {
+        "name": "Zak Evans",
+        "verified": {
+          "wiki": "Zak Evans",
+          "date": "2026-12-11",
+          "key": "89a0lh"
+        },
+        "views": 2068,
+        "tier": "six"
+      },
+      {
+        "name": "Tom Rogers",
+        "wiki": "Tom Rogers (cricketer, born 1994)",
+        "verified": {
+          "wiki": "Tom Rogers (cricketer, born 1994)",
+          "date": "2026-12-11",
+          "key": "ip90kg"
+        },
+        "views": 6225,
+        "tier": "six"
+      },
+      {
+        "name": "Sean Abbott",
+        "verified": {
+          "wiki": "Sean Abbott",
+          "date": "2026-12-11",
+          "key": "1opzysn"
+        },
+        "views": 156011,
+        "tier": "single"
+      },
+      {
+        "name": "Samuel Badree",
+        "aliases": [
+          "Sam Badree"
+        ],
+        "verified": {
+          "wiki": "Samuel Badree",
+          "date": "2026-12-11",
+          "key": "qnxmd2"
+        },
+        "views": 15013,
+        "tier": "four"
+      },
+      {
+        "name": "Rashid Khan",
+        "verified": {
+          "wiki": "Rashid Khan",
+          "date": "2026-12-11",
+          "key": "15cb2h7"
+        },
+        "views": 265380,
+        "tier": "single"
+      },
+      {
+        "name": "Nathan McAndrew",
+        "verified": {
+          "wiki": "Nathan McAndrew",
+          "date": "2026-12-11",
+          "key": "493oxx"
+        },
+        "views": 8293,
+        "tier": "six"
+      },
+      {
+        "name": "Nathan Lyon",
+        "verified": {
+          "wiki": "Nathan Lyon",
+          "date": "2026-12-11",
+          "key": "twbz1q"
+        },
+        "views": 209373,
+        "tier": "single"
+      },
+      {
+        "name": "Mujeeb Ur Rahman",
+        "aliases": [
+          "Mujeeb"
+        ],
+        "verified": {
+          "wiki": "Mujeeb Ur Rahman",
+          "date": "2026-12-11",
+          "key": "1kz16ku"
+        },
+        "views": 25045,
+        "tier": "four"
+      },
+      {
+        "name": "Mark Steketee",
+        "verified": {
+          "wiki": "Mark Steketee",
+          "date": "2026-12-11",
+          "key": "36l54h"
+        },
+        "views": 3131,
+        "tier": "six"
+      },
+      {
+        "name": "Luke Wood",
+        "verified": {
+          "wiki": "Luke Wood (cricketer)",
+          "date": "2026-12-11",
+          "key": "15yntgq"
+        },
+        "views": 36575,
+        "tier": "two"
+      },
+      {
+        "name": "Lasith Malinga",
+        "verified": {
+          "wiki": "Lasith Malinga",
+          "date": "2026-12-11",
+          "key": "nltldg"
+        },
+        "views": 156614,
+        "tier": "single"
+      },
+      {
+        "name": "Lance Morris",
+        "verified": {
+          "wiki": "Lance Morris",
+          "date": "2026-12-11",
+          "key": "1708g6j"
+        },
+        "views": 11965,
+        "tier": "four"
+      },
+      {
+        "name": "Josh Lalor",
+        "verified": {
+          "wiki": "Josh Lalor",
+          "date": "2026-12-11",
+          "key": "1hbg4ju"
+        },
+        "views": 1543,
+        "tier": "ootg"
+      },
+      {
+        "name": "James Pattinson",
+        "verified": {
+          "wiki": "James Pattinson",
+          "date": "2026-12-11",
+          "key": "8fybv6"
+        },
+        "views": 32422,
+        "tier": "two"
+      },
+      {
+        "name": "Jack Edwards",
+        "wiki": "Jack Edwards (cricketer, born 2000)",
+        "verified": {
+          "wiki": "Jack Edwards (cricketer, born 2000)",
+          "date": "2026-12-11",
+          "key": "1kt3d2b"
+        },
+        "views": 87370,
+        "tier": "two"
+      },
+      {
+        "name": "Ish Sodhi",
+        "verified": {
+          "wiki": "Ish Sodhi",
+          "date": "2026-12-11",
+          "key": "1gfre37"
+        },
+        "views": 135564,
+        "tier": "single"
+      },
+      {
+        "name": "Henry Thornton",
+        "verified": {
+          "wiki": "Henry Thornton (cricketer)",
+          "date": "2026-12-11",
+          "key": "ku6nri"
+        },
+        "views": 6033,
+        "tier": "six"
+      },
+      {
+        "name": "Haris Rauf",
+        "verified": {
+          "wiki": "Haris Rauf",
+          "date": "2026-12-11",
+          "key": "12z2gul"
+        },
+        "views": 68249,
+        "tier": "two"
+      },
+      {
+        "name": "Dwayne Bravo",
+        "verified": {
+          "wiki": "Dwayne Bravo",
+          "date": "2026-12-11",
+          "key": "1vj77k4"
+        },
+        "views": 90512,
+        "tier": "single"
+      },
+      {
+        "name": "Daniel Sams",
+        "verified": {
+          "wiki": "Daniel Sams",
+          "date": "2026-12-11",
+          "key": "wgtv37"
+        },
+        "views": 22588,
+        "tier": "four"
+      },
+      {
+        "name": "D'Arcy Short",
+        "verified": {
+          "wiki": "D'Arcy Short",
+          "date": "2026-12-11",
+          "key": "1hgyjvm"
+        },
+        "views": 29422,
+        "tier": "four"
+      },
+      {
+        "name": "Cameron Boyce",
+        "verified": {
+          "wiki": "Cameron Boyce (cricketer)",
+          "date": "2026-12-11",
+          "key": "1hhm1wl"
+        },
+        "views": 8460,
+        "tier": "four"
+      },
+      {
+        "name": "Brendan Doggett",
+        "verified": {
+          "wiki": "Brendan Doggett",
+          "date": "2026-12-11",
+          "key": "1sf8cfy"
+        },
+        "views": 39326,
+        "tier": "two"
+      },
+      {
+        "name": "Andrew Tye",
+        "aliases": [
+          "AJ Tye"
+        ],
+        "verified": {
+          "wiki": "Andrew Tye",
+          "date": "2026-12-11",
+          "key": "18ynupg"
+        },
+        "views": 30223,
+        "tier": "two"
+      },
+      {
+        "name": "Adam Zampa",
+        "verified": {
+          "wiki": "Adam Zampa",
+          "date": "2026-12-11",
+          "key": "19nlaxq"
+        },
+        "views": 89444,
+        "tier": "two"
+      }
+    ]
+  },
+  {
+    "id": "psl-centurions-2016-2026",
+    "prompt": "Name a batter who scored a century in the Pakistan Super League (2016 to 2026 seasons)",
+    "category": "PSL centurions",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "t20",
+      "franchise",
+      "pakistan"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Pakistan_Super_League_centuries"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Knuckle ball",
+    "decoys": [
+      "Umar Akmal",
+      "Adnan Akmal",
+      "Kamindu Mendis",
+      "Mohammad Nawaz",
+      "Graeme Smith"
+    ],
+    "answers": [
+      {
+        "name": "Sharjeel Khan",
+        "verified": {
+          "wiki": "Sharjeel Khan",
+          "date": "2026-12-11",
+          "key": "1t6umh8"
+        },
+        "views": 14419,
+        "tier": "six"
+      },
+      {
+        "name": "Kamran Akmal",
+        "verified": {
+          "wiki": "Kamran Akmal",
+          "date": "2026-12-11",
+          "key": "1axlvy"
+        },
+        "views": 72889,
+        "tier": "two"
+      },
+      {
+        "name": "Colin Ingram",
+        "verified": {
+          "wiki": "Colin Ingram",
+          "date": "2026-12-11",
+          "key": "1hiow3z"
+        },
+        "views": 13529,
+        "tier": "six"
+      },
+      {
+        "name": "Cameron Delport",
+        "verified": {
+          "wiki": "Cameron Delport",
+          "date": "2026-12-11",
+          "key": "wflij7"
+        },
+        "views": 3042,
+        "tier": "ootg"
+      },
+      {
+        "name": "Rilee Rossouw",
+        "verified": {
+          "wiki": "Rilee Rossouw",
+          "date": "2026-12-11",
+          "key": "1v2amwv"
+        },
+        "views": 21910,
+        "tier": "six"
+      },
+      {
+        "name": "Chris Lynn",
+        "verified": {
+          "wiki": "Chris Lynn",
+          "date": "2026-12-11",
+          "key": "1lqbvm2"
+        },
+        "views": 62361,
+        "tier": "four"
+      },
+      {
+        "name": "Usman Khawaja",
+        "verified": {
+          "wiki": "Usman Khawaja",
+          "date": "2026-12-11",
+          "key": "b1kckf"
+        },
+        "views": 453995,
+        "tier": "single"
+      },
+      {
+        "name": "Fakhar Zaman",
+        "verified": {
+          "wiki": "Fakhar Zaman (cricketer)",
+          "date": "2026-12-11",
+          "key": "s1ytuq"
+        },
+        "views": 99085,
+        "tier": "two"
+      },
+      {
+        "name": "Jason Roy",
+        "verified": {
+          "wiki": "Jason Roy",
+          "date": "2026-12-11",
+          "key": "1gc1ty9"
+        },
+        "views": 77675,
+        "tier": "two"
+      },
+      {
+        "name": "Harry Brook",
+        "verified": {
+          "wiki": "Harry Brook",
+          "date": "2026-12-11",
+          "key": "jhhyol"
+        },
+        "views": 416831,
+        "tier": "single"
+      },
+      {
+        "name": "Martin Guptill",
+        "verified": {
+          "wiki": "Martin Guptill",
+          "date": "2026-12-11",
+          "key": "1sy2id4"
+        },
+        "views": 52702,
+        "tier": "four"
+      },
+      {
+        "name": "Mohammad Rizwan",
+        "wiki": "Mohammad Rizwan (cricketer)",
+        "verified": {
+          "wiki": "List of Pakistan Super League centuries",
+          "date": "2026-12-11",
+          "key": "16t28jm"
+        },
+        "views": 4323,
+        "tier": "single",
+        "override": {
+          "tier": "single",
+          "reason": "verify matched the list page (the source links a redirect), so page views are the list's, not the player's; Pakistan captain and one of the best-known answers"
+        }
+      },
+      {
+        "name": "Babar Azam",
+        "verified": {
+          "wiki": "Babar Azam",
+          "date": "2026-12-11",
+          "key": "disxub"
+        },
+        "views": 592299,
+        "tier": "single"
+      },
+      {
+        "name": "Usman Khan",
+        "verified": {
+          "wiki": "Usman Khan (cricketer)",
+          "date": "2026-12-11",
+          "key": "10gf89s"
+        },
+        "views": 52949,
+        "tier": "four"
+      },
+      {
+        "name": "Rassie van der Dussen",
+        "aliases": [
+          "Rassie"
+        ],
+        "verified": {
+          "wiki": "Rassie van der Dussen",
+          "date": "2026-12-11",
+          "key": "cr5bny"
+        },
+        "views": 36779,
+        "tier": "four"
+      },
+      {
+        "name": "James Vince",
+        "verified": {
+          "wiki": "James Vince",
+          "date": "2026-12-11",
+          "key": "bxehm9"
+        },
+        "views": 42387,
+        "tier": "four"
+      },
+      {
+        "name": "Sahibzada Farhan",
+        "verified": {
+          "wiki": "Sahibzada Farhan",
+          "date": "2026-12-11",
+          "key": "10vklcj"
+        },
+        "views": 188526,
+        "tier": "two"
+      },
+      {
+        "name": "Hassan Nawaz",
+        "verified": {
+          "wiki": "Hassan Nawaz (cricketer)",
+          "date": "2026-12-11",
+          "key": "2c6xr3"
+        },
+        "views": 24914,
+        "tier": "six"
+      },
+      {
+        "name": "Kusal Mendis",
+        "verified": {
+          "wiki": "Kusal Mendis",
+          "date": "2026-12-11",
+          "key": "5sfxto"
+        },
+        "views": 80323,
+        "tier": "two"
+      },
+      {
+        "name": "Steve Smith",
+        "verified": {
+          "wiki": "Steve Smith (cricketer)",
+          "date": "2026-12-11",
+          "key": "1a4hewo"
+        },
+        "views": 594157,
+        "tier": "single"
+      }
+    ]
+  },
+  {
+    "id": "womens-t20i-centurions-full-members-before-oct-2026",
+    "prompt": "Name a woman who scored a women's T20 International century for one of the 12 full ICC members (before October 2026)",
+    "category": "Women's T20I centurions",
+    "answerType": "player",
+    "tags": [
+      "women",
+      "t20",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_centuries_in_women%27s_Twenty20_International_cricket"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 0,
+      "conditions": 1
+    },
+    "delivery": "Googly",
+    "decoys": [
+      "Jess Kerr"
+    ],
+    "answers": [
+      {
+        "name": "Deandra Dottin",
+        "verified": {
+          "wiki": "Deandra Dottin",
+          "date": "2026-12-11",
+          "key": "1qg886m"
+        },
+        "views": 17919,
+        "tier": "four"
+      },
+      {
+        "name": "Shandre Fritz",
+        "verified": {
+          "wiki": "Shandre Fritz",
+          "date": "2026-12-11",
+          "key": "iwkq23"
+        },
+        "views": 724,
+        "tier": "ootg"
+      },
+      {
+        "name": "Meg Lanning",
+        "verified": {
+          "wiki": "Meg Lanning",
+          "date": "2026-12-11",
+          "key": "ifxzhx"
+        },
+        "views": 96214,
+        "tier": "two"
+      },
+      {
+        "name": "Beth Mooney",
+        "verified": {
+          "wiki": "Beth Mooney",
+          "date": "2026-12-11",
+          "key": "1r2f9zr"
+        },
+        "views": 83059,
+        "tier": "two"
+      },
+      {
+        "name": "Danni Wyatt-Hodge",
+        "aliases": [
+          "Danni Wyatt",
+          "Danielle Wyatt",
+          "Wyatt"
+        ],
+        "verified": {
+          "wiki": "Danni Wyatt-Hodge",
+          "date": "2026-12-11",
+          "key": "1hakiyv"
+        },
+        "views": 98278,
+        "tier": "two"
+      },
+      {
+        "name": "Suzie Bates",
+        "verified": {
+          "wiki": "Suzie Bates",
+          "date": "2026-12-11",
+          "key": "1l5k2eo"
+        },
+        "views": 39988,
+        "tier": "four"
+      },
+      {
+        "name": "Tammy Beaumont",
+        "verified": {
+          "wiki": "Tammy Beaumont",
+          "date": "2026-12-11",
+          "key": "1gr8lna"
+        },
+        "views": 47256,
+        "tier": "two"
+      },
+      {
+        "name": "Harmanpreet Kaur",
+        "verified": {
+          "wiki": "Harmanpreet Kaur",
+          "date": "2026-12-11",
+          "key": "xgm1z9"
+        },
+        "views": 377736,
+        "tier": "single"
+      },
+      {
+        "name": "Hayley Matthews",
+        "verified": {
+          "wiki": "Hayley Matthews",
+          "date": "2026-12-11",
+          "key": "1r7mq2k"
+        },
+        "views": 34695,
+        "tier": "four"
+      },
+      {
+        "name": "Chamari Athapaththu",
+        "misspellings": [
+          "Chamari Athapathu",
+          "Chamari Atapattu"
+        ],
+        "verified": {
+          "wiki": "Chamari Athapaththu",
+          "date": "2026-12-11",
+          "key": "dsxzmy"
+        },
+        "views": 64429,
+        "tier": "two"
+      },
+      {
+        "name": "Alyssa Healy",
+        "verified": {
+          "wiki": "Alyssa Healy",
+          "date": "2026-12-11",
+          "key": "1y9d0d3"
+        },
+        "views": 348253,
+        "tier": "single"
+      },
+      {
+        "name": "Nigar Sultana",
+        "verified": {
+          "wiki": "Nigar Sultana (cricketer)",
+          "date": "2026-12-11",
+          "key": "1u3r4v4"
+        },
+        "views": 14024,
+        "tier": "four"
+      },
+      {
+        "name": "Fargana Hoque",
+        "verified": {
+          "wiki": "Fargana Hoque",
+          "date": "2026-12-11",
+          "key": "1crzn1d"
+        },
+        "views": 1877,
+        "tier": "six"
+      },
+      {
+        "name": "Sophie Devine",
+        "verified": {
+          "wiki": "Sophie Devine",
+          "date": "2026-12-11",
+          "key": "134oc94"
+        },
+        "views": 92351,
+        "tier": "two"
+      },
+      {
+        "name": "Heather Knight",
+        "wiki": "Heather Knight (cricketer)",
+        "verified": {
+          "wiki": "List of centuries in women's Twenty20 International cricket",
+          "date": "2026-12-11",
+          "key": "78utcr"
+        },
+        "views": 11176,
+        "tier": "single",
+        "override": {
+          "tier": "single",
+          "reason": "verify matched the list page (the source links a redirect), so page views are the list's, not the player's; long-time England captain, among the best-known answers"
+        }
+      },
+      {
+        "name": "Lizelle Lee",
+        "verified": {
+          "wiki": "Lizelle Lee",
+          "date": "2026-12-11",
+          "key": "142rjyg"
+        },
+        "views": 127050,
+        "tier": "single"
+      },
+      {
+        "name": "Gaby Lewis",
+        "verified": {
+          "wiki": "Gaby Lewis",
+          "date": "2026-12-11",
+          "key": "122c1ay"
+        },
+        "views": 9199,
+        "tier": "six"
+      },
+      {
+        "name": "Muneeba Ali",
+        "verified": {
+          "wiki": "Muneeba Ali",
+          "date": "2026-12-11",
+          "key": "1yr35ng"
+        },
+        "views": 25428,
+        "tier": "four"
+      },
+      {
+        "name": "Amy Hunter",
+        "wiki": "Amy Hunter (Irish cricketer)",
+        "verified": {
+          "wiki": "Amy Hunter (Irish cricketer)",
+          "date": "2026-12-11",
+          "key": "ml5y10"
+        },
+        "views": 6921,
+        "tier": "six"
+      },
+      {
+        "name": "Laura Wolvaardt",
+        "verified": {
+          "wiki": "Laura Wolvaardt",
+          "date": "2026-12-11",
+          "key": "m1165g"
+        },
+        "views": 105705,
+        "tier": "two"
+      },
+      {
+        "name": "Smriti Mandhana",
+        "verified": {
+          "wiki": "Smriti Mandhana",
+          "date": "2026-12-11",
+          "key": "liyrmv"
+        },
+        "views": 832260,
+        "tier": "single"
+      },
+      {
+        "name": "Amelia Kerr",
+        "aliases": [
+          "Melie Kerr"
+        ],
+        "verified": {
+          "wiki": "Amelia Kerr",
+          "date": "2026-12-11",
+          "key": "ier67c"
+        },
+        "views": 105458,
+        "tier": "two"
+      },
+      {
+        "name": "Georgia Voll",
+        "verified": {
+          "wiki": "Georgia Voll",
+          "date": "2026-12-11",
+          "key": "c5nw3g"
+        },
+        "views": 124893,
+        "tier": "single"
+      },
+      {
+        "name": "Ayesha Zafar",
+        "verified": {
+          "wiki": "Ayesha Zafar",
+          "date": "2026-12-11",
+          "key": "3b1f3w"
+        },
+        "views": 9344,
+        "tier": "four"
+      },
+      {
+        "name": "Tazmin Brits",
+        "verified": {
+          "wiki": "Tazmin Brits",
+          "date": "2026-12-11",
+          "key": "6b739s"
+        },
+        "views": 16731,
+        "tier": "four"
+      },
+      {
+        "name": "Imesha Dulani",
+        "verified": {
+          "wiki": "Imesha Dulani",
+          "date": "2026-12-11",
+          "key": "1mvdhp9"
+        },
+        "views": 8082,
+        "tier": "six"
+      },
+      {
+        "name": "Miané Smit",
+        "verified": {
+          "wiki": "Miané Smit",
+          "date": "2026-12-11",
+          "key": "1qcj2ii"
+        },
+        "views": 4083,
+        "tier": "six"
+      },
+      {
+        "name": "Shafali Verma",
+        "verified": {
+          "wiki": "Shafali Verma",
+          "date": "2026-12-11",
+          "key": "1lehb48"
+        },
+        "views": 140027,
+        "tier": "single"
+      }
+    ]
+  },
+  {
+    "id": "wisden-cricketers-of-the-year-2008-2018",
+    "prompt": "Name a Wisden Cricketer of the Year from the 2008 to 2018 editions",
+    "category": "Wisden 2008–18",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "women",
+      "test",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wisden_Cricketers_of_the_Year"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 0,
+      "conditions": 0
+    },
+    "delivery": "Fast ball",
+    "decoys": [
+      "Chris Broad",
+      "David Bairstow",
+      "Arnie Sidebottom",
+      "Graeme Smith",
+      "Jamie Smith",
+      "Samit Patel",
+      "Sarah Taylor",
+      "Ross Taylor",
+      "James Taylor",
+      "Kyle Hope",
+      "Nick Knight",
+      "Kabir Ali",
+      "Rikki Clarke",
+      "Denis Compton",
+      "Nathan McCullum",
+      "Simon Jones"
+    ],
+    "answers": [
+      {
+        "name": "Ian Bell",
+        "verified": {
+          "wiki": "Ian Bell",
+          "date": "2026-12-11",
+          "key": "15v690a"
+        },
+        "views": 65737,
+        "tier": "two"
+      },
+      {
+        "name": "Shivnarine Chanderpaul",
+        "aliases": [
+          "Shiv Chanderpaul"
+        ],
+        "verified": {
+          "wiki": "Shivnarine Chanderpaul",
+          "date": "2026-12-11",
+          "key": "15r13fi"
+        },
+        "views": 202444,
+        "tier": "two"
+      },
+      {
+        "name": "Ottis Gibson",
+        "verified": {
+          "wiki": "Ottis Gibson",
+          "date": "2026-12-11",
+          "key": "1lkeya"
+        },
+        "views": 21279,
+        "tier": "four"
+      },
+      {
+        "name": "Zaheer Khan",
+        "verified": {
+          "wiki": "Zaheer Khan",
+          "date": "2026-12-11",
+          "key": "upu3y0"
+        },
+        "views": 256372,
+        "tier": "single"
+      },
+      {
+        "name": "Ryan Sidebottom",
+        "verified": {
+          "wiki": "Ryan Sidebottom",
+          "date": "2026-12-11",
+          "key": "1tbv0z5"
+        },
+        "views": 24420,
+        "tier": "four"
+      },
+      {
+        "name": "James Anderson",
+        "aliases": [
+          "Jimmy Anderson"
+        ],
+        "verified": {
+          "wiki": "James Anderson (cricketer)",
+          "date": "2026-12-11",
+          "key": "phwlxt"
+        },
+        "views": 244323,
+        "tier": "single"
+      },
+      {
+        "name": "Dale Benkenstein",
+        "verified": {
+          "wiki": "Dale Benkenstein",
+          "date": "2026-12-11",
+          "key": "xw03mp"
+        },
+        "views": 8947,
+        "tier": "six"
+      },
+      {
+        "name": "Mark Boucher",
+        "verified": {
+          "wiki": "Mark Boucher",
+          "date": "2026-12-11",
+          "key": "y7yptk"
+        },
+        "views": 53408,
+        "tier": "four"
+      },
+      {
+        "name": "Neil McKenzie",
+        "verified": {
+          "wiki": "Neil McKenzie",
+          "date": "2026-12-11",
+          "key": "1qe4x1"
+        },
+        "views": 13484,
+        "tier": "six"
+      },
+      {
+        "name": "Claire Taylor",
+        "verified": {
+          "wiki": "Claire Taylor",
+          "date": "2026-12-11",
+          "key": "bion04"
+        },
+        "views": 7638,
+        "tier": "six"
+      },
+      {
+        "name": "Stuart Broad",
+        "verified": {
+          "wiki": "Stuart Broad",
+          "date": "2026-12-11",
+          "key": "17p056o"
+        },
+        "views": 248970,
+        "tier": "single"
+      },
+      {
+        "name": "Michael Clarke",
+        "verified": {
+          "wiki": "Michael Clarke (cricketer)",
+          "date": "2026-12-11",
+          "key": "qs4j3w"
+        },
+        "views": 165882,
+        "tier": "two"
+      },
+      {
+        "name": "Graham Onions",
+        "verified": {
+          "wiki": "Graham Onions",
+          "date": "2026-12-11",
+          "key": "k1vy5j"
+        },
+        "views": 9239,
+        "tier": "six"
+      },
+      {
+        "name": "Matt Prior",
+        "verified": {
+          "wiki": "Matt Prior",
+          "date": "2026-12-11",
+          "key": "1fbcf3p"
+        },
+        "views": 45699,
+        "tier": "four"
+      },
+      {
+        "name": "Graeme Swann",
+        "verified": {
+          "wiki": "Graeme Swann",
+          "date": "2026-12-11",
+          "key": "j59ylr"
+        },
+        "views": 95056,
+        "tier": "two"
+      },
+      {
+        "name": "Tamim Iqbal",
+        "verified": {
+          "wiki": "Tamim Iqbal",
+          "date": "2026-12-11",
+          "key": "1eteqj6"
+        },
+        "views": 67894,
+        "tier": "two"
+      },
+      {
+        "name": "Eoin Morgan",
+        "verified": {
+          "wiki": "Eoin Morgan",
+          "date": "2026-12-11",
+          "key": "os0uwq"
+        },
+        "views": 116112,
+        "tier": "two"
+      },
+      {
+        "name": "Chris Read",
+        "verified": {
+          "wiki": "Chris Read",
+          "date": "2026-12-11",
+          "key": "g2992u"
+        },
+        "views": 9019,
+        "tier": "six"
+      },
+      {
+        "name": "Jonathan Trott",
+        "verified": {
+          "wiki": "Jonathan Trott",
+          "date": "2026-12-11",
+          "key": "1ijpxe9"
+        },
+        "views": 77964,
+        "tier": "two"
+      },
+      {
+        "name": "Tim Bresnan",
+        "verified": {
+          "wiki": "Tim Bresnan",
+          "date": "2026-12-11",
+          "key": "14v3bz4"
+        },
+        "views": 21001,
+        "tier": "four"
+      },
+      {
+        "name": "Alastair Cook",
+        "verified": {
+          "wiki": "Alastair Cook",
+          "date": "2026-12-11",
+          "key": "13zjqv8"
+        },
+        "views": 212469,
+        "tier": "single"
+      },
+      {
+        "name": "Glen Chapple",
+        "verified": {
+          "wiki": "Glen Chapple",
+          "date": "2026-12-11",
+          "key": "1ga0fwe"
+        },
+        "views": 8079,
+        "tier": "six"
+      },
+      {
+        "name": "Alan Richardson",
+        "verified": {
+          "wiki": "Alan Richardson (cricketer)",
+          "date": "2026-12-11",
+          "key": "hyxgjw"
+        },
+        "views": 2723,
+        "tier": "ootg"
+      },
+      {
+        "name": "Kumar Sangakkara",
+        "verified": {
+          "wiki": "Kumar Sangakkara",
+          "date": "2026-12-11",
+          "key": "1myizfx"
+        },
+        "views": 234968,
+        "tier": "single"
+      },
+      {
+        "name": "Nick Compton",
+        "verified": {
+          "wiki": "Nick Compton",
+          "date": "2026-12-11",
+          "key": "58r4hw"
+        },
+        "views": 15904,
+        "tier": "six"
+      },
+      {
+        "name": "Hashim Amla",
+        "verified": {
+          "wiki": "Hashim Amla",
+          "date": "2026-12-11",
+          "key": "zzj6vk"
+        },
+        "views": 113696,
+        "tier": "two"
+      },
+      {
+        "name": "Jacques Kallis",
+        "verified": {
+          "wiki": "Jacques Kallis",
+          "date": "2026-12-11",
+          "key": "1uzdzsz"
+        },
+        "views": 241981,
+        "tier": "single"
+      },
+      {
+        "name": "Dale Steyn",
+        "verified": {
+          "wiki": "Dale Steyn",
+          "date": "2026-12-11",
+          "key": "1612bi6"
+        },
+        "views": 149800,
+        "tier": "two"
+      },
+      {
+        "name": "Marlon Samuels",
+        "verified": {
+          "wiki": "Marlon Samuels",
+          "date": "2026-12-11",
+          "key": "1vfi7my"
+        },
+        "views": 33556,
+        "tier": "four"
+      },
+      {
+        "name": "Shikhar Dhawan",
+        "verified": {
+          "wiki": "Shikhar Dhawan",
+          "date": "2026-12-11",
+          "key": "1nynn4e"
+        },
+        "views": 347160,
+        "tier": "single"
+      },
+      {
+        "name": "Charlotte Edwards",
+        "verified": {
+          "wiki": "Charlotte Edwards",
+          "date": "2026-12-11",
+          "key": "npeilj"
+        },
+        "views": 36312,
+        "tier": "four"
+      },
+      {
+        "name": "Ryan Harris",
+        "verified": {
+          "wiki": "Ryan Harris (cricketer)",
+          "date": "2026-12-11",
+          "key": "740jeu"
+        },
+        "views": 33133,
+        "tier": "four"
+      },
+      {
+        "name": "Chris Rogers",
+        "verified": {
+          "wiki": "Chris Rogers (cricketer)",
+          "date": "2026-12-11",
+          "key": "wcj4xu"
+        },
+        "views": 27467,
+        "tier": "four"
+      },
+      {
+        "name": "Joe Root",
+        "verified": {
+          "wiki": "Joe Root",
+          "date": "2026-12-11",
+          "key": "bf1pfx"
+        },
+        "views": 1158041,
+        "tier": "single"
+      },
+      {
+        "name": "Moeen Ali",
+        "verified": {
+          "wiki": "Moeen Ali",
+          "date": "2026-12-11",
+          "key": "165dhvz"
+        },
+        "views": 140223,
+        "tier": "two"
+      },
+      {
+        "name": "Gary Ballance",
+        "verified": {
+          "wiki": "Gary Ballance",
+          "date": "2026-12-11",
+          "key": "1yrp0pu"
+        },
+        "views": 24272,
+        "tier": "four"
+      },
+      {
+        "name": "Adam Lyth",
+        "verified": {
+          "wiki": "Adam Lyth",
+          "date": "2026-12-11",
+          "key": "107bibd"
+        },
+        "views": 17024,
+        "tier": "four"
+      },
+      {
+        "name": "Angelo Mathews",
+        "verified": {
+          "wiki": "Angelo Mathews",
+          "date": "2026-12-11",
+          "key": "1incava"
+        },
+        "views": 48240,
+        "tier": "four"
+      },
+      {
+        "name": "Jeetan Patel",
+        "verified": {
+          "wiki": "Jeetan Patel",
+          "date": "2026-12-11",
+          "key": "yubsb8"
+        },
+        "views": 18826,
+        "tier": "four"
+      },
+      {
+        "name": "Jonny Bairstow",
+        "verified": {
+          "wiki": "Jonny Bairstow",
+          "date": "2026-12-11",
+          "key": "yxy1wa"
+        },
+        "views": 136611,
+        "tier": "two"
+      },
+      {
+        "name": "Brendon McCullum",
+        "verified": {
+          "wiki": "Brendon McCullum",
+          "date": "2026-12-11",
+          "key": "84xe45"
+        },
+        "views": 244401,
+        "tier": "single"
+      },
+      {
+        "name": "Steve Smith",
+        "verified": {
+          "wiki": "Steve Smith (cricketer)",
+          "date": "2026-12-11",
+          "key": "8zk777"
+        },
+        "views": 594157,
+        "tier": "single"
+      },
+      {
+        "name": "Ben Stokes",
+        "verified": {
+          "wiki": "Ben Stokes",
+          "date": "2026-12-11",
+          "key": "6w2gu5"
+        },
+        "views": 743460,
+        "tier": "single"
+      },
+      {
+        "name": "Kane Williamson",
+        "verified": {
+          "wiki": "Kane Williamson",
+          "date": "2026-12-11",
+          "key": "oj5pmv"
+        },
+        "views": 350547,
+        "tier": "single"
+      },
+      {
+        "name": "Ben Duckett",
+        "verified": {
+          "wiki": "Ben Duckett",
+          "date": "2026-12-11",
+          "key": "1jklbt2"
+        },
+        "views": 197782,
+        "tier": "two"
+      },
+      {
+        "name": "Younis Khan",
+        "verified": {
+          "wiki": "Younis Khan",
+          "date": "2026-12-11",
+          "key": "j28m0e"
+        },
+        "views": 91588,
+        "tier": "two"
+      },
+      {
+        "name": "Misbah-ul-Haq",
+        "aliases": [
+          "Misbah"
+        ],
+        "verified": {
+          "wiki": "Misbah-ul-Haq",
+          "date": "2026-12-11",
+          "key": "1k18tyu"
+        },
+        "views": 68749,
+        "tier": "two"
+      },
+      {
+        "name": "Toby Roland-Jones",
+        "verified": {
+          "wiki": "Toby Roland-Jones",
+          "date": "2026-12-11",
+          "key": "14szt1n"
+        },
+        "views": 12206,
+        "tier": "six"
+      },
+      {
+        "name": "Chris Woakes",
+        "verified": {
+          "wiki": "Chris Woakes",
+          "date": "2026-12-11",
+          "key": "68s8b4"
+        },
+        "views": 66048,
+        "tier": "two"
+      },
+      {
+        "name": "Shai Hope",
+        "verified": {
+          "wiki": "Shai Hope",
+          "date": "2026-12-11",
+          "key": "hz152u"
+        },
+        "views": 216760,
+        "tier": "single"
+      },
+      {
+        "name": "Heather Knight",
+        "verified": {
+          "wiki": "Heather Knight",
+          "date": "2026-12-11",
+          "key": "25qy5t"
+        },
+        "views": 41170,
+        "tier": "four"
+      },
+      {
+        "name": "Jamie Porter",
+        "verified": {
+          "wiki": "Jamie Porter",
+          "date": "2026-12-11",
+          "key": "1jggnx9"
+        },
+        "views": 4671,
+        "tier": "six"
+      },
+      {
+        "name": "Natalie Sciver",
+        "aliases": [
+          "Nat Sciver",
+          "Nat Sciver-Brunt"
+        ],
+        "wiki": "Natalie Sciver",
+        "verified": {
+          "wiki": "Wisden Cricketers of the Year",
+          "date": "2026-12-11",
+          "key": "1rj6jnw"
+        },
+        "views": 29551,
+        "tier": "single",
+        "override": {
+          "tier": "single",
+          "reason": "verify matched the list page (the source links a redirect), so page views are the list's, not the player's; England all-rounder and captain, widely known"
+        }
+      },
+      {
+        "name": "Anya Shrubsole",
+        "verified": {
+          "wiki": "Anya Shrubsole",
+          "date": "2026-12-11",
+          "key": "gf49g3"
+        },
+        "views": 13281,
+        "tier": "six"
+      }
+    ]
+  },
+  {
+    "id": "bbl-captains-before-12-jan-2026",
+    "prompt": "Name a man who captained a side in a men's Big Bash League match (before 12 January 2026)",
+    "category": "Big Bash captains",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "t20",
+      "franchise",
+      "australia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Big_Bash_League_captains"
+    ],
+    "metrics": [
+      {
+        "label": "BBL matches as captain",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 1,
+      "conditions": 0
+    },
+    "delivery": "Fast ball",
+    "decoys": [
+      "Cameron Green",
+      "Jhye Richardson",
+      "D'Arcy Short",
+      "Tom Rogers",
+      "Rory Burns",
+      "Lockie Ferguson",
+      "Nathan McCullum",
+      "Darren Bravo",
+      "Craig McDermott"
+    ],
+    "answers": [
+      {
+        "name": "James Hopes",
+        "values": [
+          24
+        ],
+        "verified": {
+          "wiki": "James Hopes",
+          "date": "2026-12-11",
+          "key": "1ligtyc"
+        },
+        "views": 16590,
+        "tier": "four"
+      },
+      {
+        "name": "Brad Haddin",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "Brad Haddin",
+          "date": "2026-12-11",
+          "key": "1t5wvaw"
+        },
+        "views": 51156,
+        "tier": "two"
+      },
+      {
+        "name": "Cameron White",
+        "aliases": [
+          "Cam White"
+        ],
+        "values": [
+          32
+        ],
+        "verified": {
+          "wiki": "Cameron White",
+          "date": "2026-12-11",
+          "key": "1wew8zl"
+        },
+        "views": 33017,
+        "tier": "two"
+      },
+      {
+        "name": "David Warner",
+        "values": [
+          20
+        ],
+        "verified": {
+          "wiki": "David Warner (cricketer)",
+          "date": "2026-12-11",
+          "key": "earatu"
+        },
+        "views": 258547,
+        "tier": "single"
+      },
+      {
+        "name": "Michael Klinger",
+        "values": [
+          16
+        ],
+        "verified": {
+          "wiki": "Michael Klinger",
+          "date": "2026-12-11",
+          "key": "5x2qk4"
+        },
+        "views": 14992,
+        "tier": "four"
+      },
+      {
+        "name": "Andrew McDonald",
+        "values": [
+          7
+        ],
+        "verified": {
+          "wiki": "Andrew McDonald (cricketer)",
+          "date": "2026-12-11",
+          "key": "u522rw"
+        },
+        "views": 60955,
+        "tier": "four"
+      },
+      {
+        "name": "Xavier Doherty",
+        "values": [
+          8
+        ],
+        "verified": {
+          "wiki": "Xavier Doherty",
+          "date": "2026-12-11",
+          "key": "a1m7yn"
+        },
+        "views": 11513,
+        "tier": "six"
+      },
+      {
+        "name": "Marcus North",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "Marcus North",
+          "date": "2026-12-11",
+          "key": "8bdf6r"
+        },
+        "views": 31531,
+        "tier": "four"
+      },
+      {
+        "name": "Steve Smith",
+        "values": [
+          11
+        ],
+        "verified": {
+          "wiki": "Steve Smith (cricketer)",
+          "date": "2026-12-11",
+          "key": "1msmxnt"
+        },
+        "views": 594157,
+        "tier": "two"
+      },
+      {
+        "name": "Peter Forrest",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Peter Forrest",
+          "date": "2026-12-11",
+          "key": "vltkow"
+        },
+        "views": 3441,
+        "tier": "six"
+      },
+      {
+        "name": "Daniel Smith",
+        "aliases": [
+          "Dan Smith"
+        ],
+        "wiki": "Daniel Smith (Australian cricketer)",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Daniel Smith (Australian cricketer)",
+          "date": "2026-12-11",
+          "key": "qxe14n"
+        },
+        "views": 1971,
+        "tier": "six"
+      },
+      {
+        "name": "Shane Warne",
+        "aliases": [
+          "Warney"
+        ],
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Shane Warne",
+          "date": "2026-12-11",
+          "key": "146ytgb"
+        },
+        "views": 706091,
+        "tier": "two"
+      },
+      {
+        "name": "Aaron Finch",
+        "values": [
+          79
+        ],
+        "verified": {
+          "wiki": "Aaron Finch",
+          "date": "2026-12-11",
+          "key": "1gqsoec"
+        },
+        "views": 76907,
+        "tier": "single"
+      },
+      {
+        "name": "Chris Rogers",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Chris Rogers (cricketer)",
+          "date": "2026-12-11",
+          "key": "3zrtfq"
+        },
+        "views": 27467,
+        "tier": "six"
+      },
+      {
+        "name": "George Bailey",
+        "wiki": "George Bailey (cricketer, born 1982)",
+        "values": [
+          29
+        ],
+        "verified": {
+          "wiki": "George Bailey (cricketer, born 1982)",
+          "date": "2026-12-11",
+          "key": "veesd6"
+        },
+        "views": 42626,
+        "tier": "two"
+      },
+      {
+        "name": "Simon Katich",
+        "values": [
+          20
+        ],
+        "verified": {
+          "wiki": "Simon Katich",
+          "date": "2026-12-11",
+          "key": "8cz9nj"
+        },
+        "views": 45260,
+        "tier": "two"
+      },
+      {
+        "name": "Johan Botha",
+        "values": [
+          31
+        ],
+        "verified": {
+          "wiki": "Johan Botha (cricketer)",
+          "date": "2026-12-11",
+          "key": "1rmhca5"
+        },
+        "views": 18452,
+        "tier": "two"
+      },
+      {
+        "name": "Chris Gayle",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Chris Gayle",
+          "date": "2026-12-11",
+          "key": "8obihs"
+        },
+        "views": 285641,
+        "tier": "two"
+      },
+      {
+        "name": "Ben Rohrer",
+        "values": [
+          7
+        ],
+        "verified": {
+          "wiki": "Ben Rohrer",
+          "date": "2026-12-11",
+          "key": "1lk9tja"
+        },
+        "views": 2112,
+        "tier": "six"
+      },
+      {
+        "name": "Moises Henriques",
+        "values": [
+          124
+        ],
+        "verified": {
+          "wiki": "Moises Henriques",
+          "date": "2026-12-11",
+          "key": "1svmpop"
+        },
+        "views": 109078,
+        "tier": "single"
+      },
+      {
+        "name": "Tim Paine",
+        "values": [
+          25
+        ],
+        "verified": {
+          "wiki": "Tim Paine",
+          "date": "2026-12-11",
+          "key": "119ywae"
+        },
+        "views": 101984,
+        "tier": "single"
+      },
+      {
+        "name": "Chris Hartley",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Chris Hartley",
+          "date": "2026-12-11",
+          "key": "1stxy7b"
+        },
+        "views": 1879,
+        "tier": "ootg"
+      },
+      {
+        "name": "James Faulkner",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "James Faulkner (cricketer)",
+          "date": "2026-12-11",
+          "key": "y7olvj"
+        },
+        "views": 47489,
+        "tier": "four"
+      },
+      {
+        "name": "Michael Hussey",
+        "aliases": [
+          "Mike Hussey",
+          "Mr Cricket"
+        ],
+        "values": [
+          23
+        ],
+        "verified": {
+          "wiki": "Michael Hussey",
+          "date": "2026-12-11",
+          "key": "5obgjc"
+        },
+        "views": 129094,
+        "tier": "single"
+      },
+      {
+        "name": "Daniel Vettori",
+        "aliases": [
+          "Dan Vettori"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Daniel Vettori",
+          "date": "2026-12-11",
+          "key": "1ulesnr"
+        },
+        "views": 99744,
+        "tier": "four"
+      },
+      {
+        "name": "Phillip Hughes",
+        "aliases": [
+          "Phil Hughes"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Phillip Hughes",
+          "date": "2026-12-11",
+          "key": "4i87vw"
+        },
+        "views": 343486,
+        "tier": "two"
+      },
+      {
+        "name": "Adam Voges",
+        "values": [
+          31
+        ],
+        "verified": {
+          "wiki": "Adam Voges",
+          "date": "2026-12-11",
+          "key": "22pqa4"
+        },
+        "views": 45481,
+        "tier": "two"
+      },
+      {
+        "name": "Brad Hodge",
+        "aliases": [
+          "Bradley Hodge"
+        ],
+        "values": [
+          18
+        ],
+        "verified": {
+          "wiki": "Brad Hodge",
+          "date": "2026-12-11",
+          "key": "1tzacfj"
+        },
+        "views": 45369,
+        "tier": "two"
+      },
+      {
+        "name": "Nic Maddinson",
+        "values": [
+          29
+        ],
+        "verified": {
+          "wiki": "Nic Maddinson",
+          "date": "2026-12-11",
+          "key": "pnckja"
+        },
+        "views": 72112,
+        "tier": "single"
+      },
+      {
+        "name": "David Hussey",
+        "values": [
+          19
+        ],
+        "verified": {
+          "wiki": "David Hussey",
+          "date": "2026-12-11",
+          "key": "ok5avm"
+        },
+        "views": 31520,
+        "tier": "two"
+      },
+      {
+        "name": "Chris Lynn",
+        "values": [
+          50
+        ],
+        "verified": {
+          "wiki": "Chris Lynn",
+          "date": "2026-12-11",
+          "key": "1v8ouvb"
+        },
+        "views": 62361,
+        "tier": "single"
+      },
+      {
+        "name": "Shane Watson",
+        "values": [
+          31
+        ],
+        "verified": {
+          "wiki": "Shane Watson",
+          "date": "2026-12-11",
+          "key": "1ph1dmm"
+        },
+        "views": 126768,
+        "tier": "single"
+      },
+      {
+        "name": "Brendon McCullum",
+        "aliases": [
+          "Baz McCullum"
+        ],
+        "values": [
+          18
+        ],
+        "verified": {
+          "wiki": "Brendon McCullum",
+          "date": "2026-12-11",
+          "key": "95bh0c"
+        },
+        "views": 244401,
+        "tier": "single"
+      },
+      {
+        "name": "Joe Burns",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Joe Burns (cricketer)",
+          "date": "2026-12-11",
+          "key": "wof905"
+        },
+        "views": 40529,
+        "tier": "six"
+      },
+      {
+        "name": "John Hastings",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "John Hastings (cricketer)",
+          "date": "2026-12-11",
+          "key": "12umc07"
+        },
+        "views": 8664,
+        "tier": "six"
+      },
+      {
+        "name": "Travis Head",
+        "values": [
+          28
+        ],
+        "verified": {
+          "wiki": "Travis Head",
+          "date": "2026-12-11",
+          "key": "1nt35fu"
+        },
+        "views": 363367,
+        "tier": "single"
+      },
+      {
+        "name": "Dwayne Bravo",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Dwayne Bravo",
+          "date": "2026-12-11",
+          "key": "1dq87n3"
+        },
+        "views": 90512,
+        "tier": "four"
+      },
+      {
+        "name": "Colin Ingram",
+        "values": [
+          14
+        ],
+        "verified": {
+          "wiki": "Colin Ingram",
+          "date": "2026-12-11",
+          "key": "zz0574"
+        },
+        "views": 13529,
+        "tier": "four"
+      },
+      {
+        "name": "Mitchell Marsh",
+        "aliases": [
+          "Mitch Marsh"
+        ],
+        "values": [
+          20
+        ],
+        "verified": {
+          "wiki": "Mitchell Marsh",
+          "date": "2026-12-11",
+          "key": "r5srcm"
+        },
+        "views": 215432,
+        "tier": "single"
+      },
+      {
+        "name": "Tom Cooper",
+        "values": [
+          8
+        ],
+        "verified": {
+          "wiki": "Tom Cooper (cricketer)",
+          "date": "2026-12-11",
+          "key": "15lq6w7"
+        },
+        "views": 6479,
+        "tier": "six"
+      },
+      {
+        "name": "Glenn Maxwell",
+        "values": [
+          65
+        ],
+        "verified": {
+          "wiki": "Glenn Maxwell",
+          "date": "2026-12-11",
+          "key": "t4xs6l"
+        },
+        "views": 206897,
+        "tier": "single"
+      },
+      {
+        "name": "Ashton Turner",
+        "values": [
+          78
+        ],
+        "verified": {
+          "wiki": "Ashton Turner",
+          "date": "2026-12-11",
+          "key": "z75o9o"
+        },
+        "views": 43673,
+        "tier": "single"
+      },
+      {
+        "name": "Matthew Wade",
+        "aliases": [
+          "Matty Wade"
+        ],
+        "values": [
+          52
+        ],
+        "verified": {
+          "wiki": "Matthew Wade",
+          "date": "2026-12-11",
+          "key": "sxe19e"
+        },
+        "views": 55284,
+        "tier": "single"
+      },
+      {
+        "name": "Callum Ferguson",
+        "values": [
+          32
+        ],
+        "verified": {
+          "wiki": "Callum Ferguson",
+          "date": "2026-12-11",
+          "key": "fkryu6"
+        },
+        "views": 17436,
+        "tier": "two"
+      },
+      {
+        "name": "Ben McDermott",
+        "values": [
+          8
+        ],
+        "verified": {
+          "wiki": "Ben McDermott",
+          "date": "2026-12-11",
+          "key": "dm3cbn"
+        },
+        "views": 32504,
+        "tier": "four"
+      },
+      {
+        "name": "Alex Carey",
+        "wiki": "Alex Carey (cricketer)",
+        "values": [
+          16
+        ],
+        "verified": {
+          "wiki": "List of Big Bash League captains",
+          "date": "2026-12-11",
+          "key": "z000wl"
+        },
+        "views": 4291,
+        "tier": "single",
+        "override": {
+          "tier": "single",
+          "reason": "verify matched the list page (the source links a redirect), so page views are the list's, not the player's; Australia's Test wicketkeeper, widely known"
+        }
+      },
+      {
+        "name": "Daniel Hughes",
+        "values": [
+          15
+        ],
+        "verified": {
+          "wiki": "Daniel Hughes (cricketer)",
+          "date": "2026-12-11",
+          "key": "q27nne"
+        },
+        "views": 14556,
+        "tier": "four"
+      },
+      {
+        "name": "Daniel Christian",
+        "aliases": [
+          "Dan Christian"
+        ],
+        "wiki": "Dan Christian",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "List of Big Bash League captains",
+          "date": "2026-12-11",
+          "key": "1803j6y"
+        },
+        "views": 4291,
+        "tier": "two",
+        "override": {
+          "tier": "two",
+          "reason": "verify matched the list page (the source links a redirect), so page views are the list's, not the player's; well-travelled T20 all-rounder, moderately known"
+        }
+      },
+      {
+        "name": "Peter Handscomb",
+        "values": [
+          14
+        ],
+        "verified": {
+          "wiki": "Peter Handscomb",
+          "date": "2026-12-11",
+          "key": "1gtemoy"
+        },
+        "views": 27730,
+        "tier": "four"
+      },
+      {
+        "name": "Peter Siddle",
+        "values": [
+          27
+        ],
+        "verified": {
+          "wiki": "Peter Siddle",
+          "date": "2026-12-11",
+          "key": "hkbcnu"
+        },
+        "views": 113922,
+        "tier": "single"
+      },
+      {
+        "name": "Shaun Marsh",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Shaun Marsh",
+          "date": "2026-12-11",
+          "key": "udjotf"
+        },
+        "views": 93478,
+        "tier": "four"
+      },
+      {
+        "name": "Jimmy Peirson",
+        "misspellings": [
+          "Jimmy Pierson"
+        ],
+        "values": [
+          25
+        ],
+        "verified": {
+          "wiki": "Jimmy Peirson",
+          "date": "2026-12-11",
+          "key": "1rqj5er"
+        },
+        "views": 4740,
+        "tier": "four"
+      },
+      {
+        "name": "Chris Green",
+        "values": [
+          32
+        ],
+        "verified": {
+          "wiki": "Chris Green (cricketer)",
+          "date": "2026-12-11",
+          "key": "1o46irx"
+        },
+        "views": 43477,
+        "tier": "two"
+      },
+      {
+        "name": "Kane Richardson",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Kane Richardson",
+          "date": "2026-12-11",
+          "key": "1vhvsf"
+        },
+        "views": 21513,
+        "tier": "six"
+      },
+      {
+        "name": "Jason Sangha",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Jason Sangha",
+          "date": "2026-12-11",
+          "key": "svud5m"
+        },
+        "views": 20533,
+        "tier": "six"
+      },
+      {
+        "name": "Adam Zampa",
+        "values": [
+          15
+        ],
+        "verified": {
+          "wiki": "Adam Zampa",
+          "date": "2026-12-11",
+          "key": "198gd1h"
+        },
+        "views": 89444,
+        "tier": "two"
+      },
+      {
+        "name": "Usman Khawaja",
+        "values": [
+          14
+        ],
+        "verified": {
+          "wiki": "Usman Khawaja",
+          "date": "2026-12-11",
+          "key": "1a07jz4"
+        },
+        "views": 453995,
+        "tier": "single"
+      },
+      {
+        "name": "Nathan Ellis",
+        "values": [
+          30
+        ],
+        "verified": {
+          "wiki": "Nathan Ellis",
+          "date": "2026-12-11",
+          "key": "103xxmi"
+        },
+        "views": 63317,
+        "tier": "single"
+      },
+      {
+        "name": "Matthew Short",
+        "aliases": [
+          "Matt Short"
+        ],
+        "values": [
+          28
+        ],
+        "verified": {
+          "wiki": "Matthew Short",
+          "date": "2026-12-11",
+          "key": "1wssrw9"
+        },
+        "views": 120033,
+        "tier": "single"
+      },
+      {
+        "name": "Colin Munro",
+        "values": [
+          11
+        ],
+        "verified": {
+          "wiki": "Colin Munro",
+          "date": "2026-12-11",
+          "key": "huiheb"
+        },
+        "views": 27955,
+        "tier": "four"
+      },
+      {
+        "name": "Marcus Stoinis",
+        "values": [
+          20
+        ],
+        "verified": {
+          "wiki": "Marcus Stoinis",
+          "date": "2026-12-11",
+          "key": "nqurkv"
+        },
+        "views": 112282,
+        "tier": "two"
+      },
+      {
+        "name": "Aaron Hardie",
+        "values": [
+          8
+        ],
+        "verified": {
+          "wiki": "Aaron Hardie",
+          "date": "2026-12-11",
+          "key": "uazdb9"
+        },
+        "views": 36735,
+        "tier": "four"
+      },
+      {
+        "name": "Will Sutherland",
+        "values": [
+          21
+        ],
+        "verified": {
+          "wiki": "Will Sutherland",
+          "date": "2026-12-11",
+          "key": "m46uu3"
+        },
+        "views": 28802,
+        "tier": "two"
+      },
+      {
+        "name": "Nathan McSweeney",
+        "values": [
+          8
+        ],
+        "verified": {
+          "wiki": "Nathan McSweeney",
+          "date": "2026-12-11",
+          "key": "1uilhtf"
+        },
+        "views": 35932,
+        "tier": "four"
+      },
+      {
+        "name": "Mitchell Swepson",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Mitchell Swepson",
+          "date": "2026-12-11",
+          "key": "1ma32zq"
+        },
+        "views": 15002,
+        "tier": "six"
+      },
+      {
+        "name": "Alex Ross",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Alex Ross (cricketer)",
+          "date": "2026-12-11",
+          "key": "o5n3ee"
+        },
+        "views": 4636,
+        "tier": "six"
+      },
+      {
+        "name": "Xavier Bartlett",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Xavier Bartlett",
+          "date": "2026-12-11",
+          "key": "bboi8g"
+        },
+        "views": 58516,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "ipl-2025-retained-players",
+    "prompt": "Name a player retained by an IPL franchise ahead of the 2025 auction (announced October 2024)",
+    "category": "IPL 2025 retentions",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "t20",
+      "franchise",
+      "india"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_2025_Indian_Premier_League_personnel_changes"
+    ],
+    "metrics": [
+      {
+        "label": "Retention fee (crore rupees)",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 1,
+      "conditions": 0
+    },
+    "delivery": "Fast ball",
+    "decoys": [
+      "Rishabh Pant",
+      "Krunal Pandya",
+      "Harshal Patel",
+      "Nitish Rana",
+      "Shreyas Iyer",
+      "KL Rahul"
+    ],
+    "answers": [
+      {
+        "name": "Ruturaj Gaikwad",
+        "values": [
+          18
+        ],
+        "verified": {
+          "wiki": "Ruturaj Gaikwad",
+          "date": "2026-12-11",
+          "key": "kqdsn0"
+        },
+        "views": 342455,
+        "tier": "single"
+      },
+      {
+        "name": "Ravindra Jadeja",
+        "aliases": [
+          "Jaddu"
+        ],
+        "values": [
+          18
+        ],
+        "verified": {
+          "wiki": "Ravindra Jadeja",
+          "date": "2026-12-11",
+          "key": "hypp4d"
+        },
+        "views": 460111,
+        "tier": "single"
+      },
+      {
+        "name": "Matheesha Pathirana",
+        "aliases": [
+          "Pathirana"
+        ],
+        "values": [
+          13
+        ],
+        "verified": {
+          "wiki": "Matheesha Pathirana",
+          "date": "2026-12-11",
+          "key": "1sgjegd"
+        },
+        "views": 63557,
+        "tier": "four"
+      },
+      {
+        "name": "Shivam Dube",
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "Shivam Dube",
+          "date": "2026-12-11",
+          "key": "1mlisp"
+        },
+        "views": 661106,
+        "tier": "two"
+      },
+      {
+        "name": "MS Dhoni",
+        "aliases": [
+          "Mahendra Singh Dhoni"
+        ],
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "MS Dhoni",
+          "date": "2026-12-11",
+          "key": "wz384s"
+        },
+        "views": 1273132,
+        "tier": "two"
+      },
+      {
+        "name": "Axar Patel",
+        "values": [
+          16.5
+        ],
+        "verified": {
+          "wiki": "Axar Patel",
+          "date": "2026-12-11",
+          "key": "1xe2vxv"
+        },
+        "views": 290056,
+        "tier": "two"
+      },
+      {
+        "name": "Kuldeep Yadav",
+        "values": [
+          13.25
+        ],
+        "verified": {
+          "wiki": "Kuldeep Yadav",
+          "date": "2026-12-11",
+          "key": "1audjss"
+        },
+        "views": 234773,
+        "tier": "two"
+      },
+      {
+        "name": "Tristan Stubbs",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "Tristan Stubbs",
+          "date": "2026-12-11",
+          "key": "9vr6t1"
+        },
+        "views": 77044,
+        "tier": "four"
+      },
+      {
+        "name": "Abhishek Porel",
+        "wiki": "Abhishek Porel",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "List of 2025 Indian Premier League personnel changes",
+          "date": "2026-12-11",
+          "key": "1jldfc8"
+        },
+        "views": 44014,
+        "tier": "six"
+      },
+      {
+        "name": "Rashid Khan",
+        "values": [
+          18
+        ],
+        "verified": {
+          "wiki": "Rashid Khan",
+          "date": "2026-12-11",
+          "key": "h0wsyi"
+        },
+        "views": 265380,
+        "tier": "single"
+      },
+      {
+        "name": "Shubman Gill",
+        "values": [
+          16.5
+        ],
+        "verified": {
+          "wiki": "Shubman Gill",
+          "date": "2026-12-11",
+          "key": "19j7g9h"
+        },
+        "views": 1144263,
+        "tier": "single"
+      },
+      {
+        "name": "Sai Sudharsan",
+        "misspellings": [
+          "Sai Sudarshan"
+        ],
+        "values": [
+          8.5
+        ],
+        "verified": {
+          "wiki": "Sai Sudharsan",
+          "date": "2026-12-11",
+          "key": "c51kut"
+        },
+        "views": 216630,
+        "tier": "four"
+      },
+      {
+        "name": "Rahul Tewatia",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Rahul Tewatia",
+          "date": "2026-12-11",
+          "key": "anz2ia"
+        },
+        "views": 50577,
+        "tier": "six"
+      },
+      {
+        "name": "Shahrukh Khan",
+        "aliases": [
+          "M Shahrukh Khan"
+        ],
+        "wiki": "Shahrukh Khan (cricketer)",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Shahrukh Khan (cricketer)",
+          "date": "2026-12-11",
+          "key": "1lt3824"
+        },
+        "views": 41230,
+        "tier": "ootg"
+      },
+      {
+        "name": "Rinku Singh",
+        "aliases": [
+          "Rinku"
+        ],
+        "values": [
+          13
+        ],
+        "verified": {
+          "wiki": "Rinku Singh (cricketer)",
+          "date": "2026-12-11",
+          "key": "191fwdc"
+        },
+        "views": 389420,
+        "tier": "two"
+      },
+      {
+        "name": "Varun Chakravarthy",
+        "misspellings": [
+          "Varun Chakravarty"
+        ],
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "Varun Chakravarthy",
+          "date": "2026-12-11",
+          "key": "3yv38p"
+        },
+        "views": 486612,
+        "tier": "two"
+      },
+      {
+        "name": "Sunil Narine",
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "Sunil Narine",
+          "date": "2026-12-11",
+          "key": "uzszi5"
+        },
+        "views": 210002,
+        "tier": "four"
+      },
+      {
+        "name": "Andre Russell",
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "Andre Russell",
+          "date": "2026-12-11",
+          "key": "10cfs7v"
+        },
+        "views": 98494,
+        "tier": "four"
+      },
+      {
+        "name": "Ramandeep Singh",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Ramandeep Singh (cricketer)",
+          "date": "2026-12-11",
+          "key": "7nuv9"
+        },
+        "views": 61849,
+        "tier": "six"
+      },
+      {
+        "name": "Harshit Rana",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Harshit Rana",
+          "date": "2026-12-11",
+          "key": "apft0w"
+        },
+        "views": 211658,
+        "tier": "four"
+      },
+      {
+        "name": "Nicholas Pooran",
+        "values": [
+          21
+        ],
+        "verified": {
+          "wiki": "Nicholas Pooran",
+          "date": "2026-12-11",
+          "key": "h2zwh"
+        },
+        "views": 158941,
+        "tier": "two"
+      },
+      {
+        "name": "Ravi Bishnoi",
+        "values": [
+          11
+        ],
+        "verified": {
+          "wiki": "Ravi Bishnoi",
+          "date": "2026-12-11",
+          "key": "qma475"
+        },
+        "views": 111738,
+        "tier": "four"
+      },
+      {
+        "name": "Mayank Yadav",
+        "values": [
+          11
+        ],
+        "verified": {
+          "wiki": "Mayank Yadav",
+          "date": "2026-12-11",
+          "key": "x41rv3"
+        },
+        "views": 107973,
+        "tier": "four"
+      },
+      {
+        "name": "Mohsin Khan",
+        "wiki": "Mohsin Khan (Indian cricketer)",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Mohsin Khan (Indian cricketer)",
+          "date": "2026-12-11",
+          "key": "1kjd7um"
+        },
+        "views": 50438,
+        "tier": "six"
+      },
+      {
+        "name": "Ayush Badoni",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Ayush Badoni",
+          "date": "2026-12-11",
+          "key": "1pj0g7c"
+        },
+        "views": 76964,
+        "tier": "six"
+      },
+      {
+        "name": "Jasprit Bumrah",
+        "values": [
+          18
+        ],
+        "verified": {
+          "wiki": "Jasprit Bumrah",
+          "date": "2026-12-11",
+          "key": "1jphcah"
+        },
+        "views": 1003331,
+        "tier": "single"
+      },
+      {
+        "name": "Suryakumar Yadav",
+        "aliases": [
+          "SKY",
+          "Surya"
+        ],
+        "values": [
+          16.35
+        ],
+        "verified": {
+          "wiki": "Suryakumar Yadav",
+          "date": "2026-12-11",
+          "key": "128sft5"
+        },
+        "views": 852844,
+        "tier": "single"
+      },
+      {
+        "name": "Hardik Pandya",
+        "values": [
+          16.35
+        ],
+        "verified": {
+          "wiki": "Hardik Pandya",
+          "date": "2026-12-11",
+          "key": "1ruwf6h"
+        },
+        "views": 905804,
+        "tier": "single"
+      },
+      {
+        "name": "Rohit Sharma",
+        "aliases": [
+          "Hitman"
+        ],
+        "values": [
+          16.3
+        ],
+        "verified": {
+          "wiki": "Rohit Sharma",
+          "date": "2026-12-11",
+          "key": "1mlm13i"
+        },
+        "views": 1203061,
+        "tier": "single"
+      },
+      {
+        "name": "Tilak Varma",
+        "values": [
+          8
+        ],
+        "verified": {
+          "wiki": "Tilak Varma",
+          "date": "2026-12-11",
+          "key": "ti4pyz"
+        },
+        "views": 691091,
+        "tier": "two"
+      },
+      {
+        "name": "Shashank Singh",
+        "values": [
+          5.5
+        ],
+        "verified": {
+          "wiki": "Shashank Singh",
+          "date": "2026-12-11",
+          "key": "1fukd63"
+        },
+        "views": 66037,
+        "tier": "four"
+      },
+      {
+        "name": "Prabhsimran Singh",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Prabhsimran Singh",
+          "date": "2026-12-11",
+          "key": "133db5z"
+        },
+        "views": 79566,
+        "tier": "six"
+      },
+      {
+        "name": "Sanju Samson",
+        "values": [
+          18
+        ],
+        "verified": {
+          "wiki": "Sanju Samson",
+          "date": "2026-12-11",
+          "key": "17qsael"
+        },
+        "views": 1540715,
+        "tier": "single"
+      },
+      {
+        "name": "Yashasvi Jaiswal",
+        "values": [
+          18
+        ],
+        "verified": {
+          "wiki": "Yashasvi Jaiswal",
+          "date": "2026-12-11",
+          "key": "u079l0"
+        },
+        "views": 530445,
+        "tier": "single"
+      },
+      {
+        "name": "Dhruv Jurel",
+        "values": [
+          14
+        ],
+        "verified": {
+          "wiki": "Dhruv Jurel",
+          "date": "2026-12-11",
+          "key": "q06ba"
+        },
+        "views": 177182,
+        "tier": "four"
+      },
+      {
+        "name": "Riyan Parag",
+        "values": [
+          14
+        ],
+        "verified": {
+          "wiki": "Riyan Parag",
+          "date": "2026-12-11",
+          "key": "1iw2qmt"
+        },
+        "views": 271296,
+        "tier": "two"
+      },
+      {
+        "name": "Shimron Hetmyer",
+        "values": [
+          11
+        ],
+        "verified": {
+          "wiki": "Shimron Hetmyer",
+          "date": "2026-12-11",
+          "key": "1c056ad"
+        },
+        "views": 78974,
+        "tier": "four"
+      },
+      {
+        "name": "Sandeep Sharma",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Sandeep Sharma",
+          "date": "2026-12-11",
+          "key": "1muqdyv"
+        },
+        "views": 42842,
+        "tier": "six"
+      },
+      {
+        "name": "Virat Kohli",
+        "values": [
+          21
+        ],
+        "verified": {
+          "wiki": "Virat Kohli",
+          "date": "2026-12-11",
+          "key": "19mv1mm"
+        },
+        "views": 3246938,
+        "tier": "single"
+      },
+      {
+        "name": "Rajat Patidar",
+        "values": [
+          11
+        ],
+        "verified": {
+          "wiki": "Rajat Patidar",
+          "date": "2026-12-11",
+          "key": "1qz8lms"
+        },
+        "views": 688036,
+        "tier": "two"
+      },
+      {
+        "name": "Yash Dayal",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Yash Dayal",
+          "date": "2026-12-11",
+          "key": "1qrh3in"
+        },
+        "views": 58904,
+        "tier": "six"
+      },
+      {
+        "name": "Heinrich Klaasen",
+        "misspellings": [
+          "Heinrich Klassen"
+        ],
+        "values": [
+          23
+        ],
+        "verified": {
+          "wiki": "Heinrich Klaasen",
+          "date": "2026-12-11",
+          "key": "287vb8"
+        },
+        "views": 154678,
+        "tier": "two"
+      },
+      {
+        "name": "Pat Cummins",
+        "aliases": [
+          "Patrick Cummins"
+        ],
+        "values": [
+          18
+        ],
+        "verified": {
+          "wiki": "Pat Cummins",
+          "date": "2026-12-11",
+          "key": "1fvnhys"
+        },
+        "views": 365379,
+        "tier": "single"
+      },
+      {
+        "name": "Abhishek Sharma",
+        "values": [
+          14
+        ],
+        "verified": {
+          "wiki": "Abhishek Sharma",
+          "date": "2026-12-11",
+          "key": "2n8mmw"
+        },
+        "views": 993381,
+        "tier": "single"
+      },
+      {
+        "name": "Travis Head",
+        "values": [
+          14
+        ],
+        "verified": {
+          "wiki": "Travis Head",
+          "date": "2026-12-11",
+          "key": "1t1szpu"
+        },
+        "views": 363367,
+        "tier": "two"
+      },
+      {
+        "name": "Nitish Kumar Reddy",
+        "aliases": [
+          "Nitish Reddy"
+        ],
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Nitish Kumar Reddy",
+          "date": "2026-12-11",
+          "key": "coj51l"
+        },
+        "views": 210552,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "yorkshire-lancashire-captains-1980-2023",
+    "prompt": "Name a man who was appointed captain of Yorkshire or Lancashire for any season from 1980 to 2023",
+    "category": "Roses captains",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "domestic",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Yorkshire_County_Cricket_Club_captains",
+      "https://en.wikipedia.org/wiki/List_of_Lancashire_County_Cricket_Club_captains"
+    ],
+    "metrics": [
+      {
+        "label": "Seasons as captain",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Doosra",
+    "decoys": [
+      "Jonny Bairstow",
+      "David Lloyd"
+    ],
+    "answers": [
+      {
+        "name": "John Hampshire",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "John Hampshire",
+          "date": "2026-12-11",
+          "key": "160mawo"
+        },
+        "views": 4486,
+        "tier": "six"
+      },
+      {
+        "name": "Chris Old",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Chris Old",
+          "date": "2026-12-11",
+          "key": "1g8mmq"
+        },
+        "views": 14052,
+        "tier": "four"
+      },
+      {
+        "name": "Ray Illingworth",
+        "aliases": [
+          "Illy"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Ray Illingworth",
+          "date": "2026-12-11",
+          "key": "t0h9cj"
+        },
+        "views": 20620,
+        "tier": "two"
+      },
+      {
+        "name": "David Bairstow",
+        "aliases": [
+          "Bluey Bairstow"
+        ],
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "David Bairstow",
+          "date": "2026-12-11",
+          "key": "4o30sh"
+        },
+        "views": 29810,
+        "tier": "single"
+      },
+      {
+        "name": "Phil Carrick",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Phil Carrick",
+          "date": "2026-12-11",
+          "key": "xiz3vo"
+        },
+        "views": 2922,
+        "tier": "four"
+      },
+      {
+        "name": "Martyn Moxon",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Martyn Moxon",
+          "date": "2026-12-11",
+          "key": "18klcfe"
+        },
+        "views": 4933,
+        "tier": "single"
+      },
+      {
+        "name": "David Byas",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "David Byas",
+          "date": "2026-12-11",
+          "key": "r2e77d"
+        },
+        "views": 2372,
+        "tier": "two"
+      },
+      {
+        "name": "Darren Lehmann",
+        "aliases": [
+          "Boof"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Darren Lehmann",
+          "date": "2026-12-11",
+          "key": "1wqzvvb"
+        },
+        "views": 84618,
+        "tier": "two"
+      },
+      {
+        "name": "Anthony McGrath",
+        "wiki": "Anthony McGrath (cricketer)",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Anthony McGrath (cricketer)",
+          "date": "2026-12-11",
+          "key": "6bva0m"
+        },
+        "views": 1705,
+        "tier": "six"
+      },
+      {
+        "name": "Craig White",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Craig White",
+          "date": "2026-12-11",
+          "key": "zs62gr"
+        },
+        "views": 22605,
+        "tier": "single"
+      },
+      {
+        "name": "Darren Gough",
+        "aliases": [
+          "Goughie"
+        ],
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Darren Gough",
+          "date": "2026-12-11",
+          "key": "1q7xtxo"
+        },
+        "views": 63043,
+        "tier": "two"
+      },
+      {
+        "name": "Andrew Gale",
+        "values": [
+          7
+        ],
+        "verified": {
+          "wiki": "Andrew Gale",
+          "date": "2026-12-11",
+          "key": "1b8mm7c"
+        },
+        "views": 2843,
+        "tier": "two"
+      },
+      {
+        "name": "Gary Ballance",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Gary Ballance",
+          "date": "2026-12-11",
+          "key": "18x3g6b"
+        },
+        "views": 24272,
+        "tier": "two"
+      },
+      {
+        "name": "Steven Patterson",
+        "aliases": [
+          "Steve Patterson"
+        ],
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Steven Patterson",
+          "date": "2026-12-11",
+          "key": "18tuuuc"
+        },
+        "views": 1121,
+        "tier": "four"
+      },
+      {
+        "name": "Shan Masood",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Shan Masood",
+          "date": "2026-12-11",
+          "key": "19bqva9"
+        },
+        "views": 80191,
+        "tier": "single"
+      },
+      {
+        "name": "Frank Hayes",
+        "wiki": "Frank Hayes (cricketer)",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Frank Hayes (cricketer)",
+          "date": "2026-12-11",
+          "key": "1y4kh20"
+        },
+        "views": 4433,
+        "tier": "four"
+      },
+      {
+        "name": "Clive Lloyd",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Clive Lloyd",
+          "date": "2026-12-11",
+          "key": "1lryxt"
+        },
+        "views": 95200,
+        "tier": "single"
+      },
+      {
+        "name": "John Abrahams",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "John Abrahams",
+          "date": "2026-12-11",
+          "key": "5d8e5a"
+        },
+        "views": 5385,
+        "tier": "six"
+      },
+      {
+        "name": "David Hughes",
+        "wiki": "David Hughes (Lancashire cricketer)",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "David Hughes (Lancashire cricketer)",
+          "date": "2026-12-11",
+          "key": "10i3m6e"
+        },
+        "views": 2099,
+        "tier": "four"
+      },
+      {
+        "name": "Neil Fairbrother",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Neil Fairbrother",
+          "date": "2026-12-11",
+          "key": "1oz3on0"
+        },
+        "views": 11872,
+        "tier": "four"
+      },
+      {
+        "name": "Mike Watkinson",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Mike Watkinson",
+          "date": "2026-12-11",
+          "key": "ft4jgc"
+        },
+        "views": 2901,
+        "tier": "two"
+      },
+      {
+        "name": "Wasim Akram",
+        "aliases": [
+          "Wasim"
+        ],
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Wasim Akram",
+          "date": "2026-12-11",
+          "key": "je5xjo"
+        },
+        "views": 359361,
+        "tier": "two"
+      },
+      {
+        "name": "John Crawley",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "John Crawley",
+          "date": "2026-12-11",
+          "key": "oyni88"
+        },
+        "views": 15494,
+        "tier": "single"
+      },
+      {
+        "name": "Warren Hegg",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Warren Hegg",
+          "date": "2026-12-11",
+          "key": "181rims"
+        },
+        "views": 3136,
+        "tier": "four"
+      },
+      {
+        "name": "Mark Chilton",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Mark Chilton",
+          "date": "2026-12-11",
+          "key": "6mg08y"
+        },
+        "views": 2428,
+        "tier": "six"
+      },
+      {
+        "name": "Stuart Law",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Stuart Law",
+          "date": "2026-12-11",
+          "key": "1ngsojl"
+        },
+        "views": 36697,
+        "tier": "four"
+      },
+      {
+        "name": "Glen Chapple",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Glen Chapple",
+          "date": "2026-12-11",
+          "key": "jphoif"
+        },
+        "views": 8079,
+        "tier": "single"
+      },
+      {
+        "name": "Tom Smith",
+        "wiki": "Tom Smith (cricketer, born 1985)",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Tom Smith (cricketer, born 1985)",
+          "date": "2026-12-11",
+          "key": "1kn5u76"
+        },
+        "views": 1269,
+        "tier": "ootg"
+      },
+      {
+        "name": "Steven Croft",
+        "aliases": [
+          "Steve Croft"
+        ],
+        "wiki": "Steven Croft (cricketer)",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Steven Croft (cricketer)",
+          "date": "2026-12-11",
+          "key": "1rk6y5h"
+        },
+        "views": 3145,
+        "tier": "six"
+      },
+      {
+        "name": "Liam Livingstone",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Liam Livingstone",
+          "date": "2026-12-11",
+          "key": "oohn5p"
+        },
+        "views": 88093,
+        "tier": "two"
+      },
+      {
+        "name": "Dane Vilas",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Dane Vilas",
+          "date": "2026-12-11",
+          "key": "zopyn"
+        },
+        "views": 5009,
+        "tier": "single"
+      },
+      {
+        "name": "Keaton Jennings",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Keaton Jennings",
+          "date": "2026-12-11",
+          "key": "11micas"
+        },
+        "views": 17937,
+        "tier": "six"
+      }
+    ]
+  },
+  {
+    "id": "ranji-trophy-triple-centurions-to-2023-24",
+    "prompt": "Name a batter who scored a triple century in the Ranji Trophy (up to the 2023–24 season)",
+    "category": "Ranji Trophy triple hundreds",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "domestic",
+      "india"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Ranji_Trophy_triple_centuries"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Flipper",
+    "decoys": [
+      "Virat Kohli",
+      "Musheer Khan",
+      "Vijay Manjrekar",
+      "Nayan Mongia"
+    ],
+    "answers": [
+      {
+        "name": "Vijay Hazare",
+        "verified": {
+          "wiki": "Vijay Hazare",
+          "date": "2026-12-11",
+          "key": "8af299"
+        },
+        "views": 51566,
+        "tier": "two"
+      },
+      {
+        "name": "Vijay Merchant",
+        "verified": {
+          "wiki": "Vijay Merchant",
+          "date": "2026-12-11",
+          "key": "1otjf3u"
+        },
+        "views": 25418,
+        "tier": "four"
+      },
+      {
+        "name": "Gul Mohammad",
+        "verified": {
+          "wiki": "Gul Mohammad",
+          "date": "2026-12-11",
+          "key": "17l1yyz"
+        },
+        "views": 5826,
+        "tier": "four"
+      },
+      {
+        "name": "B. B. Nimbalkar",
+        "aliases": [
+          "Bhausaheb Nimbalkar"
+        ],
+        "verified": {
+          "wiki": "B. B. Nimbalkar",
+          "date": "2026-12-11",
+          "key": "1lvuxuk"
+        },
+        "views": 8108,
+        "tier": "four"
+      },
+      {
+        "name": "Ajit Wadekar",
+        "verified": {
+          "wiki": "Ajit Wadekar",
+          "date": "2026-12-11",
+          "key": "19ubloa"
+        },
+        "views": 23746,
+        "tier": "four"
+      },
+      {
+        "name": "Sunil Gavaskar",
+        "aliases": [
+          "Sunny Gavaskar"
+        ],
+        "verified": {
+          "wiki": "Sunil Gavaskar",
+          "date": "2026-12-11",
+          "key": "1s3etn"
+        },
+        "views": 323996,
+        "tier": "single"
+      },
+      {
+        "name": "Abdul Azeem",
+        "verified": {
+          "wiki": "Abdul Azeem",
+          "date": "2026-12-11",
+          "key": "4dytmj"
+        },
+        "views": 977,
+        "tier": "six"
+      },
+      {
+        "name": "Woorkeri Raman",
+        "aliases": [
+          "WV Raman"
+        ],
+        "verified": {
+          "wiki": "Woorkeri Raman",
+          "date": "2026-12-11",
+          "key": "rt8qws"
+        },
+        "views": 22580,
+        "tier": "four"
+      },
+      {
+        "name": "Arjan Kripal Singh",
+        "verified": {
+          "wiki": "Arjan Kripal Singh",
+          "date": "2026-12-11",
+          "key": "hu508b"
+        },
+        "views": 2751,
+        "tier": "six"
+      },
+      {
+        "name": "Sanjay Manjrekar",
+        "verified": {
+          "wiki": "Sanjay Manjrekar",
+          "date": "2026-12-11",
+          "key": "ux5pca"
+        },
+        "views": 56073,
+        "tier": "two"
+      },
+      {
+        "name": "M. V. Sridhar",
+        "verified": {
+          "wiki": "M. V. Sridhar",
+          "date": "2026-12-11",
+          "key": "16saba5"
+        },
+        "views": 2173,
+        "tier": "six"
+      },
+      {
+        "name": "Raman Lamba",
+        "verified": {
+          "wiki": "Raman Lamba",
+          "date": "2026-12-11",
+          "key": "aeqktz"
+        },
+        "views": 70142,
+        "tier": "two"
+      },
+      {
+        "name": "Wasim Jaffer",
+        "verified": {
+          "wiki": "Wasim Jaffer",
+          "date": "2026-12-11",
+          "key": "p7bv8k"
+        },
+        "views": 213600,
+        "tier": "single"
+      },
+      {
+        "name": "V. V. S. Laxman",
+        "verified": {
+          "wiki": "VVS Laxman",
+          "date": "2026-12-11",
+          "key": "1p63f4z"
+        },
+        "views": 169648,
+        "tier": "single"
+      },
+      {
+        "name": "Devang Gandhi",
+        "verified": {
+          "wiki": "Devang Gandhi",
+          "date": "2026-12-11",
+          "key": "1lsckh5"
+        },
+        "views": 5737,
+        "tier": "four"
+      },
+      {
+        "name": "Pankaj Dharmani",
+        "verified": {
+          "wiki": "Pankaj Dharmani",
+          "date": "2026-12-11",
+          "key": "1oiwdre"
+        },
+        "views": 5095,
+        "tier": "four"
+      },
+      {
+        "name": "Dinesh Mongia",
+        "verified": {
+          "wiki": "Dinesh Mongia",
+          "date": "2026-12-11",
+          "key": "7oy415"
+        },
+        "views": 49042,
+        "tier": "two"
+      },
+      {
+        "name": "Shiv Sunder Das",
+        "aliases": [
+          "SS Das"
+        ],
+        "verified": {
+          "wiki": "Shiv Sunder Das",
+          "date": "2026-12-11",
+          "key": "6e54h4"
+        },
+        "views": 34121,
+        "tier": "two"
+      },
+      {
+        "name": "Sreekumar Nair",
+        "verified": {
+          "wiki": "Sreekumar Nair",
+          "date": "2026-12-11",
+          "key": "jh3i6u"
+        },
+        "views": 1048,
+        "tier": "six"
+      },
+      {
+        "name": "Abhinav Mukund",
+        "verified": {
+          "wiki": "Abhinav Mukund",
+          "date": "2026-12-11",
+          "key": "u16vgc"
+        },
+        "views": 43249,
+        "tier": "two"
+      },
+      {
+        "name": "Cheteshwar Pujara",
+        "verified": {
+          "wiki": "Cheteshwar Pujara",
+          "date": "2026-12-11",
+          "key": "huu834"
+        },
+        "views": 114312,
+        "tier": "single"
+      },
+      {
+        "name": "Sunny Singh",
+        "wiki": "Sunny Singh (cricketer)",
+        "verified": {
+          "wiki": "Sunny Singh (cricketer)",
+          "date": "2026-12-11",
+          "key": "1amke0n"
+        },
+        "views": 2629,
+        "tier": "six"
+      },
+      {
+        "name": "Rohit Sharma",
+        "aliases": [
+          "Hitman"
+        ],
+        "verified": {
+          "wiki": "Rohit Sharma",
+          "date": "2026-12-11",
+          "key": "1hz2e8i"
+        },
+        "views": 1203061,
+        "tier": "single"
+      },
+      {
+        "name": "Aakash Chopra",
+        "verified": {
+          "wiki": "Aakash Chopra",
+          "date": "2026-12-11",
+          "key": "zge54x"
+        },
+        "views": 103319,
+        "tier": "single"
+      },
+      {
+        "name": "Ravindra Jadeja",
+        "aliases": [
+          "Jaddu"
+        ],
+        "verified": {
+          "wiki": "Ravindra Jadeja",
+          "date": "2026-12-11",
+          "key": "8pvzvr"
+        },
+        "views": 460111,
+        "tier": "single"
+      },
+      {
+        "name": "Kedar Jadhav",
+        "verified": {
+          "wiki": "Kedar Jadhav",
+          "date": "2026-12-11",
+          "key": "jg05z8"
+        },
+        "views": 45217,
+        "tier": "two"
+      },
+      {
+        "name": "Taruwar Kohli",
+        "verified": {
+          "wiki": "Taruwar Kohli",
+          "date": "2026-12-11",
+          "key": "1flr28i"
+        },
+        "views": 25241,
+        "tier": "four"
+      },
+      {
+        "name": "K. L. Rahul",
+        "verified": {
+          "wiki": "KL Rahul",
+          "date": "2026-12-11",
+          "key": "pkuwu8"
+        },
+        "views": 737632,
+        "tier": "single"
+      },
+      {
+        "name": "K. S. Bharat",
+        "aliases": [
+          "Srikar Bharat"
+        ],
+        "verified": {
+          "wiki": "K. S. Bharat",
+          "date": "2026-12-11",
+          "key": "rd8fgh"
+        },
+        "views": 55735,
+        "tier": "two"
+      },
+      {
+        "name": "Karun Nair",
+        "verified": {
+          "wiki": "Karun Nair",
+          "date": "2026-12-11",
+          "key": "1wo8dnq"
+        },
+        "views": 73254,
+        "tier": "single"
+      },
+      {
+        "name": "Swapnil Gugale",
+        "verified": {
+          "wiki": "Swapnil Gugale",
+          "date": "2026-12-11",
+          "key": "he7jb2"
+        },
+        "views": 2094,
+        "tier": "six"
+      },
+      {
+        "name": "Rishabh Pant",
+        "verified": {
+          "wiki": "Rishabh Pant",
+          "date": "2026-12-11",
+          "key": "rcpb7r"
+        },
+        "views": 351520,
+        "tier": "single"
+      },
+      {
+        "name": "Sagun Kamat",
+        "verified": {
+          "wiki": "Sagun Kamat",
+          "date": "2026-12-11",
+          "key": "v1eoa7"
+        },
+        "views": 350,
+        "tier": "ootg"
+      },
+      {
+        "name": "Priyank Panchal",
+        "verified": {
+          "wiki": "Priyank Panchal",
+          "date": "2026-12-11",
+          "key": "1be2mqy"
+        },
+        "views": 14483,
+        "tier": "four"
+      },
+      {
+        "name": "Samit Gohel",
+        "verified": {
+          "wiki": "Samit Gohel",
+          "date": "2026-12-11",
+          "key": "d2hw6"
+        },
+        "views": 1507,
+        "tier": "six"
+      },
+      {
+        "name": "Prashant Chopra",
+        "verified": {
+          "wiki": "Prashant Chopra",
+          "date": "2026-12-11",
+          "key": "6g58i7"
+        },
+        "views": 4202,
+        "tier": "four"
+      },
+      {
+        "name": "Hanuma Vihari",
+        "verified": {
+          "wiki": "Hanuma Vihari",
+          "date": "2026-12-11",
+          "key": "yde8ls"
+        },
+        "views": 39508,
+        "tier": "two"
+      },
+      {
+        "name": "Mayank Agarwal",
+        "verified": {
+          "wiki": "Mayank Agarwal",
+          "date": "2026-12-11",
+          "key": "1log1nl"
+        },
+        "views": 76640,
+        "tier": "single"
+      },
+      {
+        "name": "Puneet Bisht",
+        "verified": {
+          "wiki": "Puneet Bisht",
+          "date": "2026-12-11",
+          "key": "kgb8li"
+        },
+        "views": 2121,
+        "tier": "six"
+      },
+      {
+        "name": "Manoj Tiwary",
+        "wiki": "Manoj Tiwary (cricketer)",
+        "verified": {
+          "wiki": "Manoj Tiwary (cricketer)",
+          "date": "2026-12-11",
+          "key": "1bfzzur"
+        },
+        "views": 70489,
+        "tier": "two"
+      },
+      {
+        "name": "Sarfaraz Khan",
+        "wiki": "Sarfaraz Khan (cricketer)",
+        "verified": {
+          "wiki": "Sarfaraz Khan (cricketer)",
+          "date": "2026-12-11",
+          "key": "130ijjf"
+        },
+        "views": 223414,
+        "tier": "single"
+      },
+      {
+        "name": "Sakibul Gani",
+        "verified": {
+          "wiki": "Sakibul Gani",
+          "date": "2026-12-11",
+          "key": "1q12gf3"
+        },
+        "views": 38546,
+        "tier": "two"
+      },
+      {
+        "name": "Prithvi Shaw",
+        "verified": {
+          "wiki": "Prithvi Shaw",
+          "date": "2026-12-11",
+          "key": "1m7mvnk"
+        },
+        "views": 258348,
+        "tier": "single"
+      },
+      {
+        "name": "Narayan Jagadeesan",
+        "verified": {
+          "wiki": "Narayan Jagadeesan",
+          "date": "2026-12-11",
+          "key": "1g55lse"
+        },
+        "views": 32821,
+        "tier": "two"
+      },
+      {
+        "name": "Tanmay Agarwal",
+        "verified": {
+          "wiki": "Tanmay Agarwal",
+          "date": "2026-12-11",
+          "key": "1npgfcu"
+        },
+        "views": 5339,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "bpl-centurions-to-2024-25",
+    "prompt": "Name a batter who scored a century in the Bangladesh Premier League (2012 to 2024–25 seasons)",
+    "category": "BPL centurions",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "t20",
+      "franchise",
+      "bangladesh"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bangladesh_Premier_League_centuries"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Outswinger",
+    "decoys": [
+      "Steve Smith",
+      "Mustafizur Rahman",
+      "Mominul Haque",
+      "Shakib Al Hasan",
+      "Mehidy Hasan Miraz",
+      "Kusal Perera",
+      "Jordan Clark"
+    ],
+    "answers": [
+      {
+        "name": "Chris Gayle",
+        "aliases": [
+          "Universe Boss"
+        ],
+        "verified": {
+          "wiki": "Chris Gayle",
+          "date": "2026-12-11",
+          "key": "1ir6oli"
+        },
+        "views": 285641,
+        "tier": "single"
+      },
+      {
+        "name": "Dwayne Smith",
+        "verified": {
+          "wiki": "Dwayne Smith",
+          "date": "2026-12-11",
+          "key": "1co8qpw"
+        },
+        "views": 17338,
+        "tier": "four"
+      },
+      {
+        "name": "Ahmed Shehzad",
+        "verified": {
+          "wiki": "List of Bangladesh Premier League centuries",
+          "date": "2026-12-11",
+          "key": "1t8z4pp"
+        },
+        "views": 987,
+        "tier": "four",
+        "override": {
+          "tier": "four",
+          "reason": "verify matched the list page (the source links a redirect), so page views are the list's, not the player's; former Pakistan opener, fairly well known"
+        }
+      },
+      {
+        "name": "Shahriar Nafees",
+        "verified": {
+          "wiki": "Shahriar Nafees",
+          "date": "2026-12-11",
+          "key": "1978hk1"
+        },
+        "views": 5911,
+        "tier": "six"
+      },
+      {
+        "name": "Mohammad Ashraful",
+        "verified": {
+          "wiki": "Mohammad Ashraful",
+          "date": "2026-12-11",
+          "key": "1x778rl"
+        },
+        "views": 31711,
+        "tier": "two"
+      },
+      {
+        "name": "Evin Lewis",
+        "verified": {
+          "wiki": "Evin Lewis",
+          "date": "2026-12-11",
+          "key": "109llh9"
+        },
+        "views": 16210,
+        "tier": "four"
+      },
+      {
+        "name": "Sabbir Rahman",
+        "verified": {
+          "wiki": "Sabbir Rahman",
+          "date": "2026-12-11",
+          "key": "176o2p5"
+        },
+        "views": 9878,
+        "tier": "six"
+      },
+      {
+        "name": "Johnson Charles",
+        "verified": {
+          "wiki": "Johnson Charles",
+          "date": "2026-12-11",
+          "key": "1kppm1u"
+        },
+        "views": 17392,
+        "tier": "four"
+      },
+      {
+        "name": "Laurie Evans",
+        "wiki": "Laurie Evans (cricketer)",
+        "verified": {
+          "wiki": "List of Bangladesh Premier League centuries",
+          "date": "2026-12-11",
+          "key": "7leijd"
+        },
+        "views": 987,
+        "tier": "ootg"
+      },
+      {
+        "name": "Alex Hales",
+        "verified": {
+          "wiki": "Alex Hales",
+          "date": "2026-12-11",
+          "key": "1uwyrhc"
+        },
+        "views": 64167,
+        "tier": "single"
+      },
+      {
+        "name": "Rilee Rossouw",
+        "verified": {
+          "wiki": "Rilee Rossouw",
+          "date": "2026-12-11",
+          "key": "ceau6y"
+        },
+        "views": 21910,
+        "tier": "two"
+      },
+      {
+        "name": "AB de Villiers",
+        "aliases": [
+          "ABD"
+        ],
+        "verified": {
+          "wiki": "AB de Villiers",
+          "date": "2026-12-11",
+          "key": "1co1m44"
+        },
+        "views": 246276,
+        "tier": "single"
+      },
+      {
+        "name": "Tamim Iqbal",
+        "verified": {
+          "wiki": "Tamim Iqbal",
+          "date": "2026-12-11",
+          "key": "1cwwsig"
+        },
+        "views": 67894,
+        "tier": "single"
+      },
+      {
+        "name": "Andre Fletcher",
+        "verified": {
+          "wiki": "Andre Fletcher",
+          "date": "2026-12-11",
+          "key": "1t23i6"
+        },
+        "views": 14315,
+        "tier": "four"
+      },
+      {
+        "name": "Dawid Malan",
+        "verified": {
+          "wiki": "Dawid Malan",
+          "date": "2026-12-11",
+          "key": "1en4iqp"
+        },
+        "views": 61512,
+        "tier": "single"
+      },
+      {
+        "name": "Najmul Hossain Shanto",
+        "aliases": [
+          "Najmul Shanto",
+          "Najmul Hossain"
+        ],
+        "verified": {
+          "wiki": "Najmul Hossain Shanto",
+          "date": "2026-12-11",
+          "key": "vpzspy"
+        },
+        "views": 48401,
+        "tier": "two"
+      },
+      {
+        "name": "Lendl Simmons",
+        "verified": {
+          "wiki": "Lendl Simmons",
+          "date": "2026-12-11",
+          "key": "vqe1oq"
+        },
+        "views": 20778,
+        "tier": "four"
+      },
+      {
+        "name": "Faf du Plessis",
+        "aliases": [
+          "Faf"
+        ],
+        "verified": {
+          "wiki": "Faf du Plessis",
+          "date": "2026-12-11",
+          "key": "1oja155"
+        },
+        "views": 124938,
+        "tier": "single"
+      },
+      {
+        "name": "Azam Khan",
+        "wiki": "Azam Khan (cricketer, born 1998)",
+        "verified": {
+          "wiki": "Azam Khan (cricketer, born 1998)",
+          "date": "2026-12-11",
+          "key": "1xjxle5"
+        },
+        "views": 52236,
+        "tier": "two"
+      },
+      {
+        "name": "Usman Khan",
+        "wiki": "Usman Khan (cricketer)",
+        "verified": {
+          "wiki": "Usman Khan (cricketer)",
+          "date": "2026-12-11",
+          "key": "1isjd6l"
+        },
+        "views": 52949,
+        "tier": "two"
+      },
+      {
+        "name": "Iftikhar Ahmed",
+        "wiki": "Iftikhar Ahmed (cricketer)",
+        "verified": {
+          "wiki": "Iftikhar Ahmed (cricketer)",
+          "date": "2026-12-11",
+          "key": "8r8g09"
+        },
+        "views": 24951,
+        "tier": "two"
+      },
+      {
+        "name": "Towhid Hridoy",
+        "verified": {
+          "wiki": "Towhid Hridoy",
+          "date": "2026-12-11",
+          "key": "utiwyj"
+        },
+        "views": 17695,
+        "tier": "four"
+      },
+      {
+        "name": "Will Jacks",
+        "verified": {
+          "wiki": "Will Jacks",
+          "date": "2026-12-11",
+          "key": "uy6v71"
+        },
+        "views": 189578,
+        "tier": "single"
+      },
+      {
+        "name": "Tanzid Hasan",
+        "verified": {
+          "wiki": "Tanzid Hasan",
+          "date": "2026-12-11",
+          "key": "pkg5x0"
+        },
+        "views": 39638,
+        "tier": "two"
+      },
+      {
+        "name": "Thisara Perera",
+        "verified": {
+          "wiki": "Thisara Perera",
+          "date": "2026-12-11",
+          "key": "8lhdno"
+        },
+        "views": 21163,
+        "tier": "two"
+      },
+      {
+        "name": "Litton Das",
+        "aliases": [
+          "Liton Das"
+        ],
+        "verified": {
+          "wiki": "Litton Das",
+          "date": "2026-12-11",
+          "key": "6b3101"
+        },
+        "views": 141643,
+        "tier": "single"
+      },
+      {
+        "name": "Graham Clark",
+        "wiki": "Graham Clark (English cricketer)",
+        "verified": {
+          "wiki": "Graham Clark (English cricketer)",
+          "date": "2026-12-11",
+          "key": "19ondph"
+        },
+        "views": 3454,
+        "tier": "six"
+      },
+      {
+        "name": "Anamul Haque",
+        "verified": {
+          "wiki": "Anamul Haque",
+          "date": "2026-12-11",
+          "key": "14eh5lt"
+        },
+        "views": 5236,
+        "tier": "six"
+      },
+      {
+        "name": "Mohammad Naim",
+        "aliases": [
+          "Naim Sheikh",
+          "Mohammad Naim Sheikh"
+        ],
+        "verified": {
+          "wiki": "Mohammad Naim",
+          "date": "2026-12-11",
+          "key": "ypueo"
+        },
+        "views": 5941,
+        "tier": "six"
+      }
+    ]
+  }
+]

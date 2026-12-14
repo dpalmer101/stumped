@@ -119,6 +119,7 @@ const questions = pool.map((q) => {
     prompt: q.prompt,
     category: q.category,
     answerType: q.answerType,
+    source: q.cricsheet ? "Cricsheet" : "Wikipedia",
     difficulty: r?.score ?? null,
     band: band(r?.score),
     recency: r?.factors.recency ?? null,

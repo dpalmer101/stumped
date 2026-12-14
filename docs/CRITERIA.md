@@ -60,7 +60,7 @@ Items marked 🤖 must be enforced by an automated test.
 
 Follow [CONTENT.md](CONTENT.md): write → verify → rank → schedule.
 
-- [ ] Every answer is verified by `content:verify` (stored `verified`), never by hand: against English Wikipedia, or for a question with a `cricsheet` query, as exactly the players the query finds in Cricsheet data, each with a Wikipedia article.
+- [ ] Every answer is verified by `content:verify` (stored `verified`), never by hand: against English Wikipedia, or for a question with a `cricsheet` query, as exactly the players the query finds in Cricsheet data, each with a Wikipedia article. The one exception is a right answer missing from Cricsheet (Afghanistan's matches), added with `missingFromCricsheet` giving its figure and a source.
 - [ ] Every tier comes from `content:rank` (page views plus question-specific metrics); manual overrides need a written reason.
 - [ ] Every day passes the variety rules: unique categories, one question per answer type (players up to two), ≤ 2 general-knowledge, ≤ 3 of one format, at least one question beyond men's international cricket.
 - [ ] From day 5, no two questions on a day share a country tag, except that England may have two. 🤖

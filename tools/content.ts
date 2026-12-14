@@ -364,7 +364,12 @@ function teamTitles(cricsheetName: string, q: NonNullable<Question["cricsheet"]>
         `${name} Women`,
         `${name} women's cricket team`,
       ]
-    : [`${name} County Cricket Club`, `${name} (cricket team)`, `${name} cricket team`, name];
+    : [
+        `${name} County Cricket Club`,
+        `${name} (cricket team)`,
+        `${name} cricket team`,
+        name,
+      ];
   if (q.teamType === "international") return national;
   return q.teamType === "club" ? club : [...national, ...club];
 }
@@ -399,7 +404,7 @@ async function verifyCricsheet(q: Question): Promise<number> {
   const query = q.cricsheet as NonNullable<Question["cricsheet"]>;
   const problems = queryProblems(query);
   const result = queryAnswers(query);
-  const listed = new Set(q.answers.map((a) => a.cricsheet));
+  const listed = new Set(q.answers.map((a) => (a.missingFromCricsheet ? a.name : a.cricsheet)));
   for (const id of result.keys()) {
     if (!listed.has(id))
       problems.push(
@@ -413,11 +418,23 @@ async function verifyCricsheet(q: Question): Promise<number> {
     query.by === "team"
       ? await cricketTitles([...resolved.values()].filter((r) => !r.missing).map((r) => r.title))
       : undefined;
+  // A hand-added answer must still meet the query, by its own figure.
+  const qualifyProblem = (a: Answer) => {
+    if (!a.missingFromCricsheet)
+      return a.cricsheet && result.has(a.cricsheet)
+        ? null
+        : "doesn't qualify in the Cricsheet data";
+    if (result.has(a.name)) return "is now in the Cricsheet data: drop missingFromCricsheet";
+    if (q.metrics?.length === 1 && !((a.values?.[0] ?? Number.NaN) >= query.min))
+      return `has a hand-set figure under ${query.min}`;
+    return null;
+  };
   const queryOk = !problems.length;
   for (const a of q.answers) {
     const r = resolved.get(title(a));
-    if (!a.cricsheet || !result.has(a.cricsheet)) {
-      problems.push(`"${a.name}" doesn't qualify in the Cricsheet data`);
+    const unqualified = qualifyProblem(a);
+    if (unqualified) {
+      problems.push(`"${a.name}" ${unqualified}`);
     } else if (!r || r.missing || r.disambiguation || (cricket && !cricket.has(r.title))) {
       problems.push(
         `"${a.name}" has no Wikipedia cricket article to rank by: set "wiki" or drop it`,
@@ -442,10 +459,12 @@ async function cricsheetAnswers() {
     if (!q.cricsheet) continue;
     for (const p of queryProblems(q.cricsheet)) console.log(`  ! ${q.id}: ${p}`);
     const result = queryAnswers(q.cricsheet);
-    const kept = q.answers.filter((a) => a.cricsheet && result.has(a.cricsheet));
+    const kept = q.answers.filter(
+      (a) => a.missingFromCricsheet || (a.cricsheet && result.has(a.cricsheet)),
+    );
     for (const a of q.answers.filter((x) => !kept.includes(x)))
       console.log(`  - ${q.id}: dropped "${a.name}" (doesn't qualify)`);
-    const have = new Set(kept.map((a) => a.cricsheet));
+    const have = new Set(kept.map((a) => (a.missingFromCricsheet ? a.name : a.cricsheet)));
     const fresh = [...result.keys()].filter((id) => !have.has(id));
     const byTeam = q.cricsheet.by === "team";
     const articles = byTeam
@@ -474,9 +493,10 @@ async function cricsheetAnswers() {
         console.log(`  ! ${q.id}: ${ids.join(", ")} are all ${w}: map old names with "renamed"`);
     q.answers = [...kept, ...added];
     // Only a single metric can be the query's stat; others are filled by hand.
-    if (q.metrics?.length === 1)
-      for (const a of q.answers) a.values = [result.get(a.cricsheet ?? "") ?? 0];
-    else if (q.metrics?.length)
+    if (q.metrics?.length === 1) {
+      for (const a of q.answers)
+        if (!a.missingFromCricsheet) a.values = [result.get(a.cricsheet ?? "") ?? 0];
+    } else if (q.metrics?.length)
       console.log(`  ! ${q.id}: several metrics, so values left as they are`);
     console.log(`✓ ${q.id}: ${q.answers.length} answers (${added.length} new)`);
     writeJson(pf.file, pf.questions);

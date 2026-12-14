@@ -52,8 +52,17 @@ export function validateQuestion(q: Question): string[] {
     if (byTeam && !c.teamType) at("cricsheet by team needs teamType");
     if (byTeam ? !["country", "team", "county"].includes(q.answerType) : q.answerType !== "player")
       at(`cricsheet by ${byTeam ? "team" : "player"} doesn't suit answerType ${q.answerType}`);
-    for (const a of q.answers ?? [])
-      if (!a.cricsheet) at(`"${a.name}" needs its Cricsheet id (run npm run content:cricsheet)`);
+    for (const a of q.answers ?? []) {
+      if (a.missingFromCricsheet !== undefined) {
+        // Player questions accept Cricsheet's figures as they are (docs/CONTENT.md).
+        if (!byTeam) at(`"${a.name}": missingFromCricsheet is only for team questions`);
+        else if (a.cricsheet)
+          at(`"${a.name}" has a Cricsheet id, so can't be missingFromCricsheet`);
+        else if (!a.missingFromCricsheet.trim())
+          at(`"${a.name}" missingFromCricsheet needs a reason`);
+      } else if (!a.cricsheet)
+        at(`"${a.name}" needs its Cricsheet id (run npm run content:cricsheet)`);
+    }
   }
   if (!q.tags?.length) at("needs tags");
   for (const tag of q.tags ?? [])
@@ -175,5 +184,7 @@ export function verificationKey(q: Question, a: Answer): string {
   const checked: unknown[] = [a.name, a.aliases ?? [], a.wiki ?? null, q.sources];
   // Added only when present, so questions without a query keep their keys.
   if (q.cricsheet) checked.push(q.cricsheet, a.cricsheet ?? null);
+  // A hand-set figure is part of what was checked.
+  if (a.missingFromCricsheet) checked.push(a.missingFromCricsheet, a.values ?? null);
   return hash(JSON.stringify(checked)).toString(36);
 }

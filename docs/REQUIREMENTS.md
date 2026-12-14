@@ -307,3 +307,4 @@ the anonymous counts in §1.
 - 2026-12-14: New question batches lean international: about two-thirds international, the rest domestic and franchise with only a few from any one league.
 - 2026-12-14: Question prompts are kept simple: one idea, at most 20 words, no caveats in brackets or long "or" lists. Edge cases are accepted as answers or designed out, not spelled out in the prompt.
 - 2026-12-14: How to play includes "Questions are checked against Wikipedia and Cricsheet", both linked, which credits Cricsheet as its data licence requires.
+- 2026-12-14: Country and team questions from Cricsheet include Afghanistan, or a team that only qualifies through a match against it, where it really qualifies. Cricsheet has no Afghanistan matches, so those answers are added by hand with their figure and a source.

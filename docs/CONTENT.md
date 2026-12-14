@@ -199,10 +199,14 @@ credited in the game: How to play links to it.
 Limits:
 
 - **Afghanistan.** Cricsheet leaves out every match involving Afghanistan (and the Afghanistan
-  Premier League). We accept that: a Cricsheet question's answers are the figures in Cricsheet's
-  data, without those matches.
+  Premier League). For player questions we accept that: the answers are the figures in
+  Cricsheet's data, without those matches. A country or team question must not mark a right
+  answer wrong, so check whether Afghanistan, or a team that played it, qualifies. Add each
+  one by hand with `missingFromCricsheet` (its figure and a source) and its `values`; the fill
+  keeps it. Drop the question if you can't confirm the figure.
 - **Coverage.** Men's Tests are complete from about 2006, ODIs from about 2003, T20Is and the
-  big leagues throughout; women's internationals from 2009. Don't bound a query earlier.
+  big leagues throughout; women's internationals from about 2019 (the 2017 ODI World Cup and the 2018 T20 World Cup
+  are complete; earlier World Cups and bilaterals are patchy). Don't bound a query earlier.
 - **Associates.** Open T20I lists fill up with associate players; limit `teams` for a fair
   question.
 

@@ -84,6 +84,11 @@ export interface Answer {
   override?: { tier: Tier; reason: string };
   /** Cricsheet person identifier (or team name), for answers of a question with a `cricsheet` query. */
   cricsheet?: string;
+  /**
+   * Why a right answer is missing from Cricsheet's data, with a source for its figure (Cricsheet
+   * has no Afghanistan matches). Kept by the fill, checked against Wikipedia like any answer.
+   */
+  missingFromCricsheet?: string;
 }
 
 export const CRICSHEET_STATS = [

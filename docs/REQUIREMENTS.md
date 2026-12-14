@@ -97,7 +97,10 @@ Run out, Hit wicket.
 
 - Shown as **runs/wickets**, e.g. `27/2`, plus balls faced (always 6, one over).
 - The scorecard lists each ball: question, answer given (or dismissal), tier, runs, misses.
-- Only after ball 6 is the full answer list for every question revealed, grouped by tier.
+- Only after ball 6 is the full answer list for every question revealed, grouped by tier, one ball
+  at a time: the ‹ › buttons page between balls, and so do swiping left or right (a finger on a
+  phone, two fingers on a trackpad) and the left and right arrow keys. On the first and last ball,
+  the button that would lead nowhere is hidden.
 
 ## 7. Answer matching
 
@@ -299,3 +302,4 @@ the anonymous counts in §1.
 - 2026-12-07: England may have two questions a day (other countries still one), as the quiz leans towards English cricket. Days 17 on were re-dealt with the rule, running to day 29.
 - 2026-12-08: The home screen scenes come after 30 seconds instead of a minute, and every 30 seconds after.
 - 2026-12-08: In winter (December to February) a screen left alone for a minute freezes over until the player taps to smash the ice (§9). No What's new item: it finds the player.
+- 2026-12-14: On the answers screen, swiping left or right (touch or trackpad) and the arrow keys move between balls, as the ‹ › buttons do; on the first and last ball the button that leads nowhere is hidden, not greyed out (§6).

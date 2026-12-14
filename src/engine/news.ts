@@ -15,6 +15,11 @@ export const NEWS: readonly NewsItem[] = [
     title: "Deliveries",
     body: "Every ball now has a delivery. A <b>fast ball</b> gives you 15 seconds, a <b>slower ball</b> 25. Anything else? Same 20 seconds.",
   },
+  {
+    id: "swipe-answers",
+    title: "Swipe the answers",
+    body: "After your over, swipe left or right on the answers to flick between balls. The arrow keys work too.",
+  },
 ];
 
 /** A player back after a long break sees only the latest this many. */

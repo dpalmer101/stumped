@@ -15,6 +15,8 @@
 html {
   /* No double-tap zoom, and no pinch-zoom in browsers that honour touch-action (Chrome, Android). */
   touch-action: pan-x pan-y;
+  /* A sideways swipe pages the answers, not the browser's history. */
+  overscroll-behavior-x: none;
 }
 html,
 body {
@@ -895,6 +897,10 @@ td .tt {
 .pager .btn {
   padding: 4px 14px;
   font-size: 18px;
+}
+/* Hidden rather than gone, so the ball number stays centred. */
+.pager .btn:disabled {
+  visibility: hidden;
 }
 .aq {
   margin: 4px 0 12px;

@@ -35,6 +35,8 @@ Items marked 🤖 must be enforced by an automated test.
 - [ ] Innings total shown as runs/wickets after ball 6. 🤖
 - [ ] All 6 balls are always played; an out never ends the innings. 🤖
 - [ ] No answer other than the player's own is shown until all 6 balls are done. 🤖
+- [ ] On the answers screen, a sideways swipe (touch, or two fingers on a trackpad: one page per swipe) and the left/right arrow keys page between balls, left swipe for the next; scrolling or a short drag doesn't. 🤖
+- [ ] On the answers screen, ‹ is hidden on the first ball and › on the last. 🤖
 - [ ] Dismissal is deterministic for (puzzle, ball). 🤖
 - [ ] A finished puzzle can't be replayed on its day except from the archive; reopening or reloading shows the scorecard until the next day. 🤖
 - [ ] The archive lists every day so far with the player's score; a day's first finished play counts in stats but not streaks, and replays never change it. 🤖

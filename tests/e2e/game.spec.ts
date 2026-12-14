@@ -75,7 +75,70 @@ test("plays a full innings, then shows only the scorecard until tomorrow", async
   await expect(page.getByRole("heading", { name: first.prompt })).toBeVisible();
   await expect(page.getByText(ootg(first), { exact: true })).toBeVisible();
   await expect(page.locator(".mine")).toContainText(single(first));
+  await expect(page.getByRole("button", { name: "Previous ball" })).toBeHidden();
+  await expect(page.getByRole("button", { name: "Next ball" })).toBeVisible();
+
+  const second = dayOne[1] as Question;
+  await swipe(page, -150, 10);
+  await expect(page.getByRole("heading", { name: second.prompt })).toBeVisible();
+  // Scrolling down the list doesn't turn the page.
+  await swipe(page, -80, 200);
+  await expect(page.getByRole("heading", { name: second.prompt })).toBeVisible();
+  await swipe(page, 150, 0);
+  await expect(page.getByRole("heading", { name: first.prompt })).toBeVisible();
+  // Nothing before the first ball.
+  await swipe(page, 150, 0);
+  await expect(page.getByRole("heading", { name: first.prompt })).toBeVisible();
+  // Nor a swipe on something laid over the screen, like the winter ice.
+  await swipe(page, -150, 0, "body");
+  await expect(page.getByRole("heading", { name: first.prompt })).toBeVisible();
+
+  await page.keyboard.press("ArrowRight");
+  await expect(page.getByRole("heading", { name: second.prompt })).toBeVisible();
+  await page.keyboard.press("ArrowLeft");
+  await expect(page.getByRole("heading", { name: first.prompt })).toBeVisible();
+
+  // Scrolling with two fingers doesn't turn the page, and Cmd/Alt + arrow are left to the browser.
+  await page.evaluate(() => {
+    const e = new WheelEvent("wheel", { deltaX: 20, deltaY: 300, bubbles: true });
+    document.querySelector("main")?.dispatchEvent(e);
+  });
+  await page.keyboard.press("Alt+ArrowRight");
+  await expect(page.getByRole("heading", { name: first.prompt })).toBeVisible();
+
+  // A trackpad swipe keeps sending wheel events as it coasts, but turns only one page.
+  await page.evaluate(async () => {
+    const main = document.querySelector("main");
+    for (let i = 0; i < 30; i++) {
+      main?.dispatchEvent(new WheelEvent("wheel", { deltaX: 20, bubbles: true, cancelable: true }));
+      await new Promise((r) => setTimeout(r, 16));
+    }
+  });
+  await expect(page.getByRole("heading", { name: second.prompt })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Previous ball" })).toBeVisible();
+  for (let i = 0; i < 4; i++) await page.keyboard.press("ArrowRight");
+  await expect(page.getByRole("heading", { name: (dayOne[5] as Question).prompt })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Next ball" })).toBeHidden();
 });
+
+/** A quick one-finger drag by (dx, dy). */
+async function swipe(page: Page, dx: number, dy: number, on = "main") {
+  await page.evaluate(
+    ([dx, dy, on]) => {
+      // WebKit can't build a Touch in a page, so fake just the fields the handler reads.
+      const fire = (type: string, x: number, y: number, down: boolean) => {
+        const e = new Event(type, { bubbles: true, cancelable: true });
+        const touch = [{ clientX: x, clientY: y }];
+        Object.defineProperty(e, "touches", { value: down ? touch : [] });
+        Object.defineProperty(e, "changedTouches", { value: touch });
+        document.querySelector(on as string)?.dispatchEvent(e);
+      };
+      fire("touchstart", 200, 300, true);
+      fire("touchend", 200 + Number(dx), 300 + Number(dy), false);
+    },
+    [dx, dy, on] as const,
+  );
+}
 
 test("timer running out is OUT; no guesses is Timed out", async ({ context }) => {
   const page = await open(context, LAUNCH);

@@ -27,6 +27,7 @@ import {
   recordInnings,
   type Stats,
 } from "../engine/stats";
+import { swipeStep, WheelSwipe } from "../engine/swipe";
 import {
   BALL_MS,
   BALLS_PER_INNINGS,
@@ -232,6 +233,9 @@ export class App {
   /** Index of a finished ball whose result panel is on screen. */
   private showing: number | null = null;
   private answersIndex = 0;
+  /** Where and when a one-finger touch on the answers screen began. */
+  private swipeStart: { x: number; y: number; t: number } | null = null;
+  private readonly wheelSwipe = new WheelSwipe();
   private busy = false;
   private pitch: Pitch | null = null;
   private raf = 0;
@@ -316,6 +320,15 @@ export class App {
     root.addEventListener("click", (e) => this.onClick(e));
     root.addEventListener("submit", (e) => this.onSubmit(e));
     document.addEventListener("keydown", (e) => {
+      if (
+        (e.key === "ArrowLeft" || e.key === "ArrowRight") &&
+        !(e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) &&
+        // With nothing focused, keys come from the body.
+        this.onAnswers(e.target === document.body ? this.root : e.target)
+      ) {
+        e.preventDefault();
+        return this.pageAnswers(e.key === "ArrowLeft" ? -1 : 1);
+      }
       if (e.key !== "Escape") return;
       if (this.root.querySelector('[data-act="news-close"]')) this.closeNews();
       else if (this.root.querySelector(".sheet")) this.closeHelp();
@@ -347,6 +360,39 @@ export class App {
           e.preventDefault();
       },
       { passive: false },
+    );
+    document.addEventListener(
+      "touchstart",
+      (e) => {
+        const t = e.touches.length === 1 ? e.touches[0] : undefined;
+        // Not on an overlay outside the screen (the winter ice), nor a pan while zoomed in.
+        const ok = this.onAnswers(e.target) && (window.visualViewport?.scale ?? 1) <= 1;
+        this.swipeStart = ok && t ? { x: t.clientX, y: t.clientY, t: e.timeStamp } : null;
+      },
+      { passive: true },
+    );
+    document.addEventListener("touchend", (e) => {
+      const start = this.swipeStart;
+      const t = e.changedTouches[0];
+      this.swipeStart = null;
+      // A second finger joining makes it a pinch, which touchstart already cleared.
+      if (!start || !t || e.touches.length > 0 || this.view !== "answers") return;
+      const step = swipeStep(t.clientX - start.x, t.clientY - start.y, e.timeStamp - start.t);
+      if (step) this.pageAnswers(step);
+    });
+    document.addEventListener("touchcancel", () => {
+      this.swipeStart = null;
+    });
+    document.addEventListener(
+      "wheel",
+      (e) => {
+        if (!this.onAnswers(e.target) || e.ctrlKey) return;
+        // Firefox reports lines, not pixels: a notch is 3, which has to clear WHEEL_MIN_PX.
+        const px = e.deltaMode === WheelEvent.DOM_DELTA_LINE ? 20 : 1;
+        const step = this.wheelSwipe.feed(e.deltaX * px, e.deltaY * px, e.timeStamp);
+        if (step) this.pageAnswers(step);
+      },
+      { passive: true },
     );
     window.addEventListener("beforeinstallprompt", (e) => {
       e.preventDefault();
@@ -1333,6 +1379,18 @@ export class App {
     );
   }
 
+  /** Whether an input event belongs to the answers screen, not to anything laid over it like the winter ice. */
+  private onAnswers(target: EventTarget | null) {
+    return this.view === "answers" && !this.freeze.frozen && this.root.contains(target as Node);
+  }
+
+  private pageAnswers(step: number) {
+    const index = Math.min(BALLS_PER_INNINGS - 1, Math.max(0, this.answersIndex + step));
+    if (index === this.answersIndex) return;
+    this.answersIndex = index;
+    this.render();
+  }
+
   private answersHtml() {
     const ball = this.innings.balls[this.answersIndex] as Ball;
     const q = this.question(ball);
@@ -1572,12 +1630,14 @@ export class App {
         this.view = "answers";
         return this.render();
       case "prev":
-      case "nextq":
-        this.answersIndex = Math.min(
-          BALLS_PER_INNINGS - 1,
-          Math.max(0, this.answersIndex + (act === "prev" ? -1 : 1)),
-        );
-        return this.render();
+      case "nextq": {
+        this.pageAnswers(act === "prev" ? -1 : 1);
+        // The redraw drops focus; keep it on the pager, on the other button once this one hides.
+        const pager = [`[data-act="${act}"]`, '[data-act="prev"]', '[data-act="nextq"]']
+          .map((s) => this.root.querySelector<HTMLButtonElement>(s))
+          .find((b) => b && !b.disabled);
+        return pager?.focus({ preventScroll: true });
+      }
       case "archive":
         this.view = "archive";
         return this.render();

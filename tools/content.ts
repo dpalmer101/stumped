@@ -367,6 +367,7 @@ function teamTitles(cricsheetName: string, q: NonNullable<Question["cricsheet"]>
     : [
         `${name} County Cricket Club`,
         `${name} (cricket team)`,
+        `${name} (cricket)`,
         `${name} cricket team`,
         name,
       ];

@@ -206,6 +206,26 @@ Limits:
 - **Associates.** Open T20I lists fill up with associate players; limit `teams` for a fair
   question.
 
+### Simplify
+
+Players read the prompt against a 20-second clock, so a long prompt full of caveats confuses more
+than it protects. After drafting, cut each prompt down to one idea:
+
+- **One subject, one condition, one period.** "Name a bowler who took 40 or more County
+  Championship wickets in 2025." Aim for 15 words or fewer; 20 is the limit.
+- **No bracketed caveats or "except" clauses.** If an edge case needs a caveat, accept it as an
+  answer instead (a generous closed set beats a fussy prompt), or narrow the question so the edge
+  case can't arise.
+- **No long "or" lists.** Name one competition, or the family ("a men's T20 franchise league");
+  never list five. Put the detail in `category` or `sources`, not the prompt.
+- **Change the question rather than patch it.** If it only works with three qualifiers, pick a
+  simpler scope (one season, one format, one country) and let the answer list do the work.
+- A bracketed period, "(1988–2026)", is fine.
+
+`npm run content:prompts -- <ids|batch>` lists prompts that are long, bracketed, full of "or"s or
+lists, or that carry "except"-style caveats. Every new question passes it; if one truly can't, say
+why in the batch report.
+
 ### Spellings
 
 Players type fast under a 15–25 second clock, so each answer needs the forms people really type.

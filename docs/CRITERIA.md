@@ -72,6 +72,7 @@ Follow [CONTENT.md](CONTENT.md): write → verify → rank → schedule.
 - [ ] Every answer list is **complete**: any correct answer a player could give is accepted (otherwise a right answer counts as a miss). Prefer closed sets of 20–60 answers (at least 16 for county questions; easy questions up to about 110 from a complete list); bound time-sensitive sets by date.
 - [ ] No duplicate answers or aliases within a question after normalisation.
 - [ ] Nearly every question has a few answers a UK fan of county and international cricket since the mid-1990s would know, or answers guessable from geography; teams named after a place accept the place name.
+- [ ] Every new question's prompt is simple: one idea, at most 20 words, no bracketed caveats, "except" clauses or long "or" lists (`content:prompts` lists nothing; CONTENT.md, Simplify).
 - [ ] Every question has `id`, `prompt`, `category`, `answerType`, `tags` and English Wikipedia `sources`; time-sensitive prompts are bounded by date.
 - [ ] Every question has the writer's difficulty `rating` (recency, breadth and conditions, each 0–2), so the content tools can score it 1–10. 🤖
 - [ ] Every question has a `delivery` from its difficulty band (CONTENT.md, Deliveries); each delivery has one name in one band. Questions not on a started day have a delivery from their current band. 🤖

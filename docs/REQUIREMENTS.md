@@ -305,3 +305,4 @@ the anonymous counts in §1.
 - 2026-12-14: On the answers screen, swiping left or right (touch or trackpad) and the arrow keys move between balls, as the ‹ › buttons do; on the first and last ball the button that leads nowhere is hidden, not greyed out (§6).
 - 2026-12-14: Stats questions (players reaching a figure in a competition or period) can take their answers from Cricsheet ball-by-ball data, checked by re-running the question's query; answers still need a Wikipedia article. Cricsheet must be credited in the game before such a question is scheduled.
 - 2026-12-14: New question batches lean international: about two-thirds international, the rest domestic and franchise with only a few from any one league.
+- 2026-12-14: Question prompts are kept simple: one idea, at most 20 words, no caveats in brackets or long "or" lists. Edge cases are accepted as answers or designed out, not spelled out in the prompt.

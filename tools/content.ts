@@ -22,6 +22,7 @@ import {
 } from "./cricsheet";
 import { checkPushed, lock } from "./days";
 import { draft } from "./draft";
+import { promptIssues } from "./prompts";
 import { API, getJson, parsePage, titleFromUrl } from "./wiki";
 
 const DATA = "src/data";
@@ -301,6 +302,20 @@ async function verify() {
   }
   console.log(failures ? `\n${failures} answers need attention.` : "\nAll answers verified.");
   if (failures) process.exitCode = 1;
+}
+
+/** Lists prompts to simplify: long, bracketed caveats, several "or"s, long lists. */
+function prompts() {
+  let n = 0;
+  for (const { q } of selected()) {
+    const issues = promptIssues(q.prompt);
+    if (!issues.length) continue;
+    n++;
+    console.log(`${q.id}: ${issues.join(", ")}\n    ${q.prompt}`);
+  }
+  console.log(
+    n ? `\n${n} prompt(s) to simplify (docs/CONTENT.md, Simplify).` : "All prompts are simple.",
+  );
 }
 
 /** Of these article titles, those in a category with "cricket" in its name. */
@@ -735,6 +750,7 @@ const run: Record<string, () => unknown> = {
   difficulty: difficultyReport,
   deliveries,
   cricsheet: cricsheetAnswers,
+  prompts,
   "cricsheet-fetch": fetchCricsheet,
   lock: () => lock(),
   "check-pushed": () => checkPushed(process.argv[3] || undefined),
@@ -742,7 +758,7 @@ const run: Record<string, () => unknown> = {
 const fn = command ? run[command] : undefined;
 if (!fn) {
   console.log(
-    "Usage: tsx tools/content.ts <draft ID URL…|gaps|import FILE|cricsheet-fetch|cricsheet [ids]|verify [ids]|rank [ids]|report [ids]|difficulty|deliveries|spellings [ids]|schedule [--days=N]|lock|check-pushed [url]>",
+    "Usage: tsx tools/content.ts <draft ID URL…|gaps|import FILE|cricsheet-fetch|cricsheet [ids]|prompts [ids]|verify [ids]|rank [ids]|report [ids]|difficulty|deliveries|spellings [ids]|schedule [--days=N]|lock|check-pushed [url]>",
   );
   process.exitCode = 1;
 } else {

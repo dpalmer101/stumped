@@ -156,7 +156,7 @@ For "players who reached a figure" questions (15+ wickets in IPL 2025, 100+ IPL 
 average of 35+ in 2025), the answers can come from [Cricsheet](https://cricsheet.org)'s
 ball-by-ball data instead of a Wikipedia list. Cricsheet data is under the
 [Open Data Commons Attribution License](https://cricsheet.org/licensing/): Cricsheet must be
-credited in the game before a Cricsheet question is scheduled.
+credited in the game: How to play links to it.
 
 1. `npm run content:cricsheet-fetch` downloads every match and the people register into
    `.cache/cricsheet` and indexes them (a few minutes; re-run to pick up new matches).

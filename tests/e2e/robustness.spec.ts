@@ -224,6 +224,15 @@ test("first visit shows How to play once, never What's new; it can be reopened f
   const sheet = page.getByRole("dialog", { name: "How to play" });
   await expect(sheet).toBeVisible();
   await expect(sheet).toContainText("first right answer ends the ball");
+  await expect(sheet).toContainText("Questions are checked against Wikipedia and Cricsheet");
+  await expect(sheet.getByRole("link", { name: "Wikipedia" })).toHaveAttribute(
+    "href",
+    "https://en.wikipedia.org",
+  );
+  await expect(sheet.getByRole("link", { name: "Cricsheet" })).toHaveAttribute(
+    "href",
+    "https://cricsheet.org",
+  );
   await expect(sheet.locator(".tier")).toHaveText([
     "Single",
     "Two",

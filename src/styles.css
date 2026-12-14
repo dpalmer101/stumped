@@ -1348,9 +1348,14 @@ html:has(.sheet-backdrop) body {
   margin: 12px 0 0;
   font-size: 16px;
 }
-.sheet .privacy {
+.sheet .privacy,
+.sheet .credit {
   font-size: 12px;
   color: var(--muted);
+}
+/* Cricsheet's data licence (ODC-By) needs this credit. */
+.sheet .credit a {
+  color: inherit;
 }
 
 /* Easter egg: a duck for a total of nought waddles back and forth along the bottom of the total. */

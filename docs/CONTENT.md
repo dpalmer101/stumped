@@ -29,8 +29,8 @@ counties), with place names accepted (see Spellings).
 **Mix:** about two-thirds of each batch of new questions is international cricket (men's or
 women's: Tests, ODIs, T20Is, World Cups, records). Domestic and franchise questions are welcome but
 make up the other third, with no more than a few from any one league (the IPL included). For
-international stats, Wikipedia's records lists come first for men's ODIs and T20Is; Cricsheet suits
-women's internationals and men's Tests for teams that didn't play Afghanistan in the period.
+international stats, use Wikipedia's records lists where one fits the question, and Cricsheet for
+the rest.
 
 Questions live in `src/data/questions/*.json` as a flat pool. Older day-grouped files can be
 converted with `npm run content:import -- <file>`. A question:
@@ -188,11 +188,9 @@ credited in the game before a Cricsheet question is scheduled.
 
 Limits:
 
-- **Afghanistan.** Cricsheet withholds every match involving Afghanistan, so a men's
-  international query misses those games, including the other side's figures. Verify refuses
-  one until `withheldChecked` says how you made sure it doesn't matter, usually by limiting
-  `teams` to sides that didn't play Afghanistan in the period, checked on Wikipedia. Leagues
-  aren't affected.
+- **Afghanistan.** Cricsheet leaves out every match involving Afghanistan (and the Afghanistan
+  Premier League). We accept that: a Cricsheet question's answers are the figures in Cricsheet's
+  data, without those matches.
 - **Coverage.** Men's Tests are complete from about 2006, ODIs from about 2003, T20Is and the
   big leagues throughout; women's internationals from 2009. Don't bound a query earlier.
 - **Associates.** Open T20I lists fill up with associate players; limit `teams` for a fair

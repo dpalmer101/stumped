@@ -115,11 +115,6 @@ export interface CricsheetQuery {
   min: number;
   /** For `average`: innings needed to qualify. */
   minInnings?: number;
-  /**
-   * Cricsheet withholds every match involving Afghanistan. Men's international queries must say
-   * how you checked that this doesn't change the answers.
-   */
-  withheldChecked?: string;
 }
 
 /** What the game needs to play a question; the day files ship only this. */

@@ -9,7 +9,6 @@ import { join } from "node:path";
 import type { CricsheetQuery } from "../src/engine/types";
 import {
   type CricsheetMatch,
-  inQuery,
   type MatchSummary,
   runQuery,
   summariseMatch,
@@ -93,14 +92,6 @@ export function queryProblems(q: CricsheetQuery): string[] {
   for (const key of ["matchTypes", "competitions", "teams"] as const)
     for (const v of q[key] ?? [])
       if (!known[key].has(v)) problems.push(`${key}: no Cricsheet match has "${v}"`);
-  const internationals = matches.some(
-    (m) => m.gender === "male" && m.teamType === "international" && inQuery(m, q),
-  );
-  if (internationals && !q.withheldChecked) {
-    problems.push(
-      "men's internationals: Cricsheet withholds Afghanistan's matches; say in withheldChecked how you checked that doesn't change the answers",
-    );
-  }
   return problems;
 }
 

@@ -82,6 +82,44 @@ export interface Answer {
   verified?: { wiki: string; date: string; key: string };
   /** Manual tier with a reason, when the computed one is clearly wrong. */
   override?: { tier: Tier; reason: string };
+  /** Cricsheet person identifier, for answers of a question with a `cricsheet` query. */
+  cricsheet?: string;
+}
+
+export const CRICSHEET_STATS = [
+  "runs",
+  "wickets",
+  "average",
+  "hundreds",
+  "fiveWicketHauls",
+  "matches",
+  "sixes",
+  "playerOfMatch",
+] as const;
+export type CricsheetStat = (typeof CRICSHEET_STATS)[number];
+
+/** Players whose stat over the matching Cricsheet matches is at least `min` (see docs/CONTENT.md). */
+export interface CricsheetQuery {
+  /** Cricsheet match types: Test, ODI, T20, IT20, ODM, MDM. */
+  matchTypes: string[];
+  gender: "male" | "female";
+  teamType?: "international" | "club";
+  /** Cricsheet event names, exactly as in the data (e.g. "Indian Premier League"). */
+  competitions?: string[];
+  /** Only matches where the player's side is one of these. */
+  teams?: string[];
+  /** First and last match start dates, inclusive (ISO). */
+  from?: string;
+  to: string;
+  stat: CricsheetStat;
+  min: number;
+  /** For `average`: innings needed to qualify. */
+  minInnings?: number;
+  /**
+   * Cricsheet withholds every match involving Afghanistan. Men's international queries must say
+   * how you checked that this doesn't change the answers.
+   */
+  withheldChecked?: string;
 }
 
 /** What the game needs to play a question; the day files ship only this. */
@@ -99,8 +137,10 @@ export interface Question {
   category: string;
   answerType: AnswerType;
   tags: Tag[];
-  /** English Wikipedia pages that list the answers. */
+  /** English Wikipedia pages that list the answers (or describe the competition, with `cricsheet`). */
   sources: string[];
+  /** Answers come from Cricsheet ball-by-ball data instead of the source pages' lists. */
+  cricsheet?: CricsheetQuery;
   /** Wrong real names a typo of an answer could be, that aren't in the bank (see CONTENT.md). */
   decoys?: string[];
   /** Only when the prompt can't be bounded in time (ISO date). */

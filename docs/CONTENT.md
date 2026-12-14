@@ -144,6 +144,54 @@ Rules for the question:
 - **Real names are allowed in answers only.** Prompts, categories and the rest of the game stay
   free of brand names (see CRITERIA.md, Content and licensing).
 
+### Cricsheet questions (stats)
+
+For "players who reached a figure" questions (15+ wickets in IPL 2025, 100+ IPL sixes, a Test
+average of 35+ in 2025), the answers can come from [Cricsheet](https://cricsheet.org)'s
+ball-by-ball data instead of a Wikipedia list. Cricsheet data is under the
+[Open Data Commons Attribution License](https://cricsheet.org/licensing/): Cricsheet must be
+credited in the game before a Cricsheet question is scheduled.
+
+1. `npm run content:cricsheet-fetch` downloads every match and the people register into
+   `.cache/cricsheet` and indexes them (a few minutes; re-run to pick up new matches).
+2. Write the question with a `cricsheet` query instead of an answer list:
+
+   ```json
+   "cricsheet": {
+     "matchTypes": ["T20"], "gender": "male", "competitions": ["Indian Premier League"],
+     "from": "2025-01-01", "to": "2025-12-31", "stat": "wickets", "min": 15
+   }
+   ```
+
+   `stat` is one of `runs`, `wickets`, `average` (runs per dismissal; set `minInnings`),
+   `hundreds`, `fiveWicketHauls`, `matches`, `sixes` or `playerOfMatch`. Filters: `matchTypes`
+   (Cricsheet's Test, ODI, T20, IT20, ODM, MDM), `gender`, `teamType`, `competitions` (Cricsheet
+   event names, exactly; a competition renamed for a sponsor needs every name, e.g. "NatWest T20
+   Blast", "Vitality Blast", "Vitality Blast Men"), `teams` (the player's side) and the
+   `from`/`to` match dates; `to` must be at least a week before the data was fetched, as Cricsheet
+   adds matches a few days late. Verify fails on a name no match has. Use a threshold, never "top N": ties at a cut-off break a closed set.
+   `sources` still lists a Wikipedia page about the competition.
+3. `npm run content:cricsheet -- <id>` fills `answers` from the query: each answer gets its
+   Cricsheet id and a name from its Wikipedia article (found through Wikidata), and `values` when
+   the question has a metric. Re-running keeps answers already there (aliases and all) and drops
+   any that no longer qualify. A player with no article found, or with several (two Cricinfo ids
+   linked to different articles), is reported: add them by hand with
+   their `cricsheet` id and `wiki`, or change the question.
+4. Spellings, verify and rank as usual. Verify re-runs the query and fails unless the answers are
+   exactly the players it finds, each with a Wikipedia article.
+
+Limits:
+
+- **Afghanistan.** Cricsheet withholds every match involving Afghanistan, so a men's
+  international query misses those games, including the other side's figures. Verify refuses
+  one until `withheldChecked` says how you made sure it doesn't matter, usually by limiting
+  `teams` to sides that didn't play Afghanistan in the period, checked on Wikipedia. Leagues
+  aren't affected.
+- **Coverage.** Men's Tests are complete from about 2006, ODIs from about 2003, T20Is and the
+  big leagues throughout; women's internationals from 2009. Don't bound a query earlier.
+- **Associates.** Open T20I lists fill up with associate players; limit `teams` for a fair
+  question.
+
 ### Spellings
 
 Players type fast under a 15–25 second clock, so each answer needs the forms people really type.
@@ -193,7 +241,8 @@ tests check this.
 
 ## 2. Verify (Wikipedia)
 
-`npm run content:verify` checks each answer and records the result on it:
+`npm run content:verify` checks each answer and records the result on it (Cricsheet questions are
+checked against their query instead: see [Cricsheet questions](#cricsheet-questions-stats)):
 
 1. **The answer is on Wikipedia.** The tool looks up `wiki` if set, otherwise the answer's name,
    then `<name> (cricketer)` for players. Redirects are followed. A concept with no article of

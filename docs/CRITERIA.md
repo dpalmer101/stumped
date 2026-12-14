@@ -18,6 +18,7 @@ Items marked 🤖 must be enforced by an automated test.
 - [ ] The only exception is question answers, which may name real things as facts (players, grounds including sponsored names, teams, tournaments).
 - [ ] Every dependency (runtime and dev) is open source and free to use with no commercial restrictions. Allowed licences: MIT, ISC, BSD-2-Clause, BSD-3-Clause, 0BSD, Apache-2.0, MPL-2.0, CC0-1.0, Unlicense. Not allowed: GPL/AGPL/LGPL, SSPL, BUSL, Elastic, Commons Clause, CC-BY-NC, unlicensed or proprietary. 🤖
 - [ ] Prefer no runtime dependencies; adding one needs a reason.
+- [ ] Before any question with a `cricsheet` query is scheduled, the game credits Cricsheet (Open Data Commons Attribution License).
 - [ ] All rights are reserved: the repo has no licence, and the README ends with "© 2026 Daniel Palmer. All rights reserved."
 - [ ] The home screen footer reads "© 2026 Daniel Palmer. All rights reserved." 🤖
 
@@ -59,7 +60,7 @@ Items marked 🤖 must be enforced by an automated test.
 
 Follow [CONTENT.md](CONTENT.md): write → verify → rank → schedule.
 
-- [ ] Every answer is verified against English Wikipedia by `content:verify` (stored `verified`), never by hand.
+- [ ] Every answer is verified by `content:verify` (stored `verified`), never by hand: against English Wikipedia, or for a question with a `cricsheet` query, as exactly the players the query finds in Cricsheet data, each with a Wikipedia article.
 - [ ] Every tier comes from `content:rank` (page views plus question-specific metrics); manual overrides need a written reason.
 - [ ] Every day passes the variety rules: unique categories, one question per answer type (players up to two), ≤ 2 general-knowledge, ≤ 3 of one format, at least one question beyond men's international cricket.
 - [ ] From day 5, no two questions on a day share a country tag, except that England may have two. 🤖

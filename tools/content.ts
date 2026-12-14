@@ -12,6 +12,14 @@ import { type Rated, rate } from "../src/engine/rating";
 import { allocate, isBroader, REUSE_AFTER_DAYS } from "../src/engine/schedule";
 import { type Answer, BALLS_PER_INNINGS, type Question, type Schedule } from "../src/engine/types";
 import { validateContent, validateQuestion, verificationKey } from "../src/engine/validate";
+import {
+  fetchCricsheet,
+  nameFromTitle,
+  person,
+  queryAnswers,
+  queryProblems,
+  wikipediaArticles,
+} from "./cricsheet";
 import { checkPushed, lock } from "./days";
 import { draft } from "./draft";
 import { API, getJson, parsePage, titleFromUrl } from "./wiki";
@@ -210,6 +218,11 @@ async function verify() {
       console.log(`✓ ${q.id} (already verified; --recheck to check again)`);
       continue;
     }
+    if (q.cricsheet) {
+      failures += await verifyCricsheet(q);
+      writeJson(pf.file, pf.questions);
+      continue;
+    }
     const pages: SourcePage[] = [];
     const badSources: string[] = [];
     for (const url of q.sources) {
@@ -288,6 +301,79 @@ async function verify() {
   }
   console.log(failures ? `\n${failures} answers need attention.` : "\nAll answers verified.");
   if (failures) process.exitCode = 1;
+}
+
+/**
+ * A Cricsheet question's answers must be exactly the players its query finds, each with a
+ * Wikipedia article to rank by. Returns the number of problems.
+ */
+async function verifyCricsheet(q: Question): Promise<number> {
+  const query = q.cricsheet as NonNullable<Question["cricsheet"]>;
+  const problems = queryProblems(query);
+  const result = queryAnswers(query);
+  const listed = new Set(q.answers.map((a) => a.cricsheet));
+  for (const id of result.keys()) {
+    if (!listed.has(id))
+      problems.push(
+        `${person(id)?.name ?? id} qualifies but isn't an answer (run npm run content:cricsheet -- ${q.id})`,
+      );
+  }
+  const title = (a: Answer) => a.wiki ?? a.name;
+  const resolved = await resolveTitles([...new Set(q.answers.map(title))]);
+  const queryOk = !problems.length;
+  for (const a of q.answers) {
+    const r = resolved.get(title(a));
+    if (!a.cricsheet || !result.has(a.cricsheet)) {
+      problems.push(`"${a.name}" doesn't qualify in the Cricsheet data`);
+    } else if (!r || r.missing || r.disambiguation) {
+      problems.push(`"${a.name}" has no Wikipedia article to rank by: set "wiki" or drop it`);
+    } else if (queryOk) {
+      a.verified = { wiki: r.title, date: today, key: verificationKey(q, a) };
+      continue;
+    }
+    delete a.verified;
+  }
+  if (!queryOk) for (const a of q.answers) delete a.verified;
+  console.log(
+    `${problems.length ? "✗" : "✓"} ${q.id} (${q.answers.filter((a) => a.verified).length}/${q.answers.length} verified against Cricsheet)`,
+  );
+  for (const p of problems) console.log(`    - ${p}`);
+  return problems.length;
+}
+
+/** Fills a Cricsheet question's answers from its query, keeping the answers already there. */
+async function cricsheetAnswers() {
+  for (const { pf, q } of selected()) {
+    if (!q.cricsheet) continue;
+    for (const p of queryProblems(q.cricsheet)) console.log(`  ! ${q.id}: ${p}`);
+    const result = queryAnswers(q.cricsheet);
+    const kept = q.answers.filter((a) => a.cricsheet && result.has(a.cricsheet));
+    for (const a of q.answers.filter((x) => !kept.includes(x)))
+      console.log(`  - ${q.id}: dropped "${a.name}" (doesn't qualify)`);
+    const have = new Set(kept.map((a) => a.cricsheet));
+    const fresh = [...result.keys()].filter((id) => !have.has(id));
+    const articles = await wikipediaArticles(fresh);
+    const added: Answer[] = [];
+    for (const id of fresh) {
+      const article = articles.get(id);
+      if (!article) {
+        console.log(
+          `  ! ${q.id}: no Wikipedia article found for ${person(id)?.name ?? id} (${id}): add the answer by hand with "wiki", or change the question`,
+        );
+        continue;
+      }
+      const name = nameFromTitle(article);
+      added.push({ name, ...(name === article ? {} : { wiki: article }), cricsheet: id } as Answer);
+    }
+    q.answers = [...kept, ...added];
+    // Only a single metric can be the query's stat; others are filled by hand.
+    if (q.metrics?.length === 1)
+      for (const a of q.answers) a.values = [result.get(a.cricsheet ?? "") ?? 0];
+    else if (q.metrics?.length)
+      console.log(`  ! ${q.id}: several metrics, so values left as they are`);
+    console.log(`✓ ${q.id}: ${q.answers.length} answers (${added.length} new)`);
+    writeJson(pf.file, pf.questions);
+  }
 }
 
 /** True when at least a third of the answers verify against the same article. */
@@ -556,13 +642,15 @@ const run: Record<string, () => unknown> = {
   gaps,
   difficulty: difficultyReport,
   deliveries,
+  cricsheet: cricsheetAnswers,
+  "cricsheet-fetch": fetchCricsheet,
   lock: () => lock(),
   "check-pushed": () => checkPushed(process.argv[3] || undefined),
 };
 const fn = command ? run[command] : undefined;
 if (!fn) {
   console.log(
-    "Usage: tsx tools/content.ts <draft ID URL…|gaps|import FILE|verify [ids]|rank [ids]|report [ids]|difficulty|deliveries|spellings [ids]|schedule [--days=N]|lock|check-pushed [url]>",
+    "Usage: tsx tools/content.ts <draft ID URL…|gaps|import FILE|cricsheet-fetch|cricsheet [ids]|verify [ids]|rank [ids]|report [ids]|difficulty|deliveries|spellings [ids]|schedule [--days=N]|lock|check-pushed [url]>",
   );
   process.exitCode = 1;
 } else {

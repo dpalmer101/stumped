@@ -44,6 +44,9 @@ Open http://localhost:5173/stumped/. Useful URL parameters (local only unless no
    Follow the rules in [CONTENT.md, Write](CONTENT.md#1-write): a closed set of 20–60 answers
    (16 will do for county questions, and easy ones can go to about 110), bounded in time, all on
    Wikipedia.
+   For a stats question (players reaching a figure in a competition or year), use Cricsheet
+   instead: write a `cricsheet` query and run `npm run content:cricsheet -- <id>`
+   ([CONTENT.md, Cricsheet questions](CONTENT.md#cricsheet-questions-stats)).
 3. **Spellings.** Add aliases, nicknames and common misspellings, then check every accepted form:
    `npm run content:spellings -- <id>`.
 4. **Verify** every answer against Wikipedia: `npm run content:verify -- <id>`. Fix failures and

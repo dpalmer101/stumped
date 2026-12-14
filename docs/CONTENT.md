@@ -26,6 +26,12 @@ question should have at least a few answers that fan would know. A question abou
 cricket still fits if its answers are guessable from geography (cities, states, countries,
 counties), with place names accepted (see Spellings).
 
+**Mix:** about two-thirds of each batch of new questions is international cricket (men's or
+women's: Tests, ODIs, T20Is, World Cups, records). Domestic and franchise questions are welcome but
+make up the other third, with no more than a few from any one league (the IPL included). For
+international stats, Wikipedia's records lists come first for men's ODIs and T20Is; Cricsheet suits
+women's internationals and men's Tests for teams that didn't play Afghanistan in the period.
+
 Questions live in `src/data/questions/*.json` as a flat pool. Older day-grouped files can be
 converted with `npm run content:import -- <file>`. A question:
 

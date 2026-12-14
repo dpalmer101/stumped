@@ -67,6 +67,7 @@ Follow [CONTENT.md](CONTENT.md): write → verify → rank → schedule.
 - [ ] From day 4, a day has at most one women's cricket question (`women` without `men`). 🤖
 - [ ] In any 7 days in a row a category appears on at most 2 days; a question is re-used only after 30 days. 🤖
 
+- [ ] Each batch of new questions is about two-thirds international, with at most a few from any one domestic or franchise league (CONTENT.md, Write).
 - [ ] Every question: ≥ 20 answers (≥ 16 for county questions), exactly 1 OOTG, ≥ 2 each of Six/Four/Two/Single.
 - [ ] Every answer list is **complete**: any correct answer a player could give is accepted (otherwise a right answer counts as a miss). Prefer closed sets of 20–60 answers (at least 16 for county questions; easy questions up to about 110 from a complete list); bound time-sensitive sets by date.
 - [ ] No duplicate answers or aliases within a question after normalisation.

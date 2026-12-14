@@ -31,7 +31,8 @@ Open http://localhost:5173/stumped/. Useful URL parameters (local only unless no
 
 ## Add more questions
 
-1. **Pick a theme.** `npm run content:gaps` shows which answer types the pool is short of, and
+1. **Pick a theme.** Keep each batch about two-thirds international, with only a few questions from
+   any one league ([CONTENT.md, Write](CONTENT.md#1-write)). `npm run content:gaps` shows which answer types the pool is short of, and
    [THEMES.md](THEMES.md) has checked ideas with their source pages.
 2. **Draft it** from a Wikipedia list page:
 

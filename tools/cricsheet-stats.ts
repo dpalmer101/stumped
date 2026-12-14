@@ -13,17 +13,19 @@ export interface CricsheetMatch {
     players: Record<string, string[]>;
     registry: { people: Record<string, string> };
     player_of_match?: string[];
+    outcome?: { winner?: string; by?: { runs?: number; wickets?: number; innings?: number } };
   };
   innings: {
     team: string;
     super_over?: boolean;
+    penalty_runs?: { pre?: number; post?: number };
     overs?: {
       deliveries: {
         batter: string;
         bowler: string;
         non_striker: string;
         // non_boundary marks a 4 or 6 that was run or came from overthrows.
-        runs: { batter: number; non_boundary?: boolean };
+        runs: { batter: number; total: number; non_boundary?: boolean };
         wickets?: { kind: string; player_out: string }[];
       }[];
     }[];
@@ -44,6 +46,15 @@ export interface PlayerLine {
   playerOfMatch: number;
 }
 
+/** One side's figures in one match. */
+export interface TeamLine {
+  matches: number;
+  wins: number;
+  sixes: number;
+  highestTotal: number;
+  biggestWinRuns: number;
+}
+
 export interface MatchSummary {
   date: string;
   matchType: string;
@@ -52,6 +63,8 @@ export interface MatchSummary {
   event?: string;
   /** Keyed by Cricsheet person identifier. */
   players: Record<string, PlayerLine>;
+  /** Keyed by team name. */
+  teams: Record<string, TeamLine>;
 }
 
 const BOWLER_KINDS = new Set([
@@ -88,16 +101,33 @@ export function summariseMatch(m: CricsheetMatch): MatchSummary {
     return players[key];
   };
   for (const [team, names] of Object.entries(info.players)) for (const n of names) line(n, team);
+  const won = info.outcome?.winner;
+  const teams: Record<string, TeamLine> = {};
+  for (const t of info.teams)
+    teams[t] = {
+      matches: 1,
+      wins: t === won ? 1 : 0,
+      sixes: 0,
+      highestTotal: 0,
+      // An innings win's runs aren't a win by runs.
+      biggestWinRuns: t === won && !info.outcome?.by?.innings ? (info.outcome?.by?.runs ?? 0) : 0,
+    };
   // Super overs settle ties; they don't count in players' figures.
   for (const inn of m.innings.filter((i) => !i.super_over)) {
     const fielding = info.teams.find((t) => t !== inn.team) ?? inn.team;
     const runs = new Map<string, number>();
     const wickets = new Map<string, number>();
+    const side = teams[inn.team];
+    let total = (inn.penalty_runs?.pre ?? 0) + (inn.penalty_runs?.post ?? 0);
     for (const over of inn.overs ?? []) {
       for (const d of over.deliveries) {
+        total += d.runs.total;
         for (const n of [d.batter, d.non_striker]) if (!runs.has(n)) runs.set(n, 0);
         runs.set(d.batter, (runs.get(d.batter) ?? 0) + d.runs.batter);
-        if (d.runs.batter === 6 && !d.runs.non_boundary) line(d.batter, inn.team).sixes += 1;
+        if (d.runs.batter === 6 && !d.runs.non_boundary) {
+          line(d.batter, inn.team).sixes += 1;
+          if (side) side.sixes += 1;
+        }
         for (const w of d.wickets ?? []) {
           // A batter timed out never faces a ball but still had an innings.
           if (!runs.has(w.player_out)) runs.set(w.player_out, 0);
@@ -106,6 +136,7 @@ export function summariseMatch(m: CricsheetMatch): MatchSummary {
         }
       }
     }
+    if (side) side.highestTotal = Math.max(side.highestTotal, total);
     for (const [n, r] of runs) {
       const p = line(n, inn.team);
       p.innings += 1;
@@ -129,6 +160,7 @@ export function summariseMatch(m: CricsheetMatch): MatchSummary {
     teamType: info.team_type,
     event: info.event?.name,
     players,
+    teams,
   };
 }
 
@@ -143,30 +175,49 @@ export function inQuery(m: MatchSummary, q: CricsheetQuery): boolean {
   );
 }
 
-/** Each qualifying player's stat, keyed by Cricsheet person identifier. */
+// Best single match rather than a sum.
+const BEST: ReadonlySet<string> = new Set(["highestTotal", "biggestWinRuns"]);
+
+/** Each qualifying player's (or team's) stat, keyed by Cricsheet person identifier (or team name). */
 export function runQuery(all: MatchSummary[], q: CricsheetQuery): Map<string, number> {
-  const totals = new Map<string, PlayerLine>();
+  const name = (team: string) => {
+    let n = team;
+    // Follow chains (A→B→C), stopping on a loop.
+    for (let i = 0; i < 10 && q.renamed?.[n]; i++) n = q.renamed[n] as string;
+    return n;
+  };
+  const teams = q.teams?.map(name);
+  const opponents = q.opponents?.map(name);
+  const totals = new Map<string, Record<string, number>>();
   for (const m of all) {
     if (!inQuery(m, q)) continue;
-    for (const [id, p] of Object.entries(m.players)) {
-      if (q.teams && !q.teams.includes(p.team)) continue;
+    const sides = Object.keys(m.teams).map(name);
+    const lines: [string, string, Record<string, number>][] =
+      q.by === "team"
+        ? Object.entries(m.teams).map(([t, l]) => [name(t), name(t), { ...l }])
+        : Object.entries(m.players).map(([id, p]) => {
+            const { team, ...figures } = p;
+            return [id, name(team), figures];
+          });
+    for (const [id, side, line] of lines) {
+      if (teams && !teams.includes(side)) continue;
+      if (opponents && !sides.some((s) => s !== side && opponents.includes(s))) continue;
       const t = totals.get(id);
       if (!t) {
-        totals.set(id, { ...p });
+        totals.set(id, line);
         continue;
       }
-      for (const k of Object.keys(p) as (keyof PlayerLine)[]) {
-        if (k !== "team") t[k] += p[k];
-      }
+      for (const [k, v] of Object.entries(line))
+        t[k] = BEST.has(k) ? Math.max(t[k] ?? 0, v) : (t[k] ?? 0) + v;
     }
   }
   const out = new Map<string, number>();
   for (const [id, t] of totals) {
-    let value = t[q.stat === "average" ? "runs" : q.stat];
+    let value = t[q.stat === "average" ? "runs" : q.stat] ?? 0;
     if (q.stat === "average") {
       // No dismissals means no average.
-      if (!t.outs || t.innings < (q.minInnings ?? 1)) continue;
-      value = Math.round((t.runs / t.outs) * 100) / 100;
+      if (!t.outs || (t.innings ?? 0) < (q.minInnings ?? 1)) continue;
+      value = Math.round((value / t.outs) * 100) / 100;
     }
     if (value >= q.min) out.set(id, value);
   }

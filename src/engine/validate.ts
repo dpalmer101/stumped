@@ -14,6 +14,7 @@ import {
   type Answer,
   BALLS_PER_INNINGS,
   CRICSHEET_STATS,
+  CRICSHEET_TEAM_STATS,
   MIN_ANSWERS,
   MIN_COUNTY_ANSWERS,
   type Question,
@@ -40,12 +41,17 @@ export function validateQuestion(q: Question): string[] {
   if (q.cricsheet) {
     const c = q.cricsheet;
     if (!c.matchTypes?.length) at("cricsheet needs matchTypes");
-    if (!(CRICSHEET_STATS as readonly string[]).includes(c.stat))
-      at(`unknown cricsheet stat ${c.stat}`);
+    const byTeam = c.by === "team";
+    const stats: readonly string[] = byTeam ? CRICSHEET_TEAM_STATS : CRICSHEET_STATS;
+    if (!stats.includes(c.stat))
+      at(`cricsheet stat ${c.stat} isn't one for ${byTeam ? "teams" : "players"}`);
     if (!ISO_DATE.test(c.to ?? "") || (c.from && !ISO_DATE.test(c.from)))
       at("cricsheet needs a `to` date (and any `from`) as YYYY-MM-DD");
     if (typeof c.min !== "number") at("cricsheet needs a numeric `min`");
-    if (q.answerType !== "player") at("cricsheet questions must have answerType player");
+    // Without it, team articles can't be told apart ("Sussex cricket team" is the 18th-century side).
+    if (byTeam && !c.teamType) at("cricsheet by team needs teamType");
+    if (byTeam ? !["country", "team", "county"].includes(q.answerType) : q.answerType !== "player")
+      at(`cricsheet by ${byTeam ? "team" : "player"} doesn't suit answerType ${q.answerType}`);
     for (const a of q.answers ?? [])
       if (!a.cricsheet) at(`"${a.name}" needs its Cricsheet id (run npm run content:cricsheet)`);
   }

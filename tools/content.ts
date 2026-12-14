@@ -303,6 +303,79 @@ async function verify() {
   if (failures) process.exitCode = 1;
 }
 
+/** Of these article titles, those in a category with "cricket" in its name. */
+async function cricketTitles(titles: string[]): Promise<Set<string>> {
+  const out = new Set<string>();
+  for (let i = 0; i < titles.length; i += 10) {
+    let cont: Record<string, string> = {};
+    do {
+      const params = new URLSearchParams({
+        action: "query",
+        titles: titles.slice(i, i + 10).join("|"),
+        prop: "categories",
+        cllimit: "max",
+        format: "json",
+        formatversion: "2",
+        ...cont,
+      });
+      const data = await getJson<{
+        continue?: Record<string, string>;
+        query: { pages: { title: string; categories?: { title: string }[] }[] };
+      }>(`${API}?${params}`);
+      for (const p of data.query.pages)
+        if (p.categories?.some((c) => /cricket/i.test(c.title))) out.add(p.title);
+      cont = data.continue ?? {};
+    } while (Object.keys(cont).length);
+  }
+  return out;
+}
+
+/** Likely article titles for a Cricsheet team name, best first. */
+// Cricsheet names that differ from the start of their Wikipedia titles.
+const WIKI_TEAM_NAMES: Record<string, string> = { "United States of America": "United States" };
+
+function teamTitles(cricsheetName: string, q: NonNullable<Question["cricsheet"]>): string[] {
+  const name = WIKI_TEAM_NAMES[cricsheetName] ?? cricsheetName;
+  const women = q.gender === "female";
+  const national = women
+    ? [`${name} women's national cricket team`, `${name} women's cricket team`]
+    : [`${name} national cricket team`, `${name} cricket team`];
+  // Never fall back to the bare name for a women's side: it's usually the men's club.
+  const club = women
+    ? [
+        `${name} (WPL)`,
+        `${name} (WBBL)`,
+        `${name} (women)`,
+        `${name} Women`,
+        `${name} women's cricket team`,
+      ]
+    : [`${name} County Cricket Club`, `${name} (cricket team)`, `${name} cricket team`, name];
+  if (q.teamType === "international") return national;
+  return q.teamType === "club" ? club : [...national, ...club];
+}
+
+/** The Wikipedia article for each team name: the first likely title that is a cricket article. */
+async function teamArticles(
+  names: string[],
+  q: NonNullable<Question["cricsheet"]>,
+): Promise<Map<string, string>> {
+  const tries = names.map((n) => [n, teamTitles(n, q)] as const);
+  const resolved = await resolveTitles([...new Set(tries.flatMap(([, t]) => t))]);
+  const real = (t: string) => {
+    const r = resolved.get(t);
+    return r && !r.missing && !r.disambiguation ? r.title : undefined;
+  };
+  const cricket = await cricketTitles([
+    ...new Set(tries.flatMap(([, t]) => t.map(real)).filter((t): t is string => !!t)),
+  ]);
+  const out = new Map<string, string>();
+  for (const [n, titles] of tries) {
+    const hit = titles.map(real).find((t) => t && cricket.has(t));
+    if (hit) out.set(n, hit);
+  }
+  return out;
+}
+
 /**
  * A Cricsheet question's answers must be exactly the players its query finds, each with a
  * Wikipedia article to rank by. Returns the number of problems.
@@ -320,13 +393,20 @@ async function verifyCricsheet(q: Question): Promise<number> {
   }
   const title = (a: Answer) => a.wiki ?? a.name;
   const resolved = await resolveTitles([...new Set(q.answers.map(title))]);
+  // A team's name alone can be a place's article ("Surrey"), so it must be about cricket.
+  const cricket =
+    query.by === "team"
+      ? await cricketTitles([...resolved.values()].filter((r) => !r.missing).map((r) => r.title))
+      : undefined;
   const queryOk = !problems.length;
   for (const a of q.answers) {
     const r = resolved.get(title(a));
     if (!a.cricsheet || !result.has(a.cricsheet)) {
       problems.push(`"${a.name}" doesn't qualify in the Cricsheet data`);
-    } else if (!r || r.missing || r.disambiguation) {
-      problems.push(`"${a.name}" has no Wikipedia article to rank by: set "wiki" or drop it`);
+    } else if (!r || r.missing || r.disambiguation || (cricket && !cricket.has(r.title))) {
+      problems.push(
+        `"${a.name}" has no Wikipedia cricket article to rank by: set "wiki" or drop it`,
+      );
     } else if (queryOk) {
       a.verified = { wiki: r.title, date: today, key: verificationKey(q, a) };
       continue;
@@ -352,7 +432,10 @@ async function cricsheetAnswers() {
       console.log(`  - ${q.id}: dropped "${a.name}" (doesn't qualify)`);
     const have = new Set(kept.map((a) => a.cricsheet));
     const fresh = [...result.keys()].filter((id) => !have.has(id));
-    const articles = await wikipediaArticles(fresh);
+    const byTeam = q.cricsheet.by === "team";
+    const articles = byTeam
+      ? await teamArticles(fresh, q.cricsheet)
+      : await wikipediaArticles(fresh);
     const added: Answer[] = [];
     for (const id of fresh) {
       const article = articles.get(id);
@@ -362,9 +445,18 @@ async function cricsheetAnswers() {
         );
         continue;
       }
-      const name = nameFromTitle(article);
+      // A team keeps its Cricsheet name ("Australia", not "Australia national cricket team").
+      const name = byTeam ? id : nameFromTitle(article);
       added.push({ name, ...(name === article ? {} : { wiki: article }), cricsheet: id } as Answer);
     }
+    const sameArticle = new Map<string, string[]>();
+    for (const a of [...kept, ...added]) {
+      const w = a.wiki ?? a.name;
+      sameArticle.set(w, [...(sameArticle.get(w) ?? []), a.cricsheet ?? a.name]);
+    }
+    for (const [w, ids] of sameArticle)
+      if (ids.length > 1)
+        console.log(`  ! ${q.id}: ${ids.join(", ")} are all ${w}: map old names with "renamed"`);
     q.answers = [...kept, ...added];
     // Only a single metric can be the query's stat; others are filled by hand.
     if (q.metrics?.length === 1)

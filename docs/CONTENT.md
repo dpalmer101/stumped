@@ -169,7 +169,17 @@ credited in the game before a Cricsheet question is scheduled.
    }
    ```
 
-   `stat` is one of `runs`, `wickets`, `average` (runs per dismissal; set `minInnings`),
+   For country, team or county answers, set `"by": "team"` (answerType `country`, `team` or
+   `county`): the answers are the sides, and `stat` is one of `matches`, `wins`, `sixes`,
+   `highestTotal` (best innings total) or `biggestWinRuns` (best win by runs; innings wins don't
+   count). `wins` counts outright wins only: a tie settled by a super over or bowl-out is a tie, as
+   in the record tables. Set `teamType`. `opponents` limits
+   to matches against those sides ("countries that beat England in a Test"). A side renamed over
+   the years needs `renamed` (`{ "Delhi Daredevils": "Delhi Capitals" }`); the fill command says
+   when two names lead to one article. A team's answer keeps its Cricsheet name, and its article
+   must be in a cricket category, so "Surrey" the county never stands in for the cricket club.
+
+   For players, `stat` is one of `runs`, `wickets`, `average` (runs per dismissal; set `minInnings`),
    `hundreds`, `fiveWicketHauls`, `matches`, `sixes` or `playerOfMatch`. Filters: `matchTypes`
    (Cricsheet's Test, ODI, T20, IT20, ODM, MDM), `gender`, `teamType`, `competitions` (Cricsheet
    event names, exactly; a competition renamed for a sponsor needs every name, e.g. "NatWest T20

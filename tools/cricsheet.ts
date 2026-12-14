@@ -63,6 +63,10 @@ function loadIndex(): Index {
       throw new Error("No Cricsheet data yet: run npm run content:cricsheet-fetch");
     }
     index = JSON.parse(readFileSync(INDEX, "utf8")) as Index;
+    if (index.matches.some((m) => !m.teams))
+      throw new Error(
+        "The Cricsheet index is from an older version: run npm run content:cricsheet-fetch",
+      );
   }
   return index;
 }
@@ -87,11 +91,17 @@ export function queryProblems(q: CricsheetQuery): string[] {
   const known = {
     matchTypes: new Set(matches.map((m) => m.matchType)),
     competitions: new Set(matches.map((m) => m.event)),
-    teams: new Set(matches.flatMap((m) => Object.values(m.players).map((p) => p.team))),
+    teams: new Set(matches.flatMap((m) => Object.keys(m.teams))),
   };
-  for (const key of ["matchTypes", "competitions", "teams"] as const)
+  for (const v of Object.keys(q.renamed ?? {}))
+    if (!known.teams.has(v)) problems.push(`renamed: no Cricsheet match has "${v}"`);
+  for (const v of Object.values(q.renamed ?? {}))
+    if (!known.teams.has(v)) problems.push(`renamed: no Cricsheet match has "${v}"`);
+  for (const key of ["matchTypes", "competitions", "teams", "opponents"] as const) {
+    const names = known[key === "opponents" ? "teams" : key];
     for (const v of q[key] ?? [])
-      if (!known[key].has(v)) problems.push(`${key}: no Cricsheet match has "${v}"`);
+      if (!names.has(v)) problems.push(`${key}: no Cricsheet match has "${v}"`);
+  }
   return problems;
 }
 

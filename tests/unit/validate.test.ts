@@ -23,6 +23,28 @@ describe("validateQuestion", () => {
     expect(at(15).join()).toMatch(/needs 16/);
   });
 
+  it("checks a Cricsheet query suits the answers", () => {
+    const answers = groundsQuestion.answers.map((a) => ({ ...a, cricsheet: a.name }));
+    const query = {
+      matchTypes: ["Test"],
+      gender: "male" as const,
+      teamType: "international" as const,
+      to: "2025-12-31",
+      min: 1,
+    };
+    const at = (answerType: Question["answerType"], cricsheet: Question["cricsheet"]) =>
+      validateQuestion({ ...groundsQuestion, answerType, answers, cricsheet }).join();
+    expect(at("country", { ...query, by: "team", stat: "wins" })).not.toMatch(/cricsheet/);
+    expect(at("country", { ...query, by: "team", stat: "hundreds" })).toMatch(
+      /isn't one for teams/,
+    );
+    expect(at("ground", { ...query, by: "team", stat: "wins" })).toMatch(/doesn't suit answerType/);
+    expect(at("player", { ...query, stat: "wins" })).toMatch(/isn't one for players/);
+    expect(at("country", { ...query, teamType: undefined, by: "team", stat: "wins" })).toMatch(
+      /needs teamType/,
+    );
+  });
+
   it("needs exactly one out-of-the-ground answer", () => {
     const answers = groundsQuestion.answers.map((a) =>
       a.name === "Sabina Park" ? { ...a, tier: "ootg" as const } : a,

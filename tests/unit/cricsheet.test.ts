@@ -16,7 +16,7 @@ const balls = (list: Ball[]) => [
       batter,
       bowler,
       non_striker,
-      runs: { batter: runs },
+      runs: { batter: runs, total: runs },
       ...(out ? { wickets: [{ kind: out[0], player_out: out[1] }] } : {}),
     })),
   },
@@ -116,13 +116,13 @@ describe("summariseMatch edge cases", () => {
                   batter: "Ann",
                   bowler: "Cat",
                   non_striker: "Bob",
-                  runs: { batter: 6, non_boundary: true },
+                  runs: { batter: 6, total: 6, non_boundary: true },
                 },
                 {
                   batter: "Ann",
                   bowler: "Cat",
                   non_striker: "Bob",
-                  runs: { batter: 0 },
+                  runs: { batter: 0, total: 0 },
                   wickets: [{ kind: "timed out", player_out: "Dan" }],
                 },
               ],
@@ -187,5 +187,90 @@ describe("runQuery", () => {
     expect(runQuery(games, query({ stat: "matches", min: 1, teams: ["Blues"] })).has("a1")).toBe(
       false,
     );
+  });
+});
+
+describe("team queries", () => {
+  const game = (
+    date: string,
+    winner: string,
+    by: number,
+    reds: number,
+    blues: number,
+    teams = ["Reds", "Blues"],
+  ) =>
+    summariseMatch(
+      match(
+        date,
+        [
+          { team: teams[0] as string, overs: balls([["Ann", "Cat", "Bob", reds]]) },
+          { team: teams[1] as string, overs: balls([["Cat", "Ann", "Dan", blues]]) },
+        ],
+        {
+          teams,
+          players: { [teams[0] as string]: ["Ann", "Bob"], [teams[1] as string]: ["Cat", "Dan"] },
+          outcome: { winner, by: { runs: by } },
+        },
+      ),
+    );
+  const games = [
+    game("2025-01-01", "Reds", 4, 6, 2),
+    game("2025-02-01", "Blues", 1, 3, 4),
+    game("2025-03-01", "Old Reds", 2, 5, 3, ["Old Reds", "Blues"]),
+  ];
+
+  it("sums wins and sixes, and takes the best total and margin", () => {
+    const m = games[0];
+    expect(m?.teams.Reds).toEqual({
+      matches: 1,
+      wins: 1,
+      sixes: 1,
+      highestTotal: 6,
+      biggestWinRuns: 4,
+    });
+    expect(m?.teams.Blues).toMatchObject({ wins: 0, highestTotal: 2, biggestWinRuns: 0 });
+    expect(runQuery(games, query({ by: "team", stat: "highestTotal", min: 4 }))).toEqual(
+      new Map([
+        ["Reds", 6],
+        ["Blues", 4],
+        ["Old Reds", 5],
+      ]),
+    );
+  });
+
+  it("counts a renamed side as one team, and filters by opponent", () => {
+    const renamed = { "Old Reds": "Reds" };
+    expect(runQuery(games, query({ by: "team", stat: "wins", min: 1, renamed }))).toEqual(
+      new Map([
+        ["Reds", 2],
+        ["Blues", 1],
+      ]),
+    );
+    expect(
+      runQuery(games, query({ by: "team", stat: "wins", min: 1, renamed, opponents: ["Reds"] })),
+    ).toEqual(new Map([["Blues", 1]]));
+    // An old name in a filter means the same side.
+    expect(
+      runQuery(games, query({ by: "team", stat: "wins", min: 1, renamed, teams: ["Old Reds"] })),
+    ).toEqual(new Map([["Reds", 2]]));
+    // Players' sides are renamed too.
+    expect(
+      runQuery(games, query({ stat: "matches", min: 3, teams: ["Reds"], renamed })).get("a1"),
+    ).toBe(3);
+  });
+});
+
+describe("team totals and margins", () => {
+  it("adds innings-level penalty runs, and doesn't count an innings win as a win by runs", () => {
+    const s = summariseMatch(
+      match(
+        "2025-04-01",
+        [{ team: "Reds", penalty_runs: { pre: 5 }, overs: balls([["Ann", "Cat", "Bob", 4]]) }],
+        {
+          outcome: { winner: "Reds", by: { innings: 1, runs: 209 } },
+        },
+      ),
+    );
+    expect(s.teams.Reds).toMatchObject({ highestTotal: 9, wins: 1, biggestWinRuns: 0 });
   });
 });

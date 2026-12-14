@@ -1,0 +1,3202 @@
+[
+  {
+    "id": "national-counties-in-list-a-knockout-1964-2005",
+    "prompt": "Name a county whose Minor (National) Counties side played a List A match in English cricket's one-day knockout cup between 1964 and 2005 (not a first-class county's cricket board side)",
+    "category": "Minor counties in the knockout cup",
+    "answerType": "county",
+    "tags": [
+      "men",
+      "odi",
+      "domestic",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/National_Counties_(cricket)",
+      "https://en.wikipedia.org/wiki/National_Counties_Cricket_Championship"
+    ],
+    "rating": {
+      "recency": 2,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Knuckle ball",
+    "answers": [
+      {
+        "name": "Bedfordshire",
+        "aliases": [
+          "Beds"
+        ],
+        "wiki": "Bedfordshire County Cricket Club",
+        "verified": {
+          "wiki": "Bedfordshire County Cricket Club",
+          "date": "2026-12-14",
+          "key": "75butx"
+        },
+        "views": 3002,
+        "tier": "two"
+      },
+      {
+        "name": "Berkshire",
+        "aliases": [
+          "Berks"
+        ],
+        "wiki": "Berkshire County Cricket Club",
+        "verified": {
+          "wiki": "Berkshire County Cricket Club",
+          "date": "2026-12-14",
+          "key": "cfmo2o"
+        },
+        "views": 3687,
+        "tier": "two"
+      },
+      {
+        "name": "Buckinghamshire",
+        "aliases": [
+          "Bucks"
+        ],
+        "wiki": "Buckinghamshire County Cricket Club",
+        "verified": {
+          "wiki": "Buckinghamshire County Cricket Club",
+          "date": "2026-12-14",
+          "key": "1afp9dn"
+        },
+        "views": 3959,
+        "tier": "single"
+      },
+      {
+        "name": "Cambridgeshire",
+        "aliases": [
+          "Cambs"
+        ],
+        "wiki": "Cambridgeshire County Cricket Club",
+        "verified": {
+          "wiki": "Cambridgeshire County Cricket Club",
+          "date": "2026-12-14",
+          "key": "128o8od"
+        },
+        "views": 2920,
+        "tier": "four"
+      },
+      {
+        "name": "Cheshire",
+        "wiki": "Cheshire County Cricket Club",
+        "verified": {
+          "wiki": "Cheshire County Cricket Club",
+          "date": "2026-12-14",
+          "key": "vjnm3l"
+        },
+        "views": 2999,
+        "tier": "two"
+      },
+      {
+        "name": "Cornwall",
+        "wiki": "Cornwall County Cricket Club",
+        "verified": {
+          "wiki": "Cornwall County Cricket Club",
+          "date": "2026-12-14",
+          "key": "1v1umf9"
+        },
+        "views": 2968,
+        "tier": "four"
+      },
+      {
+        "name": "Cumberland",
+        "aliases": [
+          "Cumbria"
+        ],
+        "wiki": "Cumberland County Cricket Club",
+        "verified": {
+          "wiki": "Cumbria County Cricket Club",
+          "date": "2026-12-14",
+          "key": "1koah5i"
+        },
+        "views": 2739,
+        "tier": "six"
+      },
+      {
+        "name": "Devon",
+        "wiki": "Devon County Cricket Club",
+        "verified": {
+          "wiki": "Devon County Cricket Club",
+          "date": "2026-12-14",
+          "key": "l23s5d"
+        },
+        "views": 4243,
+        "tier": "single"
+      },
+      {
+        "name": "Dorset",
+        "wiki": "Dorset County Cricket Club",
+        "verified": {
+          "wiki": "Dorset County Cricket Club",
+          "date": "2026-12-14",
+          "key": "1imezxp"
+        },
+        "views": 2391,
+        "tier": "six"
+      },
+      {
+        "name": "Durham",
+        "wiki": "Durham County Cricket Club",
+        "verified": {
+          "wiki": "Durham County Cricket Club",
+          "date": "2026-12-14",
+          "key": "p3466d"
+        },
+        "views": 50017,
+        "tier": "single"
+      },
+      {
+        "name": "Herefordshire",
+        "aliases": [
+          "Hereford"
+        ],
+        "wiki": "Herefordshire County Cricket Club",
+        "verified": {
+          "wiki": "Herefordshire County Cricket Club",
+          "date": "2026-12-14",
+          "key": "10cfiyu"
+        },
+        "views": 1717,
+        "tier": "ootg",
+        "misspellings": [
+          "Herefordshir",
+          "Herefordsire"
+        ]
+      },
+      {
+        "name": "Hertfordshire",
+        "aliases": [
+          "Herts",
+          "Hertford"
+        ],
+        "wiki": "Hertfordshire County Cricket Club",
+        "verified": {
+          "wiki": "Hertfordshire County Cricket Club",
+          "date": "2026-12-14",
+          "key": "4fatht"
+        },
+        "views": 3035,
+        "tier": "two",
+        "misspellings": [
+          "Hertfordshir",
+          "Hertfordsire"
+        ]
+      },
+      {
+        "name": "Lincolnshire",
+        "aliases": [
+          "Lincs"
+        ],
+        "wiki": "Lincolnshire County Cricket Club",
+        "verified": {
+          "wiki": "Lincolnshire County Cricket Club",
+          "date": "2026-12-14",
+          "key": "3ho4v4"
+        },
+        "views": 2667,
+        "tier": "six"
+      },
+      {
+        "name": "Norfolk",
+        "wiki": "Norfolk County Cricket Club",
+        "verified": {
+          "wiki": "Norfolk County Cricket Club",
+          "date": "2026-12-14",
+          "key": "191q353"
+        },
+        "views": 3859,
+        "tier": "single"
+      },
+      {
+        "name": "Northumberland",
+        "wiki": "Northumberland County Cricket Club",
+        "verified": {
+          "wiki": "Northumberland County Cricket Club",
+          "date": "2026-12-14",
+          "key": "rcu1wh"
+        },
+        "views": 3516,
+        "tier": "two"
+      },
+      {
+        "name": "Oxfordshire",
+        "aliases": [
+          "Oxon"
+        ],
+        "wiki": "Oxfordshire County Cricket Club",
+        "verified": {
+          "wiki": "Oxfordshire County Cricket Club",
+          "date": "2026-12-14",
+          "key": "1is22x"
+        },
+        "views": 2903,
+        "tier": "four"
+      },
+      {
+        "name": "Shropshire",
+        "aliases": [
+          "Salop"
+        ],
+        "wiki": "Shropshire County Cricket Club",
+        "verified": {
+          "wiki": "Shropshire County Cricket Club",
+          "date": "2026-12-14",
+          "key": "1wm5neo"
+        },
+        "views": 2539,
+        "tier": "six"
+      },
+      {
+        "name": "Staffordshire",
+        "aliases": [
+          "Staffs"
+        ],
+        "wiki": "Staffordshire County Cricket Club",
+        "verified": {
+          "wiki": "Staffordshire County Cricket Club",
+          "date": "2026-12-14",
+          "key": "134ovo2"
+        },
+        "views": 3936,
+        "tier": "single"
+      },
+      {
+        "name": "Suffolk",
+        "wiki": "Suffolk County Cricket Club",
+        "verified": {
+          "wiki": "Suffolk County Cricket Club",
+          "date": "2026-12-14",
+          "key": "1lmo2nl"
+        },
+        "views": 2918,
+        "tier": "four"
+      },
+      {
+        "name": "Wiltshire",
+        "aliases": [
+          "Wilts"
+        ],
+        "wiki": "Wiltshire County Cricket Club",
+        "verified": {
+          "wiki": "Wiltshire County Cricket Club",
+          "date": "2026-12-14",
+          "key": "yejkau"
+        },
+        "views": 2831,
+        "tier": "four"
+      },
+      {
+        "name": "Wales Minor Counties",
+        "aliases": [
+          "Wales",
+          "Wales National County",
+          "Wales Minor County"
+        ],
+        "wiki": "Wales National County Cricket Club",
+        "verified": {
+          "wiki": "Wales National County Cricket Club",
+          "date": "2026-12-14",
+          "key": "2op3"
+        },
+        "views": 3502,
+        "tier": "two"
+      }
+    ],
+    "decoys": [
+      "Monmouthshire",
+      "Cumbria Cricket Board",
+      "Surrey Cricket Board",
+      "Huntingdonshire"
+    ]
+  },
+  {
+    "id": "glamorgan-home-grounds-1921-2026",
+    "prompt": "Name a ground in Wales where Glamorgan have played a home first-class, List A or T20 match since becoming first-class in 1921, up to 2026",
+    "category": "Glamorgan home grounds",
+    "answerType": "ground",
+    "tags": [
+      "men",
+      "domestic",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Glamorgan_County_Cricket_Club_grounds"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Googly",
+    "answers": [
+      {
+        "name": "Sophia Gardens",
+        "aliases": [
+          "SWALEC Stadium",
+          "SSE SWALEC",
+          "Glamorgan Cricket Ground",
+          "Cardiff",
+          "SWALEC"
+        ],
+        "wiki": "Sophia Gardens (cricket ground)",
+        "verified": {
+          "wiki": "List of Glamorgan County Cricket Club grounds",
+          "date": "2026-12-14",
+          "key": "km7wqt"
+        },
+        "views": 941,
+        "tier": "single",
+        "override": {
+          "tier": "single",
+          "reason": "Glamorgan's headquarters since 1967; its views come from a little-read article, not the main cricket-ground page"
+        }
+      },
+      {
+        "name": "Cardiff Arms Park",
+        "aliases": [
+          "Arms Park"
+        ],
+        "wiki": "Cardiff Arms Park",
+        "verified": {
+          "wiki": "Cardiff Arms Park",
+          "date": "2026-12-14",
+          "key": "8uczjv"
+        },
+        "views": 42184,
+        "tier": "single"
+      },
+      {
+        "name": "St Helen's",
+        "aliases": [
+          "Swansea",
+          "St Helen's Rugby and Cricket Ground",
+          "st helens swansea"
+        ],
+        "wiki": "St Helen's Rugby and Cricket Ground",
+        "verified": {
+          "wiki": "St Helen's Rugby and Cricket Ground",
+          "date": "2026-12-14",
+          "key": "17ipcnb"
+        },
+        "views": 10707,
+        "tier": "single"
+      },
+      {
+        "name": "Ynysangharad Park",
+        "aliases": [
+          "Pontypridd",
+          "Ynysangharad"
+        ],
+        "wiki": "Ynysangharad Park",
+        "verified": {
+          "wiki": "Ynysangharad Park",
+          "date": "2026-12-14",
+          "key": "1hpikw"
+        },
+        "views": 727,
+        "tier": "two"
+      },
+      {
+        "name": "Cowbridge Cricket Ground",
+        "aliases": [
+          "Cowbridge"
+        ],
+        "wiki": "Cowbridge Cricket Ground",
+        "verified": {
+          "wiki": "Cowbridge Cricket Ground",
+          "date": "2026-12-14",
+          "key": "infvrm"
+        },
+        "views": 186,
+        "tier": "six"
+      },
+      {
+        "name": "Stradey Park",
+        "aliases": [
+          "Llanelli",
+          "Stradey"
+        ],
+        "wiki": "Stradey Park Cricket Ground",
+        "verified": {
+          "wiki": "Stradey Park Cricket Ground",
+          "date": "2026-12-14",
+          "key": "8plwyb"
+        },
+        "views": 247,
+        "tier": "four"
+      },
+      {
+        "name": "The Gnoll",
+        "aliases": [
+          "Neath"
+        ],
+        "wiki": "The Gnoll",
+        "verified": {
+          "wiki": "The Gnoll",
+          "date": "2026-12-14",
+          "key": "cidrxw"
+        },
+        "views": 5489,
+        "tier": "four",
+        "override": {
+          "tier": "four",
+          "reason": "Its views come from the football and rugby ground; few think of it as a Glamorgan venue"
+        }
+      },
+      {
+        "name": "Rodney Parade",
+        "wiki": "Rodney Parade",
+        "verified": {
+          "wiki": "Rodney Parade",
+          "date": "2026-12-14",
+          "key": "57c9dn"
+        },
+        "views": 31130,
+        "tier": "single",
+        "aliases": [
+          "Newport"
+        ]
+      },
+      {
+        "name": "Eugene Cross Park",
+        "aliases": [
+          "Ebbw Vale"
+        ],
+        "wiki": "Eugene Cross Park",
+        "verified": {
+          "wiki": "Eugene Cross Park",
+          "date": "2026-12-14",
+          "key": "3sl6he"
+        },
+        "views": 2797,
+        "tier": "single"
+      },
+      {
+        "name": "Steel Company of Wales Ground",
+        "aliases": [
+          "Margam"
+        ],
+        "wiki": "Steel Company of Wales Ground",
+        "verified": {
+          "wiki": "Steel Company of Wales Ground",
+          "date": "2026-12-14",
+          "key": "1hjca7z"
+        },
+        "views": 164,
+        "tier": "ootg"
+      },
+      {
+        "name": "Penrhyn Avenue",
+        "aliases": [
+          "Colwyn Bay",
+          "Rhos-on-Sea"
+        ],
+        "wiki": "Penrhyn Avenue",
+        "verified": {
+          "wiki": "Penrhyn Avenue",
+          "date": "2026-12-14",
+          "key": "40ke3u"
+        },
+        "views": 878,
+        "tier": "two"
+      },
+      {
+        "name": "The Oval, Llandudno",
+        "aliases": [
+          "Llandudno",
+          "Llandudno Oval"
+        ],
+        "wiki": "The Oval (Llandudno)",
+        "verified": {
+          "wiki": "The Oval (Llandudno)",
+          "date": "2026-12-14",
+          "key": "15z6r39"
+        },
+        "views": 714,
+        "tier": "two"
+      },
+      {
+        "name": "BP Oil Refinery Ground",
+        "aliases": [
+          "Llandarcy",
+          "BP Oil Refinery Ltd Ground"
+        ],
+        "wiki": "BP Oil Refinery Ltd Ground",
+        "verified": {
+          "wiki": "BP Oil Refinery Ltd Ground",
+          "date": "2026-12-14",
+          "key": "1j3uzqh"
+        },
+        "views": 313,
+        "tier": "two"
+      },
+      {
+        "name": "Vicarage Field",
+        "aliases": [
+          "Aberystwyth"
+        ],
+        "wiki": "Vicarage Field, Aberystwyth",
+        "verified": {
+          "wiki": "Vicarage Field, Aberystwyth",
+          "date": "2026-12-14",
+          "key": "19i78c0"
+        },
+        "views": 216,
+        "tier": "four"
+      },
+      {
+        "name": "Pen-y-Pound",
+        "aliases": [
+          "Abergavenny"
+        ],
+        "wiki": "Pen-y-Pound, Abergavenny",
+        "verified": {
+          "wiki": "Pen-y-Pound, Abergavenny",
+          "date": "2026-12-14",
+          "key": "1xmiezg"
+        },
+        "views": 570,
+        "tier": "two"
+      },
+      {
+        "name": "Hoover's Sports Ground",
+        "aliases": [
+          "Merthyr Tydfil",
+          "Merthyr",
+          "Hoover Sports Ground"
+        ],
+        "wiki": "Hoover's Sports Ground",
+        "verified": {
+          "wiki": "Hoover's Sports Ground",
+          "date": "2026-12-14",
+          "key": "is7sf9"
+        },
+        "views": 204,
+        "tier": "four"
+      },
+      {
+        "name": "Parc-y-Dwrlyn Ground",
+        "aliases": [
+          "Pentyrch",
+          "Parc-y-Dwrlyn"
+        ],
+        "wiki": "Parc-y-Dwrlyn Ground",
+        "verified": {
+          "wiki": "Parc-y-Dwrlyn Ground",
+          "date": "2026-12-14",
+          "key": "dotxrq"
+        },
+        "views": 172,
+        "tier": "six"
+      },
+      {
+        "name": "Christ College, Brecon",
+        "aliases": [
+          "Brecon",
+          "Christ College"
+        ],
+        "wiki": "Christ College, Brecon",
+        "verified": {
+          "wiki": "Christ College, Brecon",
+          "date": "2026-12-14",
+          "key": "1d6qv4x"
+        },
+        "views": 5345,
+        "tier": "six",
+        "override": {
+          "tier": "six",
+          "reason": "Its views come from the school article; Glamorgan played only a handful of one-day games there"
+        }
+      },
+      {
+        "name": "Cresselly Cricket Club Ground",
+        "aliases": [
+          "Cresselly"
+        ],
+        "wiki": "Cresselly Cricket Club Ground",
+        "verified": {
+          "wiki": "Cresselly Cricket Club Ground",
+          "date": "2026-12-14",
+          "key": "xht22k"
+        },
+        "views": 305,
+        "tier": "four"
+      },
+      {
+        "name": "Spytty Park",
+        "verified": {
+          "wiki": "Newport International Sports Village",
+          "date": "2026-12-14",
+          "key": "xgwcu2"
+        },
+        "views": 1441,
+        "tier": "six",
+        "override": {
+          "tier": "six",
+          "reason": "No article of its own; borrowed views overstate a ground Glamorgan used for one match"
+        }
+      }
+    ]
+  },
+  {
+    "id": "day-night-test-and-first-odi-grounds-to-2026",
+    "prompt": "Name a ground that has hosted a day/night Test (men's or women's), or the first men's day/night ODI in its country, up to 2026",
+    "category": "Day/night pioneer grounds",
+    "answerType": "ground",
+    "tags": [
+      "men",
+      "women",
+      "test",
+      "odi",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Day/night_cricket"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 0,
+      "conditions": 1
+    },
+    "delivery": "Fast ball",
+    "answers": [
+      {
+        "name": "Adelaide Oval",
+        "aliases": [
+          "Adelaide"
+        ],
+        "wiki": "Adelaide Oval",
+        "verified": {
+          "wiki": "Adelaide Oval",
+          "date": "2026-12-14",
+          "key": "v8gaa8"
+        },
+        "views": 78630,
+        "tier": "single"
+      },
+      {
+        "name": "Dubai International Cricket Stadium",
+        "aliases": [
+          "Dubai",
+          "Dubai International Stadium",
+          "Dubai Sports City",
+          "DICS",
+          "Dubai International",
+          "Dubai Stadium"
+        ],
+        "wiki": "Dubai International Cricket Stadium",
+        "verified": {
+          "wiki": "Dubai International Cricket Stadium",
+          "date": "2026-12-14",
+          "key": "pc6739"
+        },
+        "views": 19747,
+        "tier": "four"
+      },
+      {
+        "name": "The Gabba",
+        "aliases": [
+          "Brisbane Cricket Ground",
+          "Woolloongabba",
+          "Brisbane"
+        ],
+        "wiki": "The Gabba",
+        "verified": {
+          "wiki": "The Gabba",
+          "date": "2026-12-14",
+          "key": "i9wuy3"
+        },
+        "views": 110181,
+        "tier": "single"
+      },
+      {
+        "name": "Edgbaston",
+        "aliases": [
+          "Birmingham",
+          "Edgbaston Cricket Ground"
+        ],
+        "wiki": "Edgbaston Cricket Ground",
+        "verified": {
+          "wiki": "Edgbaston Cricket Ground",
+          "date": "2026-12-14",
+          "key": "1eztpvq"
+        },
+        "views": 41539,
+        "tier": "two"
+      },
+      {
+        "name": "St George's Park",
+        "aliases": [
+          "Gqeberha",
+          "Port Elizabeth",
+          "St George's",
+          "St George's Oval",
+          "St George's Park Cricket Ground"
+        ],
+        "wiki": "St George's Park Cricket Ground",
+        "verified": {
+          "wiki": "St George's Park Cricket Ground",
+          "date": "2026-12-14",
+          "key": "1x5agbl"
+        },
+        "views": 20408,
+        "tier": "four"
+      },
+      {
+        "name": "Eden Park",
+        "aliases": [
+          "Auckland",
+          "Eden Park Outer Oval",
+          "Eden Park & Outer Oval",
+          "Outer Oval"
+        ],
+        "wiki": "Eden Park",
+        "verified": {
+          "wiki": "Eden Park",
+          "date": "2026-12-14",
+          "key": "kdgv59"
+        },
+        "views": 106256,
+        "tier": "single"
+      },
+      {
+        "name": "Kensington Oval",
+        "aliases": [
+          "Bridgetown",
+          "Kensington",
+          "Barbados"
+        ],
+        "wiki": "Kensington Oval",
+        "verified": {
+          "wiki": "Kensington Oval",
+          "date": "2026-12-14",
+          "key": "135fwz6"
+        },
+        "views": 28950,
+        "tier": "four"
+      },
+      {
+        "name": "Eden Gardens",
+        "aliases": [
+          "Kolkata",
+          "Calcutta"
+        ],
+        "wiki": "Eden Gardens",
+        "verified": {
+          "wiki": "Eden Gardens",
+          "date": "2026-12-14",
+          "key": "1gi9xzp"
+        },
+        "views": 134054,
+        "tier": "single"
+      },
+      {
+        "name": "Perth Stadium",
+        "aliases": [
+          "Optus Stadium",
+          "Optus"
+        ],
+        "wiki": "Perth Stadium",
+        "verified": {
+          "wiki": "Perth Stadium",
+          "date": "2026-12-14",
+          "key": "1ib00ay"
+        },
+        "views": 110522,
+        "tier": "single"
+      },
+      {
+        "name": "Narendra Modi Stadium",
+        "aliases": [
+          "Motera",
+          "Ahmedabad",
+          "Sardar Patel Stadium",
+          "Sardar Patel Gujarat Stadium",
+          "Motera Stadium"
+        ],
+        "wiki": "Narendra Modi Stadium",
+        "verified": {
+          "wiki": "Narendra Modi Stadium",
+          "date": "2026-12-14",
+          "key": "1t1jr4h"
+        },
+        "views": 598407,
+        "tier": "single"
+      },
+      {
+        "name": "Bellerive Oval",
+        "aliases": [
+          "Bellerive",
+          "Blundstone Arena",
+          "Ninja Stadium",
+          "Hobart"
+        ],
+        "wiki": "Bellerive Oval",
+        "verified": {
+          "wiki": "Bellerive Oval",
+          "date": "2026-12-14",
+          "key": "l8j6a1"
+        },
+        "views": 36312,
+        "tier": "two"
+      },
+      {
+        "name": "M. Chinnaswamy Stadium",
+        "aliases": [
+          "Chinnaswamy",
+          "Bangalore",
+          "Bengaluru"
+        ],
+        "wiki": "M. Chinnaswamy Stadium",
+        "verified": {
+          "wiki": "M. Chinnaswamy Stadium",
+          "date": "2026-12-14",
+          "key": "i2me41"
+        },
+        "views": 91403,
+        "tier": "single"
+      },
+      {
+        "name": "Bay Oval",
+        "aliases": [
+          "Mount Maunganui",
+          "Tauranga"
+        ],
+        "wiki": "Bay Oval",
+        "verified": {
+          "wiki": "Bay Oval",
+          "date": "2026-12-14",
+          "key": "fuj6nk"
+        },
+        "views": 15394,
+        "tier": "six"
+      },
+      {
+        "name": "Sabina Park",
+        "aliases": [
+          "Kingston",
+          "Sabina",
+          "Jamaica"
+        ],
+        "wiki": "Sabina Park",
+        "verified": {
+          "wiki": "Sabina Park",
+          "date": "2026-12-14",
+          "key": "gmzfls"
+        },
+        "views": 18061,
+        "tier": "six"
+      },
+      {
+        "name": "North Sydney Oval",
+        "aliases": [
+          "North Sydney"
+        ],
+        "wiki": "North Sydney Oval",
+        "verified": {
+          "wiki": "North Sydney Oval",
+          "date": "2026-12-14",
+          "key": "1ci82gk"
+        },
+        "views": 13628,
+        "tier": "six"
+      },
+      {
+        "name": "Carrara Stadium",
+        "aliases": [
+          "Carrara",
+          "Metricon Stadium",
+          "Gold Coast",
+          "People First Stadium",
+          "Heritage Bank Stadium"
+        ],
+        "wiki": "Carrara Stadium",
+        "verified": {
+          "wiki": "Carrara Stadium",
+          "date": "2026-12-14",
+          "key": "10w9sab"
+        },
+        "views": 32862,
+        "tier": "two"
+      },
+      {
+        "name": "Melbourne Cricket Ground",
+        "aliases": [
+          "MCG",
+          "The G",
+          "Melbourne"
+        ],
+        "wiki": "Melbourne Cricket Ground",
+        "verified": {
+          "wiki": "Melbourne Cricket Ground",
+          "date": "2026-12-14",
+          "key": "oeac8t"
+        },
+        "views": 295181,
+        "tier": "single"
+      },
+      {
+        "name": "WACA Ground",
+        "aliases": [
+          "WACA"
+        ],
+        "wiki": "WACA Ground",
+        "verified": {
+          "wiki": "WACA Ground",
+          "date": "2026-12-14",
+          "key": "1aogsb7"
+        },
+        "views": 38440,
+        "tier": "two"
+      },
+      {
+        "name": "Sydney Cricket Ground",
+        "aliases": [
+          "SCG"
+        ],
+        "wiki": "Sydney Cricket Ground",
+        "verified": {
+          "wiki": "Sydney Cricket Ground",
+          "date": "2026-12-14",
+          "key": "xs38y6"
+        },
+        "views": 77906,
+        "tier": "two"
+      },
+      {
+        "name": "Jawaharlal Nehru Stadium, Delhi",
+        "aliases": [
+          "Jawaharlal Nehru Stadium",
+          "Nehru Stadium"
+        ],
+        "wiki": "Jawaharlal Nehru Stadium (Delhi)",
+        "verified": {
+          "wiki": "Jawaharlal Nehru Stadium, Delhi",
+          "date": "2026-12-14",
+          "key": "1tsqgib"
+        },
+        "views": 48848,
+        "tier": "two"
+      },
+      {
+        "name": "R. Premadasa Stadium",
+        "aliases": [
+          "Premadasa",
+          "Premadasa Stadium",
+          "Khettarama",
+          "Colombo",
+          "Ranasinghe Premadasa Stadium",
+          "RPS"
+        ],
+        "wiki": "R. Premadasa Stadium",
+        "verified": {
+          "wiki": "R. Premadasa Stadium",
+          "date": "2026-12-14",
+          "key": "17h3gdr"
+        },
+        "views": 77020,
+        "tier": "two"
+      },
+      {
+        "name": "Newlands",
+        "aliases": [
+          "Cape Town",
+          "Sahara Park Newlands",
+          "PPC Newlands",
+          "Newlands Cricket Ground"
+        ],
+        "wiki": "Newlands Cricket Ground",
+        "verified": {
+          "wiki": "Newlands Cricket Ground",
+          "date": "2026-12-14",
+          "key": "15i20tr"
+        },
+        "views": 32543,
+        "tier": "four"
+      },
+      {
+        "name": "McLean Park",
+        "aliases": [
+          "Napier",
+          "McLean"
+        ],
+        "wiki": "McLean Park",
+        "verified": {
+          "wiki": "McLean Park",
+          "date": "2026-12-14",
+          "key": "anbtje"
+        },
+        "views": 12848,
+        "tier": "six"
+      },
+      {
+        "name": "Gaddafi Stadium",
+        "aliases": [
+          "Gaddafi",
+          "Lahore",
+          "Lahore Stadium"
+        ],
+        "misspellings": [
+          "Gadaffi Stadium",
+          "Qaddafi Stadium",
+          "Gadaffi"
+        ],
+        "wiki": "Gaddafi Stadium",
+        "verified": {
+          "wiki": "Gaddafi Stadium",
+          "date": "2026-12-14",
+          "key": "pwde"
+        },
+        "views": 61625,
+        "tier": "two"
+      },
+      {
+        "name": "Sharjah Cricket Stadium",
+        "aliases": [
+          "Sharjah",
+          "Sharjah Cricket Association Stadium"
+        ],
+        "wiki": "Sharjah Cricket Stadium",
+        "verified": {
+          "wiki": "Sharjah Cricket Stadium",
+          "date": "2026-12-14",
+          "key": "1pa6dl6"
+        },
+        "views": 22494,
+        "tier": "four"
+      },
+      {
+        "name": "Bangabandhu National Stadium",
+        "aliases": [
+          "Bangabandhu Stadium",
+          "Dhaka Stadium",
+          "National Stadium Dhaka",
+          "Dhaka National Stadium",
+          "Bangabandhu",
+          "Dhaka"
+        ],
+        "wiki": "Bangabandhu National Stadium",
+        "verified": {
+          "wiki": "Day/night cricket",
+          "date": "2026-12-14",
+          "key": "q16wvd"
+        },
+        "views": 46033,
+        "tier": "four",
+        "override": {
+          "tier": "four",
+          "reason": "Views are borrowed from the Day/night cricket page; its own article sits with the four tier in the Champions Trophy question"
+        }
+      },
+      {
+        "name": "County Ground, Bristol",
+        "aliases": [
+          "Bristol",
+          "Nevil Road",
+          "Seat Unique Stadium",
+          "Bristol County Ground"
+        ],
+        "wiki": "Bristol County Ground",
+        "verified": {
+          "wiki": "Bristol County Ground",
+          "date": "2026-12-14",
+          "key": "19voqil"
+        },
+        "views": 22389,
+        "tier": "four"
+      },
+      {
+        "name": "Daren Sammy Cricket Ground",
+        "aliases": [
+          "Darren Sammy Cricket Ground",
+          "Daren Sammy National Cricket Stadium",
+          "Beausejour Stadium",
+          "Beausejour",
+          "Gros Islet",
+          "Saint Lucia",
+          "St Lucia",
+          "Darren Sammy",
+          "Darren Sammy Stadium",
+          "Darren Sammy National Cricket Stadium",
+          "Daren Sammy Stadium",
+          "Rodney Bay"
+        ],
+        "wiki": "Daren Sammy Cricket Ground",
+        "verified": {
+          "wiki": "Day/night cricket",
+          "date": "2026-12-14",
+          "key": "mli0zx"
+        },
+        "views": 46033,
+        "tier": "four",
+        "override": {
+          "tier": "four",
+          "reason": "Views are borrowed from the Day/night cricket page; a regular World Cup venue but not among the first grounds named"
+        }
+      },
+      {
+        "name": "Kinrara Academy Oval",
+        "aliases": [
+          "Kinrara",
+          "Kuala Lumpur"
+        ],
+        "wiki": "Kinrara Academy Oval",
+        "verified": {
+          "wiki": "Kinrara Academy Oval",
+          "date": "2026-12-14",
+          "key": "1vfiule"
+        },
+        "views": 3040,
+        "tier": "ootg"
+      },
+      {
+        "name": "Al Amerat Cricket Ground",
+        "aliases": [
+          "Al Amerat",
+          "Amerat",
+          "Muscat"
+        ],
+        "wiki": "Al Amerat",
+        "verified": {
+          "wiki": "Day/night cricket",
+          "date": "2026-12-14",
+          "key": "y9fllp"
+        },
+        "views": 46033,
+        "tier": "six",
+        "override": {
+          "tier": "six",
+          "reason": "No article of its own; views are borrowed from the Day/night cricket page and overstate an Oman associate ground"
+        }
+      }
+    ],
+    "decoys": [
+      "Feroz Shah Kotla",
+      "Arun Jaitley Stadium",
+      "Wankhede Stadium",
+      "Manuka Oval",
+      "Docklands Stadium"
+    ]
+  },
+  {
+    "id": "icc-champions-trophy-wtc-final-super-series-grounds-1998-2025",
+    "prompt": "Name a ground that hosted a match at a men's ICC event other than the World Cup or T20 World Cup: the Champions Trophy (including the KnockOut), a World Test Championship final, or the 2005 Super Series (1998–2025)",
+    "category": "ICC non-World Cup event grounds",
+    "answerType": "ground",
+    "tags": [
+      "men",
+      "odi",
+      "test",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/1998_ICC_KnockOut_Trophy",
+      "https://en.wikipedia.org/wiki/2000_ICC_KnockOut_Trophy",
+      "https://en.wikipedia.org/wiki/2002_ICC_Champions_Trophy",
+      "https://en.wikipedia.org/wiki/2004_ICC_Champions_Trophy",
+      "https://en.wikipedia.org/wiki/2006_ICC_Champions_Trophy",
+      "https://en.wikipedia.org/wiki/2009_ICC_Champions_Trophy",
+      "https://en.wikipedia.org/wiki/2013_ICC_Champions_Trophy",
+      "https://en.wikipedia.org/wiki/2017_ICC_Champions_Trophy",
+      "https://en.wikipedia.org/wiki/2025_ICC_Champions_Trophy",
+      "https://en.wikipedia.org/wiki/World_Test_Championship",
+      "https://en.wikipedia.org/wiki/ICC_Super_Series_2005"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Full toss",
+    "answers": [
+      {
+        "name": "Bangabandhu National Stadium",
+        "aliases": [
+          "Bangabandhu Stadium",
+          "Dhaka Stadium",
+          "National Stadium Dhaka",
+          "Dhaka National Stadium",
+          "Bangabandhu",
+          "Dhaka"
+        ],
+        "wiki": "Bangabandhu National Stadium",
+        "verified": {
+          "wiki": "1998 ICC KnockOut Trophy",
+          "date": "2026-12-14",
+          "key": "1qzgbft"
+        },
+        "views": 31641,
+        "tier": "four"
+      },
+      {
+        "name": "Gymkhana Club Ground",
+        "aliases": [
+          "Nairobi Gymkhana",
+          "Nairobi",
+          "Nairobi Gymkhana Club"
+        ],
+        "wiki": "Gymkhana Club Ground",
+        "verified": {
+          "wiki": "Gymkhana Club Ground",
+          "date": "2026-12-14",
+          "key": "1cldhxb"
+        },
+        "views": 4210,
+        "tier": "six"
+      },
+      {
+        "name": "R. Premadasa Stadium",
+        "aliases": [
+          "Premadasa",
+          "Premadasa Stadium",
+          "Khettarama",
+          "Ranasinghe Premadasa Stadium",
+          "RPS"
+        ],
+        "wiki": "R. Premadasa Stadium",
+        "verified": {
+          "wiki": "R. Premadasa Stadium",
+          "date": "2026-12-14",
+          "key": "1km9hvs"
+        },
+        "views": 77020,
+        "tier": "single"
+      },
+      {
+        "name": "Sinhalese Sports Club Ground",
+        "aliases": [
+          "SSC",
+          "Sinhalese Sports Club",
+          "SSC Ground",
+          "Singhalese Sports Club Cricket Ground"
+        ],
+        "misspellings": [
+          "Singhalese Sports Club"
+        ],
+        "wiki": "Singhalese Sports Club Cricket Ground",
+        "verified": {
+          "wiki": "2002 ICC Champions Trophy",
+          "date": "2026-12-14",
+          "key": "1lhv5el"
+        },
+        "views": 50907,
+        "tier": "two"
+      },
+      {
+        "name": "The Oval",
+        "aliases": [
+          "Kennington",
+          "Kennington Oval",
+          "Kia Oval",
+          "Brit Oval",
+          "Foster's Oval"
+        ],
+        "wiki": "The Oval",
+        "verified": {
+          "wiki": "The Oval",
+          "date": "2026-12-14",
+          "key": "1g0xg02"
+        },
+        "views": 113122,
+        "tier": "single"
+      },
+      {
+        "name": "Edgbaston",
+        "aliases": [
+          "Birmingham",
+          "Edgbaston Cricket Ground"
+        ],
+        "wiki": "Edgbaston Cricket Ground",
+        "verified": {
+          "wiki": "Edgbaston Cricket Ground",
+          "date": "2026-12-14",
+          "key": "wxzs6y"
+        },
+        "views": 41539,
+        "tier": "four"
+      },
+      {
+        "name": "Rose Bowl",
+        "aliases": [
+          "Southampton",
+          "Ageas Bowl",
+          "Utilita Bowl",
+          "Hampshire Bowl"
+        ],
+        "wiki": "Rose Bowl (cricket ground)",
+        "verified": {
+          "wiki": "Rose Bowl (cricket ground)",
+          "date": "2026-12-14",
+          "key": "1yerp7e"
+        },
+        "views": 49114,
+        "tier": "two"
+      },
+      {
+        "name": "Sawai Mansingh Stadium",
+        "aliases": [
+          "Jaipur",
+          "SMS Stadium"
+        ],
+        "wiki": "Sawai Mansingh Stadium",
+        "verified": {
+          "wiki": "Sawai Mansingh Stadium",
+          "date": "2026-12-14",
+          "key": "1iez4u4"
+        },
+        "views": 34426,
+        "tier": "four"
+      },
+      {
+        "name": "Narendra Modi Stadium",
+        "aliases": [
+          "Motera",
+          "Ahmedabad",
+          "Sardar Patel Stadium",
+          "Sardar Patel Gujarat Stadium",
+          "Motera Stadium"
+        ],
+        "wiki": "Narendra Modi Stadium",
+        "verified": {
+          "wiki": "Narendra Modi Stadium",
+          "date": "2026-12-14",
+          "key": "hz3t4h"
+        },
+        "views": 598407,
+        "tier": "single"
+      },
+      {
+        "name": "Punjab Cricket Association Stadium",
+        "aliases": [
+          "PCA Stadium",
+          "Mohali",
+          "IS Bindra Stadium",
+          "inderjit singh bindra stadium"
+        ],
+        "wiki": "Inderjit Singh Bindra Stadium",
+        "verified": {
+          "wiki": "2006 ICC Champions Trophy",
+          "date": "2026-12-14",
+          "key": "b5l95y"
+        },
+        "views": 44772,
+        "tier": "two"
+      },
+      {
+        "name": "Brabourne Stadium",
+        "aliases": [
+          "Brabourne",
+          "CCI",
+          "Cricket Club of India",
+          "Mumbai"
+        ],
+        "wiki": "Brabourne Stadium",
+        "verified": {
+          "wiki": "Brabourne Stadium",
+          "date": "2026-12-14",
+          "key": "1mwbsrg"
+        },
+        "views": 34617,
+        "tier": "four"
+      },
+      {
+        "name": "Wanderers Stadium",
+        "aliases": [
+          "Wanderers",
+          "Johannesburg",
+          "Bullring",
+          "Imperial Wanderers",
+          "DP World Wanderers",
+          "New Wanderers Stadium"
+        ],
+        "wiki": "Wanderers Stadium",
+        "verified": {
+          "wiki": "Wanderers Stadium",
+          "date": "2026-12-14",
+          "key": "9slp60"
+        },
+        "views": 45551,
+        "tier": "two"
+      },
+      {
+        "name": "SuperSport Park",
+        "aliases": [
+          "Centurion",
+          "Centurion Park"
+        ],
+        "wiki": "Centurion Park",
+        "verified": {
+          "wiki": "2006 ICC Champions Trophy",
+          "date": "2026-12-14",
+          "key": "jxybqf"
+        },
+        "views": 44772,
+        "tier": "two"
+      },
+      {
+        "name": "Sophia Gardens",
+        "aliases": [
+          "Cardiff",
+          "SWALEC Stadium",
+          "SSE SWALEC"
+        ],
+        "wiki": "Sophia Gardens (cricket ground)",
+        "verified": {
+          "wiki": "Sophia Gardens (cricket ground)",
+          "date": "2026-12-14",
+          "key": "tfxjw9"
+        },
+        "views": 29451,
+        "tier": "four"
+      },
+      {
+        "name": "Dubai International Cricket Stadium",
+        "aliases": [
+          "Dubai",
+          "Dubai International Stadium",
+          "Dubai Sports City",
+          "DICS",
+          "Dubai International",
+          "Dubai Stadium"
+        ],
+        "wiki": "Dubai International Cricket Stadium",
+        "verified": {
+          "wiki": "Dubai International Cricket Stadium",
+          "date": "2026-12-14",
+          "key": "ueam45"
+        },
+        "views": 19747,
+        "tier": "six"
+      },
+      {
+        "name": "Gaddafi Stadium",
+        "aliases": [
+          "Gaddafi",
+          "Lahore",
+          "Lahore Stadium"
+        ],
+        "misspellings": [
+          "Gadaffi Stadium",
+          "Qaddafi Stadium",
+          "Gadaffi"
+        ],
+        "wiki": "Gaddafi Stadium",
+        "verified": {
+          "wiki": "Gaddafi Stadium",
+          "date": "2026-12-14",
+          "key": "tbyeom"
+        },
+        "views": 61625,
+        "tier": "two"
+      },
+      {
+        "name": "National Stadium, Karachi",
+        "aliases": [
+          "National Stadium",
+          "Karachi National Stadium",
+          "National Bank Stadium",
+          "Karachi",
+          "National Bank Cricket Arena"
+        ],
+        "wiki": "National Stadium, Karachi",
+        "verified": {
+          "wiki": "National Stadium, Karachi",
+          "date": "2026-12-14",
+          "key": "69hhya"
+        },
+        "views": 17422,
+        "tier": "six"
+      },
+      {
+        "name": "Rawalpindi Cricket Stadium",
+        "aliases": [
+          "Pindi Cricket Stadium",
+          "Pindi Stadium",
+          "Rawalpindi",
+          "Pindi",
+          "Rawalpindi Stadium"
+        ],
+        "wiki": "Rawalpindi Cricket Stadium",
+        "verified": {
+          "wiki": "Rawalpindi Cricket Stadium",
+          "date": "2026-12-14",
+          "key": "ywtnyf"
+        },
+        "views": 21100,
+        "tier": "six"
+      },
+      {
+        "name": "Lord's",
+        "aliases": [
+          "Home of Cricket",
+          "Lord's Cricket Ground"
+        ],
+        "wiki": "Lord's",
+        "verified": {
+          "wiki": "Lord's",
+          "date": "2026-12-14",
+          "key": "8ih2jf"
+        },
+        "views": 141437,
+        "tier": "single"
+      },
+      {
+        "name": "Docklands Stadium",
+        "aliases": [
+          "Docklands",
+          "Marvel Stadium",
+          "Etihad Stadium",
+          "Telstra Dome",
+          "Colonial Stadium"
+        ],
+        "wiki": "Docklands Stadium",
+        "verified": {
+          "wiki": "ICC Super Series 2005",
+          "date": "2026-12-14",
+          "key": "71cjy6"
+        },
+        "views": 620,
+        "tier": "ootg"
+      },
+      {
+        "name": "Sydney Cricket Ground",
+        "aliases": [
+          "SCG",
+          "Sydney"
+        ],
+        "wiki": "Sydney Cricket Ground",
+        "verified": {
+          "wiki": "Sydney Cricket Ground",
+          "date": "2026-12-14",
+          "key": "edgfse"
+        },
+        "views": 77906,
+        "tier": "single"
+      }
+    ],
+    "decoys": [
+      "Wankhede Stadium",
+      "Multan Cricket Stadium",
+      "Sheikh Zayed Cricket Stadium",
+      "ICC Academy Ground",
+      "Kingsmead"
+    ]
+  },
+  {
+    "id": "afghan-regional-and-sri-lankan-provincial-teams",
+    "prompt": "Name a team from Afghanistan's regional and franchise competitions (2011–2025) or Sri Lanka's inter-provincial tournaments (1990–2013)",
+    "category": "Afghan and Sri Lankan regional teams",
+    "answerType": "team",
+    "tags": [
+      "men",
+      "domestic",
+      "sri-lanka"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shpageeza_Cricket_League",
+      "https://en.wikipedia.org/wiki/Ahmad_Shah_Abdali_4-day_Tournament",
+      "https://en.wikipedia.org/wiki/Ghazi_Amanullah_Khan_Regional_One_Day_Tournament",
+      "https://en.wikipedia.org/wiki/Afghanistan_Premier_League",
+      "https://en.wikipedia.org/wiki/Inter-Provincial_Cricket",
+      "https://en.wikipedia.org/wiki/SLC_Super_Provincial_Twenty20"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Outswinger",
+    "answers": [
+      {
+        "name": "Amo Region",
+        "aliases": [
+          "Amo Sharks",
+          "Amo"
+        ],
+        "wiki": "Amo Region cricket team",
+        "verified": {
+          "wiki": "Amo Sharks",
+          "date": "2026-12-14",
+          "key": "1j0ihr6"
+        },
+        "views": 3473,
+        "tier": "single"
+      },
+      {
+        "name": "Band-e-Amir Region",
+        "aliases": [
+          "Band-e-Amir Dragons",
+          "Band-e-Amir"
+        ],
+        "wiki": "Band-e-Amir Region cricket team",
+        "verified": {
+          "wiki": "Band-e-Amir Dragons",
+          "date": "2026-12-14",
+          "key": "tdn28u"
+        },
+        "views": 4678,
+        "tier": "single"
+      },
+      {
+        "name": "Boost Region",
+        "aliases": [
+          "Boost Defenders",
+          "Boost"
+        ],
+        "wiki": "Boost Region cricket team",
+        "verified": {
+          "wiki": "Boost Defenders",
+          "date": "2026-12-14",
+          "key": "4okm6m"
+        },
+        "views": 3665,
+        "tier": "single"
+      },
+      {
+        "name": "Mis Ainak Region",
+        "aliases": [
+          "Mis Ainak Knights",
+          "Mis Ainak",
+          "Mes Aynak"
+        ],
+        "wiki": "Mis Ainak Region cricket team",
+        "verified": {
+          "wiki": "Mis Ainak Knights",
+          "date": "2026-12-14",
+          "key": "gnyxbn"
+        },
+        "views": 4472,
+        "tier": "single"
+      },
+      {
+        "name": "Speen Ghar Region",
+        "aliases": [
+          "Speenghar Tigers",
+          "Spin Ghar Tigers",
+          "Spin Ghar Region",
+          "Speen Ghar",
+          "Spin Ghar"
+        ],
+        "wiki": "Speen Ghar Region cricket team",
+        "verified": {
+          "wiki": "Speenghar Tigers",
+          "date": "2026-12-14",
+          "key": "1jwmhxi"
+        },
+        "views": 2529,
+        "tier": "four"
+      },
+      {
+        "name": "Kabul Region",
+        "aliases": [
+          "Kabul Eagles",
+          "Kabul"
+        ],
+        "verified": {
+          "wiki": "Cricket in Afghanistan",
+          "date": "2026-12-14",
+          "key": "pc19u1"
+        },
+        "views": 8078,
+        "tier": "two",
+        "override": {
+          "tier": "two",
+          "reason": "No article of its own; views are borrowed from the Shpageeza Cricket League page"
+        }
+      },
+      {
+        "name": "Hindukush Region",
+        "aliases": [
+          "Hindukush Stars"
+        ],
+        "verified": {
+          "wiki": "Shpageeza Cricket League",
+          "date": "2026-12-14",
+          "key": "739bza"
+        },
+        "views": 18017,
+        "tier": "two",
+        "override": {
+          "tier": "two",
+          "reason": "No article of its own; views are borrowed from the Shpageeza Cricket League page"
+        }
+      },
+      {
+        "name": "Pamir Region",
+        "aliases": [
+          "Pamir Zalmi"
+        ],
+        "verified": {
+          "wiki": "Shpageeza Cricket League",
+          "date": "2026-12-14",
+          "key": "1onq8e"
+        },
+        "views": 18017,
+        "tier": "two",
+        "override": {
+          "tier": "two",
+          "reason": "No article of its own; views are borrowed from the Shpageeza Cricket League page"
+        }
+      },
+      {
+        "name": "Hindukush Strikers",
+        "wiki": "Hindukush Strikers",
+        "verified": {
+          "wiki": "Ahmad Shah Abdali 4-day Tournament",
+          "date": "2026-12-14",
+          "key": "eb5mcm"
+        },
+        "views": 3786,
+        "tier": "two",
+        "override": {
+          "tier": "two",
+          "reason": "Views are borrowed from the Ahmad Shah Abdali 4-day Tournament article; one season only"
+        }
+      },
+      {
+        "name": "Mah-e-Par Stars",
+        "wiki": "Mah-e-Par Stars",
+        "verified": {
+          "wiki": "Ahmad Shah Abdali 4-day Tournament",
+          "date": "2026-12-14",
+          "key": "gda4ca"
+        },
+        "views": 3786,
+        "tier": "two",
+        "aliases": [
+          "Mah-e-Par"
+        ],
+        "override": {
+          "tier": "two",
+          "reason": "Views are borrowed from the Ahmad Shah Abdali 4-day Tournament article; one season only"
+        }
+      },
+      {
+        "name": "Maiwand Champions",
+        "wiki": "Maiwand Champions",
+        "verified": {
+          "wiki": "Ahmad Shah Abdali 4-day Tournament",
+          "date": "2026-12-14",
+          "key": "m770m7"
+        },
+        "views": 3786,
+        "tier": "two",
+        "aliases": [
+          "Maiwand"
+        ],
+        "override": {
+          "tier": "two",
+          "reason": "Views are borrowed from the Ahmad Shah Abdali 4-day Tournament article; one season only"
+        }
+      },
+      {
+        "name": "Pamir Legends",
+        "wiki": "Pamir Legends",
+        "verified": {
+          "wiki": "Ahmad Shah Abdali 4-day Tournament",
+          "date": "2026-12-14",
+          "key": "16lefjg"
+        },
+        "views": 3786,
+        "tier": "two",
+        "override": {
+          "tier": "two",
+          "reason": "Views are borrowed from the Ahmad Shah Abdali 4-day Tournament article; one season only"
+        }
+      },
+      {
+        "name": "Balkh Legends",
+        "wiki": "Balkh Legends",
+        "verified": {
+          "wiki": "Shpageeza Cricket League",
+          "date": "2026-12-14",
+          "key": "u5w1kw"
+        },
+        "views": 18017,
+        "tier": "two",
+        "override": {
+          "tier": "two",
+          "reason": "Views are borrowed from the Afghanistan Premier League article; one season only"
+        },
+        "aliases": [
+          "Balkh"
+        ]
+      },
+      {
+        "name": "Kabul Zwanan",
+        "aliases": [
+          "Kabul Zalmi"
+        ],
+        "wiki": "Kabul Zwanan",
+        "verified": {
+          "wiki": "Afghanistan Premier League",
+          "date": "2026-12-14",
+          "key": "wfcgmy"
+        },
+        "views": 46056,
+        "tier": "two",
+        "override": {
+          "tier": "two",
+          "reason": "Views are borrowed from the Afghanistan Premier League article; one season only"
+        }
+      },
+      {
+        "name": "Kandahar Knights",
+        "wiki": "Kandahar Knights",
+        "verified": {
+          "wiki": "Shpageeza Cricket League",
+          "date": "2026-12-14",
+          "key": "rhsxym"
+        },
+        "views": 18017,
+        "tier": "two",
+        "override": {
+          "tier": "two",
+          "reason": "Views are borrowed from the Afghanistan Premier League article; one season only"
+        },
+        "aliases": [
+          "Kandahar"
+        ]
+      },
+      {
+        "name": "Nangarhar Leopards",
+        "wiki": "Nangarhar Leopards",
+        "verified": {
+          "wiki": "Shpageeza Cricket League",
+          "date": "2026-12-14",
+          "key": "4w5v4o"
+        },
+        "views": 18017,
+        "tier": "two",
+        "override": {
+          "tier": "two",
+          "reason": "Views are borrowed from the Afghanistan Premier League article; one season only"
+        },
+        "aliases": [
+          "Nangarhar"
+        ]
+      },
+      {
+        "name": "Paktia Panthers",
+        "wiki": "Paktia Panthers",
+        "verified": {
+          "wiki": "Shpageeza Cricket League",
+          "date": "2026-12-14",
+          "key": "ts3502"
+        },
+        "views": 18017,
+        "tier": "two",
+        "override": {
+          "tier": "two",
+          "reason": "Views are borrowed from the Afghanistan Premier League article; one season only"
+        },
+        "aliases": [
+          "Paktia"
+        ]
+      },
+      {
+        "name": "Western Province",
+        "aliases": [
+          "Basnahira",
+          "Basnahira Elevens",
+          "Basnahira Greens"
+        ],
+        "wiki": "Western Province cricket team (Sri Lanka)",
+        "verified": {
+          "wiki": "Western Province cricket team (Sri Lanka)",
+          "date": "2026-12-14",
+          "key": "wpvyyd"
+        },
+        "views": 119,
+        "tier": "two",
+        "override": {
+          "tier": "two",
+          "reason": "The obvious first Sri Lankan province to try; its low views come from a thin team article"
+        }
+      },
+      {
+        "name": "Western Province City",
+        "aliases": [
+          "WP City"
+        ],
+        "wiki": "Western Province City cricket team",
+        "verified": {
+          "wiki": "Western Province City cricket team",
+          "date": "2026-12-14",
+          "key": "1e4ltjy"
+        },
+        "views": 97,
+        "tier": "six"
+      },
+      {
+        "name": "Western Province Suburbs",
+        "aliases": [
+          "WP Suburbs"
+        ],
+        "wiki": "Western Province Suburbs cricket team",
+        "verified": {
+          "wiki": "Western Province Suburbs cricket team",
+          "date": "2026-12-14",
+          "key": "p2rp3v"
+        },
+        "views": 76,
+        "tier": "ootg"
+      },
+      {
+        "name": "Western Province North",
+        "aliases": [
+          "Basnahira North",
+          "Basnahira North Elevens"
+        ],
+        "wiki": "Basnahira North cricket team",
+        "verified": {
+          "wiki": "Basnahira North cricket team",
+          "date": "2026-12-14",
+          "key": "i99abh"
+        },
+        "views": 294,
+        "tier": "four"
+      },
+      {
+        "name": "Western Province South",
+        "aliases": [
+          "Basnahira South",
+          "Basnahira South Elevens"
+        ],
+        "wiki": "Basnahira South cricket team",
+        "verified": {
+          "wiki": "Basnahira South cricket team",
+          "date": "2026-12-14",
+          "key": "1uw46n1"
+        },
+        "views": 283,
+        "tier": "six"
+      },
+      {
+        "name": "Central Province",
+        "aliases": [
+          "Kandurata",
+          "Kandurata Elevens",
+          "Kandurata Maroons"
+        ],
+        "wiki": "Kandurata cricket team",
+        "verified": {
+          "wiki": "Kandurata cricket team",
+          "date": "2026-12-14",
+          "key": "1q2vjc0"
+        },
+        "views": 841,
+        "tier": "four"
+      },
+      {
+        "name": "Southern Province",
+        "aliases": [
+          "Ruhuna",
+          "Ruhuna Elevens",
+          "Ruhuna Reds"
+        ],
+        "wiki": "Ruhuna cricket team",
+        "verified": {
+          "wiki": "Ruhuna cricket team",
+          "date": "2026-12-14",
+          "key": "1hjt9d6"
+        },
+        "views": 704,
+        "tier": "four"
+      },
+      {
+        "name": "North Western Province",
+        "aliases": [
+          "Wayamba",
+          "Wayamba Elevens"
+        ],
+        "wiki": "Wayamba cricket team",
+        "verified": {
+          "wiki": "Wayamba cricket team",
+          "date": "2026-12-14",
+          "key": "1ktambp"
+        },
+        "views": 1821,
+        "tier": "four"
+      },
+      {
+        "name": "North Central Province",
+        "wiki": "North Central Province cricket team",
+        "verified": {
+          "wiki": "North Central Province cricket team",
+          "date": "2026-12-14",
+          "key": "1acr85a"
+        },
+        "views": 166,
+        "tier": "six"
+      },
+      {
+        "name": "Uva",
+        "aliases": [
+          "Uva Province"
+        ],
+        "wiki": "Uva cricket team",
+        "verified": {
+          "wiki": "Uva cricket team",
+          "date": "2026-12-14",
+          "key": "3ang78"
+        },
+        "views": 338,
+        "tier": "four"
+      },
+      {
+        "name": "Eastern Province",
+        "aliases": [
+          "Nagenahira"
+        ],
+        "wiki": "Nagenahira cricket team",
+        "verified": {
+          "wiki": "Inter-Provincial Cricket",
+          "date": "2026-12-14",
+          "key": "5q1eqa"
+        },
+        "views": 257,
+        "tier": "six"
+      },
+      {
+        "name": "Northern Province",
+        "aliases": [
+          "Uthura",
+          "Uthura Yellows"
+        ],
+        "verified": {
+          "wiki": "SLC Super Provincial Twenty20",
+          "date": "2026-12-14",
+          "key": "1wwjn6u"
+        },
+        "views": 932,
+        "tier": "four"
+      },
+      {
+        "name": "Sri Lanka Schools XI",
+        "aliases": [
+          "Sri Lanka Schools",
+          "Schools XI",
+          "Schools Invitation XI"
+        ],
+        "wiki": "Sri Lanka Schools XI cricket team",
+        "verified": {
+          "wiki": "Sri Lanka Schools XI cricket team",
+          "date": "2026-12-14",
+          "key": "2rss5f"
+        },
+        "views": 161,
+        "tier": "six"
+      },
+      {
+        "name": "Combined Provinces",
+        "aliases": [
+          "Combined Provinces Elevens"
+        ],
+        "wiki": "Combined Provinces cricket team",
+        "verified": {
+          "wiki": "SLC Super Provincial Twenty20",
+          "date": "2026-12-14",
+          "key": "1r97u7u"
+        },
+        "views": 932,
+        "tier": "four"
+      },
+      {
+        "name": "Sri Lanka Cricket Combined XI",
+        "aliases": [
+          "SLC Combined XI",
+          "Sri Lanka Cricket XI"
+        ],
+        "verified": {
+          "wiki": "Sri Lanka Cricket Combined XI",
+          "date": "2026-12-14",
+          "key": "1sxun12"
+        },
+        "views": 262,
+        "tier": "six"
+      }
+    ],
+    "decoys": [
+      "Colombo",
+      "Kandy",
+      "Galle",
+      "Dambulla",
+      "Jaffna",
+      "Herat"
+    ]
+  },
+  {
+    "id": "zimbabwe-and-ireland-domestic-teams-1993-2026",
+    "prompt": "Name a team that has played in Zimbabwe's first-class Logan Cup (1993–94 to 2025–26) or in Ireland's inter-provincial competitions (2013–2026)",
+    "category": "Zimbabwean and Irish domestic teams",
+    "answerType": "team",
+    "tags": [
+      "men",
+      "domestic"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Logan_Cup",
+      "https://en.wikipedia.org/wiki/Inter-Provincial_Championship",
+      "https://en.wikipedia.org/wiki/Inter-Provincial_Cup",
+      "https://en.wikipedia.org/wiki/Inter-Provincial_Trophy"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Doosra",
+    "answers": [
+      {
+        "name": "Mashonaland",
+        "wiki": "Mashonaland cricket team",
+        "verified": {
+          "wiki": "Mashonaland cricket team",
+          "date": "2026-12-14",
+          "key": "1unr2td"
+        },
+        "views": 2597,
+        "tier": "two"
+      },
+      {
+        "name": "Matabeleland",
+        "wiki": "Matabeleland cricket team",
+        "verified": {
+          "wiki": "Matabeleland cricket team",
+          "date": "2026-12-14",
+          "key": "1otbxzp"
+        },
+        "views": 905,
+        "tier": "four"
+      },
+      {
+        "name": "Manicaland",
+        "wiki": "Manicaland cricket team",
+        "verified": {
+          "wiki": "Manicaland cricket team",
+          "date": "2026-12-14",
+          "key": "e8mfsx"
+        },
+        "views": 759,
+        "tier": "four"
+      },
+      {
+        "name": "Midlands",
+        "wiki": "Midlands cricket team",
+        "verified": {
+          "wiki": "Midlands cricket team",
+          "date": "2026-12-14",
+          "key": "1tr9f2l"
+        },
+        "views": 620,
+        "tier": "four"
+      },
+      {
+        "name": "Mashonaland A",
+        "wiki": "Mashonaland A cricket team",
+        "verified": {
+          "wiki": "Mashonaland A cricket team",
+          "date": "2026-12-14",
+          "key": "gxgw6n"
+        },
+        "views": 149,
+        "tier": "ootg"
+      },
+      {
+        "name": "Mashonaland Country Districts",
+        "wiki": "Mashonaland Country Districts cricket team",
+        "verified": {
+          "wiki": "Mashonaland Country Districts cricket team",
+          "date": "2026-12-14",
+          "key": "ahmwqj"
+        },
+        "views": 221,
+        "tier": "six"
+      },
+      {
+        "name": "Mashonaland Under-24s",
+        "aliases": [
+          "Mashonaland Under-24",
+          "Mashonaland U24"
+        ],
+        "wiki": "Mashonaland Under-24s cricket team",
+        "verified": {
+          "wiki": "Mashonaland Under-24s cricket team",
+          "date": "2026-12-14",
+          "key": "ggjt8n"
+        },
+        "views": 276,
+        "tier": "six"
+      },
+      {
+        "name": "CFX Academy",
+        "wiki": "CFX Academy cricket team",
+        "verified": {
+          "wiki": "CFX Academy cricket team",
+          "date": "2026-12-14",
+          "key": "t5s0b7"
+        },
+        "views": 266,
+        "tier": "six"
+      },
+      {
+        "name": "Centrals",
+        "wiki": "Centrals cricket team",
+        "verified": {
+          "wiki": "Centrals cricket team",
+          "date": "2026-12-14",
+          "key": "1val7y5"
+        },
+        "views": 342,
+        "tier": "four"
+      },
+      {
+        "name": "Easterns",
+        "wiki": "Easterns cricket team (Zimbabwe)",
+        "verified": {
+          "wiki": "Easterns cricket team (Zimbabwe)",
+          "date": "2026-12-14",
+          "key": "1bu772d"
+        },
+        "views": 382,
+        "tier": "four"
+      },
+      {
+        "name": "Northerns",
+        "wiki": "Northerns cricket team (Zimbabwe)",
+        "verified": {
+          "wiki": "Northerns cricket team (Zimbabwe)",
+          "date": "2026-12-14",
+          "key": "1e5z1yj"
+        },
+        "views": 2554,
+        "tier": "two"
+      },
+      {
+        "name": "Southerns",
+        "wiki": "Southerns cricket team",
+        "verified": {
+          "wiki": "Southerns cricket team",
+          "date": "2026-12-14",
+          "key": "1kp8uhv"
+        },
+        "views": 316,
+        "tier": "six"
+      },
+      {
+        "name": "Westerns",
+        "wiki": "Westerns cricket team (Zimbabwe)",
+        "verified": {
+          "wiki": "Westerns cricket team",
+          "date": "2026-12-14",
+          "key": "kahda1"
+        },
+        "views": 335,
+        "tier": "four"
+      },
+      {
+        "name": "Mashonaland Eagles",
+        "aliases": [
+          "Eagles"
+        ],
+        "wiki": "Mashonaland Eagles",
+        "verified": {
+          "wiki": "Mashonaland Eagles",
+          "date": "2026-12-14",
+          "key": "1d15ega"
+        },
+        "views": 7682,
+        "tier": "single"
+      },
+      {
+        "name": "Matabeleland Tuskers",
+        "aliases": [
+          "Tuskers"
+        ],
+        "wiki": "Matabeleland Tuskers",
+        "verified": {
+          "wiki": "Matabeleland Tuskers",
+          "date": "2026-12-14",
+          "key": "n1iseg"
+        },
+        "views": 4451,
+        "tier": "two"
+      },
+      {
+        "name": "Mid West Rhinos",
+        "aliases": [
+          "Rhinos"
+        ],
+        "wiki": "Mid West Rhinos",
+        "verified": {
+          "wiki": "Mid West Rhinos",
+          "date": "2026-12-14",
+          "key": "sllowi"
+        },
+        "views": 6274,
+        "tier": "single"
+      },
+      {
+        "name": "Mountaineers",
+        "wiki": "Mountaineers cricket team",
+        "verified": {
+          "wiki": "Mountaineers cricket team",
+          "date": "2026-12-14",
+          "key": "1cwd1ll"
+        },
+        "views": 6144,
+        "tier": "single"
+      },
+      {
+        "name": "Southern Rocks",
+        "aliases": [
+          "Rocks"
+        ],
+        "wiki": "Southern Rocks",
+        "verified": {
+          "wiki": "Southern Rocks",
+          "date": "2026-12-14",
+          "key": "nzqbyl"
+        },
+        "views": 7611,
+        "tier": "single"
+      },
+      {
+        "name": "Leinster Lightning",
+        "aliases": [
+          "Leinster"
+        ],
+        "wiki": "Leinster Lightning",
+        "verified": {
+          "wiki": "Leinster Lightning",
+          "date": "2026-12-14",
+          "key": "3ajvd1"
+        },
+        "views": 5436,
+        "tier": "two"
+      },
+      {
+        "name": "Northern Knights",
+        "wiki": "Northern Knights (cricket team)",
+        "verified": {
+          "wiki": "Northern Knights (cricket team)",
+          "date": "2026-12-14",
+          "key": "14leusk"
+        },
+        "views": 5917,
+        "tier": "single"
+      },
+      {
+        "name": "North West Warriors",
+        "aliases": [
+          "North West"
+        ],
+        "wiki": "North West Warriors",
+        "verified": {
+          "wiki": "North West Warriors",
+          "date": "2026-12-14",
+          "key": "qdw175"
+        },
+        "views": 3580,
+        "tier": "two"
+      },
+      {
+        "name": "Munster Reds",
+        "aliases": [
+          "Munster"
+        ],
+        "wiki": "Munster Reds",
+        "verified": {
+          "wiki": "Munster Reds",
+          "date": "2026-12-14",
+          "key": "thayfj"
+        },
+        "views": 3203,
+        "tier": "two"
+      }
+    ],
+    "decoys": [
+      "Zimbabwe A",
+      "Connacht"
+    ]
+  },
+  {
+    "id": "icc-annual-award-categories-2004-2025",
+    "prompt": "Name an award presented at the ICC's annual awards between 2004 and 2025 (player, team, umpire or fan awards; not monthly, decade or development awards)",
+    "category": "ICC Awards categories",
+    "answerType": "other",
+    "tags": [
+      "men",
+      "women",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/ICC_Awards"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 1,
+      "conditions": 0
+    },
+    "delivery": "Fast ball",
+    "answers": [
+      {
+        "name": "Sir Garfield Sobers Trophy",
+        "aliases": [
+          "Cricketer of the Year",
+          "Men's Cricketer of the Year",
+          "Sobers Trophy",
+          "Garfield Sobers Trophy",
+          "ICC Cricketer of the Year",
+          "Player of the Year"
+        ],
+        "wiki": "Sir Garfield Sobers Trophy",
+        "verified": {
+          "wiki": "Sir Garfield Sobers Trophy",
+          "date": "2026-12-14",
+          "key": "l7utve"
+        },
+        "mentions": 76,
+        "tier": "single"
+      },
+      {
+        "name": "Test Cricketer of the Year",
+        "aliases": [
+          "Test Player of the Year",
+          "Men's Test Cricketer of the Year"
+        ],
+        "verified": {
+          "wiki": "ICC Awards",
+          "date": "2026-12-14",
+          "key": "1j23bux"
+        },
+        "mentions": 11,
+        "tier": "two"
+      },
+      {
+        "name": "ODI Cricketer of the Year",
+        "aliases": [
+          "ODI Player of the Year",
+          "Men's ODI Cricketer of the Year"
+        ],
+        "verified": {
+          "wiki": "ICC Awards",
+          "date": "2026-12-14",
+          "key": "oq6tyr"
+        },
+        "mentions": 17,
+        "tier": "single"
+      },
+      {
+        "name": "T20I Cricketer of the Year",
+        "aliases": [
+          "T20I Player of the Year",
+          "Men's T20I Cricketer of the Year",
+          "T20 Cricketer of the Year"
+        ],
+        "verified": {
+          "wiki": "ICC Awards",
+          "date": "2026-12-14",
+          "key": "1w4gwet"
+        },
+        "mentions": 15,
+        "tier": "two"
+      },
+      {
+        "name": "Emerging Cricketer of the Year",
+        "aliases": [
+          "Emerging Player of the Year",
+          "Men's Emerging Cricketer of the Year"
+        ],
+        "verified": {
+          "wiki": "ICC Awards",
+          "date": "2026-12-14",
+          "key": "7qs10r"
+        },
+        "mentions": 17,
+        "tier": "two"
+      },
+      {
+        "name": "Associate Cricketer of the Year",
+        "aliases": [
+          "Associate Player of the Year",
+          "Men's Associate Cricketer of the Year",
+          "Women's Associate Cricketer of the Year",
+          "Women's Associate Player of the Year"
+        ],
+        "verified": {
+          "wiki": "ICC Awards",
+          "date": "2026-12-14",
+          "key": "h1a7so"
+        },
+        "mentions": 5,
+        "tier": "four"
+      },
+      {
+        "name": "Test Team of the Year",
+        "aliases": [
+          "Men's Test Team of the Year"
+        ],
+        "verified": {
+          "wiki": "ICC Awards",
+          "date": "2026-12-14",
+          "key": "1cc4bvx"
+        },
+        "mentions": 21,
+        "tier": "single"
+      },
+      {
+        "name": "ODI Team of the Year",
+        "aliases": [
+          "Men's ODI Team of the Year",
+          "World ODI Team of the Year"
+        ],
+        "verified": {
+          "wiki": "ICC Awards",
+          "date": "2026-12-14",
+          "key": "7k7vd1"
+        },
+        "mentions": 35,
+        "tier": "single"
+      },
+      {
+        "name": "T20I Team of the Year",
+        "aliases": [
+          "Men's T20I Team of the Year"
+        ],
+        "verified": {
+          "wiki": "ICC Awards",
+          "date": "2026-12-14",
+          "key": "ccbvh7"
+        },
+        "mentions": 30,
+        "tier": "single"
+      },
+      {
+        "name": "Rachael Heyhoe Flint Award",
+        "aliases": [
+          "Rachael Heyhoe Flint Trophy",
+          "Women's Cricketer of the Year",
+          "Women's Player of the Year",
+          "Heyhoe Flint Trophy",
+          "Heyhoe Flint Award"
+        ],
+        "verified": {
+          "wiki": "ICC Women's Cricketer of the Year",
+          "date": "2026-12-14",
+          "key": "1athxd6"
+        },
+        "mentions": 9,
+        "tier": "two"
+      },
+      {
+        "name": "Women's ODI Cricketer of the Year",
+        "aliases": [
+          "Women's ODI Player of the Year"
+        ],
+        "verified": {
+          "wiki": "ICC Awards",
+          "date": "2026-12-14",
+          "key": "mpdh6"
+        },
+        "mentions": 2,
+        "tier": "six"
+      },
+      {
+        "name": "Women's T20I Cricketer of the Year",
+        "aliases": [
+          "Women's T20I Player of the Year"
+        ],
+        "verified": {
+          "wiki": "ICC Awards",
+          "date": "2026-12-14",
+          "key": "z8vsji"
+        },
+        "mentions": 2,
+        "tier": "four"
+      },
+      {
+        "name": "Women's Emerging Cricketer of the Year",
+        "aliases": [
+          "Women's Emerging Player of the Year"
+        ],
+        "verified": {
+          "wiki": "ICC Awards",
+          "date": "2026-12-14",
+          "key": "13z01ay"
+        },
+        "mentions": 2,
+        "tier": "six"
+      },
+      {
+        "name": "Women's ODI Team of the Year",
+        "verified": {
+          "wiki": "ICC Awards",
+          "date": "2026-12-14",
+          "key": "1ah5rft"
+        },
+        "mentions": 5,
+        "tier": "four"
+      },
+      {
+        "name": "Women's T20I Team of the Year",
+        "verified": {
+          "wiki": "ICC Awards",
+          "date": "2026-12-14",
+          "key": "1je6obu"
+        },
+        "mentions": 7,
+        "tier": "two"
+      },
+      {
+        "name": "Umpire of the Year",
+        "aliases": [
+          "David Shepherd Trophy",
+          "ICC Umpire of the Year"
+        ],
+        "verified": {
+          "wiki": "ICC Awards",
+          "date": "2026-12-14",
+          "key": "1o05hwh"
+        },
+        "mentions": 10,
+        "tier": "two"
+      },
+      {
+        "name": "Spirit of Cricket Award",
+        "aliases": [
+          "Spirit of Cricket",
+          "ICC Spirit of Cricket"
+        ],
+        "verified": {
+          "wiki": "ICC Awards",
+          "date": "2026-12-14",
+          "key": "1ow7qq0"
+        },
+        "mentions": 4,
+        "tier": "four"
+      },
+      {
+        "name": "T20I Performance of the Year",
+        "aliases": [
+          "Twenty20 International Performance of the Year",
+          "T20 Performance of the Year"
+        ],
+        "verified": {
+          "wiki": "ICC Awards",
+          "date": "2026-12-14",
+          "key": "1bqu82y"
+        },
+        "mentions": 2,
+        "tier": "six"
+      },
+      {
+        "name": "Captain of the Year",
+        "verified": {
+          "wiki": "ICC Awards",
+          "date": "2026-12-14",
+          "key": "1lpr21c"
+        },
+        "mentions": 2,
+        "tier": "ootg"
+      },
+      {
+        "name": "Team of the Year",
+        "verified": {
+          "wiki": "ICC Awards",
+          "date": "2026-12-14",
+          "key": "17xi6tr"
+        },
+        "mentions": 60,
+        "tier": "single"
+      },
+      {
+        "name": "Women's Team of the Year",
+        "verified": {
+          "wiki": "ICC Awards",
+          "date": "2026-12-14",
+          "key": "wen8hz"
+        },
+        "mentions": 3,
+        "tier": "four"
+      },
+      {
+        "name": "People's Choice Award",
+        "aliases": [
+          "People's Choice",
+          "LG People's Choice Award"
+        ],
+        "verified": {
+          "wiki": "ICC Awards",
+          "date": "2026-12-14",
+          "key": "1fgace2"
+        },
+        "mentions": 6,
+        "tier": "four"
+      },
+      {
+        "name": "Fans' Moment of the Year",
+        "verified": {
+          "wiki": "ICC Awards",
+          "date": "2026-12-14",
+          "key": "44dkgz"
+        },
+        "mentions": 2,
+        "tier": "six"
+      }
+    ],
+    "decoys": [
+      "Wisden Cricketer of the Year",
+      "Player of the Month",
+      "Cricketer of the Decade",
+      "Women's Test Cricketer of the Year",
+      "Women's Test Team of the Year"
+    ],
+    "popularity": "mentions"
+  },
+  {
+    "id": "cricket-score-and-feat-terms",
+    "prompt": "Name a cricket term for a particular batting score or bowling feat, such as a golden duck, a Nelson or a hat-trick",
+    "category": "Scores and feats jargon",
+    "answerType": "other",
+    "tags": [
+      "general"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glossary_of_cricket_terms",
+      "https://en.wikipedia.org/wiki/Duck_(cricket)",
+      "https://en.wikipedia.org/wiki/Century_(cricket)",
+      "https://en.wikipedia.org/wiki/List_of_Test_cricket_triple_centuries"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 0,
+      "conditions": 0
+    },
+    "delivery": "Fast ball",
+    "answers": [
+      {
+        "name": "Duck",
+        "aliases": [
+          "Blob",
+          "Duck's egg",
+          "Nought",
+          "Zero"
+        ],
+        "wiki": "Duck (cricket)",
+        "verified": {
+          "wiki": "Duck (cricket)",
+          "date": "2026-12-14",
+          "key": "1jqmc7v"
+        },
+        "mentions": 105,
+        "tier": "single"
+      },
+      {
+        "name": "Golden duck",
+        "aliases": [
+          "First-ball duck",
+          "Gozza"
+        ],
+        "wiki": "Golden duck",
+        "verified": {
+          "wiki": "Glossary of cricket terms",
+          "date": "2026-12-14",
+          "key": "wwcwej"
+        },
+        "mentions": 7,
+        "tier": "single",
+        "override": {
+          "tier": "single",
+          "reason": "Commonplace commentary term; low mentions only because it is defined once"
+        }
+      },
+      {
+        "name": "Silver duck",
+        "aliases": [
+          "Second-ball duck"
+        ],
+        "verified": {
+          "wiki": "Duck (cricket)",
+          "date": "2026-12-14",
+          "key": "smyv5j"
+        },
+        "mentions": 2,
+        "tier": "six"
+      },
+      {
+        "name": "Bronze duck",
+        "aliases": [
+          "Third-ball duck"
+        ],
+        "verified": {
+          "wiki": "Duck (cricket)",
+          "date": "2026-12-14",
+          "key": "1ran3ld"
+        },
+        "mentions": 2,
+        "tier": "six"
+      },
+      {
+        "name": "Diamond duck",
+        "verified": {
+          "wiki": "Duck (cricket)",
+          "date": "2026-12-14",
+          "key": "1hlzfw3"
+        },
+        "mentions": 6,
+        "tier": "four"
+      },
+      {
+        "name": "Platinum duck",
+        "verified": {
+          "wiki": "Glossary of cricket terms",
+          "date": "2026-12-14",
+          "key": "16ys5vj"
+        },
+        "mentions": 6,
+        "tier": "two"
+      },
+      {
+        "name": "Royal duck",
+        "verified": {
+          "wiki": "Duck (cricket)",
+          "date": "2026-12-14",
+          "key": "1b83htc"
+        },
+        "mentions": 1,
+        "tier": "ootg"
+      },
+      {
+        "name": "Pair",
+        "aliases": [
+          "Pair of spectacles",
+          "Spectacles",
+          "Pair of ducks"
+        ],
+        "wiki": "Pairs in Test and first-class cricket",
+        "verified": {
+          "wiki": "Pairs in Test and first-class cricket",
+          "date": "2026-12-14",
+          "key": "12pn890"
+        },
+        "mentions": 31,
+        "tier": "two"
+      },
+      {
+        "name": "King pair",
+        "aliases": [
+          "Golden pair"
+        ],
+        "verified": {
+          "wiki": "Glossary of cricket terms",
+          "date": "2026-12-14",
+          "key": "1c0yq5a"
+        },
+        "mentions": 5,
+        "tier": "four"
+      },
+      {
+        "name": "Audi",
+        "verified": {
+          "wiki": "Audi",
+          "date": "2026-12-14",
+          "key": "1q4ty2n"
+        },
+        "mentions": 10,
+        "tier": "six",
+        "override": {
+          "tier": "six",
+          "reason": "Obscure slang; its mentions come from one paragraph on the duck page"
+        }
+      },
+      {
+        "name": "Nelson",
+        "aliases": [
+          "111"
+        ],
+        "wiki": "Nelson (cricket)",
+        "verified": {
+          "wiki": "Nelson (cricket)",
+          "date": "2026-12-14",
+          "key": "ayfxo4"
+        },
+        "mentions": 9,
+        "tier": "two"
+      },
+      {
+        "name": "Double Nelson",
+        "aliases": [
+          "222"
+        ],
+        "verified": {
+          "wiki": "Glossary of cricket terms",
+          "date": "2026-12-14",
+          "key": "1e9io9e"
+        },
+        "mentions": 3,
+        "tier": "four"
+      },
+      {
+        "name": "Triple Nelson",
+        "aliases": [
+          "333"
+        ],
+        "verified": {
+          "wiki": "Glossary of cricket terms",
+          "date": "2026-12-14",
+          "key": "1nvdyiq"
+        },
+        "mentions": 7,
+        "tier": "six",
+        "override": {
+          "tier": "six",
+          "reason": "Obscure; its mentions come from text matching 333 and Nelson elsewhere"
+        }
+      },
+      {
+        "name": "Devil's number",
+        "aliases": [
+          "Dreaded number",
+          "87"
+        ],
+        "verified": {
+          "wiki": "Glossary of cricket terms",
+          "date": "2026-12-14",
+          "key": "1ed19o2"
+        },
+        "mentions": 2,
+        "tier": "six"
+      },
+      {
+        "name": "Nervous nineties",
+        "aliases": [
+          "Nervous 90s"
+        ],
+        "wiki": "Nervous nineties",
+        "verified": {
+          "wiki": "Nervous nineties",
+          "date": "2026-12-14",
+          "key": "njd1e1"
+        },
+        "mentions": 4,
+        "tier": "four"
+      },
+      {
+        "name": "Half-century",
+        "aliases": [
+          "Fifty",
+          "50"
+        ],
+        "verified": {
+          "wiki": "Glossary of cricket terms",
+          "date": "2026-12-14",
+          "key": "hynu2l"
+        },
+        "mentions": 2,
+        "tier": "single",
+        "override": {
+          "tier": "single",
+          "reason": "One of the first terms anyone names; mentioned rarely only because the sources say fifty or 50"
+        }
+      },
+      {
+        "name": "Century",
+        "aliases": [
+          "Hundred",
+          "Ton",
+          "100"
+        ],
+        "wiki": "Century (cricket)",
+        "verified": {
+          "wiki": "Century (cricket)",
+          "date": "2026-12-14",
+          "key": "3oge1f"
+        },
+        "mentions": 249,
+        "tier": "single"
+      },
+      {
+        "name": "Double century",
+        "aliases": [
+          "Double hundred",
+          "Double ton",
+          "200"
+        ],
+        "wiki": "Century (cricket)",
+        "verified": {
+          "wiki": "Century (cricket)",
+          "date": "2026-12-14",
+          "key": "j57wkr"
+        },
+        "mentions": 79,
+        "tier": "single"
+      },
+      {
+        "name": "Triple century",
+        "aliases": [
+          "Triple hundred",
+          "Triple ton",
+          "300"
+        ],
+        "wiki": "List of Test cricket triple centuries",
+        "verified": {
+          "wiki": "List of Test cricket triple centuries",
+          "date": "2026-12-14",
+          "key": "1gmjfan"
+        },
+        "mentions": 40,
+        "tier": "single"
+      },
+      {
+        "name": "Quadruple century",
+        "aliases": [
+          "Quadruple hundred",
+          "Quadruple ton",
+          "400"
+        ],
+        "verified": {
+          "wiki": "List of first-class cricket quadruple centuries",
+          "date": "2026-12-14",
+          "key": "q8rins"
+        },
+        "mentions": 6,
+        "tier": "two"
+      },
+      {
+        "name": "Daddy hundred",
+        "aliases": [
+          "Daddy ton",
+          "Daddy century"
+        ],
+        "verified": {
+          "wiki": "Glossary of cricket terms",
+          "date": "2026-12-14",
+          "key": "12m0iu3"
+        },
+        "mentions": 3,
+        "tier": "four"
+      },
+      {
+        "name": "Carry the bat",
+        "aliases": [
+          "Carried the bat",
+          "Carrying the bat",
+          "Carry your bat",
+          "Carry one's bat",
+          "Carried his bat",
+          "Carried her bat"
+        ],
+        "wiki": "Carry the bat",
+        "verified": {
+          "wiki": "Carry the bat",
+          "date": "2026-12-14",
+          "key": "h8cv2e"
+        },
+        "mentions": 1,
+        "tier": "four",
+        "override": {
+          "tier": "four",
+          "reason": "Well known to followers but named once in the glossary"
+        }
+      },
+      {
+        "name": "Hat-trick",
+        "wiki": "Hat-trick (cricket)",
+        "verified": {
+          "wiki": "Hat-trick (cricket)",
+          "date": "2026-12-14",
+          "key": "5v1d0x"
+        },
+        "mentions": 17,
+        "tier": "two"
+      },
+      {
+        "name": "Five-wicket haul",
+        "aliases": [
+          "Five-for",
+          "Fifer",
+          "Five-fer",
+          "Michelle",
+          "Michelle Pfeiffer",
+          "5-for",
+          "Five wickets"
+        ],
+        "wiki": "Five-wicket haul",
+        "verified": {
+          "wiki": "Five-wicket haul",
+          "date": "2026-12-14",
+          "key": "1c5e48z"
+        },
+        "mentions": 38,
+        "tier": "single"
+      },
+      {
+        "name": "Four-wicket haul",
+        "aliases": [
+          "Four-for",
+          "Four wickets",
+          "4-for"
+        ],
+        "verified": {
+          "wiki": "Glossary of cricket terms",
+          "date": "2026-12-14",
+          "key": "fqjt9k"
+        },
+        "mentions": 8,
+        "tier": "two"
+      },
+      {
+        "name": "Ten-wicket haul",
+        "aliases": [
+          "Ten-wicket match",
+          "Ten-for",
+          "10-wicket haul",
+          "Ten wickets in a match",
+          "10 wickets in a match"
+        ],
+        "verified": {
+          "wiki": "Ten-wicket haul",
+          "date": "2026-12-14",
+          "key": "1bb31yp"
+        },
+        "mentions": 7,
+        "tier": "two"
+      },
+      {
+        "name": "Maiden over",
+        "aliases": [
+          "Maiden"
+        ],
+        "wiki": "Over (cricket)",
+        "verified": {
+          "wiki": "Over (cricket)",
+          "date": "2026-12-14",
+          "key": "g87mxn"
+        },
+        "mentions": 10,
+        "tier": "two"
+      },
+      {
+        "name": "Wicket maiden",
+        "aliases": [
+          "Double wicket maiden"
+        ],
+        "verified": {
+          "wiki": "Glossary of cricket terms",
+          "date": "2026-12-14",
+          "key": "q746ej"
+        },
+        "mentions": 3,
+        "tier": "four"
+      }
+    ],
+    "decoys": [
+      "Jaffa",
+      "Bunny"
+    ],
+    "popularity": "mentions"
+  }
+]

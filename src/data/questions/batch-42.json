@@ -3682,7 +3682,7 @@
           "key": "1tpqpxf"
         },
         "views": 308,
-        "tier": "six"
+        "tier": "four"
       },
       {
         "name": "Technikon Oval",
@@ -3698,22 +3698,26 @@
           "key": "lwy1xm"
         },
         "views": 26441,
-        "tier": "two",
-        "wiki": "Tshwane University of Technology"
+        "tier": "six",
+        "wiki": "Tshwane University of Technology",
+        "override": {
+          "tier": "six",
+          "reason": "Its article is the whole university's, so the page views aren't the ground's"
+        }
       },
       {
         "name": "Centurion Park",
         "values": [
           2
         ],
+        "views": 19576,
+        "tier": "four",
+        "wiki": "Centurion Park",
         "verified": {
           "wiki": "Centurion Park",
           "date": "2026-12-15",
           "key": "ihi28p"
-        },
-        "views": 19576,
-        "tier": "four",
-        "wiki": "Centurion Park"
+        }
       },
       {
         "name": "Eesterust Cricket Club Ground",
@@ -3742,24 +3746,21 @@
           "key": "o5hnlf"
         },
         "views": 3753,
-        "tier": "six"
+        "tier": "four"
       },
       {
         "name": "Olympia Park",
-        "aliases": [
-          "Rustenburg"
-        ],
-        "wiki": "Olympia Park, Rustenburg",
+        "wiki": "Olympia Park",
         "values": [
           1
         ],
         "verified": {
-          "wiki": "2005 Women's Cricket World Cup",
+          "wiki": "Olympia Park",
           "date": "2026-12-15",
-          "key": "19fda2p"
+          "key": "1tyqm5t"
         },
-        "views": 12516,
-        "tier": "four"
+        "views": 5676,
+        "tier": "six"
       },
       {
         "name": "Willowmoore Park",
@@ -3815,20 +3816,17 @@
       },
       {
         "name": "No. 1 Sports Ground",
-        "aliases": [
-          "Newcastle"
-        ],
-        "wiki": "No. 1 Sports Ground, Newcastle",
+        "wiki": "Newcastle Number 1 Sports Ground",
         "values": [
           2
         ],
         "verified": {
-          "wiki": "2009 Women's Cricket World Cup",
+          "wiki": "Newcastle Number 1 Sports Ground",
           "date": "2026-12-15",
-          "key": "6ibwbf"
+          "key": "jrd0i5"
         },
-        "views": 11997,
-        "tier": "four"
+        "views": 1866,
+        "tier": "six"
       },
       {
         "name": "Bradman Oval",
@@ -3896,7 +3894,7 @@
           "key": "10ak022"
         },
         "views": 3056,
-        "tier": "six"
+        "tier": "four"
       },
       {
         "name": "DRIEMS Ground",
@@ -3961,7 +3959,7 @@
           "key": "oy14o6"
         },
         "views": 10562,
-        "tier": "four"
+        "tier": "two"
       },
       {
         "name": "County Ground, Taunton",

@@ -269,8 +269,11 @@ async function verify() {
     const problems: string[] = [];
     const articles = new Map<string, string[]>();
     // Evidence is the name and real aliases, never listed misspellings.
+    const full = withShared(q, readShared()).answers;
     const named = (a: Answer) =>
-      [a.name, ...(a.aliases ?? [])].map((n) => words(n).join(" ")).filter((n) => n.length >= 3);
+      [a.name, ...(full[q.answers.indexOf(a)]?.aliases ?? [])]
+        .map((n) => words(n).join(" "))
+        .filter((n) => n.length >= 3);
 
     for (const a of q.answers) {
       const key = verificationKey(q, a);

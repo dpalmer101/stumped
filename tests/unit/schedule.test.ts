@@ -33,7 +33,10 @@ describe("dayProblems", () => {
   });
 
   it("allows three player questions a day", () => {
-    const day = varied.map((x, i) => ({ ...x, answerType: i < 3 ? ("player" as const) : x.answerType }));
+    const day = varied.map((x, i) => ({
+      ...x,
+      answerType: i < 3 ? ("player" as const) : x.answerType,
+    }));
     expect(dayProblems(day)).toEqual([]);
   });
 

@@ -211,6 +211,14 @@ Limits:
   patchy throughout: check country questions against Wikipedia's records. Don't bound a query
   earlier. A query can't run past 7 days before the data snapshot, so a span still being
   played says where it stops ("to November 2026").
+- **Missing competitions.** Cricsheet has no Global T20 Canada. A franchise question must check
+  its season pages on Wikipedia (and the 2018 Afghanistan Premier League's) and add teams by hand
+  with `missingFromCricsheet`. The County Championship is near complete only from 2021: 2014–19
+  misses about 10 to 17 matches a season, so don't count hauls or hundreds across those years.
+- **Wikipedia's lists can be stale.** "List of X Test cricketers" pages update rows at different
+  times and leave new players blank. Check the totals against Cricsheet, which is a floor for
+  anyone who debuted from 2007: a higher Cricsheet figure means the page is behind. Verify can't
+  catch this, as it only checks that the page links the player.
 - **Associates.** Open T20I lists fill up with associate players; limit `teams` for a fair
   question.
 

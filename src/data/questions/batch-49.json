@@ -484,7 +484,7 @@
           "key": "di8i5v"
         },
         "views": 288609,
-        "tier": "two"
+        "tier": "single"
       },
       {
         "name": "MI Cape Town",
@@ -502,7 +502,7 @@
           "key": "9eb566"
         },
         "views": 55298,
-        "tier": "six"
+        "tier": "four"
       },
       {
         "name": "Durban's Super Giants",
@@ -649,13 +649,49 @@
           "Washington",
           "Freedom"
         ]
+      },
+      {
+        "name": "Vancouver Knights",
+        "wiki": "Global T20 Canada",
+        "values": [
+          276
+        ],
+        "missingFromCricsheet": "Cricsheet has no Global T20 Canada matches. 276/3 v Montreal Tigers, 29 July 2019: https://en.wikipedia.org/wiki/2019_Global_T20_Canada",
+        "aliases": [
+          "Vancouver"
+        ],
+        "verified": {
+          "wiki": "Global T20 Canada",
+          "date": "2026-12-15",
+          "key": "gh41o6"
+        },
+        "views": 37112,
+        "tier": "two"
+      },
+      {
+        "name": "Balkh Legends",
+        "wiki": "Afghanistan Premier League",
+        "values": [
+          244
+        ],
+        "missingFromCricsheet": "Cricsheet has no Afghanistan Premier League matches. 244/6 v Kabul Zwanan, 14 October 2018: https://en.wikipedia.org/wiki/2018_Afghanistan_Premier_League",
+        "aliases": [
+          "Balkh"
+        ],
+        "verified": {
+          "wiki": "Afghanistan Premier League",
+          "date": "2026-12-15",
+          "key": "sse0ol"
+        },
+        "views": 46056,
+        "tier": "six"
       }
     ]
   },
   {
-    "id": "county-championship-650-innings-2014-2026",
-    "prompt": "Name a county that made 650 or more in a County Championship innings (2014–2026)",
-    "category": "Championship 650s",
+    "id": "county-championship-620-innings-2021-2026",
+    "prompt": "Name a county that made 620 or more in a County Championship innings (2021–2026)",
+    "category": "Championship totals of 620",
     "answerType": "county",
     "tags": [
       "men",
@@ -677,9 +713,9 @@
         "Specsavers County Championship",
         "County Championship"
       ],
-      "from": "2014-01-01",
+      "from": "2021-01-01",
       "stat": "highestTotal",
-      "min": 650,
+      "min": 620,
       "to": "2026-12-07"
     },
     "metrics": [
@@ -710,8 +746,8 @@
         ],
         "verified": {
           "wiki": "Yorkshire County Cricket Club",
-          "date": "2026-12-14",
-          "key": "1nj3emw"
+          "date": "2026-12-15",
+          "key": "1qjeq7f"
         },
         "views": 69567,
         "tier": "single"
@@ -731,11 +767,11 @@
         ],
         "verified": {
           "wiki": "Hampshire County Cricket Club",
-          "date": "2026-12-14",
-          "key": "1om67p5"
+          "date": "2026-12-15",
+          "key": "18aq8v6"
         },
         "views": 59305,
-        "tier": "four"
+        "tier": "two"
       },
       {
         "name": "Surrey",
@@ -749,8 +785,8 @@
         ],
         "verified": {
           "wiki": "Surrey County Cricket Club",
-          "date": "2026-12-14",
-          "key": "9hof9t"
+          "date": "2026-12-15",
+          "key": "oycwpw"
         },
         "views": 69472,
         "tier": "single"
@@ -771,30 +807,10 @@
         ],
         "verified": {
           "wiki": "Warwickshire County Cricket Club",
-          "date": "2026-12-14",
-          "key": "lom8kx"
+          "date": "2026-12-15",
+          "key": "1wf4cw8"
         },
         "views": 54426,
-        "tier": "two"
-      },
-      {
-        "name": "Lancashire",
-        "wiki": "Lancashire County Cricket Club",
-        "cricsheet": "Lancashire",
-        "values": [
-          650
-        ],
-        "aliases": [
-          "Lancashire Lightning",
-          "Lancs",
-          "Lightning"
-        ],
-        "verified": {
-          "wiki": "Lancashire County Cricket Club",
-          "date": "2026-12-14",
-          "key": "1lm4srj"
-        },
-        "views": 61400,
         "tier": "two"
       },
       {
@@ -810,8 +826,8 @@
         ],
         "verified": {
           "wiki": "Somerset County Cricket Club",
-          "date": "2026-12-14",
-          "key": "k86j3q"
+          "date": "2026-12-15",
+          "key": "14ml8b3"
         },
         "views": 60353,
         "tier": "single"
@@ -830,11 +846,11 @@
         ],
         "verified": {
           "wiki": "Middlesex County Cricket Club",
-          "date": "2026-12-14",
-          "key": "1637ojo"
+          "date": "2026-12-15",
+          "key": "9umubn"
         },
         "views": 48247,
-        "tier": "six"
+        "tier": "four"
       },
       {
         "name": "Glamorgan",
@@ -848,8 +864,8 @@
         ],
         "verified": {
           "wiki": "Glamorgan County Cricket Club",
-          "date": "2026-12-14",
-          "key": "1g1utbj"
+          "date": "2026-12-15",
+          "key": "1frojco"
         },
         "views": 56554,
         "tier": "single"
@@ -859,7 +875,7 @@
         "wiki": "Northamptonshire County Cricket Club",
         "cricsheet": "Northamptonshire",
         "values": [
-          750
+          722
         ],
         "aliases": [
           "Northamptonshire Steelbacks",
@@ -869,29 +885,10 @@
         ],
         "verified": {
           "wiki": "Northamptonshire County Cricket Club",
-          "date": "2026-12-14",
-          "key": "z2y7vf"
+          "date": "2026-12-15",
+          "key": "kqdej6"
         },
         "views": 44582,
-        "tier": "two"
-      },
-      {
-        "name": "Kent",
-        "wiki": "Kent County Cricket Club",
-        "cricsheet": "Kent",
-        "values": [
-          701
-        ],
-        "aliases": [
-          "Kent Spitfires",
-          "Spitfires"
-        ],
-        "verified": {
-          "wiki": "Kent County Cricket Club",
-          "date": "2026-12-14",
-          "key": "15lzsv6"
-        },
-        "views": 43110,
         "tier": "two"
       },
       {
@@ -909,8 +906,8 @@
         ],
         "verified": {
           "wiki": "Gloucestershire County Cricket Club",
-          "date": "2026-12-14",
-          "key": "143q8ti"
+          "date": "2026-12-15",
+          "key": "f2941h"
         },
         "views": 40101,
         "tier": "four"
@@ -929,8 +926,8 @@
         ],
         "verified": {
           "wiki": "Leicestershire County Cricket Club",
-          "date": "2026-12-14",
-          "key": "1hr3558"
+          "date": "2026-12-15",
+          "key": "1ur4691"
         },
         "views": 33236,
         "tier": "two"
@@ -950,8 +947,8 @@
         ],
         "verified": {
           "wiki": "Nottinghamshire County Cricket Club",
-          "date": "2026-12-14",
-          "key": "kwq3t7"
+          "date": "2026-12-15",
+          "key": "134b55o"
         },
         "views": 50492,
         "tier": "four"
@@ -969,8 +966,8 @@
         ],
         "verified": {
           "wiki": "Sussex County Cricket Club",
-          "date": "2026-12-14",
-          "key": "8zb8kw"
+          "date": "2026-12-15",
+          "key": "op20ul"
         },
         "views": 45021,
         "tier": "four"
@@ -989,11 +986,11 @@
         ],
         "verified": {
           "wiki": "Worcestershire County Cricket Club",
-          "date": "2026-12-14",
-          "key": "61qz2q"
+          "date": "2026-12-15",
+          "key": "1tm3ouv"
         },
         "views": 33199,
-        "tier": "ootg"
+        "tier": "six"
       },
       {
         "name": "Derbyshire",
@@ -1008,8 +1005,8 @@
         ],
         "verified": {
           "wiki": "Derbyshire County Cricket Club",
-          "date": "2026-12-14",
-          "key": "13po3nx"
+          "date": "2026-12-15",
+          "key": "179afzk"
         },
         "views": 32483,
         "tier": "six"
@@ -1028,11 +1025,41 @@
         ],
         "verified": {
           "wiki": "Durham County Cricket Club",
-          "date": "2026-12-14",
-          "key": "1hp5y0e"
+          "date": "2026-12-15",
+          "key": "1vmybtb"
         },
         "views": 50017,
         "tier": "six"
+      },
+      {
+        "name": "Kent",
+        "wiki": "Kent County Cricket Club",
+        "cricsheet": "Kent",
+        "values": [
+          621
+        ],
+        "verified": {
+          "wiki": "Kent County Cricket Club",
+          "date": "2026-12-15",
+          "key": "9udybp"
+        },
+        "views": 43110,
+        "tier": "ootg"
+      },
+      {
+        "name": "Lancashire",
+        "wiki": "Lancashire County Cricket Club",
+        "cricsheet": "Lancashire",
+        "values": [
+          639
+        ],
+        "verified": {
+          "wiki": "Lancashire County Cricket Club",
+          "date": "2026-12-15",
+          "key": "1w4zne9"
+        },
+        "views": 61400,
+        "tier": "two"
       }
     ]
   },

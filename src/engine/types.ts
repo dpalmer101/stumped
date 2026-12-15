@@ -166,6 +166,8 @@ export interface Question {
   decoys?: string[];
   /** The question asks for a name itself (a former name, say), so shared spellings stay out of it. */
   ownSpellings?: true;
+  /** One side's squad for one event, which can't reach the usual number of answers. */
+  squad?: true;
   /** Only when the prompt can't be bounded in time (ISO date). */
   asOf?: string;
   /** How general obscurity is measured; "mentions" when answers share one Wikipedia article. */
@@ -219,3 +221,5 @@ export const BALL_MS = 20_000;
 export const MIN_ANSWERS = 20;
 /** England has only 18 first-class counties, so county questions can't always reach 20. */
 export const MIN_COUNTY_ANSWERS = 16;
+/** Squads are 14 to 19 players. */
+export const MIN_SQUAD_ANSWERS = 14;

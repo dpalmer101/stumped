@@ -17,6 +17,7 @@ import {
   CRICSHEET_TEAM_STATS,
   MIN_ANSWERS,
   MIN_COUNTY_ANSWERS,
+  MIN_SQUAD_ANSWERS,
   type Question,
   type Schedule,
   TAGS,
@@ -76,7 +77,11 @@ export function validateQuestion(q: Question): string[] {
     if (![0, 1, 2].includes(q.rating?.[factor] as number)) at(`rating.${factor} must be 0, 1 or 2`);
   }
   if (!isDelivery(q.delivery)) at("needs a delivery from its difficulty band (docs/CONTENT.md)");
-  const minAnswers = q.answerType === "county" ? MIN_COUNTY_ANSWERS : MIN_ANSWERS;
+  const minAnswers = q.squad
+    ? MIN_SQUAD_ANSWERS
+    : q.answerType === "county"
+      ? MIN_COUNTY_ANSWERS
+      : MIN_ANSWERS;
   if (q.answers.length < minAnswers) at(`has ${q.answers.length} answers, needs ${minAnswers}`);
 
   for (const tier of TIERS) {

@@ -79,7 +79,7 @@ Every question has a curated list of accepted answers, each in exactly one tier.
 | Miss              | 0          | Wrong guess (does not end the ball)     | —            |
 | Out               | 0 + wicket | No correct answer in the ball's time    | —            |
 
-- ≥ 20 accepted answers per question in total (≥ 16 for county questions: England has only 18 first-class counties).
+- ≥ 20 accepted answers per question in total (≥ 16 for county questions: England has only 18 first-class counties; ≥ 14 for one side's squad at one event).
 - Tier is about how few people would think of it, not how good the player was.
 - The tier is never shown before the player answers.
 
@@ -309,6 +309,7 @@ the anonymous counts in §1.
 - 2026-12-14: Stats questions (players reaching a figure in a competition or period) can take their answers from Cricsheet ball-by-ball data, checked by re-running the question's query; answers still need a Wikipedia article. Cricsheet must be credited in the game before such a question is scheduled.
 - 2026-12-14: New question batches lean international: about two-thirds international, the rest domestic and franchise with only a few from any one league.
 - 2026-12-15: A day may have up to three player questions (was two): most new questions are about players, and there aren't enough of other answer types to pair with them.
+- 2026-12-15: Squad questions (one side's squad for one event) need at least 14 answers instead of 20, as a squad is 14 to 19 players.
 - 2026-12-14: Question prompts are kept simple: one idea, at most 20 words, no caveats in brackets or long "or" lists. Edge cases are accepted as answers or designed out, not spelled out in the prompt.
 - 2026-12-14: How to play includes "Questions are checked against Wikipedia and Cricsheet", both linked, which credits Cricsheet as its data licence requires.
 - 2026-12-14: Country and team questions from Cricsheet include Afghanistan, or a team that only qualifies through a match against it, where it really qualifies. Cricsheet has no Afghanistan matches, so those answers are added by hand with their figure and a source.

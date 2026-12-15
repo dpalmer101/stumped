@@ -746,7 +746,7 @@
         "tier": "single",
         "verified": {
           "wiki": "Canterbury",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "tlke0k"
         },
         "views": 226609
@@ -762,15 +762,16 @@
         ],
         "tier": "single",
         "verified": {
-          "wiki": "List of Kent County Cricket Club grounds",
-          "date": "2026-11-24",
+          "wiki": "Royal Tunbridge Wells",
+          "date": "2026-12-15",
           "key": "14v4vad"
         },
         "views": 1823,
         "override": {
           "tier": "single",
           "reason": "Kent's best-known outground; its views are the source list's, not the town's, so it ranks far too rare"
-        }
+        },
+        "viewsFrom": "List of Kent County Cricket Club grounds"
       },
       {
         "name": "Beckenham",
@@ -780,7 +781,7 @@
         "tier": "two",
         "verified": {
           "wiki": "Beckenham",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "h46ahn"
         },
         "views": 56337
@@ -793,7 +794,7 @@
         "tier": "single",
         "verified": {
           "wiki": "Maidstone",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "wyiuo1"
         },
         "views": 97728
@@ -806,7 +807,7 @@
         "tier": "single",
         "verified": {
           "wiki": "Folkestone",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1u6y56v"
         },
         "views": 93012
@@ -819,7 +820,7 @@
         "tier": "two",
         "verified": {
           "wiki": "Dartford",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "7q5f31"
         },
         "views": 89939
@@ -832,7 +833,7 @@
         "tier": "two",
         "verified": {
           "wiki": "Dover",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1iershz"
         },
         "views": 103877
@@ -846,7 +847,7 @@
         "tier": "two",
         "verified": {
           "wiki": "Blackheath, London",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "9eqen4"
         },
         "views": 67792
@@ -860,7 +861,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Gillingham, Kent",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "y58jes"
         },
         "views": 51276
@@ -876,11 +877,12 @@
         ],
         "tier": "four",
         "verified": {
-          "wiki": "List of Kent County Cricket Club grounds",
-          "date": "2026-11-24",
+          "wiki": "Gravesend",
+          "date": "2026-12-15",
           "key": "kmmsbo"
         },
-        "views": 1823
+        "views": 1823,
+        "viewsFrom": "List of Kent County Cricket Club grounds"
       },
       {
         "name": "Tonbridge",
@@ -890,7 +892,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Tonbridge",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1pg1hbh"
         },
         "views": 39371
@@ -904,7 +906,7 @@
         "tier": "two",
         "verified": {
           "wiki": "Chatham, Kent",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1xftbvk"
         },
         "views": 72987
@@ -917,7 +919,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Catford",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "wvhrpg"
         },
         "views": 33237
@@ -930,7 +932,7 @@
         "tier": "six",
         "verified": {
           "wiki": "West Malling",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "10wwr38"
         },
         "views": 10295
@@ -943,7 +945,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Faversham",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "clixom"
         },
         "views": 44859
@@ -957,7 +959,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Crystal Palace, London",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1nu01u0"
         },
         "views": 62646
@@ -971,7 +973,7 @@
         "tier": "six",
         "verified": {
           "wiki": "Southborough, Kent",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "16dn1zc"
         },
         "views": 3771
@@ -984,7 +986,7 @@
         "tier": "two",
         "verified": {
           "wiki": "Margate",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "pg7ahe"
         },
         "views": 107470
@@ -998,7 +1000,7 @@
         "tier": "six",
         "verified": {
           "wiki": "Cranbrook, Kent",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1fu17i6"
         },
         "views": 18738
@@ -1011,7 +1013,7 @@
         "tier": "six",
         "verified": {
           "wiki": "Aylesford",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "spn1ou"
         },
         "views": 17720
@@ -1024,7 +1026,7 @@
         "tier": "ootg",
         "verified": {
           "wiki": "Benenden",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "3wm61c"
         },
         "views": 7279
@@ -1037,7 +1039,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Bromley",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1xm2mjv"
         },
         "views": 165539
@@ -1050,7 +1052,7 @@
         "tier": "single",
         "verified": {
           "wiki": "The Oval",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "6ezx1s"
         },
         "views": 117145
@@ -1063,7 +1065,7 @@
         "tier": "single",
         "verified": {
           "wiki": "Hove",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "8oftkx"
         },
         "views": 54645
@@ -1076,7 +1078,7 @@
         "tier": "single",
         "verified": {
           "wiki": "Arundel",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "k8i5ao"
         },
         "views": 70439
@@ -1089,7 +1091,7 @@
         "tier": "single",
         "verified": {
           "wiki": "Horsham",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1qb8wi5"
         },
         "views": 87331
@@ -1102,7 +1104,7 @@
         "tier": "single",
         "verified": {
           "wiki": "Eastbourne",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1m1ikat"
         },
         "views": 105472
@@ -1115,7 +1117,7 @@
         "tier": "single",
         "verified": {
           "wiki": "Hastings",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "feobos"
         },
         "views": 171641
@@ -1128,7 +1130,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Pagham",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1v9wo13"
         },
         "views": 5092
@@ -1141,7 +1143,7 @@
         "tier": "two",
         "verified": {
           "wiki": "Worthing",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "lqm6b1"
         },
         "views": 88011
@@ -1154,7 +1156,7 @@
         "tier": "two",
         "verified": {
           "wiki": "Chichester",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "ttwjhd"
         },
         "views": 146961
@@ -1167,7 +1169,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Lewes",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "gawet1"
         },
         "views": 100290
@@ -1180,7 +1182,7 @@
         "tier": "six",
         "verified": {
           "wiki": "St Leonards-on-Sea",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "16vpine"
         },
         "views": 42594
@@ -1193,7 +1195,7 @@
         "tier": "six",
         "verified": {
           "wiki": "Petworth",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1oyigdi"
         },
         "views": 31243
@@ -1206,7 +1208,7 @@
         "tier": "two",
         "verified": {
           "wiki": "Brighton",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "s5jo6k"
         },
         "views": 449077
@@ -1247,7 +1249,7 @@
         "tier": "single",
         "verified": {
           "wiki": "Sharjah Cricket Stadium",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "q4j656"
         },
         "views": 21929
@@ -1260,7 +1262,7 @@
         "tier": "single",
         "verified": {
           "wiki": "Dubai International Cricket Stadium",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "194bqfo"
         },
         "views": 20522
@@ -1273,7 +1275,7 @@
         "tier": "single",
         "verified": {
           "wiki": "Sheikh Zayed Cricket Stadium",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1b3dl6"
         },
         "views": 10445
@@ -1289,11 +1291,12 @@
         ],
         "tier": "single",
         "verified": {
-          "wiki": "List of One Day International cricket grounds",
-          "date": "2026-11-24",
+          "wiki": "ICC Academy",
+          "date": "2026-12-15",
           "key": "1sqsl8v"
         },
-        "views": 4935
+        "views": 4935,
+        "viewsFrom": "List of One Day International cricket grounds"
       },
       {
         "name": "Gymkhana Club Ground",
@@ -1306,7 +1309,7 @@
         "tier": "single",
         "verified": {
           "wiki": "Gymkhana Club Ground",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "t28rna"
         },
         "views": 4417
@@ -1322,7 +1325,7 @@
         "tier": "six",
         "verified": {
           "wiki": "Nairobi Club Ground",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1g4z4k6"
         },
         "views": 858
@@ -1335,7 +1338,7 @@
         "tier": "six",
         "verified": {
           "wiki": "Aga Khan Sports Club Ground",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1ctpkbm"
         },
         "views": 585
@@ -1348,7 +1351,7 @@
         "tier": "six",
         "verified": {
           "wiki": "Simba Union Ground",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1517j25"
         },
         "views": 572
@@ -1361,7 +1364,7 @@
         "tier": "six",
         "verified": {
           "wiki": "Jaffery Sports Club Ground",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1nnxmja"
         },
         "views": 1452
@@ -1374,7 +1377,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Ruaraka Sports Club Ground",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "vxp9tm"
         },
         "views": 1726
@@ -1390,7 +1393,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Mombasa Sports Club",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "8rvt3n"
         },
         "views": 1478
@@ -1407,7 +1410,7 @@
         "tier": "two",
         "verified": {
           "wiki": "List of One Day International cricket grounds",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "aq5nx1"
         },
         "views": 4935
@@ -1420,7 +1423,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Titwood",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "km4snd"
         },
         "views": 2056
@@ -1433,7 +1436,7 @@
         "tier": "six",
         "verified": {
           "wiki": "Cambusdoon New Ground",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "in5e5p"
         },
         "views": 867
@@ -1446,7 +1449,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Mannofield Park",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "ecplba"
         },
         "views": 1313
@@ -1459,7 +1462,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Forthill",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1qniplr"
         },
         "views": 2260
@@ -1475,11 +1478,12 @@
         ],
         "tier": "single",
         "verified": {
-          "wiki": "List of One Day International cricket grounds",
-          "date": "2026-11-24",
+          "wiki": "VRA Amsterdam Cricket Ground",
+          "date": "2026-12-15",
           "key": "gtxrj5"
         },
-        "views": 4935
+        "views": 4935,
+        "viewsFrom": "List of One Day International cricket grounds"
       },
       {
         "name": "Hazelaarweg Stadion",
@@ -1489,7 +1493,7 @@
         "tier": "two",
         "verified": {
           "wiki": "Hazelaarweg Stadion",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "91kz5a"
         },
         "views": 4083
@@ -1502,7 +1506,7 @@
         "tier": "two",
         "verified": {
           "wiki": "Sportpark Westvliet",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1bbrtau"
         },
         "views": 8292
@@ -1515,7 +1519,7 @@
         "tier": "six",
         "verified": {
           "wiki": "Sportpark Thurlede",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1tbn7uc"
         },
         "views": 593
@@ -1528,7 +1532,7 @@
         "tier": "six",
         "verified": {
           "wiki": "Sportpark Het Schootsveld",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "75t0ti"
         },
         "views": 580
@@ -1541,7 +1545,7 @@
         "tier": "two",
         "verified": {
           "wiki": "Sportpark Maarschalkerweerd",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "17tx9fo"
         },
         "views": 3117
@@ -1554,45 +1558,41 @@
         "tier": "two",
         "verified": {
           "wiki": "Toronto Cricket, Skating and Curling Club Ground",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1yrbs8i"
         },
         "views": 2754
       },
       {
         "name": "Maple Leaf North-West Ground",
-        "aliases": [
-          "Maple Leaf",
-          "King City"
-        ],
         "values": [
           26
         ],
         "tier": "two",
         "verified": {
-          "wiki": "List of One Day International cricket grounds",
-          "date": "2026-11-24",
-          "key": "l7vzub"
+          "wiki": "Maple Leaf Cricket Club",
+          "date": "2026-12-15",
+          "key": "it3pc2"
         },
-        "views": 4935
+        "views": 4935,
+        "viewsFrom": "List of One Day International cricket grounds"
       },
       {
         "name": "Central Broward Regional Park",
         "aliases": [
-          "Central Broward",
-          "Lauderhill",
-          "Broward County Stadium"
+          "Central Broward"
         ],
         "values": [
           12
         ],
         "tier": "two",
         "verified": {
-          "wiki": "List of One Day International cricket grounds",
-          "date": "2026-11-24",
-          "key": "rmtzpk"
+          "wiki": "Central Broward Park",
+          "date": "2026-12-15",
+          "key": "fr4k5m"
         },
-        "views": 4935
+        "views": 4935,
+        "viewsFrom": "List of One Day International cricket grounds"
       },
       {
         "name": "Moosa Stadium",
@@ -1602,7 +1602,7 @@
         "tier": "two",
         "verified": {
           "wiki": "Moosa Stadium",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "peufxz"
         },
         "views": 3514
@@ -1615,7 +1615,7 @@
         "tier": "single",
         "verified": {
           "wiki": "Grand Prairie Stadium",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "uahqlc"
         },
         "views": 27392
@@ -1628,7 +1628,7 @@
         "tier": "six",
         "verified": {
           "wiki": "Singapore Cricket Club Ground",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1ogsl1f"
         },
         "views": 1541
@@ -1641,7 +1641,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Kallang Ground",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "16ndkxy"
         },
         "views": 1288
@@ -1654,7 +1654,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Kinrara Academy Oval",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "torjfp"
         },
         "views": 3076
@@ -1667,7 +1667,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Bayuemas Oval",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "fqboui"
         },
         "views": 3380
@@ -1680,7 +1680,7 @@
         "tier": "two",
         "verified": {
           "wiki": "Mission Road Ground",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1dsdvwm"
         },
         "views": 8593
@@ -1693,7 +1693,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Amini Park",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1eyoixl"
         },
         "views": 1357
@@ -1706,7 +1706,7 @@
         "tier": "single",
         "verified": {
           "wiki": "Wanderers Cricket Ground",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1o4tb8q"
         },
         "views": 7134
@@ -1719,7 +1719,7 @@
         "tier": "single",
         "verified": {
           "wiki": "United Ground",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1h1sjmn"
         },
         "views": 5354
@@ -1732,7 +1732,7 @@
         "tier": "ootg",
         "verified": {
           "wiki": "Affies Park",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1m3qboz"
         },
         "views": 398
@@ -1749,7 +1749,7 @@
         "tier": "two",
         "verified": {
           "wiki": "List of One Day International cricket grounds",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "12ggni5"
         },
         "views": 4935
@@ -1767,7 +1767,7 @@
         "tier": "single",
         "verified": {
           "wiki": "List of One Day International cricket grounds",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "19jr429"
         },
         "views": 4935
@@ -1783,7 +1783,7 @@
         "tier": "four",
         "verified": {
           "wiki": "List of One Day International cricket grounds",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "qup6lv"
         },
         "views": 4935
@@ -1796,7 +1796,7 @@
         "tier": "single",
         "verified": {
           "wiki": "Tribhuvan University International Cricket Ground",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "xii3t0"
         },
         "views": 21071
@@ -1809,7 +1809,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Mulpani Cricket Stadium",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "eeoho9"
         },
         "views": 5412
@@ -1822,7 +1822,7 @@
         "tier": "two",
         "verified": {
           "wiki": "West End Park International Cricket Stadium",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "5wuxir"
         },
         "views": 12101
@@ -4378,7 +4378,7 @@
         "tier": "single",
         "verified": {
           "wiki": "One-Day Cup (England)",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1swdel1"
         },
         "views": 42744
@@ -4389,7 +4389,7 @@
         "tier": "single",
         "verified": {
           "wiki": "Women's One-Day Cup",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "84t8tu"
         },
         "views": 5774
@@ -4405,18 +4405,19 @@
         "wiki": "One-Day Cup (Australia)",
         "tier": "single",
         "verified": {
-          "wiki": "List A cricket",
-          "date": "2026-11-24",
+          "wiki": "Dean Jones Trophy",
+          "date": "2026-12-15",
           "key": "1p7isx4"
         },
-        "views": 209828
+        "views": 209828,
+        "viewsFrom": "List A cricket"
       },
       {
         "name": "Women's National Cricket League",
         "tier": "single",
         "verified": {
           "wiki": "Women's National Cricket League",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "nbwvkn"
         },
         "views": 9468
@@ -4426,7 +4427,7 @@
         "tier": "two",
         "verified": {
           "wiki": "Ford Trophy",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "wziqeb"
         },
         "views": 5574
@@ -4436,7 +4437,7 @@
         "tier": "two",
         "verified": {
           "wiki": "Hallyburton Johnstone Shield",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "12500hc"
         },
         "views": 2445
@@ -4446,7 +4447,7 @@
         "tier": "single",
         "verified": {
           "wiki": "Vijay Hazare Trophy",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1con1st"
         },
         "views": 266482
@@ -4456,7 +4457,7 @@
         "tier": "single",
         "verified": {
           "wiki": "Deodhar Trophy",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1c553ww"
         },
         "views": 23724
@@ -4466,7 +4467,7 @@
         "tier": "two",
         "verified": {
           "wiki": "Senior Women's One-Day Trophy",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1c26j0h"
         },
         "views": 4875
@@ -4476,7 +4477,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Senior Women's Challenger Trophy",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "18fm5ta"
         },
         "views": 969
@@ -4489,7 +4490,7 @@
         "tier": "single",
         "verified": {
           "wiki": "CSA One-Day Cup",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "lnvo0n"
         },
         "views": 8430
@@ -4503,7 +4504,7 @@
         "tier": "six",
         "verified": {
           "wiki": "List A cricket",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1dunczo"
         },
         "views": 209828,
@@ -4517,7 +4518,7 @@
         "tier": "six",
         "verified": {
           "wiki": "CSA Women's One-Day Cup",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "46k18b"
         },
         "views": 785
@@ -4530,7 +4531,7 @@
         "tier": "two",
         "verified": {
           "wiki": "Super50 Cup",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "6pw5cr"
         },
         "views": 5426
@@ -4540,7 +4541,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Women's Super50 Cup",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1vd7qbj"
         },
         "views": 1169
@@ -4550,7 +4551,7 @@
         "tier": "two",
         "verified": {
           "wiki": "Pakistan Cup",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1z0vih4"
         },
         "views": 4349
@@ -4560,7 +4561,7 @@
         "tier": "two",
         "verified": {
           "wiki": "Champions One-Day Cup",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1h4iepk"
         },
         "views": 4896
@@ -4569,33 +4570,35 @@
         "name": "Pakistan Women's One Day Cup",
         "tier": "six",
         "verified": {
-          "wiki": "Pakistan Women's One-Day Cup",
-          "date": "2026-11-24",
+          "wiki": "Pakistan National Women's One-Day Tournament",
+          "date": "2026-12-15",
           "key": "1tzec1q"
         },
-        "views": 483
+        "views": 483,
+        "viewsFrom": "Pakistan Women's One-Day Cup"
       },
       {
         "name": "President's Cup",
         "wiki": "President's Cup (cricket)",
         "tier": "six",
         "verified": {
-          "wiki": "List A cricket",
-          "date": "2026-11-24",
+          "wiki": "President's Cup Grade-I (1-Day)",
+          "date": "2026-12-15",
           "key": "1or0ici"
         },
         "views": 209828,
         "override": {
           "tier": "six",
           "reason": "Obscure Pakistan departmental competition; its views are the List A cricket article's, so it ranks far too common"
-        }
+        },
+        "viewsFrom": "List A cricket"
       },
       {
         "name": "National Super League Limited Over Tournament",
         "tier": "four",
         "verified": {
           "wiki": "National Super League Limited Over Tournament",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1yynu8q"
         },
         "views": 912
@@ -4605,7 +4608,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Major Clubs Limited Over Tournament",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1lcsfoo"
         },
         "views": 1460
@@ -4615,7 +4618,7 @@
         "tier": "six",
         "verified": {
           "wiki": "Sri Lanka Women's Division One Tournament",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "2svo3a"
         },
         "views": 381
@@ -4625,7 +4628,7 @@
         "tier": "single",
         "verified": {
           "wiki": "Dhaka Premier Division Cricket League",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "1jgk2bz"
         },
         "views": 7730
@@ -4635,7 +4638,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Bangladesh Women's National Cricket League",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "6sbdg8"
         },
         "views": 885
@@ -4645,7 +4648,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Ghazi Amanullah Khan Regional One Day Tournament",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "o0wnw9"
         },
         "views": 1765
@@ -4655,7 +4658,7 @@
         "tier": "two",
         "verified": {
           "wiki": "Inter-Provincial Cup",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "4cw9hl"
         },
         "views": 2333
@@ -4666,7 +4669,7 @@
         "tier": "four",
         "verified": {
           "wiki": "Women's Super Series",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "6fjkt0"
         },
         "views": 1310
@@ -4676,7 +4679,7 @@
         "tier": "two",
         "verified": {
           "wiki": "Pro50 Championship",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "7yn67o"
         },
         "views": 2118
@@ -4686,7 +4689,7 @@
         "tier": "ootg",
         "verified": {
           "wiki": "Fifty50 Challenge",
-          "date": "2026-11-24",
+          "date": "2026-12-15",
           "key": "18noyu3"
         },
         "views": 292

@@ -76,6 +76,8 @@ export interface Answer {
   values?: number[];
   /** Wikipedia page views over the last 12 months (set by `npm run content:rank`). */
   views?: number;
+  /** Article `views` came from, when verify has since found a better one; cleared by ranking. */
+  viewsFrom?: string;
   /** Mentions across the source pages, used instead of views when answers share an article. */
   mentions?: number;
   /** Set by `npm run content:verify`; never by hand. */

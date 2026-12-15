@@ -636,6 +636,16 @@
   "Aravinda de Silva": {
     "aliases": ["Aravinda", "Mad Max", "de Silva"]
   },
+  "Arbab Niaz Cricket Stadium": {
+    "aliases": [
+      "Arbab Niaz Stadium",
+      "Arbab Niaz",
+      "Peshawar",
+      "Imran Khan Stadium",
+      "Imran Khan",
+      "Imran Khan Cricket Stadium"
+    ]
+  },
   "Arden Street Oval": {
     "aliases": ["Arden Street"]
   },
@@ -2995,9 +3005,6 @@
   "Imran Khan": {
     "aliases": ["Imran"]
   },
-  "Imran Khan Cricket Stadium": {
-    "aliases": ["Arbab Niaz Stadium", "Arbab Niaz", "Peshawar", "Imran Khan Stadium", "Imran Khan"]
-  },
   "Inderjit Singh Bindra": {
     "aliases": ["I. S. Bindra"]
   },
@@ -3712,8 +3719,8 @@
   "Lincolnshire County Cricket Club": {
     "aliases": ["Lincolnshire", "Lincs"]
   },
-  "Lincolnshire Premier Cricket League": {
-    "aliases": ["Lincolnshire Premier League", "Lincolnshire", "Lincs"]
+  "Lincolnshire Premier League": {
+    "aliases": ["Lincolnshire Premier Cricket League", "Lincolnshire", "Lincs"]
   },
   "Lincolnshire Women cricket team": {
     "aliases": ["Lincolnshire", "Lincs"]
@@ -5031,6 +5038,9 @@
   "Pakistan International Airlines cricket team": {
     "aliases": ["PIA", "Pakistan International Airlines"]
   },
+  "Pakistan National Women's T20 Tournament": {
+    "aliases": ["PCB Women's Twenty20 Tournament", "PCB Women's T20 Tournament"]
+  },
   "Pakistan Railways cricket team": {
     "aliases": ["Railways", "Pakistan Railways"]
   },
@@ -5231,8 +5241,12 @@
   "Prime Minister Cup Men's National Cricket Tournament": {
     "aliases": ["Prime Minister Cup", "Men's Prime Minister Cup", "PM Cup"]
   },
-  "Prime Minister Cup Women's National Cricket Tournament": {
-    "aliases": ["Women's Prime Minister Cup", "Women's PM Cup"]
+  "Prime Minister's Cup Women's National Cricket Tournament": {
+    "aliases": [
+      "Women's Prime Minister Cup",
+      "Women's PM Cup",
+      "Prime Minister Cup Women's National Cricket Tournament"
+    ]
   },
   "Pro50 Championship": {
     "aliases": ["Pro50"]

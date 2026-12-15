@@ -351,6 +351,14 @@ article's Wikipedia page views over the last 12 months (`views`, fetched by `con
 Fewer views means rarer. A little-known country, player or ground scores high here whatever the
 question.
 
+The views API allows only about 10 lookups a minute, so `content:rank` reuses the figure any
+question in the bank already has for an article and looks up only new ones. Pass `--fresh` to
+fetch them all again.
+
+If a later verify finds an answer a better article, its views are still the old article's, and
+`viewsFrom` records that. Re-rank the question if its day hasn't started. A started day keeps its
+tiers, so it keeps the old views and `viewsFrom`.
+
 **Question-specific obscurity: how marginally the answer fits this question.** Set by the
 question's `metrics`, with a value per answer in `values`. Examples:
 

@@ -259,16 +259,17 @@ async function verify() {
         articles.set(wiki, [...(articles.get(wiki) ?? []), a.name]);
       };
       // The article must be one a source actually links to, so a same-named article on
-      // something else (the landform "Gully") can't stand in for the right one.
+      // something else (the landform "Gully") can't stand in for the right one. Sources often
+      // link through a redirect, so the title as written counts as well as its target.
       const linked = candidates(a)
-        .map((t) => resolved.get(t))
+        .map((t) => ({ t, r: resolved.get(t) }))
         .find(
-          (r) =>
+          ({ t, r }) =>
             r &&
             !r.missing &&
             !r.disambiguation &&
-            pages.some((p) => p.links.has(normalise(r.title))),
-        );
+            pages.some((p) => p.links.has(normalise(r.title)) || p.links.has(normalise(t))),
+        )?.r;
       if (linked) {
         stamp(linked.title);
         continue;

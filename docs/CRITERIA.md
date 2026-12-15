@@ -46,6 +46,15 @@ Items marked 🤖 must be enforced by an automated test.
 - [ ] A ball waiting to be faced shows a result-style card reading "Play!" and a "Face ball one" (etc.) button. 🤖
 - [ ] Progress is saved when a ball is faced and after every guess. 🤖
 
+## Free Hit (Sundays)
+
+- [ ] Offered on the scorecard only after ball six, and only on Sundays from 20 December 2026.
+- [ ] Scores 12, 6, 4, 2 and 1 for a guess within 5, 10, 20, 40 and 80% of the answer (inclusive, high or low), otherwise 0 (caught, but never out). Exact and one away have their own finish, also for 12. The ball always lands in the zone that scored.
+- [ ] One guess, 30 seconds. The question isn't on the page before its timer runs, and a reload, another tab or a replay never gives a second go.
+- [ ] Never changes the innings total, stats or streak; the share text gives it its own line, without the answer.
+- [ ] If its question can't be loaded, the over plays as normal.
+- [ ] 🤖 Every question has a whole-number answer of at least 40, found in Wikipedia by `npm run content:free-hit`; a started Sunday's question never changes.
+
 ## Answer matching
 
 - [ ] Case, accents, punctuation, leading "the", `&`/`and` don't affect matching. 🤖
@@ -97,7 +106,7 @@ Follow [CONTENT.md](CONTENT.md): write → verify → rank → schedule.
 - [ ] On 24–26 December UK players (browser language with region GB, or time zone Europe/London) get the Christmas look; on 31 December–1 January everyone gets the New Year look (local date), in every format; other days have neither. `?theme=<season day>` or `?theme=none` overrides the date. 🤖
 - [ ] After a full 30 s on the home screen a 2–4 s pixel scene crosses it, then another every 30 s: five scenes, all in every format, each once before any repeats and never the same twice running; none away from home. 🤖
 - [ ] From December to February (local date), a screen untouched for a full minute frosts over and can't be used; a tap (or Enter, Space, Escape) cracks and shatters the ice, and the page unlocks once the shards have fallen. Any input restarts the minute; never during a live ball; never outside winter unless `?freeze`. 🤖
-- [ ] Animations never block input for longer than 2 s.
+- [ ] Animations never block input for longer than 2 s, except the Free Hit's flight, which a tap or key skips.
 
 ## Accessibility and UX
 

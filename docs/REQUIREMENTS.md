@@ -65,6 +65,38 @@ is: the delivery and its time are the only hints.
   signal a harder question.
 - Each delivery has one name, in one band only.
 
+## 3b. Free Hit (Sundays)
+
+A bonus question on Sundays, from 20 December 2026. It isn't one of the six balls.
+
+1. Once ball six is done, the scorecard offers the **Free Hit**. Playing it is optional.
+2. It asks for a **number** nobody is likely to know ("How many first-class runs did Alastair Cook
+   score?"). The player has **one guess** and **30 seconds**. As with a ball, the question is hidden
+   until its timer is running, the timer keeps running if the player leaves or reloads, and
+   whatever is typed when it hits 0 is played. Nothing typed is "Timed out!", for 0.
+3. The score depends on how far the guess is from the answer, as a percentage of the answer, too
+   high or too low alike. Limits are inclusive:
+
+   | Within | Shot              | Runs |
+   | ------ | ----------------- | ---- |
+   | 5%     | Out of the ground | 12   |
+   | 10%    | Six               | 6    |
+   | 20%    | Four              | 4    |
+   | 40%    | Two               | 2    |
+   | 80%    | Single            | 1    |
+   | Beyond | Caught, not out   | 0    |
+
+   An exact guess ("Spot on!") and one that's one away ("One off!") get fireworks and their own share
+   mark (🎯, 🤏), but the same 12 runs. Players aren't told beforehand.
+   Nobody is out off a free hit: a catch or a time-out scores 0 and takes no wicket, and shares as 0️⃣.
+4. **It never counts towards the innings total**, averages, best scores or streaks. The scorecard
+   shows it on a card of its own, and the share text gives it a line of its own once played.
+5. Each Sunday's can be played **once**, on the day or later by playing that over from the archive. One
+   left part-way can be resumed from there. Replaying an over
+   doesn't reopen it.
+6. If its question can't be loaded, or the list has run out, that Sunday simply has none. The
+   over never waits for it: a late one joins the scorecard when it arrives.
+
 ## 4. Answer tiers and runs
 
 Every question has a curated list of accepted answers, each in exactly one tier.
@@ -184,6 +216,11 @@ Run out, Hit wicket.
 - `prefers-reduced-motion`: replace motion with a short fade + text result. Landing scenes show
   their last frame with no wipe; at night the floodlights are simply on. Seasonal snow is hidden and fireworks
   hold still. Nothing crosses the home screen, and nothing freezes.
+
+- **The Free Hit:** after the swing the scene cuts to a side-on ground and follows the ball over
+  zones marked with each band. An "Off by" meter counts down and the answer's digits settle as it
+  flies; it comes down in the zone it scored. A tap, Enter, Space or Escape brings it straight
+  down. With reduced motion the ball is simply shown where it landed.
 
 ## 10. Persistence and stats (localStorage)
 
@@ -313,3 +350,5 @@ the anonymous counts in §1.
 - 2026-12-14: Question prompts are kept simple: one idea, at most 20 words, no caveats in brackets or long "or" lists. Edge cases are accepted as answers or designed out, not spelled out in the prompt.
 - 2026-12-14: How to play includes "Questions are checked against Wikipedia and Cricsheet", both linked, which credits Cricsheet as its data licence requires.
 - 2026-12-14: Country and team questions from Cricsheet include Afghanistan, or a team that only qualifies through a match against it, where it really qualifies. Cricsheet has no Afghanistan matches, so those answers are added by hand with their figure and a source.
+- 2026-12-15: The **Free Hit** (§3b): a bonus number question on Sundays, scored by closeness (5/10/20/40/80% for 12/6/4/2/1) and kept out of the innings total. Its flight can last about 5 s, longer than other animations, so a tap, Enter, Space or Escape skips it.
+- 2026-12-15: The Free Hit bank starts with 52 questions, a year of Sundays, all career figures of retired players, read from their Wikipedia infoboxes.

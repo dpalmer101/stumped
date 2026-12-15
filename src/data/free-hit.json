@@ -1,0 +1,626 @@
+[
+  {
+    "id": "alastair-cook-first-class-runs",
+    "prompt": "How many first-class runs did Alastair Cook score?",
+    "unit": "runs",
+    "answer": 26643,
+    "source": {
+      "article": "Alastair Cook",
+      "format": "First-class cricket",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "shane-warne-first-class-balls",
+    "prompt": "How many balls did Shane Warne bowl in first-class cricket?",
+    "unit": "balls",
+    "answer": 74830,
+    "source": {
+      "article": "Shane Warne",
+      "format": "First-class cricket",
+      "stat": "deliveries"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "mithali-raj-odi-runs",
+    "prompt": "How many ODI runs did Mithali Raj score?",
+    "unit": "runs",
+    "answer": 7805,
+    "source": {
+      "article": "Mithali Raj",
+      "format": "Women's One Day International",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "phil-tufnell-first-class-wickets",
+    "prompt": "How many first-class wickets did Phil Tufnell take?",
+    "unit": "wickets",
+    "answer": 1057,
+    "source": {
+      "article": "Phil Tufnell",
+      "format": "First-class cricket",
+      "stat": "wickets"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "courtney-walsh-test-balls",
+    "prompt": "How many balls did Courtney Walsh bowl in Test cricket?",
+    "unit": "balls",
+    "answer": 30019,
+    "source": {
+      "article": "Courtney Walsh",
+      "format": "Test cricket",
+      "stat": "deliveries"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "graham-gooch-first-class-runs",
+    "prompt": "How many first-class runs did Graham Gooch score?",
+    "unit": "runs",
+    "answer": 44846,
+    "source": {
+      "article": "Graham Gooch",
+      "format": "First-class cricket",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "alec-stewart-first-class-matches",
+    "prompt": "How many first-class matches did Alec Stewart play?",
+    "unit": "matches",
+    "answer": 447,
+    "source": {
+      "article": "Alec Stewart",
+      "format": "First-class cricket",
+      "stat": "matches"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "jhulan-goswami-odi-balls",
+    "prompt": "How many balls did Jhulan Goswami bowl in ODIs?",
+    "unit": "balls",
+    "answer": 10005,
+    "source": {
+      "article": "Jhulan Goswami",
+      "format": "Women's One Day International",
+      "stat": "deliveries"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "kumar-sangakkara-odi-runs",
+    "prompt": "How many ODI runs did Kumar Sangakkara score?",
+    "unit": "runs",
+    "answer": 14234,
+    "source": {
+      "article": "Kumar Sangakkara",
+      "format": "One Day International",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "glenn-mcgrath-test-balls",
+    "prompt": "How many balls did Glenn McGrath bowl in Test cricket?",
+    "unit": "balls",
+    "answer": 29248,
+    "source": {
+      "article": "Glenn McGrath",
+      "format": "Test cricket",
+      "stat": "deliveries"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "wilfred-rhodes-first-class-wickets",
+    "prompt": "How many first-class wickets did Wilfred Rhodes take?",
+    "unit": "wickets",
+    "answer": 4204,
+    "source": {
+      "article": "Wilfred Rhodes",
+      "format": "First-class cricket",
+      "stat": "wickets"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "mark-ramprakash-first-class-runs",
+    "prompt": "How many first-class runs did Mark Ramprakash score?",
+    "unit": "runs",
+    "answer": 35659,
+    "source": {
+      "article": "Mark Ramprakash",
+      "format": "First-class cricket",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "charlotte-edwards-odi-runs",
+    "prompt": "How many ODI runs did Charlotte Edwards score?",
+    "unit": "runs",
+    "answer": 5992,
+    "source": {
+      "article": "Charlotte Edwards",
+      "format": "Women's One Day International",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "anil-kumble-test-balls",
+    "prompt": "How many balls did Anil Kumble bowl in Test cricket?",
+    "unit": "balls",
+    "answer": 40850,
+    "source": {
+      "article": "Anil Kumble",
+      "format": "Test cricket",
+      "stat": "deliveries"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "geoffrey-boycott-first-class-runs",
+    "prompt": "How many first-class runs did Geoffrey Boycott score?",
+    "unit": "runs",
+    "answer": 48426,
+    "source": {
+      "article": "Geoffrey Boycott",
+      "format": "First-class cricket",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "wasim-akram-odi-balls",
+    "prompt": "How many balls did Wasim Akram bowl in ODIs?",
+    "unit": "balls",
+    "answer": 18186,
+    "source": {
+      "article": "Wasim Akram",
+      "format": "One Day International",
+      "stat": "deliveries"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "derek-underwood-first-class-wickets",
+    "prompt": "How many first-class wickets did Derek Underwood take?",
+    "unit": "wickets",
+    "answer": 2465,
+    "source": {
+      "article": "Derek Underwood",
+      "format": "First-class cricket",
+      "stat": "wickets"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "adam-gilchrist-odi-runs",
+    "prompt": "How many ODI runs did Adam Gilchrist score?",
+    "unit": "runs",
+    "answer": 9619,
+    "source": {
+      "article": "Adam Gilchrist",
+      "format": "One Day International",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "ian-botham-test-balls",
+    "prompt": "How many balls did Ian Botham bowl in Test cricket?",
+    "unit": "balls",
+    "answer": 21815,
+    "source": {
+      "article": "Ian Botham",
+      "format": "Test cricket",
+      "stat": "deliveries"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "viv-richards-first-class-runs",
+    "prompt": "How many first-class runs did Viv Richards score?",
+    "unit": "runs",
+    "answer": 36212,
+    "source": {
+      "article": "Viv Richards",
+      "format": "First-class cricket",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "belinda-clark-odi-runs",
+    "prompt": "How many ODI runs did Belinda Clark score?",
+    "unit": "runs",
+    "answer": 4844,
+    "source": {
+      "article": "Belinda Clark",
+      "format": "Women's One Day International",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "darren-gough-odi-balls",
+    "prompt": "How many balls did Darren Gough bowl in ODIs?",
+    "unit": "balls",
+    "answer": 8470,
+    "source": {
+      "article": "Darren Gough",
+      "format": "One Day International",
+      "stat": "deliveries"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "angus-fraser-first-class-wickets",
+    "prompt": "How many first-class wickets did Angus Fraser take?",
+    "unit": "wickets",
+    "answer": 886,
+    "source": {
+      "article": "Angus Fraser",
+      "format": "First-class cricket",
+      "stat": "wickets"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "marcus-trescothick-first-class-runs",
+    "prompt": "How many first-class runs did Marcus Trescothick score?",
+    "unit": "runs",
+    "answer": 26234,
+    "source": {
+      "article": "Marcus Trescothick",
+      "format": "First-class cricket",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "richard-hadlee-test-balls",
+    "prompt": "How many balls did Richard Hadlee bowl in Test cricket?",
+    "unit": "balls",
+    "answer": 21918,
+    "source": {
+      "article": "Richard Hadlee",
+      "format": "Test cricket",
+      "stat": "deliveries"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "stephen-fleming-odi-runs",
+    "prompt": "How many ODI runs did Stephen Fleming score?",
+    "unit": "runs",
+    "answer": 8037,
+    "source": {
+      "article": "Stephen Fleming",
+      "format": "One Day International",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "fred-trueman-first-class-wickets",
+    "prompt": "How many first-class wickets did Fred Trueman take?",
+    "unit": "wickets",
+    "answer": 2304,
+    "source": {
+      "article": "Fred Trueman",
+      "format": "First-class cricket",
+      "stat": "wickets"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "graeme-hick-first-class-runs",
+    "prompt": "How many first-class runs did Graeme Hick score?",
+    "unit": "runs",
+    "answer": 41112,
+    "source": {
+      "article": "Graeme Hick",
+      "format": "First-class cricket",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "katherine-sciver-brunt-odi-balls",
+    "prompt": "How many balls did Katherine Sciver-Brunt bowl in ODIs?",
+    "unit": "balls",
+    "answer": 6841,
+    "source": {
+      "article": "Katherine Sciver-Brunt",
+      "format": "Women's One Day International",
+      "stat": "deliveries"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "shivnarine-chanderpaul-first-class-runs",
+    "prompt": "How many first-class runs did Shivnarine Chanderpaul score?",
+    "unit": "runs",
+    "answer": 27545,
+    "source": {
+      "article": "Shivnarine Chanderpaul",
+      "format": "First-class cricket",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "daniel-vettori-odi-balls",
+    "prompt": "How many balls did Daniel Vettori bowl in ODIs?",
+    "unit": "balls",
+    "answer": 14060,
+    "source": {
+      "article": "Daniel Vettori",
+      "format": "One Day International",
+      "stat": "deliveries"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "mike-gatting-first-class-matches",
+    "prompt": "How many first-class matches did Mike Gatting play?",
+    "unit": "matches",
+    "answer": 551,
+    "source": {
+      "article": "Mike Gatting",
+      "format": "First-class cricket",
+      "stat": "matches"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "kapil-dev-test-balls",
+    "prompt": "How many balls did Kapil Dev bowl in Test cricket?",
+    "unit": "balls",
+    "answer": 27740,
+    "source": {
+      "article": "Kapil Dev",
+      "format": "Test cricket",
+      "stat": "deliveries"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "jonty-rhodes-odi-runs",
+    "prompt": "How many ODI runs did Jonty Rhodes score?",
+    "unit": "runs",
+    "answer": 5935,
+    "source": {
+      "article": "Jonty Rhodes",
+      "format": "One Day International",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "malcolm-marshall-first-class-wickets",
+    "prompt": "How many first-class wickets did Malcolm Marshall take?",
+    "unit": "wickets",
+    "answer": 1651,
+    "source": {
+      "article": "Malcolm Marshall",
+      "format": "First-class cricket",
+      "stat": "wickets"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "donald-bradman-first-class-runs",
+    "prompt": "How many first-class runs did Donald Bradman score?",
+    "unit": "runs",
+    "answer": 28067,
+    "source": {
+      "article": "Donald Bradman",
+      "format": "First-class cricket",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "chaminda-vaas-odi-balls",
+    "prompt": "How many balls did Chaminda Vaas bowl in ODIs?",
+    "unit": "balls",
+    "answer": 15775,
+    "source": {
+      "article": "Chaminda Vaas",
+      "format": "One Day International",
+      "stat": "deliveries"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "claire-taylor-odi-runs",
+    "prompt": "How many ODI runs did Claire Taylor score?",
+    "unit": "runs",
+    "answer": 4101,
+    "source": {
+      "article": "Claire Taylor",
+      "format": "Women's One Day International",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "jacques-kallis-test-balls",
+    "prompt": "How many balls did Jacques Kallis bowl in Test cricket?",
+    "unit": "balls",
+    "answer": 20232,
+    "source": {
+      "article": "Jacques Kallis",
+      "format": "Test cricket",
+      "stat": "deliveries"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "david-gower-first-class-runs",
+    "prompt": "How many first-class runs did David Gower score?",
+    "unit": "runs",
+    "answer": 26339,
+    "source": {
+      "article": "David Gower",
+      "format": "First-class cricket",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "allan-donald-first-class-wickets",
+    "prompt": "How many first-class wickets did Allan Donald take?",
+    "unit": "wickets",
+    "answer": 1216,
+    "source": {
+      "article": "Allan Donald",
+      "format": "First-class cricket",
+      "stat": "wickets"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "mahela-jayawardene-odi-runs",
+    "prompt": "How many ODI runs did Mahela Jayawardene score?",
+    "unit": "runs",
+    "answer": 12650,
+    "source": {
+      "article": "Mahela Jayawardene",
+      "format": "One Day International",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "cathryn-fitzpatrick-odi-balls",
+    "prompt": "How many balls did Cathryn Fitzpatrick bowl in ODIs?",
+    "unit": "balls",
+    "answer": 6017,
+    "source": {
+      "article": "Cathryn Fitzpatrick",
+      "format": "Women's One Day International",
+      "stat": "deliveries"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "steve-waugh-first-class-matches",
+    "prompt": "How many first-class matches did Steve Waugh play?",
+    "unit": "matches",
+    "answer": 356,
+    "source": {
+      "article": "Steve Waugh",
+      "format": "First-class cricket",
+      "stat": "matches"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "shaun-pollock-test-balls",
+    "prompt": "How many balls did Shaun Pollock bowl in Test cricket?",
+    "unit": "balls",
+    "answer": 24353,
+    "source": {
+      "article": "Shaun Pollock",
+      "format": "Test cricket",
+      "stat": "deliveries"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "brian-lara-first-class-runs",
+    "prompt": "How many first-class runs did Brian Lara score?",
+    "unit": "runs",
+    "answer": 22156,
+    "source": {
+      "article": "Brian Lara",
+      "format": "First-class cricket",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "waqar-younis-first-class-wickets",
+    "prompt": "How many first-class wickets did Waqar Younis take?",
+    "unit": "wickets",
+    "answer": 956,
+    "source": {
+      "article": "Waqar Younis",
+      "format": "First-class cricket",
+      "stat": "wickets"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "inzamam-ul-haq-odi-runs",
+    "prompt": "How many ODI runs did Inzamam-ul-Haq score?",
+    "unit": "runs",
+    "answer": 11739,
+    "source": {
+      "article": "Inzamam-ul-Haq",
+      "format": "One Day International",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "matthew-hoggard-test-balls",
+    "prompt": "How many balls did Matthew Hoggard bowl in Test cricket?",
+    "unit": "balls",
+    "answer": 13909,
+    "source": {
+      "article": "Matthew Hoggard",
+      "format": "Test cricket",
+      "stat": "deliveries"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "andy-flower-first-class-runs",
+    "prompt": "How many first-class runs did Andy Flower score?",
+    "unit": "runs",
+    "answer": 16379,
+    "source": {
+      "article": "Andy Flower",
+      "format": "First-class cricket",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "curtly-ambrose-test-balls",
+    "prompt": "How many balls did Curtly Ambrose bowl in Test cricket?",
+    "unit": "balls",
+    "answer": 22103,
+    "source": {
+      "article": "Curtly Ambrose",
+      "format": "Test cricket",
+      "stat": "deliveries"
+    },
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "allan-border-odi-runs",
+    "prompt": "How many ODI runs did Allan Border score?",
+    "unit": "runs",
+    "answer": 6524,
+    "source": {
+      "article": "Allan Border",
+      "format": "One Day International",
+      "stat": "runs"
+    },
+    "verified": "2026-12-15"
+  }
+]

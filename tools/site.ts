@@ -51,6 +51,8 @@ export interface Options {
   motion?: "reduce" | "no-preference";
   /** Local hour of day; the afternoon has no floodlights. */
   hour?: number;
+  /** Which puzzle it is; day three by default. */
+  day?: number;
   /** Device pixels per CSS pixel. */
   scale?: number;
   /** An iPhone, so phone-only parts such as Add to home screen show. */
@@ -62,7 +64,15 @@ export interface Options {
 export async function open(
   browser: Browser,
   theme: ThemeKey,
-  { size, motion = "reduce", hour = 14, scale = 2, phone = false, paused = false }: Options,
+  {
+    size,
+    motion = "reduce",
+    hour = 14,
+    scale = 2,
+    phone = false,
+    paused = false,
+    day = DAY,
+  }: Options,
 ): Promise<Page> {
   const context = await browser.newContext({
     viewport: size,
@@ -111,7 +121,7 @@ export async function open(
   });
   const page = await context.newPage();
   const at = new Date(`${schedule.launchDate}T00:00:00`);
-  at.setDate(at.getDate() + DAY - 1);
+  at.setDate(at.getDate() + day - 1);
   at.setHours(hour);
   await page.clock.install({ time: at });
   await page.goto(`${SITE}/stumped/`);

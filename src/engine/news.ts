@@ -15,6 +15,11 @@ export const NEWS: readonly NewsItem[] = [
     title: "Deliveries",
     body: "Every ball now has a delivery. A <b>fast ball</b> gives you 15 seconds, a <b>slower ball</b> 25. Anything else? Same 20 seconds.",
   },
+  {
+    id: "free-hit",
+    title: "Free Hit",
+    body: "Sundays now come with a bonus ball. <b>Guess the stat</b>, like a player's career runs: the closer you are, the further it flies. And you can't be out!",
+  },
 ];
 
 /** A player back after a long break sees only the latest this many. */

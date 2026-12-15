@@ -1475,3 +1475,194 @@ html:has(.sheet-backdrop) body {
   width: 100%;
   margin: 12px 0 0;
 }
+
+/* ---------- Free Hit: Sunday's bonus ball ---------- */
+.free-hit-card {
+  margin: 4px 0 14px;
+  padding: 14px 16px 16px;
+  border-radius: var(--radius);
+  background: var(--panel);
+  border: 2px solid var(--accent);
+}
+.free-hit-name {
+  margin: 6px 0;
+  font:
+    900 italic 28px / 1 system-ui,
+    sans-serif;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+}
+.free-hit-card p {
+  margin: 0 0 12px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+.free-hit-card .btn {
+  width: 100%;
+  padding: 14px;
+}
+.free-hit-card .free-hit-runs {
+  font:
+    800 22px ui-monospace,
+    Menlo,
+    monospace;
+}
+.free-hit-ready {
+  padding: 16px 16px 14px;
+}
+.free-hit-ready .free-hit-name {
+  margin: 4px 0 10px;
+  font-size: 40px;
+  color: var(--accent);
+}
+.free-hit-ready p {
+  margin: 0 0 14px;
+  line-height: 1.45;
+}
+.free-hit-ready .ladder {
+  margin: 0;
+  gap: 8px;
+  font-size: 14px;
+}
+.ans .num {
+  position: relative;
+  display: flex;
+  flex: 1;
+  min-width: 0;
+}
+.ans .num input {
+  width: 100%;
+  padding-right: 88px;
+  font:
+    800 24px ui-monospace,
+    Menlo,
+    monospace;
+  letter-spacing: -0.02em;
+}
+.ans .num input::placeholder {
+  font: 16px var(--font-ui);
+  letter-spacing: 0;
+}
+.num .unit {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  translate: 0 -50%;
+  font-size: 14px;
+  color: var(--input-ink, var(--muted));
+  pointer-events: none;
+}
+.flight,
+.scene .wipe {
+  position: absolute;
+  inset: 0;
+}
+/* The ground is added under it, for the wipe to uncover. */
+.scene .wipe {
+  z-index: 1;
+}
+.flight text {
+  font:
+    800 14px ui-monospace,
+    Menlo,
+    monospace;
+}
+.meter {
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  padding: 5px 9px 6px;
+  border-radius: 4px;
+  background: #14181f;
+  color: #fff;
+  font:
+    700 12px / 1.1 ui-monospace,
+    Menlo,
+    monospace;
+}
+.meter .off {
+  display: block;
+  margin-top: 3px;
+  font-size: 22px;
+  font-variant-numeric: tabular-nums;
+  color: #ffe27a;
+}
+/* In the sky, clear of the ball and the scoring strip. */
+.scene:has(.flight) .callout {
+  top: 36%;
+  z-index: 1;
+}
+.scene:has(.flight) .callout.long {
+  top: 46%;
+}
+.reveal {
+  margin: 14px 16px 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+.reveal > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 11px 16px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.reveal > div + div {
+  border-top: 1px solid var(--line);
+}
+.reveal .figure {
+  font:
+    800 26px / 1 ui-monospace,
+    Menlo,
+    monospace;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+  color: var(--text);
+}
+.free-hit-verdict {
+  padding: 18px 16px 14px;
+  text-align: center;
+}
+.free-hit-call {
+  font:
+    900 italic 44px / 1 system-ui,
+    sans-serif;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  text-shadow: var(--res-glow);
+}
+.free-hit-call.long {
+  font-size: 30px;
+}
+.free-hit-verdict p {
+  margin: 8px 0 0;
+  color: var(--muted);
+}
+.free-hit-verdict p b {
+  color: var(--text);
+}
+.free-hit-card.done {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+}
+.free-hit-card.done > div {
+  flex: 1;
+  min-width: 0;
+}
+.free-hit-card.done .free-hit-name {
+  margin: 0;
+  font-size: 19px;
+}
+.free-hit-card.done p {
+  margin: 4px 0;
+  font-size: 12px;
+}
+.free-hit-card.done p b {
+  color: var(--text);
+}

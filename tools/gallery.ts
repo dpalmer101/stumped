@@ -17,12 +17,25 @@ import {
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { type Browser, chromium, type Page } from "@playwright/test";
+import { type Bullseye, FREE_HIT_FROM, type FreeHitQuestion } from "../src/engine/free-hit";
 import { FREEZE_MS } from "../src/engine/freeze";
 import { IDLE_KINDS, IDLE_MS, type IdleKind } from "../src/engine/idle";
+import { puzzleNumber } from "../src/engine/puzzle";
+import type { BallMark } from "../src/engine/stats";
 import type { Question, Tier } from "../src/engine/types";
 import { THEME_KEYS, type ThemeKey } from "../src/storage";
 import { THEMES } from "../src/ui/themes";
-import { dayQuestions, face, open, pick, questions, serve, swing, type } from "./site";
+import {
+  dayQuestions,
+  face,
+  type Options,
+  open,
+  pick,
+  questions,
+  serve,
+  swing,
+  type,
+} from "./site";
 
 const DIR = "docs/gallery";
 const DOC = "docs/GALLERY.md";
@@ -50,6 +63,11 @@ const SCREENS = [
   ["archive", "Archive"],
   ["replay", "Archive replay"],
   ["night", "Ball one at night"],
+  ["freehitcard", "Scorecard on a Sunday"],
+  ["freehitready", "Free Hit, ready"],
+  ["freehitlive", "Free Hit in play"],
+  ["freehithit", "Free Hit, after the guess"],
+  ["freehitdone", "Scorecard with the Free Hit played"],
 ] as const;
 type Screen = (typeof SCREENS)[number][0];
 
@@ -61,6 +79,24 @@ const SCORES: { tier: Tier | "out"; label: string }[] = [
   { tier: "ootg", label: "Out of the ground" },
   { tier: "out", label: "Out" },
 ];
+/** A guess for each way a Free Hit can end, as a multiple of the answer. */
+const FREE_HITS: { mark: BallMark | Bullseye; label: string; guess: number }[] = [
+  { mark: "single", label: "Free Hit: single", guess: 0.4 },
+  { mark: "two", label: "Free Hit: two", guess: 0.7 },
+  { mark: "four", label: "Free Hit: four", guess: 0.85 },
+  { mark: "six", label: "Free Hit: six", guess: 1.07 },
+  { mark: "ootg", label: "Free Hit: out of the ground", guess: 1.02 },
+  { mark: "exact", label: "Free Hit: spot on", guess: 1 },
+  { mark: "out", label: "Free Hit: caught", guess: 2 },
+];
+const FREE_HIT_RECORD_MS = 5500;
+const { launchDate } = JSON.parse(readFileSync("src/data/schedule.json", "utf8")) as {
+  launchDate: string;
+};
+const SUNDAY = puzzleNumber(new Date(`${FREE_HIT_FROM}T12:00:00`), launchDate);
+const freeHit = (
+  JSON.parse(readFileSync("src/data/free-hit.json", "utf8")) as FreeHitQuestion[]
+)[0] as FreeHitQuestion;
 const RECORD_MS = 4000;
 const IDLES: Record<IdleKind, string> = {
   pigeons: "Pigeons drop in",
@@ -205,6 +241,52 @@ async function screens(browser: Browser, theme: ThemeKey) {
   await night.locator('[data-act="face"]').waitFor();
   await still(night, theme, "night");
   await night.context().close();
+
+  const sunday = await toFreeHit(browser, theme, STILL);
+  await still(sunday, theme, "freehitcard");
+  await sunday.locator('[data-act="free-hit"]').click();
+  await still(sunday, theme, "freehitready");
+  await faceFreeHit(sunday);
+  await sunday.clock.runFor(1500);
+  await sunday.getByRole("textbox").pressSequentially("24500");
+  await still(sunday, theme, "freehitlive");
+  await sunday.getByRole("textbox").press("Enter");
+  await sunday.locator(".free-hit-verdict").waitFor();
+  await still(sunday, theme, "freehithit");
+  await sunday.locator('[data-act="back"]').click();
+  await still(sunday, theme, "freehitdone");
+  await sunday.context().close();
+}
+
+/** A Sunday's over, played to its scorecard. */
+async function toFreeHit(browser: Browser, theme: ThemeKey, options: Options): Promise<Page> {
+  const page = await open(browser, theme, { ...options, day: SUNDAY });
+  await page.getByRole("button", { name: "Walk out to bat" }).click();
+  await innings(page, dayQuestions(SUNDAY), ["single", "two", "four", "single", "six", "two"]);
+  return page;
+}
+
+async function faceFreeHit(page: Page) {
+  await page.locator('[data-act="free-hit-face"]').click();
+  await page.getByRole("heading", { name: freeHit.prompt }).waitFor();
+}
+
+async function freeHitShot(
+  browser: Browser,
+  theme: ThemeKey,
+  { mark, guess }: (typeof FREE_HITS)[number],
+) {
+  const page = await toFreeHit(browser, theme, { size: SIZE, motion: "no-preference" });
+  await page.locator('[data-act="free-hit"]').click();
+  await faceFreeHit(page);
+  await page.waitForTimeout(1500);
+  const frames = await record(
+    page,
+    () => type(page, String(Math.round(freeHit.answer * guess))),
+    FREE_HIT_RECORD_MS,
+  );
+  await gif(page, frames, join(DIR, file(theme, `free-hit-${mark}`, "gif")));
+  await page.context().close();
 }
 
 interface Frame {
@@ -365,6 +447,7 @@ function doc(): string {
     "",
     head,
     ...SCORES.map((s) => row(s.label, s.tier, "gif")),
+    ...FREE_HITS.map((s) => row(s.label, `free-hit-${s.mark}`, "gif")),
     row("Floodlights on", "floodlights", "gif"),
     "",
     "## On the home screen, half a minute in",
@@ -401,6 +484,7 @@ try {
       await screens(browser, theme);
       if (!stills) {
         for (const { tier } of SCORES) await score(browser, theme, tier);
+        for (const shot of FREE_HITS) await freeHitShot(browser, theme, shot);
         await floodlights(browser, theme);
         await idles(browser, theme);
         await freeze(browser, theme);

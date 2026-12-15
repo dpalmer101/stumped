@@ -139,6 +139,11 @@ Rules for the question:
   county questions) and list **all** of them. A correct answer that's missing counts as a miss for the player.
   Easy questions, where nearly any sensible guess is right, can go up to about 110 when a source
   keeps a complete list.
+- **Squads.** One side's squad for one event has only 14–19 players, so set `"squad": true`, which
+  lowers the minimum to 14. Anyone in the squad once the event began counts, replacements included.
+  Reserves and players who pulled out beforehand don't. Wikipedia's squad pages list both, and miss some
+  replacements, so compare with who played in the Cricsheet data and with Wikipedia's squad template
+  for that team and event.
 - **Bounded in time.** Anything that can change gets a date bound in the prompt ("before 2025"), so
   the answer set never goes stale. Use `asOf` only if a bound is impossible.
 - **Wikipedia-backed.** `sources` are English Wikipedia pages that list the answers, usually a

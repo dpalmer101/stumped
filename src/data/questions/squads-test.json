@@ -1,0 +1,4479 @@
+[
+  {
+    "id": "ind-wtc-final-squad-2021",
+    "prompt": "Name a player in India's squad for the 2021 men's World Test Championship final",
+    "category": "Test Championship squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "india"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_World_Test_Championship_final"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Yorker",
+    "answers": [
+      {
+        "name": "Virat Kohli",
+        "wiki": "Virat Kohli",
+        "verified": {
+          "wiki": "Virat Kohli",
+          "date": "2026-12-15",
+          "key": "wws01i"
+        },
+        "views": 3396194,
+        "tier": "single"
+      },
+      {
+        "name": "Ajinkya Rahane",
+        "wiki": "Ajinkya Rahane",
+        "verified": {
+          "wiki": "Ajinkya Rahane",
+          "date": "2026-12-15",
+          "key": "oe60a0"
+        },
+        "views": 278386,
+        "tier": "four"
+      },
+      {
+        "name": "Ravichandran Ashwin",
+        "wiki": "Ravichandran Ashwin",
+        "verified": {
+          "wiki": "Ravichandran Ashwin",
+          "date": "2026-12-15",
+          "key": "1el0swy"
+        },
+        "views": 228075,
+        "tier": "four"
+      },
+      {
+        "name": "Jasprit Bumrah",
+        "wiki": "Jasprit Bumrah",
+        "verified": {
+          "wiki": "Jasprit Bumrah",
+          "date": "2026-12-15",
+          "key": "1628m3w"
+        },
+        "views": 1017575,
+        "tier": "two"
+      },
+      {
+        "name": "Shubman Gill",
+        "wiki": "Shubman Gill",
+        "verified": {
+          "wiki": "Shubman Gill",
+          "date": "2026-12-15",
+          "key": "fms1uk"
+        },
+        "views": 1147923,
+        "tier": "single"
+      },
+      {
+        "name": "Ravindra Jadeja",
+        "wiki": "Ravindra Jadeja",
+        "verified": {
+          "wiki": "Ravindra Jadeja",
+          "date": "2026-12-15",
+          "key": "1nb6evs"
+        },
+        "views": 552124,
+        "tier": "two"
+      },
+      {
+        "name": "Rishabh Pant",
+        "wiki": "Rishabh Pant",
+        "verified": {
+          "wiki": "Rishabh Pant",
+          "date": "2026-12-15",
+          "key": "14woy9o"
+        },
+        "views": 320113,
+        "tier": "two"
+      },
+      {
+        "name": "Cheteshwar Pujara",
+        "wiki": "Cheteshwar Pujara",
+        "verified": {
+          "wiki": "Cheteshwar Pujara",
+          "date": "2026-12-15",
+          "key": "34c8u6"
+        },
+        "views": 126035,
+        "tier": "four"
+      },
+      {
+        "name": "Wriddhiman Saha",
+        "wiki": "Wriddhiman Saha",
+        "verified": {
+          "wiki": "Wriddhiman Saha",
+          "date": "2026-12-15",
+          "key": "wvng98"
+        },
+        "views": 68797,
+        "tier": "six"
+      },
+      {
+        "name": "Mohammed Shami",
+        "wiki": "Mohammed Shami",
+        "verified": {
+          "wiki": "Mohammed Shami",
+          "date": "2026-12-15",
+          "key": "5swsmk"
+        },
+        "views": 288476,
+        "tier": "four"
+      },
+      {
+        "name": "Ishant Sharma",
+        "wiki": "Ishant Sharma",
+        "verified": {
+          "wiki": "Ishant Sharma",
+          "date": "2026-12-15",
+          "key": "1c7ojga"
+        },
+        "views": 121099,
+        "tier": "six"
+      },
+      {
+        "name": "Rohit Sharma",
+        "wiki": "Rohit Sharma",
+        "verified": {
+          "wiki": "Rohit Sharma",
+          "date": "2026-12-15",
+          "key": "sg3gic"
+        },
+        "views": 1247259,
+        "tier": "single"
+      },
+      {
+        "name": "Mohammed Siraj",
+        "wiki": "Mohammed Siraj",
+        "verified": {
+          "wiki": "Mohammed Siraj",
+          "date": "2026-12-15",
+          "key": "18rrp4k"
+        },
+        "views": 336053,
+        "tier": "two"
+      },
+      {
+        "name": "Hanuma Vihari",
+        "wiki": "Hanuma Vihari",
+        "verified": {
+          "wiki": "Hanuma Vihari",
+          "date": "2026-12-15",
+          "key": "kdx6yy"
+        },
+        "views": 39508,
+        "tier": "ootg"
+      },
+      {
+        "name": "Umesh Yadav",
+        "wiki": "Umesh Yadav",
+        "verified": {
+          "wiki": "Umesh Yadav",
+          "date": "2026-12-15",
+          "key": "1e66i7i"
+        },
+        "views": 100350,
+        "tier": "six"
+      }
+    ]
+  },
+  {
+    "id": "nz-wtc-final-squad-2021",
+    "prompt": "Name a player in New Zealand's squad for the 2021 men's World Test Championship final",
+    "category": "Test Championship squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "new-zealand"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_World_Test_Championship_final"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Googly",
+    "answers": [
+      {
+        "name": "Kane Williamson",
+        "wiki": "Kane Williamson",
+        "verified": {
+          "wiki": "Kane Williamson",
+          "date": "2026-12-15",
+          "key": "my0824"
+        },
+        "views": 344027,
+        "tier": "single"
+      },
+      {
+        "name": "Tom Latham",
+        "wiki": "Tom Latham (cricketer)",
+        "verified": {
+          "wiki": "Tom Latham (cricketer)",
+          "date": "2026-12-15",
+          "key": "1sys615"
+        },
+        "views": 95387,
+        "tier": "two"
+      },
+      {
+        "name": "Tom Blundell",
+        "wiki": "Tom Blundell (cricketer)",
+        "verified": {
+          "wiki": "Tom Blundell (cricketer)",
+          "date": "2026-12-15",
+          "key": "1m37yb9"
+        },
+        "views": 21056,
+        "tier": "six"
+      },
+      {
+        "name": "Trent Boult",
+        "wiki": "Trent Boult",
+        "verified": {
+          "wiki": "Trent Boult",
+          "date": "2026-12-15",
+          "key": "1xfrmli"
+        },
+        "views": 101635,
+        "tier": "two"
+      },
+      {
+        "name": "Devon Conway",
+        "wiki": "Devon Conway",
+        "verified": {
+          "wiki": "Devon Conway",
+          "date": "2026-12-15",
+          "key": "gz7koc"
+        },
+        "views": 110973,
+        "tier": "single"
+      },
+      {
+        "name": "Colin de Grandhomme",
+        "wiki": "Colin de Grandhomme",
+        "verified": {
+          "wiki": "Colin de Grandhomme",
+          "date": "2026-12-15",
+          "key": "1ycshes"
+        },
+        "views": 18341,
+        "tier": "six"
+      },
+      {
+        "name": "Matt Henry",
+        "wiki": "Matt Henry (cricketer)",
+        "verified": {
+          "wiki": "Matt Henry (cricketer)",
+          "date": "2026-12-15",
+          "key": "1q8ojpt"
+        },
+        "views": 143661,
+        "tier": "single"
+      },
+      {
+        "name": "Kyle Jamieson",
+        "wiki": "Kyle Jamieson",
+        "verified": {
+          "wiki": "Kyle Jamieson",
+          "date": "2026-12-15",
+          "key": "1yzqqwq"
+        },
+        "views": 106538,
+        "tier": "two"
+      },
+      {
+        "name": "Henry Nicholls",
+        "wiki": "Henry Nicholls (cricketer)",
+        "verified": {
+          "wiki": "Henry Nicholls (cricketer)",
+          "date": "2026-12-15",
+          "key": "1ab1bvd"
+        },
+        "views": 59837,
+        "tier": "four"
+      },
+      {
+        "name": "Ajaz Patel",
+        "wiki": "Ajaz Patel",
+        "verified": {
+          "wiki": "Ajaz Patel",
+          "date": "2026-12-15",
+          "key": "yr8x90"
+        },
+        "views": 44797,
+        "tier": "four"
+      },
+      {
+        "name": "Tim Southee",
+        "wiki": "Tim Southee",
+        "verified": {
+          "wiki": "Tim Southee",
+          "date": "2026-12-15",
+          "key": "k8oe0e"
+        },
+        "views": 74727,
+        "tier": "two"
+      },
+      {
+        "name": "Ross Taylor",
+        "wiki": "Ross Taylor",
+        "verified": {
+          "wiki": "Ross Taylor",
+          "date": "2026-12-15",
+          "key": "yc8u3o"
+        },
+        "views": 58486,
+        "tier": "four"
+      },
+      {
+        "name": "Neil Wagner",
+        "wiki": "Neil Wagner",
+        "verified": {
+          "wiki": "Neil Wagner",
+          "date": "2026-12-15",
+          "key": "uot6is"
+        },
+        "views": 22294,
+        "tier": "six"
+      },
+      {
+        "name": "BJ Watling",
+        "wiki": "BJ Watling",
+        "verified": {
+          "wiki": "BJ Watling",
+          "date": "2026-12-15",
+          "key": "gx6q04"
+        },
+        "views": 16288,
+        "tier": "ootg"
+      },
+      {
+        "name": "Will Young",
+        "wiki": "Will Young (cricketer)",
+        "verified": {
+          "wiki": "Will Young (cricketer)",
+          "date": "2026-12-15",
+          "key": "13uf93d"
+        },
+        "views": 32762,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "aus-wtc-final-squad-2023",
+    "prompt": "Name a player in Australia's squad for the 2023 men's World Test Championship final",
+    "category": "Test Championship squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "australia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_World_Test_Championship_final"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Googly",
+    "answers": [
+      {
+        "name": "Pat Cummins",
+        "wiki": "Pat Cummins",
+        "verified": {
+          "wiki": "Pat Cummins",
+          "date": "2026-12-15",
+          "key": "1tq8l3k"
+        },
+        "views": 354518,
+        "tier": "two"
+      },
+      {
+        "name": "Steve Smith",
+        "wiki": "Steve Smith (cricketer)",
+        "verified": {
+          "wiki": "Steve Smith (cricketer)",
+          "date": "2026-12-15",
+          "key": "19svmif"
+        },
+        "views": 619131,
+        "tier": "single"
+      },
+      {
+        "name": "Scott Boland",
+        "wiki": "Scott Boland",
+        "verified": {
+          "wiki": "Scott Boland",
+          "date": "2026-12-15",
+          "key": "urqvhi"
+        },
+        "views": 234905,
+        "tier": "four"
+      },
+      {
+        "name": "Alex Carey",
+        "wiki": "Alex Carey",
+        "verified": {
+          "wiki": "Alex Carey",
+          "date": "2026-12-15",
+          "key": "zj77mq"
+        },
+        "views": 39173,
+        "tier": "six"
+      },
+      {
+        "name": "Cameron Green",
+        "wiki": "Cameron Green",
+        "verified": {
+          "wiki": "Cameron Green",
+          "date": "2026-12-15",
+          "key": "10xay8a"
+        },
+        "views": 255222,
+        "tier": "two"
+      },
+      {
+        "name": "Marcus Harris",
+        "wiki": "Marcus Harris (cricketer)",
+        "verified": {
+          "wiki": "Marcus Harris (cricketer)",
+          "date": "2026-12-15",
+          "key": "263g2f"
+        },
+        "views": 20580,
+        "tier": "ootg"
+      },
+      {
+        "name": "Travis Head",
+        "wiki": "Travis Head",
+        "verified": {
+          "wiki": "Travis Head",
+          "date": "2026-12-15",
+          "key": "nht23o"
+        },
+        "views": 447401,
+        "tier": "single"
+      },
+      {
+        "name": "Josh Inglis",
+        "wiki": "Josh Inglis",
+        "verified": {
+          "wiki": "Josh Inglis",
+          "date": "2026-12-15",
+          "key": "17kit8a"
+        },
+        "views": 171086,
+        "tier": "six"
+      },
+      {
+        "name": "Usman Khawaja",
+        "wiki": "Usman Khawaja",
+        "verified": {
+          "wiki": "Usman Khawaja",
+          "date": "2026-12-15",
+          "key": "dkm0vk"
+        },
+        "views": 405619,
+        "tier": "two"
+      },
+      {
+        "name": "Marnus Labuschagne",
+        "wiki": "Marnus Labuschagne",
+        "verified": {
+          "wiki": "Marnus Labuschagne",
+          "date": "2026-12-15",
+          "key": "1xwb7ma"
+        },
+        "views": 304835,
+        "tier": "two"
+      },
+      {
+        "name": "Nathan Lyon",
+        "wiki": "Nathan Lyon",
+        "verified": {
+          "wiki": "Nathan Lyon",
+          "date": "2026-12-15",
+          "key": "eyyaui"
+        },
+        "views": 218028,
+        "tier": "four"
+      },
+      {
+        "name": "Todd Murphy",
+        "wiki": "Todd Murphy",
+        "verified": {
+          "wiki": "Todd Murphy",
+          "date": "2026-12-15",
+          "key": "pvxbe"
+        },
+        "views": 34029,
+        "tier": "six"
+      },
+      {
+        "name": "Michael Neser",
+        "wiki": "Michael Neser",
+        "verified": {
+          "wiki": "Michael Neser",
+          "date": "2026-12-15",
+          "key": "jjz04q"
+        },
+        "views": 212740,
+        "tier": "four"
+      },
+      {
+        "name": "Mitchell Starc",
+        "wiki": "Mitchell Starc",
+        "verified": {
+          "wiki": "Mitchell Starc",
+          "date": "2026-12-15",
+          "key": "181p2bi"
+        },
+        "views": 645734,
+        "tier": "single"
+      },
+      {
+        "name": "David Warner",
+        "wiki": "David Warner (cricketer)",
+        "verified": {
+          "wiki": "David Warner (cricketer)",
+          "date": "2026-12-15",
+          "key": "xo9iv7"
+        },
+        "views": 240165,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "ind-wtc-final-squad-2023",
+    "prompt": "Name a player in India's squad for the 2023 men's World Test Championship final",
+    "category": "Test Championship squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "india"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_World_Test_Championship_final"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Bouncer",
+    "answers": [
+      {
+        "name": "Rohit Sharma",
+        "wiki": "Rohit Sharma",
+        "verified": {
+          "wiki": "Rohit Sharma",
+          "date": "2026-12-15",
+          "key": "12kbnlu"
+        },
+        "views": 1247259,
+        "tier": "single"
+      },
+      {
+        "name": "Ravichandran Ashwin",
+        "wiki": "Ravichandran Ashwin",
+        "verified": {
+          "wiki": "Ravichandran Ashwin",
+          "date": "2026-12-15",
+          "key": "wrjotw"
+        },
+        "views": 228075,
+        "tier": "four"
+      },
+      {
+        "name": "K.S. Bharat",
+        "wiki": "K. S. Bharat",
+        "verified": {
+          "wiki": "K. S. Bharat",
+          "date": "2026-12-15",
+          "key": "1orz3vk"
+        },
+        "views": 55735,
+        "tier": "six"
+      },
+      {
+        "name": "Shubman Gill",
+        "wiki": "Shubman Gill",
+        "verified": {
+          "wiki": "Shubman Gill",
+          "date": "2026-12-15",
+          "key": "1pyluq2"
+        },
+        "views": 1147923,
+        "tier": "single"
+      },
+      {
+        "name": "Ravindra Jadeja",
+        "wiki": "Ravindra Jadeja",
+        "verified": {
+          "wiki": "Ravindra Jadeja",
+          "date": "2026-12-15",
+          "key": "vbze2u"
+        },
+        "views": 552124,
+        "tier": "two"
+      },
+      {
+        "name": "Ishan Kishan",
+        "wiki": "Ishan Kishan",
+        "verified": {
+          "wiki": "Ishan Kishan",
+          "date": "2026-12-15",
+          "key": "9oybie"
+        },
+        "views": 862271,
+        "tier": "two"
+      },
+      {
+        "name": "Virat Kohli",
+        "wiki": "Virat Kohli",
+        "verified": {
+          "wiki": "Virat Kohli",
+          "date": "2026-12-15",
+          "key": "1e17c5k"
+        },
+        "views": 3396194,
+        "tier": "single"
+      },
+      {
+        "name": "Axar Patel",
+        "wiki": "Axar Patel",
+        "verified": {
+          "wiki": "Axar Patel",
+          "date": "2026-12-15",
+          "key": "sku37y"
+        },
+        "views": 294562,
+        "tier": "two"
+      },
+      {
+        "name": "Cheteshwar Pujara",
+        "wiki": "Cheteshwar Pujara",
+        "verified": {
+          "wiki": "Cheteshwar Pujara",
+          "date": "2026-12-15",
+          "key": "pf25lc"
+        },
+        "views": 126035,
+        "tier": "four"
+      },
+      {
+        "name": "Ajinkya Rahane",
+        "wiki": "Ajinkya Rahane",
+        "verified": {
+          "wiki": "Ajinkya Rahane",
+          "date": "2026-12-15",
+          "key": "189kxcm"
+        },
+        "views": 278386,
+        "tier": "four"
+      },
+      {
+        "name": "Mohammed Shami",
+        "wiki": "Mohammed Shami",
+        "verified": {
+          "wiki": "Mohammed Shami",
+          "date": "2026-12-15",
+          "key": "dlm2u2"
+        },
+        "views": 288476,
+        "tier": "four"
+      },
+      {
+        "name": "Mohammed Siraj",
+        "wiki": "Mohammed Siraj",
+        "verified": {
+          "wiki": "Mohammed Siraj",
+          "date": "2026-12-15",
+          "key": "1ql8t7m"
+        },
+        "views": 336053,
+        "tier": "two"
+      },
+      {
+        "name": "Shardul Thakur",
+        "wiki": "Shardul Thakur",
+        "verified": {
+          "wiki": "Shardul Thakur",
+          "date": "2026-12-15",
+          "key": "dzsxpu"
+        },
+        "views": 85636,
+        "tier": "six"
+      },
+      {
+        "name": "Jaydev Unadkat",
+        "wiki": "Jaydev Unadkat",
+        "verified": {
+          "wiki": "Jaydev Unadkat",
+          "date": "2026-12-15",
+          "key": "wv3nga"
+        },
+        "views": 49122,
+        "tier": "ootg"
+      },
+      {
+        "name": "Umesh Yadav",
+        "wiki": "Umesh Yadav",
+        "verified": {
+          "wiki": "Umesh Yadav",
+          "date": "2026-12-15",
+          "key": "rb6gjk"
+        },
+        "views": 100350,
+        "tier": "six"
+      }
+    ]
+  },
+  {
+    "id": "aus-wtc-final-squad-2025",
+    "prompt": "Name a player in Australia's squad for the 2025 men's World Test Championship final",
+    "category": "Test Championship squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "australia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_World_Test_Championship_final"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Googly",
+    "answers": [
+      {
+        "name": "Pat Cummins",
+        "wiki": "Pat Cummins",
+        "verified": {
+          "wiki": "Pat Cummins",
+          "date": "2026-12-15",
+          "key": "uu4kh6"
+        },
+        "views": 354518,
+        "tier": "two"
+      },
+      {
+        "name": "Steve Smith",
+        "wiki": "Steve Smith (cricketer)",
+        "verified": {
+          "wiki": "Steve Smith (cricketer)",
+          "date": "2026-12-15",
+          "key": "mv1aud"
+        },
+        "views": 619131,
+        "tier": "single"
+      },
+      {
+        "name": "Scott Boland",
+        "wiki": "Scott Boland",
+        "verified": {
+          "wiki": "Scott Boland",
+          "date": "2026-12-15",
+          "key": "180mck"
+        },
+        "views": 234905,
+        "tier": "four"
+      },
+      {
+        "name": "Alex Carey",
+        "wiki": "Alex Carey",
+        "verified": {
+          "wiki": "Alex Carey",
+          "date": "2026-12-15",
+          "key": "mz6sp4"
+        },
+        "views": 39173,
+        "tier": "six"
+      },
+      {
+        "name": "Cameron Green",
+        "wiki": "Cameron Green",
+        "verified": {
+          "wiki": "Cameron Green",
+          "date": "2026-12-15",
+          "key": "17pcui8"
+        },
+        "views": 255222,
+        "tier": "two"
+      },
+      {
+        "name": "Josh Hazlewood",
+        "wiki": "Josh Hazlewood",
+        "verified": {
+          "wiki": "Josh Hazlewood",
+          "date": "2026-12-15",
+          "key": "4fiwzc"
+        },
+        "views": 204229,
+        "tier": "four"
+      },
+      {
+        "name": "Travis Head",
+        "wiki": "Travis Head",
+        "verified": {
+          "wiki": "Travis Head",
+          "date": "2026-12-15",
+          "key": "1wnjvza"
+        },
+        "views": 447401,
+        "tier": "single"
+      },
+      {
+        "name": "Josh Inglis",
+        "wiki": "Josh Inglis",
+        "verified": {
+          "wiki": "Josh Inglis",
+          "date": "2026-12-15",
+          "key": "ac4g80"
+        },
+        "views": 171086,
+        "tier": "four"
+      },
+      {
+        "name": "Usman Khawaja",
+        "wiki": "Usman Khawaja",
+        "verified": {
+          "wiki": "Usman Khawaja",
+          "date": "2026-12-15",
+          "key": "6sk4lm"
+        },
+        "views": 405619,
+        "tier": "two"
+      },
+      {
+        "name": "Sam Konstas",
+        "wiki": "Sam Konstas",
+        "verified": {
+          "wiki": "Sam Konstas",
+          "date": "2026-12-15",
+          "key": "1xe1g7k"
+        },
+        "views": 67393,
+        "tier": "six"
+      },
+      {
+        "name": "Matthew Kuhnemann",
+        "wiki": "Matthew Kuhnemann",
+        "verified": {
+          "wiki": "Matthew Kuhnemann",
+          "date": "2026-12-15",
+          "key": "1j65bsq"
+        },
+        "views": 26621,
+        "tier": "ootg"
+      },
+      {
+        "name": "Marnus Labuschagne",
+        "wiki": "Marnus Labuschagne",
+        "verified": {
+          "wiki": "Marnus Labuschagne",
+          "date": "2026-12-15",
+          "key": "jcy7g8"
+        },
+        "views": 304835,
+        "tier": "two"
+      },
+      {
+        "name": "Nathan Lyon",
+        "wiki": "Nathan Lyon",
+        "verified": {
+          "wiki": "Nathan Lyon",
+          "date": "2026-12-15",
+          "key": "51xn68"
+        },
+        "views": 218028,
+        "tier": "four"
+      },
+      {
+        "name": "Mitchell Starc",
+        "wiki": "Mitchell Starc",
+        "verified": {
+          "wiki": "Mitchell Starc",
+          "date": "2026-12-15",
+          "key": "1aswqnw"
+        },
+        "views": 645734,
+        "tier": "single"
+      },
+      {
+        "name": "Beau Webster",
+        "wiki": "Beau Webster",
+        "verified": {
+          "wiki": "Beau Webster",
+          "date": "2026-12-15",
+          "key": "6oqpsg"
+        },
+        "views": 128921,
+        "tier": "six"
+      }
+    ]
+  },
+  {
+    "id": "sa-wtc-final-squad-2025",
+    "prompt": "Name a player in South Africa's squad for the 2025 men's World Test Championship final",
+    "category": "Test Championship squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "south-africa"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_World_Test_Championship_final"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Knuckle ball",
+    "answers": [
+      {
+        "name": "Temba Bavuma",
+        "wiki": "Temba Bavuma",
+        "verified": {
+          "wiki": "Temba Bavuma",
+          "date": "2026-12-15",
+          "key": "2xzonk"
+        },
+        "views": 258285,
+        "tier": "single"
+      },
+      {
+        "name": "David Bedingham",
+        "wiki": "David Bedingham",
+        "verified": {
+          "wiki": "David Bedingham",
+          "date": "2026-12-15",
+          "key": "wkx5ei"
+        },
+        "views": 29256,
+        "tier": "six"
+      },
+      {
+        "name": "Corbin Bosch",
+        "wiki": "Corbin Bosch",
+        "verified": {
+          "wiki": "Corbin Bosch",
+          "date": "2026-12-15",
+          "key": "qk4x10"
+        },
+        "views": 96773,
+        "tier": "four"
+      },
+      {
+        "name": "Tony de Zorzi",
+        "wiki": "Tony de Zorzi",
+        "verified": {
+          "wiki": "Tony de Zorzi",
+          "date": "2026-12-15",
+          "key": "1r125sy"
+        },
+        "views": 33914,
+        "tier": "four"
+      },
+      {
+        "name": "Marco Jansen",
+        "wiki": "Marco Jansen",
+        "verified": {
+          "wiki": "Marco Jansen",
+          "date": "2026-12-15",
+          "key": "1iiai80"
+        },
+        "views": 240586,
+        "tier": "single"
+      },
+      {
+        "name": "Keshav Maharaj",
+        "wiki": "Keshav Maharaj",
+        "verified": {
+          "wiki": "Keshav Maharaj",
+          "date": "2026-12-15",
+          "key": "1ahy5ac"
+        },
+        "views": 164209,
+        "tier": "two"
+      },
+      {
+        "name": "Aiden Markram",
+        "wiki": "Aiden Markram",
+        "verified": {
+          "wiki": "Aiden Markram",
+          "date": "2026-12-15",
+          "key": "1arxh78"
+        },
+        "views": 164936,
+        "tier": "single"
+      },
+      {
+        "name": "Wiaan Mulder",
+        "wiki": "Wiaan Mulder",
+        "verified": {
+          "wiki": "Wiaan Mulder",
+          "date": "2026-12-15",
+          "key": "1psztbs"
+        },
+        "views": 101072,
+        "tier": "four"
+      },
+      {
+        "name": "Senuran Muthusamy",
+        "wiki": "Senuran Muthusamy",
+        "verified": {
+          "wiki": "Senuran Muthusamy",
+          "date": "2026-12-15",
+          "key": "mkpzke"
+        },
+        "views": 21859,
+        "tier": "six"
+      },
+      {
+        "name": "Lungi Ngidi",
+        "wiki": "Lungi Ngidi",
+        "verified": {
+          "wiki": "Lungi Ngidi",
+          "date": "2026-12-15",
+          "key": "17pamo4"
+        },
+        "views": 112744,
+        "tier": "two"
+      },
+      {
+        "name": "Dane Paterson",
+        "wiki": "Dane Paterson",
+        "verified": {
+          "wiki": "Dane Paterson",
+          "date": "2026-12-15",
+          "key": "lupp34"
+        },
+        "views": 9631,
+        "tier": "ootg"
+      },
+      {
+        "name": "Kagiso Rabada",
+        "wiki": "Kagiso Rabada",
+        "verified": {
+          "wiki": "Kagiso Rabada",
+          "date": "2026-12-15",
+          "key": "y1qgq2"
+        },
+        "views": 157710,
+        "tier": "two"
+      },
+      {
+        "name": "Ryan Rickelton",
+        "wiki": "Ryan Rickelton",
+        "verified": {
+          "wiki": "Ryan Rickelton",
+          "date": "2026-12-15",
+          "key": "tka204"
+        },
+        "views": 123862,
+        "tier": "two"
+      },
+      {
+        "name": "Tristan Stubbs",
+        "wiki": "Tristan Stubbs",
+        "verified": {
+          "wiki": "Tristan Stubbs",
+          "date": "2026-12-15",
+          "key": "6zumy0"
+        },
+        "views": 77044,
+        "tier": "four"
+      },
+      {
+        "name": "Kyle Verreynne",
+        "wiki": "Kyle Verreynne",
+        "verified": {
+          "wiki": "Kyle Verreynne",
+          "date": "2026-12-15",
+          "key": "v5qtpg"
+        },
+        "views": 14880,
+        "tier": "six"
+      }
+    ]
+  },
+  {
+    "id": "eng-ashes-squad-2005",
+    "prompt": "Name a player in England's squad for the 2005 men's Ashes",
+    "category": "Ashes squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Ashes_series"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Yorker",
+    "answers": [
+      {
+        "name": "Michael Vaughan",
+        "wiki": "Michael Vaughan",
+        "verified": {
+          "wiki": "Michael Vaughan",
+          "date": "2026-12-15",
+          "key": "1oaa8r0"
+        },
+        "views": 160091,
+        "tier": "two"
+      },
+      {
+        "name": "Andrew Flintoff",
+        "wiki": "Andrew Flintoff",
+        "verified": {
+          "wiki": "Andrew Flintoff",
+          "date": "2026-12-15",
+          "key": "1pjkrno"
+        },
+        "views": 400734,
+        "tier": "single"
+      },
+      {
+        "name": "James Anderson",
+        "wiki": "James Anderson (cricketer)",
+        "verified": {
+          "wiki": "James Anderson (cricketer)",
+          "date": "2026-12-15",
+          "key": "aikljt"
+        },
+        "views": 249104,
+        "tier": "two"
+      },
+      {
+        "name": "Ian Bell",
+        "wiki": "Ian Bell",
+        "verified": {
+          "wiki": "Ian Bell",
+          "date": "2026-12-15",
+          "key": "1n2fxyu"
+        },
+        "views": 70652,
+        "tier": "four"
+      },
+      {
+        "name": "Paul Collingwood",
+        "wiki": "Paul Collingwood",
+        "verified": {
+          "wiki": "Paul Collingwood",
+          "date": "2026-12-15",
+          "key": "1dqp2v2"
+        },
+        "views": 53637,
+        "tier": "four"
+      },
+      {
+        "name": "Ashley Giles",
+        "wiki": "Ashley Giles",
+        "verified": {
+          "wiki": "Ashley Giles",
+          "date": "2026-12-15",
+          "key": "g5bxde"
+        },
+        "views": 24122,
+        "tier": "six"
+      },
+      {
+        "name": "Steve Harmison",
+        "wiki": "Steve Harmison",
+        "verified": {
+          "wiki": "Steve Harmison",
+          "date": "2026-12-15",
+          "key": "1ckzr0e"
+        },
+        "views": 42048,
+        "tier": "four"
+      },
+      {
+        "name": "Matthew Hoggard",
+        "wiki": "Matthew Hoggard",
+        "verified": {
+          "wiki": "Matthew Hoggard",
+          "date": "2026-12-15",
+          "key": "aa8rpq"
+        },
+        "views": 34724,
+        "tier": "four"
+      },
+      {
+        "name": "Geraint Jones",
+        "wiki": "Geraint Jones",
+        "verified": {
+          "wiki": "Geraint Jones",
+          "date": "2026-12-15",
+          "key": "yxqzdw"
+        },
+        "views": 21805,
+        "tier": "six"
+      },
+      {
+        "name": "Simon Jones",
+        "wiki": "Simon Jones (cricketer)",
+        "verified": {
+          "wiki": "Simon Jones (cricketer)",
+          "date": "2026-12-15",
+          "key": "swk7tb"
+        },
+        "views": 29404,
+        "tier": "six"
+      },
+      {
+        "name": "Kevin Pietersen",
+        "wiki": "Kevin Pietersen",
+        "verified": {
+          "wiki": "Kevin Pietersen",
+          "date": "2026-12-15",
+          "key": "3asyye"
+        },
+        "views": 272737,
+        "tier": "single"
+      },
+      {
+        "name": "Andrew Strauss",
+        "wiki": "Andrew Strauss",
+        "verified": {
+          "wiki": "Andrew Strauss",
+          "date": "2026-12-15",
+          "key": "6fhy96"
+        },
+        "views": 121992,
+        "tier": "two"
+      },
+      {
+        "name": "Chris Tremlett",
+        "wiki": "Chris Tremlett",
+        "verified": {
+          "wiki": "Chris Tremlett",
+          "date": "2026-12-15",
+          "key": "19jpne6"
+        },
+        "views": 20254,
+        "tier": "ootg"
+      },
+      {
+        "name": "Marcus Trescothick",
+        "wiki": "Marcus Trescothick",
+        "verified": {
+          "wiki": "Marcus Trescothick",
+          "date": "2026-12-15",
+          "key": "14y2y4m"
+        },
+        "views": 103406,
+        "tier": "two"
+      }
+    ]
+  },
+  {
+    "id": "aus-ashes-squad-2005",
+    "prompt": "Name a player in Australia's squad for the 2005 men's Ashes",
+    "category": "Ashes squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "australia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Ashes_series"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Bouncer",
+    "answers": [
+      {
+        "name": "Ricky Ponting",
+        "wiki": "Ricky Ponting",
+        "verified": {
+          "wiki": "Ricky Ponting",
+          "date": "2026-12-15",
+          "key": "1e9pyo4"
+        },
+        "views": 307290,
+        "tier": "single"
+      },
+      {
+        "name": "Adam Gilchrist",
+        "wiki": "Adam Gilchrist",
+        "verified": {
+          "wiki": "Adam Gilchrist",
+          "date": "2026-12-15",
+          "key": "1npfkf2"
+        },
+        "views": 205538,
+        "tier": "two"
+      },
+      {
+        "name": "Stuart Clark",
+        "wiki": "Stuart Clark",
+        "verified": {
+          "wiki": "Stuart Clark",
+          "date": "2026-12-15",
+          "key": "9lfj4y"
+        },
+        "views": 37611,
+        "tier": "six"
+      },
+      {
+        "name": "Michael Clarke",
+        "wiki": "Michael Clarke (cricketer)",
+        "verified": {
+          "wiki": "Michael Clarke (cricketer)",
+          "date": "2026-12-15",
+          "key": "1se89ad"
+        },
+        "views": 166866,
+        "tier": "two"
+      },
+      {
+        "name": "Jason Gillespie",
+        "wiki": "Jason Gillespie",
+        "verified": {
+          "wiki": "Jason Gillespie",
+          "date": "2026-12-15",
+          "key": "x1s6b4"
+        },
+        "views": 129912,
+        "tier": "two"
+      },
+      {
+        "name": "Brad Haddin",
+        "wiki": "Brad Haddin",
+        "verified": {
+          "wiki": "Brad Haddin",
+          "date": "2026-12-15",
+          "key": "61jpg"
+        },
+        "views": 51156,
+        "tier": "four"
+      },
+      {
+        "name": "Matthew Hayden",
+        "wiki": "Matthew Hayden",
+        "verified": {
+          "wiki": "Matthew Hayden",
+          "date": "2026-12-15",
+          "key": "ezmc8e"
+        },
+        "views": 211089,
+        "tier": "single"
+      },
+      {
+        "name": "Brad Hodge",
+        "wiki": "Brad Hodge",
+        "verified": {
+          "wiki": "Brad Hodge",
+          "date": "2026-12-15",
+          "key": "1wfd64u"
+        },
+        "views": 45369,
+        "tier": "six"
+      },
+      {
+        "name": "Justin Langer",
+        "wiki": "Justin Langer",
+        "verified": {
+          "wiki": "Justin Langer",
+          "date": "2026-12-15",
+          "key": "15y5s5i"
+        },
+        "views": 124736,
+        "tier": "four"
+      },
+      {
+        "name": "Michael Kasprowicz",
+        "wiki": "Michael Kasprowicz",
+        "verified": {
+          "wiki": "Michael Kasprowicz",
+          "date": "2026-12-15",
+          "key": "1sz4p2"
+        },
+        "views": 22481,
+        "tier": "ootg"
+      },
+      {
+        "name": "Simon Katich",
+        "wiki": "Simon Katich",
+        "verified": {
+          "wiki": "Simon Katich",
+          "date": "2026-12-15",
+          "key": "tnde56"
+        },
+        "views": 45260,
+        "tier": "six"
+      },
+      {
+        "name": "Brett Lee",
+        "wiki": "Brett Lee",
+        "verified": {
+          "wiki": "Brett Lee",
+          "date": "2026-12-15",
+          "key": "1sh5yjg"
+        },
+        "views": 197296,
+        "tier": "two"
+      },
+      {
+        "name": "Stuart MacGill",
+        "wiki": "Stuart MacGill",
+        "verified": {
+          "wiki": "Stuart MacGill",
+          "date": "2026-12-15",
+          "key": "lu6m26"
+        },
+        "views": 62612,
+        "tier": "four"
+      },
+      {
+        "name": "Damien Martyn",
+        "wiki": "Damien Martyn",
+        "verified": {
+          "wiki": "Damien Martyn",
+          "date": "2026-12-15",
+          "key": "t9nj5g"
+        },
+        "views": 149302,
+        "tier": "two"
+      },
+      {
+        "name": "Glenn McGrath",
+        "wiki": "Glenn McGrath",
+        "verified": {
+          "wiki": "Glenn McGrath",
+          "date": "2026-12-15",
+          "key": "1bbtsaa"
+        },
+        "views": 246237,
+        "tier": "single"
+      },
+      {
+        "name": "Shaun Tait",
+        "wiki": "Shaun Tait",
+        "verified": {
+          "wiki": "Shaun Tait",
+          "date": "2026-12-15",
+          "key": "6ya026"
+        },
+        "views": 60623,
+        "tier": "four"
+      },
+      {
+        "name": "Shane Warne",
+        "wiki": "Shane Warne",
+        "verified": {
+          "wiki": "Shane Warne",
+          "date": "2026-12-15",
+          "key": "v21y46"
+        },
+        "views": 715790,
+        "tier": "single"
+      }
+    ]
+  },
+  {
+    "id": "eng-ashes-squad-2009",
+    "prompt": "Name a player in England's squad for the 2009 men's Ashes",
+    "category": "Ashes squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2009_Ashes_series"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Flipper",
+    "answers": [
+      {
+        "name": "Andrew Strauss",
+        "wiki": "Andrew Strauss",
+        "verified": {
+          "wiki": "Andrew Strauss",
+          "date": "2026-12-15",
+          "key": "1ozs65y"
+        },
+        "views": 121992,
+        "tier": "two"
+      },
+      {
+        "name": "Alastair Cook",
+        "wiki": "Alastair Cook",
+        "verified": {
+          "wiki": "Alastair Cook",
+          "date": "2026-12-15",
+          "key": "5nhl24"
+        },
+        "views": 228267,
+        "tier": "two"
+      },
+      {
+        "name": "James Anderson",
+        "wiki": "James Anderson (cricketer)",
+        "verified": {
+          "wiki": "James Anderson (cricketer)",
+          "date": "2026-12-15",
+          "key": "ukkbq5"
+        },
+        "views": 249104,
+        "tier": "single"
+      },
+      {
+        "name": "Ian Bell",
+        "wiki": "Ian Bell",
+        "verified": {
+          "wiki": "Ian Bell",
+          "date": "2026-12-15",
+          "key": "4i5q22"
+        },
+        "views": 70652,
+        "tier": "four"
+      },
+      {
+        "name": "Ravi Bopara",
+        "wiki": "Ravi Bopara",
+        "verified": {
+          "wiki": "Ravi Bopara",
+          "date": "2026-12-15",
+          "key": "1i63jns"
+        },
+        "views": 70813,
+        "tier": "four"
+      },
+      {
+        "name": "Stuart Broad",
+        "wiki": "Stuart Broad",
+        "verified": {
+          "wiki": "Stuart Broad",
+          "date": "2026-12-15",
+          "key": "h0yx0e"
+        },
+        "views": 283903,
+        "tier": "single"
+      },
+      {
+        "name": "Paul Collingwood",
+        "wiki": "Paul Collingwood",
+        "verified": {
+          "wiki": "Paul Collingwood",
+          "date": "2026-12-15",
+          "key": "kdkkw2"
+        },
+        "views": 53637,
+        "tier": "four"
+      },
+      {
+        "name": "Andrew Flintoff",
+        "wiki": "Andrew Flintoff",
+        "verified": {
+          "wiki": "Andrew Flintoff",
+          "date": "2026-12-15",
+          "key": "dq6qio"
+        },
+        "views": 400734,
+        "tier": "single"
+      },
+      {
+        "name": "Steve Harmison",
+        "wiki": "Steve Harmison",
+        "verified": {
+          "wiki": "Steve Harmison",
+          "date": "2026-12-15",
+          "key": "1wa832a"
+        },
+        "views": 42048,
+        "tier": "six"
+      },
+      {
+        "name": "Graham Onions",
+        "wiki": "Graham Onions",
+        "verified": {
+          "wiki": "Graham Onions",
+          "date": "2026-12-15",
+          "key": "fvggp6"
+        },
+        "views": 9350,
+        "tier": "ootg"
+      },
+      {
+        "name": "Monty Panesar",
+        "wiki": "Monty Panesar",
+        "verified": {
+          "wiki": "Monty Panesar",
+          "date": "2026-12-15",
+          "key": "1j2vd8k"
+        },
+        "views": 98283,
+        "tier": "two"
+      },
+      {
+        "name": "Kevin Pietersen",
+        "wiki": "Kevin Pietersen",
+        "verified": {
+          "wiki": "Kevin Pietersen",
+          "date": "2026-12-15",
+          "key": "173yfe2"
+        },
+        "views": 272737,
+        "tier": "single"
+      },
+      {
+        "name": "Matt Prior",
+        "wiki": "Matt Prior",
+        "verified": {
+          "wiki": "Matt Prior",
+          "date": "2026-12-15",
+          "key": "qyhfgu"
+        },
+        "views": 45179,
+        "tier": "six"
+      },
+      {
+        "name": "Ryan Sidebottom",
+        "wiki": "Ryan Sidebottom",
+        "verified": {
+          "wiki": "Ryan Sidebottom",
+          "date": "2026-12-15",
+          "key": "3yly6"
+        },
+        "views": 23668,
+        "tier": "six"
+      },
+      {
+        "name": "Graeme Swann",
+        "wiki": "Graeme Swann",
+        "verified": {
+          "wiki": "Graeme Swann",
+          "date": "2026-12-15",
+          "key": "1b044hm"
+        },
+        "views": 98184,
+        "tier": "two"
+      },
+      {
+        "name": "Jonathan Trott",
+        "wiki": "Jonathan Trott",
+        "verified": {
+          "wiki": "Jonathan Trott",
+          "date": "2026-12-15",
+          "key": "10h4ele"
+        },
+        "views": 85304,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "aus-ashes-squad-2009",
+    "prompt": "Name a player in Australia's squad for the 2009 men's Ashes",
+    "category": "Ashes squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "australia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2009_Ashes_series"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Flipper",
+    "answers": [
+      {
+        "name": "Ricky Ponting",
+        "wiki": "Ricky Ponting",
+        "verified": {
+          "wiki": "Ricky Ponting",
+          "date": "2026-12-15",
+          "key": "171xls0"
+        },
+        "views": 307290,
+        "tier": "single"
+      },
+      {
+        "name": "Michael Clarke",
+        "wiki": "Michael Clarke (cricketer)",
+        "verified": {
+          "wiki": "Michael Clarke (cricketer)",
+          "date": "2026-12-15",
+          "key": "1wxop8x"
+        },
+        "views": 166866,
+        "tier": "single"
+      },
+      {
+        "name": "Stuart Clark",
+        "wiki": "Stuart Clark",
+        "verified": {
+          "wiki": "Stuart Clark",
+          "date": "2026-12-15",
+          "key": "13bchlq"
+        },
+        "views": 37611,
+        "tier": "four"
+      },
+      {
+        "name": "Brad Haddin",
+        "wiki": "Brad Haddin",
+        "verified": {
+          "wiki": "Brad Haddin",
+          "date": "2026-12-15",
+          "key": "ndrkjk"
+        },
+        "views": 51156,
+        "tier": "four"
+      },
+      {
+        "name": "Nathan Hauritz",
+        "wiki": "Nathan Hauritz",
+        "verified": {
+          "wiki": "Nathan Hauritz",
+          "date": "2026-12-15",
+          "key": "fzvzcm"
+        },
+        "views": 13446,
+        "tier": "six"
+      },
+      {
+        "name": "Ben Hilfenhaus",
+        "wiki": "Ben Hilfenhaus",
+        "verified": {
+          "wiki": "Ben Hilfenhaus",
+          "date": "2026-12-15",
+          "key": "1f8qtue"
+        },
+        "views": 21585,
+        "tier": "six"
+      },
+      {
+        "name": "Phillip Hughes",
+        "wiki": "Phillip Hughes",
+        "verified": {
+          "wiki": "Phillip Hughes",
+          "date": "2026-12-15",
+          "key": "13qwq6y"
+        },
+        "views": 369889,
+        "tier": "single"
+      },
+      {
+        "name": "Michael Hussey",
+        "wiki": "Michael Hussey",
+        "verified": {
+          "wiki": "Michael Hussey",
+          "date": "2026-12-15",
+          "key": "vrm45m"
+        },
+        "views": 134575,
+        "tier": "two"
+      },
+      {
+        "name": "Mitchell Johnson",
+        "wiki": "Mitchell Johnson",
+        "verified": {
+          "wiki": "Mitchell Johnson",
+          "date": "2026-12-15",
+          "key": "yiqxv2"
+        },
+        "views": 114545,
+        "tier": "two"
+      },
+      {
+        "name": "Simon Katich",
+        "wiki": "Simon Katich",
+        "verified": {
+          "wiki": "Simon Katich",
+          "date": "2026-12-15",
+          "key": "4facti"
+        },
+        "views": 45260,
+        "tier": "four"
+      },
+      {
+        "name": "Brett Lee",
+        "wiki": "Brett Lee",
+        "verified": {
+          "wiki": "Brett Lee",
+          "date": "2026-12-15",
+          "key": "1jzgsw8"
+        },
+        "views": 197296,
+        "tier": "single"
+      },
+      {
+        "name": "Graham Manou",
+        "wiki": "Graham Manou",
+        "verified": {
+          "wiki": "Graham Manou",
+          "date": "2026-12-15",
+          "key": "4a1my"
+        },
+        "views": 8773,
+        "tier": "ootg"
+      },
+      {
+        "name": "Andrew McDonald",
+        "wiki": "Andrew McDonald (cricketer)",
+        "verified": {
+          "wiki": "Andrew McDonald (cricketer)",
+          "date": "2026-12-15",
+          "key": "1vuca47"
+        },
+        "views": 60955,
+        "tier": "four"
+      },
+      {
+        "name": "Marcus North",
+        "wiki": "Marcus North",
+        "verified": {
+          "wiki": "Marcus North",
+          "date": "2026-12-15",
+          "key": "11fijje"
+        },
+        "views": 31531,
+        "tier": "six"
+      },
+      {
+        "name": "Peter Siddle",
+        "wiki": "Peter Siddle",
+        "verified": {
+          "wiki": "Peter Siddle",
+          "date": "2026-12-15",
+          "key": "6os86y"
+        },
+        "views": 121986,
+        "tier": "two"
+      },
+      {
+        "name": "Shane Watson",
+        "wiki": "Shane Watson",
+        "verified": {
+          "wiki": "Shane Watson",
+          "date": "2026-12-15",
+          "key": "18sdqou"
+        },
+        "views": 126768,
+        "tier": "two"
+      }
+    ]
+  },
+  {
+    "id": "eng-ashes-squad-2010-11",
+    "prompt": "Name a player in England's squad for the 2010–11 men's Ashes",
+    "category": "Ashes squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010%E2%80%9311_Ashes_series"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Reverse swing",
+    "answers": [
+      {
+        "name": "Andrew Strauss",
+        "wiki": "Andrew Strauss",
+        "verified": {
+          "wiki": "Andrew Strauss",
+          "date": "2026-12-15",
+          "key": "1dqwxj2"
+        },
+        "views": 121992,
+        "tier": "two"
+      },
+      {
+        "name": "Alastair Cook",
+        "wiki": "Alastair Cook",
+        "verified": {
+          "wiki": "Alastair Cook",
+          "date": "2026-12-15",
+          "key": "1ymc0eg"
+        },
+        "views": 228267,
+        "tier": "single"
+      },
+      {
+        "name": "James Anderson",
+        "wiki": "James Anderson (cricketer)",
+        "verified": {
+          "wiki": "James Anderson (cricketer)",
+          "date": "2026-12-15",
+          "key": "1ad9yt7"
+        },
+        "views": 249104,
+        "tier": "single"
+      },
+      {
+        "name": "Ian Bell",
+        "wiki": "Ian Bell",
+        "verified": {
+          "wiki": "Ian Bell",
+          "date": "2026-12-15",
+          "key": "ln7biy"
+        },
+        "views": 70652,
+        "tier": "four"
+      },
+      {
+        "name": "Tim Bresnan",
+        "wiki": "Tim Bresnan",
+        "verified": {
+          "wiki": "Tim Bresnan",
+          "date": "2026-12-15",
+          "key": "ulclh4"
+        },
+        "views": 22318,
+        "tier": "six"
+      },
+      {
+        "name": "Stuart Broad",
+        "wiki": "Stuart Broad",
+        "verified": {
+          "wiki": "Stuart Broad",
+          "date": "2026-12-15",
+          "key": "2ujc9y"
+        },
+        "views": 283903,
+        "tier": "single"
+      },
+      {
+        "name": "Paul Collingwood",
+        "wiki": "Paul Collingwood",
+        "verified": {
+          "wiki": "Paul Collingwood",
+          "date": "2026-12-15",
+          "key": "ddwqtu"
+        },
+        "views": 53637,
+        "tier": "four"
+      },
+      {
+        "name": "Steven Davies",
+        "wiki": "Steven Davies",
+        "verified": {
+          "wiki": "Steven Davies",
+          "date": "2026-12-15",
+          "key": "l5oq8k"
+        },
+        "views": 11522,
+        "tier": "six"
+      },
+      {
+        "name": "Steven Finn",
+        "wiki": "Steven Finn",
+        "verified": {
+          "wiki": "Steven Finn",
+          "date": "2026-12-15",
+          "key": "1b30r8i"
+        },
+        "views": 64075,
+        "tier": "four"
+      },
+      {
+        "name": "Eoin Morgan",
+        "wiki": "Eoin Morgan",
+        "verified": {
+          "wiki": "Eoin Morgan",
+          "date": "2026-12-15",
+          "key": "v43tks"
+        },
+        "views": 118432,
+        "tier": "two"
+      },
+      {
+        "name": "Monty Panesar",
+        "wiki": "Monty Panesar",
+        "verified": {
+          "wiki": "Monty Panesar",
+          "date": "2026-12-15",
+          "key": "8dku34"
+        },
+        "views": 98283,
+        "tier": "two"
+      },
+      {
+        "name": "Kevin Pietersen",
+        "wiki": "Kevin Pietersen",
+        "verified": {
+          "wiki": "Kevin Pietersen",
+          "date": "2026-12-15",
+          "key": "2slqhm"
+        },
+        "views": 272737,
+        "tier": "single"
+      },
+      {
+        "name": "Ajmal Shahzad",
+        "wiki": "Ajmal Shahzad",
+        "verified": {
+          "wiki": "Ajmal Shahzad",
+          "date": "2026-12-15",
+          "key": "1ov8dx6"
+        },
+        "views": 8740,
+        "tier": "ootg"
+      },
+      {
+        "name": "Matt Prior",
+        "wiki": "Matt Prior",
+        "verified": {
+          "wiki": "Matt Prior",
+          "date": "2026-12-15",
+          "key": "71ohau"
+        },
+        "views": 45179,
+        "tier": "four"
+      },
+      {
+        "name": "Graeme Swann",
+        "wiki": "Graeme Swann",
+        "verified": {
+          "wiki": "Graeme Swann",
+          "date": "2026-12-15",
+          "key": "19u2mi2"
+        },
+        "views": 98184,
+        "tier": "two"
+      },
+      {
+        "name": "Chris Tremlett",
+        "wiki": "Chris Tremlett",
+        "verified": {
+          "wiki": "Chris Tremlett",
+          "date": "2026-12-15",
+          "key": "1lq58n6"
+        },
+        "views": 20254,
+        "tier": "six"
+      },
+      {
+        "name": "Jonathan Trott",
+        "wiki": "Jonathan Trott",
+        "verified": {
+          "wiki": "Jonathan Trott",
+          "date": "2026-12-15",
+          "key": "1dah7zm"
+        },
+        "views": 85304,
+        "tier": "two"
+      }
+    ]
+  },
+  {
+    "id": "aus-ashes-squad-2010-11",
+    "prompt": "Name a player in Australia's squad for the 2010–11 men's Ashes",
+    "category": "Ashes squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "australia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010%E2%80%9311_Ashes_series"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Googly",
+    "answers": [
+      {
+        "name": "Ricky Ponting",
+        "wiki": "Ricky Ponting",
+        "verified": {
+          "wiki": "Ricky Ponting",
+          "date": "2026-12-15",
+          "key": "a5aqt0"
+        },
+        "views": 307290,
+        "tier": "single"
+      },
+      {
+        "name": "Michael Clarke",
+        "wiki": "Michael Clarke (cricketer)",
+        "verified": {
+          "wiki": "Michael Clarke (cricketer)",
+          "date": "2026-12-15",
+          "key": "i18gwn"
+        },
+        "views": 166866,
+        "tier": "single"
+      },
+      {
+        "name": "Michael Beer",
+        "wiki": "Michael Beer (cricketer)",
+        "verified": {
+          "wiki": "Michael Beer (cricketer)",
+          "date": "2026-12-15",
+          "key": "1ysoyhb"
+        },
+        "views": 8689,
+        "tier": "ootg"
+      },
+      {
+        "name": "Doug Bollinger",
+        "wiki": "Doug Bollinger",
+        "verified": {
+          "wiki": "Doug Bollinger",
+          "date": "2026-12-15",
+          "key": "1c8jaqq"
+        },
+        "views": 23293,
+        "tier": "four"
+      },
+      {
+        "name": "Xavier Doherty",
+        "wiki": "Xavier Doherty",
+        "verified": {
+          "wiki": "Xavier Doherty",
+          "date": "2026-12-15",
+          "key": "1rv0poq"
+        },
+        "views": 11513,
+        "tier": "six"
+      },
+      {
+        "name": "Callum Ferguson",
+        "wiki": "Callum Ferguson",
+        "verified": {
+          "wiki": "Callum Ferguson",
+          "date": "2026-12-15",
+          "key": "10se8tk"
+        },
+        "views": 17436,
+        "tier": "six"
+      },
+      {
+        "name": "Brad Haddin",
+        "wiki": "Brad Haddin",
+        "verified": {
+          "wiki": "Brad Haddin",
+          "date": "2026-12-15",
+          "key": "uw1xtg"
+        },
+        "views": 51156,
+        "tier": "two"
+      },
+      {
+        "name": "Ryan Harris",
+        "wiki": "Ryan Harris (cricketer)",
+        "verified": {
+          "wiki": "Ryan Harris (cricketer)",
+          "date": "2026-12-15",
+          "key": "18kzve5"
+        },
+        "views": 33133,
+        "tier": "four"
+      },
+      {
+        "name": "Nathan Hauritz",
+        "wiki": "Nathan Hauritz",
+        "verified": {
+          "wiki": "Nathan Hauritz",
+          "date": "2026-12-15",
+          "key": "13yx64e"
+        },
+        "views": 13446,
+        "tier": "six"
+      },
+      {
+        "name": "Ben Hilfenhaus",
+        "wiki": "Ben Hilfenhaus",
+        "verified": {
+          "wiki": "Ben Hilfenhaus",
+          "date": "2026-12-15",
+          "key": "18ljly6"
+        },
+        "views": 21585,
+        "tier": "four"
+      },
+      {
+        "name": "Phillip Hughes",
+        "wiki": "Phillip Hughes",
+        "verified": {
+          "wiki": "Phillip Hughes",
+          "date": "2026-12-15",
+          "key": "1kv6eq2"
+        },
+        "views": 369889,
+        "tier": "single"
+      },
+      {
+        "name": "Michael Hussey",
+        "wiki": "Michael Hussey",
+        "verified": {
+          "wiki": "Michael Hussey",
+          "date": "2026-12-15",
+          "key": "17hjv3u"
+        },
+        "views": 134575,
+        "tier": "two"
+      },
+      {
+        "name": "Mitchell Johnson",
+        "wiki": "Mitchell Johnson",
+        "verified": {
+          "wiki": "Mitchell Johnson",
+          "date": "2026-12-15",
+          "key": "yrhiye"
+        },
+        "views": 114545,
+        "tier": "two"
+      },
+      {
+        "name": "Simon Katich",
+        "wiki": "Simon Katich",
+        "verified": {
+          "wiki": "Simon Katich",
+          "date": "2026-12-15",
+          "key": "1d0f1gu"
+        },
+        "views": 45260,
+        "tier": "four"
+      },
+      {
+        "name": "Usman Khawaja",
+        "wiki": "Usman Khawaja",
+        "verified": {
+          "wiki": "Usman Khawaja",
+          "date": "2026-12-15",
+          "key": "12cy9d8"
+        },
+        "views": 405619,
+        "tier": "single"
+      },
+      {
+        "name": "Marcus North",
+        "wiki": "Marcus North",
+        "verified": {
+          "wiki": "Marcus North",
+          "date": "2026-12-15",
+          "key": "es0cpm"
+        },
+        "views": 31531,
+        "tier": "four"
+      },
+      {
+        "name": "Peter Siddle",
+        "wiki": "Peter Siddle",
+        "verified": {
+          "wiki": "Peter Siddle",
+          "date": "2026-12-15",
+          "key": "1lxrx9m"
+        },
+        "views": 121986,
+        "tier": "two"
+      },
+      {
+        "name": "Steve Smith",
+        "wiki": "Steve Smith (cricketer)",
+        "verified": {
+          "wiki": "Steve Smith (cricketer)",
+          "date": "2026-12-15",
+          "key": "7ptm8n"
+        },
+        "views": 619131,
+        "tier": "single"
+      },
+      {
+        "name": "Shane Watson",
+        "wiki": "Shane Watson",
+        "verified": {
+          "wiki": "Shane Watson",
+          "date": "2026-12-15",
+          "key": "1fz382u"
+        },
+        "views": 126768,
+        "tier": "two"
+      }
+    ]
+  },
+  {
+    "id": "eng-ashes-squad-2013",
+    "prompt": "Name a player in England's squad for the 2013 men's Ashes",
+    "category": "Ashes squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2013_Ashes_series"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Yorker",
+    "answers": [
+      {
+        "name": "Alastair Cook",
+        "wiki": "Alastair Cook",
+        "verified": {
+          "wiki": "Alastair Cook",
+          "date": "2026-12-15",
+          "key": "1mi1b8f"
+        },
+        "views": 228267,
+        "tier": "two"
+      },
+      {
+        "name": "Kevin Pietersen",
+        "wiki": "Kevin Pietersen",
+        "verified": {
+          "wiki": "Kevin Pietersen",
+          "date": "2026-12-15",
+          "key": "1plrrvd"
+        },
+        "views": 272737,
+        "tier": "single"
+      },
+      {
+        "name": "James Anderson",
+        "wiki": "James Anderson (cricketer)",
+        "verified": {
+          "wiki": "James Anderson (cricketer)",
+          "date": "2026-12-15",
+          "key": "1uxjjjm"
+        },
+        "views": 249104,
+        "tier": "single"
+      },
+      {
+        "name": "Jonny Bairstow",
+        "wiki": "Jonny Bairstow",
+        "verified": {
+          "wiki": "Jonny Bairstow",
+          "date": "2026-12-15",
+          "key": "1n1x8dp"
+        },
+        "views": 147834,
+        "tier": "two"
+      },
+      {
+        "name": "Ian Bell",
+        "wiki": "Ian Bell",
+        "verified": {
+          "wiki": "Ian Bell",
+          "date": "2026-12-15",
+          "key": "tnlqxl"
+        },
+        "views": 70652,
+        "tier": "four"
+      },
+      {
+        "name": "Tim Bresnan",
+        "wiki": "Tim Bresnan",
+        "verified": {
+          "wiki": "Tim Bresnan",
+          "date": "2026-12-15",
+          "key": "1277pvz"
+        },
+        "views": 22318,
+        "tier": "six"
+      },
+      {
+        "name": "Stuart Broad",
+        "wiki": "Stuart Broad",
+        "verified": {
+          "wiki": "Stuart Broad",
+          "date": "2026-12-15",
+          "key": "1nv98nh"
+        },
+        "views": 283903,
+        "tier": "single"
+      },
+      {
+        "name": "Steven Finn",
+        "wiki": "Steven Finn",
+        "verified": {
+          "wiki": "Steven Finn",
+          "date": "2026-12-15",
+          "key": "lon5g1"
+        },
+        "views": 64075,
+        "tier": "four"
+      },
+      {
+        "name": "Simon Kerrigan",
+        "wiki": "Simon Kerrigan",
+        "verified": {
+          "wiki": "Simon Kerrigan",
+          "date": "2026-12-15",
+          "key": "fxxodt"
+        },
+        "views": 4327,
+        "tier": "ootg"
+      },
+      {
+        "name": "Graham Onions",
+        "wiki": "Graham Onions",
+        "verified": {
+          "wiki": "Graham Onions",
+          "date": "2026-12-15",
+          "key": "1ya65ix"
+        },
+        "views": 9350,
+        "tier": "six"
+      },
+      {
+        "name": "Monty Panesar",
+        "wiki": "Monty Panesar",
+        "verified": {
+          "wiki": "Monty Panesar",
+          "date": "2026-12-15",
+          "key": "110gwpj"
+        },
+        "views": 98283,
+        "tier": "two"
+      },
+      {
+        "name": "Matt Prior",
+        "wiki": "Matt Prior",
+        "verified": {
+          "wiki": "Matt Prior",
+          "date": "2026-12-15",
+          "key": "jxr35p"
+        },
+        "views": 45179,
+        "tier": "four"
+      },
+      {
+        "name": "Joe Root",
+        "wiki": "Joe Root",
+        "verified": {
+          "wiki": "Joe Root",
+          "date": "2026-12-15",
+          "key": "1w4ws19"
+        },
+        "views": 1183603,
+        "tier": "single"
+      },
+      {
+        "name": "Graeme Swann",
+        "wiki": "Graeme Swann",
+        "verified": {
+          "wiki": "Graeme Swann",
+          "date": "2026-12-15",
+          "key": "1guh9t5"
+        },
+        "views": 98184,
+        "tier": "two"
+      },
+      {
+        "name": "James Taylor",
+        "wiki": "James Taylor (cricketer, born 1990)",
+        "verified": {
+          "wiki": "James Taylor (cricketer, born 1990)",
+          "date": "2026-12-15",
+          "key": "h45mfc"
+        },
+        "views": 28675,
+        "tier": "four"
+      },
+      {
+        "name": "Chris Tremlett",
+        "wiki": "Chris Tremlett",
+        "verified": {
+          "wiki": "Chris Tremlett",
+          "date": "2026-12-15",
+          "key": "voq5o1"
+        },
+        "views": 20254,
+        "tier": "six"
+      },
+      {
+        "name": "Jonathan Trott",
+        "wiki": "Jonathan Trott",
+        "verified": {
+          "wiki": "Jonathan Trott",
+          "date": "2026-12-15",
+          "key": "wc5x5t"
+        },
+        "views": 85304,
+        "tier": "two"
+      },
+      {
+        "name": "Chris Woakes",
+        "wiki": "Chris Woakes",
+        "verified": {
+          "wiki": "Chris Woakes",
+          "date": "2026-12-15",
+          "key": "1qzhim9"
+        },
+        "views": 70893,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "aus-ashes-squad-2013",
+    "prompt": "Name a player in Australia's squad for the 2013 men's Ashes",
+    "category": "Ashes squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "australia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2013_Ashes_series"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Reverse swing",
+    "answers": [
+      {
+        "name": "Michael Clarke",
+        "wiki": "Michael Clarke (cricketer)",
+        "verified": {
+          "wiki": "Michael Clarke (cricketer)",
+          "date": "2026-12-15",
+          "key": "19cjgwm"
+        },
+        "views": 166866,
+        "tier": "two"
+      },
+      {
+        "name": "Brad Haddin",
+        "wiki": "Brad Haddin",
+        "verified": {
+          "wiki": "Brad Haddin",
+          "date": "2026-12-15",
+          "key": "mzfi9v"
+        },
+        "views": 51156,
+        "tier": "four"
+      },
+      {
+        "name": "Ashton Agar",
+        "wiki": "Ashton Agar",
+        "verified": {
+          "wiki": "Ashton Agar",
+          "date": "2026-12-15",
+          "key": "19wc235"
+        },
+        "views": 41854,
+        "tier": "four"
+      },
+      {
+        "name": "Jackson Bird",
+        "wiki": "Jackson Bird",
+        "verified": {
+          "wiki": "Jackson Bird",
+          "date": "2026-12-15",
+          "key": "z7o5xt"
+        },
+        "views": 11559,
+        "tier": "ootg"
+      },
+      {
+        "name": "Ed Cowan",
+        "wiki": "Ed Cowan",
+        "verified": {
+          "wiki": "Ed Cowan",
+          "date": "2026-12-15",
+          "key": "v8ndd1"
+        },
+        "views": 16597,
+        "tier": "six"
+      },
+      {
+        "name": "James Faulkner",
+        "wiki": "James Faulkner (cricketer)",
+        "verified": {
+          "wiki": "James Faulkner (cricketer)",
+          "date": "2026-12-15",
+          "key": "scsbam"
+        },
+        "views": 49141,
+        "tier": "four"
+      },
+      {
+        "name": "Ryan Harris",
+        "wiki": "Ryan Harris (cricketer)",
+        "verified": {
+          "wiki": "Ryan Harris (cricketer)",
+          "date": "2026-12-15",
+          "key": "1s32t7g"
+        },
+        "views": 33133,
+        "tier": "four"
+      },
+      {
+        "name": "Phillip Hughes",
+        "wiki": "Phillip Hughes",
+        "verified": {
+          "wiki": "Phillip Hughes",
+          "date": "2026-12-15",
+          "key": "1xkytop"
+        },
+        "views": 369889,
+        "tier": "single"
+      },
+      {
+        "name": "Usman Khawaja",
+        "wiki": "Usman Khawaja",
+        "verified": {
+          "wiki": "Usman Khawaja",
+          "date": "2026-12-15",
+          "key": "1djjxt7"
+        },
+        "views": 405619,
+        "tier": "single"
+      },
+      {
+        "name": "Nathan Lyon",
+        "wiki": "Nathan Lyon",
+        "verified": {
+          "wiki": "Nathan Lyon",
+          "date": "2026-12-15",
+          "key": "1dq5eax"
+        },
+        "views": 218028,
+        "tier": "two"
+      },
+      {
+        "name": "James Pattinson",
+        "wiki": "James Pattinson",
+        "verified": {
+          "wiki": "James Pattinson",
+          "date": "2026-12-15",
+          "key": "bnt0mx"
+        },
+        "views": 32422,
+        "tier": "six"
+      },
+      {
+        "name": "Chris Rogers",
+        "wiki": "Chris Rogers (cricketer)",
+        "verified": {
+          "wiki": "Chris Rogers (cricketer)",
+          "date": "2026-12-15",
+          "key": "1azjege"
+        },
+        "views": 27467,
+        "tier": "six"
+      },
+      {
+        "name": "Peter Siddle",
+        "wiki": "Peter Siddle",
+        "verified": {
+          "wiki": "Peter Siddle",
+          "date": "2026-12-15",
+          "key": "1rnrmax"
+        },
+        "views": 121986,
+        "tier": "two"
+      },
+      {
+        "name": "Steve Smith",
+        "wiki": "Steve Smith (cricketer)",
+        "verified": {
+          "wiki": "Steve Smith (cricketer)",
+          "date": "2026-12-15",
+          "key": "jd0k2e"
+        },
+        "views": 619131,
+        "tier": "single"
+      },
+      {
+        "name": "Mitchell Starc",
+        "wiki": "Mitchell Starc",
+        "verified": {
+          "wiki": "Mitchell Starc",
+          "date": "2026-12-15",
+          "key": "14zeb5h"
+        },
+        "views": 645734,
+        "tier": "single"
+      },
+      {
+        "name": "Matthew Wade",
+        "wiki": "Matthew Wade",
+        "verified": {
+          "wiki": "Matthew Wade",
+          "date": "2026-12-15",
+          "key": "is210h"
+        },
+        "views": 55284,
+        "tier": "four"
+      },
+      {
+        "name": "David Warner",
+        "wiki": "David Warner (cricketer)",
+        "verified": {
+          "wiki": "David Warner (cricketer)",
+          "date": "2026-12-15",
+          "key": "1ao9dbu"
+        },
+        "views": 240165,
+        "tier": "two"
+      },
+      {
+        "name": "Shane Watson",
+        "wiki": "Shane Watson",
+        "verified": {
+          "wiki": "Shane Watson",
+          "date": "2026-12-15",
+          "key": "jpto0d"
+        },
+        "views": 126768,
+        "tier": "two"
+      }
+    ]
+  },
+  {
+    "id": "aus-ashes-squad-2015",
+    "prompt": "Name a player in Australia's squad for the 2015 men's Ashes",
+    "category": "Ashes squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "australia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Ashes_series"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Reverse swing",
+    "answers": [
+      {
+        "name": "Michael Clarke",
+        "wiki": "Michael Clarke (cricketer)",
+        "verified": {
+          "wiki": "Michael Clarke (cricketer)",
+          "date": "2026-12-15",
+          "key": "1nij5cc"
+        },
+        "views": 166866,
+        "tier": "two"
+      },
+      {
+        "name": "Steve Smith",
+        "wiki": "Steve Smith (cricketer)",
+        "verified": {
+          "wiki": "Steve Smith (cricketer)",
+          "date": "2026-12-15",
+          "key": "s7m2h8"
+        },
+        "views": 619131,
+        "tier": "single"
+      },
+      {
+        "name": "Pat Cummins",
+        "wiki": "Pat Cummins",
+        "verified": {
+          "wiki": "Pat Cummins",
+          "date": "2026-12-15",
+          "key": "m3gwat"
+        },
+        "views": 354518,
+        "tier": "single"
+      },
+      {
+        "name": "Fawad Ahmed",
+        "wiki": "Fawad Ahmed",
+        "verified": {
+          "wiki": "Fawad Ahmed",
+          "date": "2026-12-15",
+          "key": "s15bej"
+        },
+        "views": 16510,
+        "tier": "six"
+      },
+      {
+        "name": "Brad Haddin",
+        "wiki": "Brad Haddin",
+        "verified": {
+          "wiki": "Brad Haddin",
+          "date": "2026-12-15",
+          "key": "16p8wfx"
+        },
+        "views": 51156,
+        "tier": "four"
+      },
+      {
+        "name": "Josh Hazlewood",
+        "wiki": "Josh Hazlewood",
+        "verified": {
+          "wiki": "Josh Hazlewood",
+          "date": "2026-12-15",
+          "key": "mtsgbj"
+        },
+        "views": 204229,
+        "tier": "two"
+      },
+      {
+        "name": "Mitchell Johnson",
+        "wiki": "Mitchell Johnson",
+        "verified": {
+          "wiki": "Mitchell Johnson",
+          "date": "2026-12-15",
+          "key": "8yggpv"
+        },
+        "views": 114545,
+        "tier": "four"
+      },
+      {
+        "name": "Nathan Lyon",
+        "wiki": "Nathan Lyon",
+        "verified": {
+          "wiki": "Nathan Lyon",
+          "date": "2026-12-15",
+          "key": "sbc1qf"
+        },
+        "views": 218028,
+        "tier": "two"
+      },
+      {
+        "name": "Mitchell Marsh",
+        "wiki": "Mitchell Marsh",
+        "verified": {
+          "wiki": "Mitchell Marsh",
+          "date": "2026-12-15",
+          "key": "4d4hdv"
+        },
+        "views": 208253,
+        "tier": "two"
+      },
+      {
+        "name": "Shaun Marsh",
+        "wiki": "Shaun Marsh",
+        "verified": {
+          "wiki": "Shaun Marsh",
+          "date": "2026-12-15",
+          "key": "1hpcopf"
+        },
+        "views": 92591,
+        "tier": "four"
+      },
+      {
+        "name": "Peter Nevill",
+        "wiki": "Peter Nevill",
+        "verified": {
+          "wiki": "Peter Nevill",
+          "date": "2026-12-15",
+          "key": "1c1s2qb"
+        },
+        "views": 13995,
+        "tier": "ootg"
+      },
+      {
+        "name": "Chris Rogers",
+        "wiki": "Chris Rogers (cricketer)",
+        "verified": {
+          "wiki": "Chris Rogers (cricketer)",
+          "date": "2026-12-15",
+          "key": "11t79pg"
+        },
+        "views": 27467,
+        "tier": "six"
+      },
+      {
+        "name": "Peter Siddle",
+        "wiki": "Peter Siddle",
+        "verified": {
+          "wiki": "Peter Siddle",
+          "date": "2026-12-15",
+          "key": "168y9qf"
+        },
+        "views": 121986,
+        "tier": "four"
+      },
+      {
+        "name": "Mitchell Starc",
+        "wiki": "Mitchell Starc",
+        "verified": {
+          "wiki": "Mitchell Starc",
+          "date": "2026-12-15",
+          "key": "1r3sirf"
+        },
+        "views": 645734,
+        "tier": "single"
+      },
+      {
+        "name": "Adam Voges",
+        "wiki": "Adam Voges",
+        "verified": {
+          "wiki": "Adam Voges",
+          "date": "2026-12-15",
+          "key": "szcl2n"
+        },
+        "views": 45481,
+        "tier": "six"
+      },
+      {
+        "name": "David Warner",
+        "wiki": "David Warner (cricketer)",
+        "verified": {
+          "wiki": "David Warner (cricketer)",
+          "date": "2026-12-15",
+          "key": "9x36co"
+        },
+        "views": 240165,
+        "tier": "single"
+      },
+      {
+        "name": "Shane Watson",
+        "wiki": "Shane Watson",
+        "verified": {
+          "wiki": "Shane Watson",
+          "date": "2026-12-15",
+          "key": "1159xn7"
+        },
+        "views": 126768,
+        "tier": "two"
+      }
+    ]
+  },
+  {
+    "id": "eng-ashes-squad-2015",
+    "prompt": "Name a player in England's squad for the 2015 men's Ashes",
+    "category": "Ashes squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2015_Ashes_series"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Yorker",
+    "answers": [
+      {
+        "name": "Alastair Cook",
+        "wiki": "Alastair Cook",
+        "verified": {
+          "wiki": "Alastair Cook",
+          "date": "2026-12-15",
+          "key": "1ya6gwx"
+        },
+        "views": 228267,
+        "tier": "two"
+      },
+      {
+        "name": "Joe Root",
+        "wiki": "Joe Root",
+        "verified": {
+          "wiki": "Joe Root",
+          "date": "2026-12-15",
+          "key": "i12yib"
+        },
+        "views": 1183603,
+        "tier": "single"
+      },
+      {
+        "name": "James Anderson",
+        "wiki": "James Anderson (cricketer)",
+        "verified": {
+          "wiki": "James Anderson (cricketer)",
+          "date": "2026-12-15",
+          "key": "oyzn8g"
+        },
+        "views": 249104,
+        "tier": "two"
+      },
+      {
+        "name": "Jonny Bairstow",
+        "wiki": "Jonny Bairstow",
+        "verified": {
+          "wiki": "Jonny Bairstow",
+          "date": "2026-12-15",
+          "key": "15exqsz"
+        },
+        "views": 147834,
+        "tier": "two"
+      },
+      {
+        "name": "Gary Ballance",
+        "wiki": "Gary Ballance",
+        "verified": {
+          "wiki": "Gary Ballance",
+          "date": "2026-12-15",
+          "key": "1x6eq6l"
+        },
+        "views": 24272,
+        "tier": "six"
+      },
+      {
+        "name": "Ian Bell",
+        "wiki": "Ian Bell",
+        "verified": {
+          "wiki": "Ian Bell",
+          "date": "2026-12-15",
+          "key": "o58u0n"
+        },
+        "views": 70652,
+        "tier": "four"
+      },
+      {
+        "name": "Stuart Broad",
+        "wiki": "Stuart Broad",
+        "verified": {
+          "wiki": "Stuart Broad",
+          "date": "2026-12-15",
+          "key": "slhqs3"
+        },
+        "views": 283903,
+        "tier": "single"
+      },
+      {
+        "name": "Jos Buttler",
+        "wiki": "Jos Buttler",
+        "verified": {
+          "wiki": "Jos Buttler",
+          "date": "2026-12-15",
+          "key": "kjnstj"
+        },
+        "views": 273064,
+        "tier": "single"
+      },
+      {
+        "name": "Steven Finn",
+        "wiki": "Steven Finn",
+        "verified": {
+          "wiki": "Steven Finn",
+          "date": "2026-12-15",
+          "key": "t79i4v"
+        },
+        "views": 64075,
+        "tier": "four"
+      },
+      {
+        "name": "Mark Footitt",
+        "wiki": "Mark Footitt",
+        "verified": {
+          "wiki": "Mark Footitt",
+          "date": "2026-12-15",
+          "key": "zpxk4b"
+        },
+        "views": 2208,
+        "tier": "ootg"
+      },
+      {
+        "name": "Adam Lyth",
+        "wiki": "Adam Lyth",
+        "verified": {
+          "wiki": "Adam Lyth",
+          "date": "2026-12-15",
+          "key": "c695zv"
+        },
+        "views": 17024,
+        "tier": "six"
+      },
+      {
+        "name": "Moeen Ali",
+        "wiki": "Moeen Ali",
+        "verified": {
+          "wiki": "Moeen Ali",
+          "date": "2026-12-15",
+          "key": "blpivb"
+        },
+        "views": 141630,
+        "tier": "four"
+      },
+      {
+        "name": "Liam Plunkett",
+        "wiki": "Liam Plunkett",
+        "verified": {
+          "wiki": "Liam Plunkett",
+          "date": "2026-12-15",
+          "key": "zi6e6n"
+        },
+        "views": 36699,
+        "tier": "six"
+      },
+      {
+        "name": "Adil Rashid",
+        "wiki": "Adil Rashid",
+        "verified": {
+          "wiki": "Adil Rashid",
+          "date": "2026-12-15",
+          "key": "108c72h"
+        },
+        "views": 186865,
+        "tier": "two"
+      },
+      {
+        "name": "Ben Stokes",
+        "wiki": "Ben Stokes",
+        "verified": {
+          "wiki": "Ben Stokes",
+          "date": "2026-12-15",
+          "key": "15m7t8f"
+        },
+        "views": 820241,
+        "tier": "single"
+      },
+      {
+        "name": "Mark Wood",
+        "wiki": "Mark Wood (cricketer)",
+        "verified": {
+          "wiki": "Mark Wood (cricketer)",
+          "date": "2026-12-15",
+          "key": "d73bf8"
+        },
+        "views": 135562,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "aus-ashes-squad-2017-18",
+    "prompt": "Name a player in Australia's squad for the 2017–18 men's Ashes",
+    "category": "Ashes squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "australia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_Ashes_series"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Knuckle ball",
+    "answers": [
+      {
+        "name": "Steve Smith",
+        "wiki": "Steve Smith (cricketer)",
+        "verified": {
+          "wiki": "Steve Smith (cricketer)",
+          "date": "2026-12-15",
+          "key": "1eyspkj"
+        },
+        "views": 619131,
+        "tier": "single"
+      },
+      {
+        "name": "David Warner",
+        "wiki": "David Warner (cricketer)",
+        "verified": {
+          "wiki": "David Warner (cricketer)",
+          "date": "2026-12-15",
+          "key": "d4fw5z"
+        },
+        "views": 240165,
+        "tier": "two"
+      },
+      {
+        "name": "Tim Paine",
+        "wiki": "Tim Paine",
+        "verified": {
+          "wiki": "Tim Paine",
+          "date": "2026-12-15",
+          "key": "10hp15w"
+        },
+        "views": 101984,
+        "tier": "four"
+      },
+      {
+        "name": "Cameron Bancroft",
+        "wiki": "Cameron Bancroft",
+        "verified": {
+          "wiki": "Cameron Bancroft",
+          "date": "2026-12-15",
+          "key": "gy7a5e"
+        },
+        "views": 180389,
+        "tier": "four"
+      },
+      {
+        "name": "Shaun Marsh",
+        "wiki": "Shaun Marsh",
+        "verified": {
+          "wiki": "Shaun Marsh",
+          "date": "2026-12-15",
+          "key": "5n9dna"
+        },
+        "views": 92591,
+        "tier": "four"
+      },
+      {
+        "name": "Mitchell Marsh",
+        "wiki": "Mitchell Marsh",
+        "verified": {
+          "wiki": "Mitchell Marsh",
+          "date": "2026-12-15",
+          "key": "1k4nl52"
+        },
+        "views": 208253,
+        "tier": "two"
+      },
+      {
+        "name": "Peter Handscomb",
+        "wiki": "Peter Handscomb",
+        "verified": {
+          "wiki": "Peter Handscomb",
+          "date": "2026-12-15",
+          "key": "1vbwouo"
+        },
+        "views": 27730,
+        "tier": "six"
+      },
+      {
+        "name": "Usman Khawaja",
+        "wiki": "Usman Khawaja",
+        "verified": {
+          "wiki": "Usman Khawaja",
+          "date": "2026-12-15",
+          "key": "11xdhk"
+        },
+        "views": 405619,
+        "tier": "single"
+      },
+      {
+        "name": "Josh Hazlewood",
+        "wiki": "Josh Hazlewood",
+        "verified": {
+          "wiki": "Josh Hazlewood",
+          "date": "2026-12-15",
+          "key": "1ihu2oq"
+        },
+        "views": 204229,
+        "tier": "four"
+      },
+      {
+        "name": "Nathan Lyon",
+        "wiki": "Nathan Lyon",
+        "verified": {
+          "wiki": "Nathan Lyon",
+          "date": "2026-12-15",
+          "key": "15t6xky"
+        },
+        "views": 218028,
+        "tier": "two"
+      },
+      {
+        "name": "Pat Cummins",
+        "wiki": "Pat Cummins",
+        "verified": {
+          "wiki": "Pat Cummins",
+          "date": "2026-12-15",
+          "key": "1hgaluw"
+        },
+        "views": 354518,
+        "tier": "single"
+      },
+      {
+        "name": "Jackson Bird",
+        "wiki": "Jackson Bird",
+        "verified": {
+          "wiki": "Jackson Bird",
+          "date": "2026-12-15",
+          "key": "7zfqh6"
+        },
+        "views": 11559,
+        "tier": "ootg"
+      },
+      {
+        "name": "Glenn Maxwell",
+        "wiki": "Glenn Maxwell",
+        "verified": {
+          "wiki": "Glenn Maxwell",
+          "date": "2026-12-15",
+          "key": "akk4c2"
+        },
+        "views": 206897,
+        "tier": "two"
+      },
+      {
+        "name": "Ashton Agar",
+        "wiki": "Ashton Agar",
+        "verified": {
+          "wiki": "Ashton Agar",
+          "date": "2026-12-15",
+          "key": "tmuu6i"
+        },
+        "views": 41854,
+        "tier": "six"
+      },
+      {
+        "name": "Chadd Sayers",
+        "wiki": "Chadd Sayers",
+        "verified": {
+          "wiki": "Chadd Sayers",
+          "date": "2026-12-15",
+          "key": "c9pkqq"
+        },
+        "views": 37054,
+        "tier": "six"
+      },
+      {
+        "name": "Mitchell Starc",
+        "wiki": "Mitchell Starc",
+        "verified": {
+          "wiki": "Mitchell Starc",
+          "date": "2026-12-15",
+          "key": "ahnl1a"
+        },
+        "views": 645734,
+        "tier": "single"
+      }
+    ]
+  },
+  {
+    "id": "eng-ashes-squad-2017-18",
+    "prompt": "Name a player in England's squad for the 2017–18 men's Ashes",
+    "category": "Ashes squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017%E2%80%9318_Ashes_series"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Reverse swing",
+    "answers": [
+      {
+        "name": "Joe Root",
+        "wiki": "Joe Root",
+        "verified": {
+          "wiki": "Joe Root",
+          "date": "2026-12-15",
+          "key": "15h4jzq"
+        },
+        "views": 1183603,
+        "tier": "single"
+      },
+      {
+        "name": "James Anderson",
+        "wiki": "James Anderson (cricketer)",
+        "verified": {
+          "wiki": "James Anderson (cricketer)",
+          "date": "2026-12-15",
+          "key": "1r1tsun"
+        },
+        "views": 249104,
+        "tier": "single"
+      },
+      {
+        "name": "Moeen Ali",
+        "wiki": "Moeen Ali",
+        "verified": {
+          "wiki": "Moeen Ali",
+          "date": "2026-12-15",
+          "key": "umny4i"
+        },
+        "views": 141630,
+        "tier": "two"
+      },
+      {
+        "name": "Jonny Bairstow",
+        "wiki": "Jonny Bairstow",
+        "verified": {
+          "wiki": "Jonny Bairstow",
+          "date": "2026-12-15",
+          "key": "2b83cm"
+        },
+        "views": 147834,
+        "tier": "two"
+      },
+      {
+        "name": "Alastair Cook",
+        "wiki": "Alastair Cook",
+        "verified": {
+          "wiki": "Alastair Cook",
+          "date": "2026-12-15",
+          "key": "1we5gcs"
+        },
+        "views": 228267,
+        "tier": "single"
+      },
+      {
+        "name": "Gary Ballance",
+        "wiki": "Gary Ballance",
+        "verified": {
+          "wiki": "Gary Ballance",
+          "date": "2026-12-15",
+          "key": "165cr74"
+        },
+        "views": 24272,
+        "tier": "six"
+      },
+      {
+        "name": "Stuart Broad",
+        "wiki": "Stuart Broad",
+        "verified": {
+          "wiki": "Stuart Broad",
+          "date": "2026-12-15",
+          "key": "c3w0t2"
+        },
+        "views": 283903,
+        "tier": "single"
+      },
+      {
+        "name": "Jake Ball",
+        "wiki": "Jake Ball (cricketer)",
+        "verified": {
+          "wiki": "Jake Ball (cricketer)",
+          "date": "2026-12-15",
+          "key": "h3jhwj"
+        },
+        "views": 10536,
+        "tier": "six"
+      },
+      {
+        "name": "Mason Crane",
+        "wiki": "Mason Crane",
+        "verified": {
+          "wiki": "Mason Crane",
+          "date": "2026-12-15",
+          "key": "1cys2xc"
+        },
+        "views": 25628,
+        "tier": "six"
+      },
+      {
+        "name": "Tom Curran",
+        "wiki": "Tom Curran (cricketer)",
+        "verified": {
+          "wiki": "Tom Curran (cricketer)",
+          "date": "2026-12-15",
+          "key": "196csrn"
+        },
+        "views": 123562,
+        "tier": "two"
+      },
+      {
+        "name": "Ben Foakes",
+        "wiki": "Ben Foakes",
+        "verified": {
+          "wiki": "Ben Foakes",
+          "date": "2026-12-15",
+          "key": "1ozahuy"
+        },
+        "views": 34931,
+        "tier": "four"
+      },
+      {
+        "name": "Dawid Malan",
+        "wiki": "Dawid Malan",
+        "verified": {
+          "wiki": "Dawid Malan",
+          "date": "2026-12-15",
+          "key": "gzvasq"
+        },
+        "views": 61512,
+        "tier": "four"
+      },
+      {
+        "name": "Craig Overton",
+        "wiki": "Craig Overton",
+        "verified": {
+          "wiki": "Craig Overton",
+          "date": "2026-12-15",
+          "key": "nrva5o"
+        },
+        "views": 76357,
+        "tier": "two"
+      },
+      {
+        "name": "Mark Stoneman",
+        "wiki": "Mark Stoneman",
+        "verified": {
+          "wiki": "Mark Stoneman",
+          "date": "2026-12-15",
+          "key": "owwznm"
+        },
+        "views": 7743,
+        "tier": "ootg"
+      },
+      {
+        "name": "Chris Woakes",
+        "wiki": "Chris Woakes",
+        "verified": {
+          "wiki": "Chris Woakes",
+          "date": "2026-12-15",
+          "key": "5b4y0q"
+        },
+        "views": 70893,
+        "tier": "four"
+      },
+      {
+        "name": "James Vince",
+        "wiki": "James Vince",
+        "verified": {
+          "wiki": "James Vince",
+          "date": "2026-12-15",
+          "key": "1x4ec8k"
+        },
+        "views": 42387,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "eng-ashes-squad-2019",
+    "prompt": "Name a player in England's squad for the 2019 men's Ashes",
+    "category": "Ashes squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_Ashes_series"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Bouncer",
+    "answers": [
+      {
+        "name": "Joe Root",
+        "wiki": "Joe Root",
+        "verified": {
+          "wiki": "Joe Root",
+          "date": "2026-12-15",
+          "key": "esttxj"
+        },
+        "views": 1183603,
+        "tier": "single"
+      },
+      {
+        "name": "Ben Stokes",
+        "wiki": "Ben Stokes",
+        "verified": {
+          "wiki": "Ben Stokes",
+          "date": "2026-12-15",
+          "key": "3r1yij"
+        },
+        "views": 820241,
+        "tier": "single"
+      },
+      {
+        "name": "Moeen Ali",
+        "wiki": "Moeen Ali",
+        "verified": {
+          "wiki": "Moeen Ali",
+          "date": "2026-12-15",
+          "key": "etyng3"
+        },
+        "views": 141630,
+        "tier": "four"
+      },
+      {
+        "name": "James Anderson",
+        "wiki": "James Anderson (cricketer)",
+        "verified": {
+          "wiki": "James Anderson (cricketer)",
+          "date": "2026-12-15",
+          "key": "12857dw"
+        },
+        "views": 249104,
+        "tier": "two"
+      },
+      {
+        "name": "Jofra Archer",
+        "wiki": "Jofra Archer",
+        "verified": {
+          "wiki": "Jofra Archer",
+          "date": "2026-12-15",
+          "key": "oiskpz"
+        },
+        "views": 387153,
+        "tier": "single"
+      },
+      {
+        "name": "Jonny Bairstow",
+        "wiki": "Jonny Bairstow",
+        "verified": {
+          "wiki": "Jonny Bairstow",
+          "date": "2026-12-15",
+          "key": "b1wio7"
+        },
+        "views": 147834,
+        "tier": "two"
+      },
+      {
+        "name": "Stuart Broad",
+        "wiki": "Stuart Broad",
+        "verified": {
+          "wiki": "Stuart Broad",
+          "date": "2026-12-15",
+          "key": "630l0n"
+        },
+        "views": 283903,
+        "tier": "single"
+      },
+      {
+        "name": "Rory Burns",
+        "wiki": "Rory Burns",
+        "verified": {
+          "wiki": "Rory Burns",
+          "date": "2026-12-15",
+          "key": "1pkj47v"
+        },
+        "views": 36402,
+        "tier": "six"
+      },
+      {
+        "name": "Jos Buttler",
+        "wiki": "Jos Buttler",
+        "verified": {
+          "wiki": "Jos Buttler",
+          "date": "2026-12-15",
+          "key": "1fzjtw3"
+        },
+        "views": 273064,
+        "tier": "two"
+      },
+      {
+        "name": "Sam Curran",
+        "wiki": "Sam Curran",
+        "verified": {
+          "wiki": "Sam Curran",
+          "date": "2026-12-15",
+          "key": "16lh4rr"
+        },
+        "views": 241150,
+        "tier": "two"
+      },
+      {
+        "name": "Joe Denly",
+        "wiki": "Joe Denly",
+        "verified": {
+          "wiki": "Joe Denly",
+          "date": "2026-12-15",
+          "key": "187l6n7"
+        },
+        "views": 21436,
+        "tier": "six"
+      },
+      {
+        "name": "Jack Leach",
+        "wiki": "Jack Leach",
+        "verified": {
+          "wiki": "Jack Leach",
+          "date": "2026-12-15",
+          "key": "gj9rdv"
+        },
+        "views": 34139,
+        "tier": "six"
+      },
+      {
+        "name": "Craig Overton",
+        "wiki": "Craig Overton",
+        "verified": {
+          "wiki": "Craig Overton",
+          "date": "2026-12-15",
+          "key": "1dy3xo5"
+        },
+        "views": 76357,
+        "tier": "four"
+      },
+      {
+        "name": "Jason Roy",
+        "wiki": "Jason Roy",
+        "verified": {
+          "wiki": "Jason Roy",
+          "date": "2026-12-15",
+          "key": "rin5nh"
+        },
+        "views": 82669,
+        "tier": "four"
+      },
+      {
+        "name": "Olly Stone",
+        "wiki": "Olly Stone",
+        "verified": {
+          "wiki": "Olly Stone",
+          "date": "2026-12-15",
+          "key": "1fnumgb"
+        },
+        "views": 11907,
+        "tier": "ootg"
+      },
+      {
+        "name": "Chris Woakes",
+        "wiki": "Chris Woakes",
+        "verified": {
+          "wiki": "Chris Woakes",
+          "date": "2026-12-15",
+          "key": "1pi49bv"
+        },
+        "views": 70893,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "aus-ashes-squad-2019",
+    "prompt": "Name a player in Australia's squad for the 2019 men's Ashes",
+    "category": "Ashes squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "australia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_Ashes_series"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Googly",
+    "answers": [
+      {
+        "name": "Tim Paine",
+        "wiki": "Tim Paine",
+        "verified": {
+          "wiki": "Tim Paine",
+          "date": "2026-12-15",
+          "key": "1ke8jb1"
+        },
+        "views": 101984,
+        "tier": "six"
+      },
+      {
+        "name": "Pat Cummins",
+        "wiki": "Pat Cummins",
+        "verified": {
+          "wiki": "Pat Cummins",
+          "date": "2026-12-15",
+          "key": "qmxc9d"
+        },
+        "views": 354518,
+        "tier": "two"
+      },
+      {
+        "name": "Travis Head",
+        "wiki": "Travis Head",
+        "verified": {
+          "wiki": "Travis Head",
+          "date": "2026-12-15",
+          "key": "slkpsd"
+        },
+        "views": 447401,
+        "tier": "single"
+      },
+      {
+        "name": "Cameron Bancroft",
+        "wiki": "Cameron Bancroft",
+        "verified": {
+          "wiki": "Cameron Bancroft",
+          "date": "2026-12-15",
+          "key": "195m5n7"
+        },
+        "views": 180389,
+        "tier": "four"
+      },
+      {
+        "name": "Marcus Harris",
+        "wiki": "Marcus Harris (cricketer)",
+        "verified": {
+          "wiki": "Marcus Harris (cricketer)",
+          "date": "2026-12-15",
+          "key": "1ou7llk"
+        },
+        "views": 20580,
+        "tier": "ootg"
+      },
+      {
+        "name": "Josh Hazlewood",
+        "wiki": "Josh Hazlewood",
+        "verified": {
+          "wiki": "Josh Hazlewood",
+          "date": "2026-12-15",
+          "key": "119x9p7"
+        },
+        "views": 204229,
+        "tier": "four"
+      },
+      {
+        "name": "Usman Khawaja",
+        "wiki": "Usman Khawaja",
+        "verified": {
+          "wiki": "Usman Khawaja",
+          "date": "2026-12-15",
+          "key": "13n3drl"
+        },
+        "views": 405619,
+        "tier": "single"
+      },
+      {
+        "name": "Marnus Labuschagne",
+        "wiki": "Marnus Labuschagne",
+        "verified": {
+          "wiki": "Marnus Labuschagne",
+          "date": "2026-12-15",
+          "key": "1yuxl3v"
+        },
+        "views": 304835,
+        "tier": "two"
+      },
+      {
+        "name": "Nathan Lyon",
+        "wiki": "Nathan Lyon",
+        "verified": {
+          "wiki": "Nathan Lyon",
+          "date": "2026-12-15",
+          "key": "vjl6b7"
+        },
+        "views": 218028,
+        "tier": "two"
+      },
+      {
+        "name": "Mitchell Marsh",
+        "wiki": "Mitchell Marsh",
+        "verified": {
+          "wiki": "Mitchell Marsh",
+          "date": "2026-12-15",
+          "key": "1skk1av"
+        },
+        "views": 208253,
+        "tier": "four"
+      },
+      {
+        "name": "Michael Neser",
+        "wiki": "Michael Neser",
+        "verified": {
+          "wiki": "Michael Neser",
+          "date": "2026-12-15",
+          "key": "1byzpdf"
+        },
+        "views": 212740,
+        "tier": "two"
+      },
+      {
+        "name": "James Pattinson",
+        "wiki": "James Pattinson",
+        "verified": {
+          "wiki": "James Pattinson",
+          "date": "2026-12-15",
+          "key": "1qt9zr7"
+        },
+        "views": 32422,
+        "tier": "six"
+      },
+      {
+        "name": "Peter Siddle",
+        "wiki": "Peter Siddle",
+        "verified": {
+          "wiki": "Peter Siddle",
+          "date": "2026-12-15",
+          "key": "19h7eb7"
+        },
+        "views": 121986,
+        "tier": "four"
+      },
+      {
+        "name": "Steve Smith",
+        "wiki": "Steve Smith (cricketer)",
+        "verified": {
+          "wiki": "Steve Smith (cricketer)",
+          "date": "2026-12-15",
+          "key": "155s20o"
+        },
+        "views": 619131,
+        "tier": "single"
+      },
+      {
+        "name": "Mitchell Starc",
+        "wiki": "Mitchell Starc",
+        "verified": {
+          "wiki": "Mitchell Starc",
+          "date": "2026-12-15",
+          "key": "txubi7"
+        },
+        "views": 645734,
+        "tier": "single"
+      },
+      {
+        "name": "Matthew Wade",
+        "wiki": "Matthew Wade",
+        "verified": {
+          "wiki": "Matthew Wade",
+          "date": "2026-12-15",
+          "key": "lg1opn"
+        },
+        "views": 55284,
+        "tier": "six"
+      },
+      {
+        "name": "David Warner",
+        "wiki": "David Warner (cricketer)",
+        "verified": {
+          "wiki": "David Warner (cricketer)",
+          "date": "2026-12-15",
+          "key": "1f7e43g"
+        },
+        "views": 240165,
+        "tier": "two"
+      }
+    ]
+  },
+  {
+    "id": "eng-ashes-squad-2023",
+    "prompt": "Name a player in England's squad for the 2023 men's Ashes",
+    "category": "Ashes squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Ashes_series"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Knuckle ball",
+    "answers": [
+      {
+        "name": "Ben Stokes",
+        "wiki": "Ben Stokes",
+        "verified": {
+          "wiki": "Ben Stokes",
+          "date": "2026-12-15",
+          "key": "19atp9i"
+        },
+        "views": 820241,
+        "tier": "single"
+      },
+      {
+        "name": "Ollie Pope",
+        "wiki": "Ollie Pope",
+        "verified": {
+          "wiki": "Ollie Pope",
+          "date": "2026-12-15",
+          "key": "1x49m1i"
+        },
+        "views": 104919,
+        "tier": "six"
+      },
+      {
+        "name": "Rehan Ahmed",
+        "wiki": "Rehan Ahmed",
+        "verified": {
+          "wiki": "Rehan Ahmed",
+          "date": "2026-12-15",
+          "key": "lvocs0"
+        },
+        "views": 213675,
+        "tier": "two"
+      },
+      {
+        "name": "Moeen Ali",
+        "wiki": "Moeen Ali",
+        "verified": {
+          "wiki": "Moeen Ali",
+          "date": "2026-12-15",
+          "key": "1p1thm6"
+        },
+        "views": 141630,
+        "tier": "four"
+      },
+      {
+        "name": "James Anderson",
+        "wiki": "James Anderson (cricketer)",
+        "verified": {
+          "wiki": "James Anderson (cricketer)",
+          "date": "2026-12-15",
+          "key": "1ohxha5"
+        },
+        "views": 249104,
+        "tier": "two"
+      },
+      {
+        "name": "Jonny Bairstow",
+        "wiki": "Jonny Bairstow",
+        "verified": {
+          "wiki": "Jonny Bairstow",
+          "date": "2026-12-15",
+          "key": "3a9u8y"
+        },
+        "views": 147834,
+        "tier": "four"
+      },
+      {
+        "name": "Stuart Broad",
+        "wiki": "Stuart Broad",
+        "verified": {
+          "wiki": "Stuart Broad",
+          "date": "2026-12-15",
+          "key": "1ekyv5u"
+        },
+        "views": 283903,
+        "tier": "single"
+      },
+      {
+        "name": "Harry Brook",
+        "wiki": "Harry Brook",
+        "verified": {
+          "wiki": "Harry Brook",
+          "date": "2026-12-15",
+          "key": "goa3g0"
+        },
+        "views": 429768,
+        "tier": "single"
+      },
+      {
+        "name": "Zak Crawley",
+        "wiki": "Zak Crawley",
+        "verified": {
+          "wiki": "Zak Crawley",
+          "date": "2026-12-15",
+          "key": "1lihikw"
+        },
+        "views": 165478,
+        "tier": "two"
+      },
+      {
+        "name": "Ben Duckett",
+        "wiki": "Ben Duckett",
+        "verified": {
+          "wiki": "Ben Duckett",
+          "date": "2026-12-15",
+          "key": "1jvhzs4"
+        },
+        "views": 197782,
+        "tier": "two"
+      },
+      {
+        "name": "Dan Lawrence",
+        "wiki": "Dan Lawrence",
+        "verified": {
+          "wiki": "Dan Lawrence",
+          "date": "2026-12-15",
+          "key": "1mtz1ny"
+        },
+        "views": 75725,
+        "tier": "six"
+      },
+      {
+        "name": "Matthew Potts",
+        "wiki": "Matthew Potts",
+        "verified": {
+          "wiki": "Matthew Potts",
+          "date": "2026-12-15",
+          "key": "133yk1q"
+        },
+        "views": 50079,
+        "tier": "ootg"
+      },
+      {
+        "name": "Ollie Robinson",
+        "wiki": "Ollie Robinson",
+        "verified": {
+          "wiki": "Ollie Robinson",
+          "date": "2026-12-15",
+          "key": "1vg6n76"
+        },
+        "views": 175302,
+        "tier": "two"
+      },
+      {
+        "name": "Joe Root",
+        "wiki": "Joe Root",
+        "verified": {
+          "wiki": "Joe Root",
+          "date": "2026-12-15",
+          "key": "1v1qgte"
+        },
+        "views": 1183603,
+        "tier": "single"
+      },
+      {
+        "name": "Josh Tongue",
+        "wiki": "Josh Tongue",
+        "verified": {
+          "wiki": "Josh Tongue",
+          "date": "2026-12-15",
+          "key": "15703fi"
+        },
+        "views": 150910,
+        "tier": "four"
+      },
+      {
+        "name": "Chris Woakes",
+        "wiki": "Chris Woakes",
+        "verified": {
+          "wiki": "Chris Woakes",
+          "date": "2026-12-15",
+          "key": "o6p4yu"
+        },
+        "views": 70893,
+        "tier": "six"
+      },
+      {
+        "name": "Mark Wood",
+        "wiki": "Mark Wood (cricketer)",
+        "verified": {
+          "wiki": "Mark Wood (cricketer)",
+          "date": "2026-12-15",
+          "key": "kllti1"
+        },
+        "views": 135562,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "aus-ashes-squad-2023",
+    "prompt": "Name a player in Australia's squad for the 2023 men's Ashes",
+    "category": "Ashes squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "test",
+      "international",
+      "australia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Ashes_series"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Reverse swing",
+    "answers": [
+      {
+        "name": "Pat Cummins",
+        "wiki": "Pat Cummins",
+        "verified": {
+          "wiki": "Pat Cummins",
+          "date": "2026-12-15",
+          "key": "30sv50"
+        },
+        "views": 354518,
+        "tier": "single"
+      },
+      {
+        "name": "Steve Smith",
+        "wiki": "Steve Smith (cricketer)",
+        "verified": {
+          "wiki": "Steve Smith (cricketer)",
+          "date": "2026-12-15",
+          "key": "k5i1o1"
+        },
+        "views": 619131,
+        "tier": "single"
+      },
+      {
+        "name": "Scott Boland",
+        "wiki": "Scott Boland",
+        "verified": {
+          "wiki": "Scott Boland",
+          "date": "2026-12-15",
+          "key": "1thm8ua"
+        },
+        "views": 234905,
+        "tier": "two"
+      },
+      {
+        "name": "Alex Carey",
+        "wiki": "Alex Carey",
+        "verified": {
+          "wiki": "Alex Carey",
+          "date": "2026-12-15",
+          "key": "s9acra"
+        },
+        "views": 39173,
+        "tier": "six"
+      },
+      {
+        "name": "Cameron Green",
+        "wiki": "Cameron Green",
+        "verified": {
+          "wiki": "Cameron Green",
+          "date": "2026-12-15",
+          "key": "w3sz7y"
+        },
+        "views": 255222,
+        "tier": "two"
+      },
+      {
+        "name": "Marcus Harris",
+        "wiki": "Marcus Harris (cricketer)",
+        "verified": {
+          "wiki": "Marcus Harris (cricketer)",
+          "date": "2026-12-15",
+          "key": "1mz7yz5"
+        },
+        "views": 20580,
+        "tier": "six"
+      },
+      {
+        "name": "Josh Hazlewood",
+        "wiki": "Josh Hazlewood",
+        "verified": {
+          "wiki": "Josh Hazlewood",
+          "date": "2026-12-15",
+          "key": "1s60v0m"
+        },
+        "views": 204229,
+        "tier": "four"
+      },
+      {
+        "name": "Travis Head",
+        "wiki": "Travis Head",
+        "verified": {
+          "wiki": "Travis Head",
+          "date": "2026-12-15",
+          "key": "hg3nao"
+        },
+        "views": 447401,
+        "tier": "single"
+      },
+      {
+        "name": "Josh Inglis",
+        "wiki": "Josh Inglis",
+        "verified": {
+          "wiki": "Josh Inglis",
+          "date": "2026-12-15",
+          "key": "glpd1a"
+        },
+        "views": 171086,
+        "tier": "four"
+      },
+      {
+        "name": "Usman Khawaja",
+        "wiki": "Usman Khawaja",
+        "verified": {
+          "wiki": "Usman Khawaja",
+          "date": "2026-12-15",
+          "key": "2j4vd0"
+        },
+        "views": 405619,
+        "tier": "single"
+      },
+      {
+        "name": "Marnus Labuschagne",
+        "wiki": "Marnus Labuschagne",
+        "verified": {
+          "wiki": "Marnus Labuschagne",
+          "date": "2026-12-15",
+          "key": "5zsvye"
+        },
+        "views": 304835,
+        "tier": "two"
+      },
+      {
+        "name": "Nathan Lyon",
+        "wiki": "Nathan Lyon",
+        "verified": {
+          "wiki": "Nathan Lyon",
+          "date": "2026-12-15",
+          "key": "6qbyi6"
+        },
+        "views": 218028,
+        "tier": "two"
+      },
+      {
+        "name": "Mitchell Marsh",
+        "wiki": "Mitchell Marsh",
+        "verified": {
+          "wiki": "Mitchell Marsh",
+          "date": "2026-12-15",
+          "key": "1x2dk36"
+        },
+        "views": 208253,
+        "tier": "four"
+      },
+      {
+        "name": "Todd Murphy",
+        "wiki": "Todd Murphy",
+        "verified": {
+          "wiki": "Todd Murphy",
+          "date": "2026-12-15",
+          "key": "10x3ur2"
+        },
+        "views": 34029,
+        "tier": "six"
+      },
+      {
+        "name": "Michael Neser",
+        "wiki": "Michael Neser",
+        "verified": {
+          "wiki": "Michael Neser",
+          "date": "2026-12-15",
+          "key": "n5qhke"
+        },
+        "views": 212740,
+        "tier": "four"
+      },
+      {
+        "name": "Jimmy Peirson",
+        "wiki": "Jimmy Peirson",
+        "verified": {
+          "wiki": "Jimmy Peirson",
+          "date": "2026-12-15",
+          "key": "14lukmm"
+        },
+        "views": 4740,
+        "tier": "ootg"
+      },
+      {
+        "name": "Mitchell Starc",
+        "wiki": "Mitchell Starc",
+        "verified": {
+          "wiki": "Mitchell Starc",
+          "date": "2026-12-15",
+          "key": "1bhkgkq"
+        },
+        "views": 645734,
+        "tier": "single"
+      },
+      {
+        "name": "David Warner",
+        "wiki": "David Warner (cricketer)",
+        "verified": {
+          "wiki": "David Warner (cricketer)",
+          "date": "2026-12-15",
+          "key": "rjd2x1"
+        },
+        "views": 240165,
+        "tier": "two"
+      },
+      {
+        "name": "Matt Renshaw",
+        "wiki": "Matt Renshaw",
+        "verified": {
+          "wiki": "Matt Renshaw",
+          "date": "2026-12-15",
+          "key": "1pdrnim"
+        },
+        "views": 186818,
+        "tier": "four"
+      }
+    ]
+  }
+]

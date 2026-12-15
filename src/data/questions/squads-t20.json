@@ -1,0 +1,4671 @@
+[
+  {
+    "id": "ind-t20-world-cup-squad-2007",
+    "prompt": "Name a player in India's 2007 men's T20 World Cup squad",
+    "category": "India T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "india"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_ICC_World_Twenty20_squads"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Googly",
+    "answers": [
+      {
+        "name": "MS Dhoni",
+        "wiki": "MS Dhoni",
+        "verified": {
+          "wiki": "MS Dhoni",
+          "date": "2026-12-15",
+          "key": "125s7v2"
+        },
+        "views": 1256871,
+        "tier": "single"
+      },
+      {
+        "name": "Yuvraj Singh",
+        "wiki": "Yuvraj Singh",
+        "verified": {
+          "wiki": "Yuvraj Singh",
+          "date": "2026-12-15",
+          "key": "9se7im"
+        },
+        "views": 481124,
+        "tier": "single"
+      },
+      {
+        "name": "Virender Sehwag",
+        "wiki": "Virender Sehwag",
+        "verified": {
+          "wiki": "Virender Sehwag",
+          "date": "2026-12-15",
+          "key": "12sevmm"
+        },
+        "views": 343710,
+        "tier": "two"
+      },
+      {
+        "name": "Ajit Agarkar",
+        "wiki": "Ajit Agarkar",
+        "verified": {
+          "wiki": "Ajit Agarkar",
+          "date": "2026-12-15",
+          "key": "179h6t2"
+        },
+        "views": 174687,
+        "tier": "four"
+      },
+      {
+        "name": "Gautam Gambhir",
+        "wiki": "Gautam Gambhir",
+        "verified": {
+          "wiki": "Gautam Gambhir",
+          "date": "2026-12-15",
+          "key": "p5ri7a"
+        },
+        "views": 420153,
+        "tier": "two"
+      },
+      {
+        "name": "Harbhajan Singh",
+        "wiki": "Harbhajan Singh",
+        "verified": {
+          "wiki": "Harbhajan Singh",
+          "date": "2026-12-15",
+          "key": "1041h1q"
+        },
+        "views": 292516,
+        "tier": "two"
+      },
+      {
+        "name": "Joginder Sharma",
+        "wiki": "Joginder Sharma",
+        "verified": {
+          "wiki": "Joginder Sharma",
+          "date": "2026-12-15",
+          "key": "1ocj9fa"
+        },
+        "views": 29608,
+        "tier": "ootg"
+      },
+      {
+        "name": "Dinesh Karthik",
+        "wiki": "Dinesh Karthik",
+        "verified": {
+          "wiki": "Dinesh Karthik",
+          "date": "2026-12-15",
+          "key": "1jmr71i"
+        },
+        "views": 315346,
+        "tier": "two"
+      },
+      {
+        "name": "Irfan Pathan",
+        "wiki": "Irfan Pathan",
+        "verified": {
+          "wiki": "Irfan Pathan",
+          "date": "2026-12-15",
+          "key": "1ymk8ny"
+        },
+        "views": 226210,
+        "tier": "four"
+      },
+      {
+        "name": "Yusuf Pathan",
+        "wiki": "Yusuf Pathan",
+        "verified": {
+          "wiki": "Yusuf Pathan",
+          "date": "2026-12-15",
+          "key": "a2izx2"
+        },
+        "views": 221418,
+        "tier": "four"
+      },
+      {
+        "name": "Piyush Chawla",
+        "wiki": "Piyush Chawla",
+        "verified": {
+          "wiki": "Piyush Chawla",
+          "date": "2026-12-15",
+          "key": "dcuh2m"
+        },
+        "views": 48106,
+        "tier": "six"
+      },
+      {
+        "name": "Rohit Sharma",
+        "wiki": "Rohit Sharma",
+        "verified": {
+          "wiki": "Rohit Sharma",
+          "date": "2026-12-15",
+          "key": "103ged2"
+        },
+        "views": 1247259,
+        "tier": "single"
+      },
+      {
+        "name": "R. P. Singh",
+        "wiki": "R. P. Singh",
+        "verified": {
+          "wiki": "R. P. Singh",
+          "date": "2026-12-15",
+          "key": "vnqqe4"
+        },
+        "views": 66002,
+        "tier": "six"
+      },
+      {
+        "name": "S. Sreesanth",
+        "wiki": "S. Sreesanth",
+        "verified": {
+          "wiki": "S. Sreesanth",
+          "date": "2026-12-15",
+          "key": "1vzx3fi"
+        },
+        "views": 224276,
+        "tier": "four"
+      },
+      {
+        "name": "Robin Uthappa",
+        "wiki": "Robin Uthappa",
+        "verified": {
+          "wiki": "Robin Uthappa",
+          "date": "2026-12-15",
+          "key": "14wzefc"
+        },
+        "views": 83178,
+        "tier": "six"
+      }
+    ]
+  },
+  {
+    "id": "nz-t20-world-cup-squad-2007",
+    "prompt": "Name a player in New Zealand's 2007 men's T20 World Cup squad",
+    "category": "New Zealand T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "new-zealand"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_ICC_World_Twenty20_squads"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Slower ball",
+    "answers": [
+      {
+        "name": "Daniel Vettori",
+        "wiki": "Daniel Vettori",
+        "verified": {
+          "wiki": "Daniel Vettori",
+          "date": "2026-12-15",
+          "key": "y5rr9y"
+        },
+        "views": 102290,
+        "tier": "single"
+      },
+      {
+        "name": "Shane Bond",
+        "wiki": "Shane Bond",
+        "verified": {
+          "wiki": "Shane Bond",
+          "date": "2026-12-15",
+          "key": "14nst4u"
+        },
+        "views": 63114,
+        "tier": "single"
+      },
+      {
+        "name": "Peter Fulton",
+        "wiki": "Peter Fulton",
+        "verified": {
+          "wiki": "Peter Fulton",
+          "date": "2026-12-15",
+          "key": "g8chni"
+        },
+        "views": 6827,
+        "tier": "six"
+      },
+      {
+        "name": "Mark Gillespie",
+        "wiki": "Mark Gillespie (New Zealand cricketer)",
+        "verified": {
+          "wiki": "Mark Gillespie (New Zealand cricketer)",
+          "date": "2026-12-15",
+          "key": "fioyac"
+        },
+        "views": 2326,
+        "tier": "six"
+      },
+      {
+        "name": "Gareth Hopkins",
+        "wiki": "Gareth Hopkins",
+        "verified": {
+          "wiki": "Gareth Hopkins",
+          "date": "2026-12-15",
+          "key": "thx2ga"
+        },
+        "views": 1142,
+        "tier": "six"
+      },
+      {
+        "name": "Brendon McCullum",
+        "wiki": "Brendon McCullum",
+        "verified": {
+          "wiki": "Brendon McCullum",
+          "date": "2026-12-15",
+          "key": "pa15wa"
+        },
+        "views": 260986,
+        "tier": "single"
+      },
+      {
+        "name": "Nathan McCullum",
+        "wiki": "Nathan McCullum",
+        "verified": {
+          "wiki": "Nathan McCullum",
+          "date": "2026-12-15",
+          "key": "ginowe"
+        },
+        "views": 31181,
+        "tier": "two"
+      },
+      {
+        "name": "Craig McMillan",
+        "wiki": "Craig McMillan",
+        "verified": {
+          "wiki": "Craig McMillan",
+          "date": "2026-12-15",
+          "key": "1oluur2"
+        },
+        "views": 14878,
+        "tier": "four"
+      },
+      {
+        "name": "Chris Martin",
+        "wiki": "Chris Martin (cricketer)",
+        "verified": {
+          "wiki": "Chris Martin (cricketer)",
+          "date": "2026-12-15",
+          "key": "1u9lh23"
+        },
+        "views": 14915,
+        "tier": "four"
+      },
+      {
+        "name": "Jacob Oram",
+        "wiki": "Jacob Oram",
+        "verified": {
+          "wiki": "Jacob Oram",
+          "date": "2026-12-15",
+          "key": "1tx4j3a"
+        },
+        "views": 22932,
+        "tier": "two"
+      },
+      {
+        "name": "Jeetan Patel",
+        "wiki": "Jeetan Patel",
+        "verified": {
+          "wiki": "Jeetan Patel",
+          "date": "2026-12-15",
+          "key": "jrxf1y"
+        },
+        "views": 18826,
+        "tier": "four"
+      },
+      {
+        "name": "Bradley Scott",
+        "wiki": "Bradley Scott (cricketer)",
+        "verified": {
+          "wiki": "Bradley Scott (cricketer)",
+          "date": "2026-12-15",
+          "key": "10a4bo7"
+        },
+        "views": 489,
+        "tier": "ootg"
+      },
+      {
+        "name": "Scott Styris",
+        "wiki": "Scott Styris",
+        "verified": {
+          "wiki": "Scott Styris",
+          "date": "2026-12-15",
+          "key": "4xomxm"
+        },
+        "views": 19669,
+        "tier": "four"
+      },
+      {
+        "name": "Ross Taylor",
+        "wiki": "Ross Taylor",
+        "verified": {
+          "wiki": "Ross Taylor",
+          "date": "2026-12-15",
+          "key": "g23ngm"
+        },
+        "views": 58486,
+        "tier": "two"
+      },
+      {
+        "name": "Lou Vincent",
+        "wiki": "Lou Vincent",
+        "verified": {
+          "wiki": "Lou Vincent",
+          "date": "2026-12-15",
+          "key": "1nwll3c"
+        },
+        "views": 26798,
+        "tier": "two"
+      }
+    ]
+  },
+  {
+    "id": "pak-t20-world-cup-squad-2009",
+    "prompt": "Name a player in Pakistan's 2009 men's T20 World Cup squad",
+    "category": "Pakistan T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "pakistan"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2009_ICC_World_Twenty20_squads"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Slower ball",
+    "answers": [
+      {
+        "name": "Younis Khan",
+        "wiki": "Younis Khan",
+        "verified": {
+          "wiki": "Younis Khan",
+          "date": "2026-12-15",
+          "key": "1eco7km"
+        },
+        "views": 92185,
+        "tier": "single"
+      },
+      {
+        "name": "Ahmed Shehzad",
+        "wiki": "Ahmad Shahzad",
+        "verified": {
+          "wiki": "Ahmad Shahzad",
+          "date": "2026-12-15",
+          "key": "1d275bs"
+        },
+        "views": 15523,
+        "tier": "six"
+      },
+      {
+        "name": "Fawad Alam",
+        "wiki": "Fawad Alam",
+        "verified": {
+          "wiki": "Fawad Alam",
+          "date": "2026-12-15",
+          "key": "17slp1k"
+        },
+        "views": 17028,
+        "tier": "four"
+      },
+      {
+        "name": "Rao Iftikhar Anjum",
+        "wiki": "Iftikhar Anjum",
+        "verified": {
+          "wiki": "Iftikhar Anjum",
+          "date": "2026-12-15",
+          "key": "mqqbdi"
+        },
+        "views": 4969,
+        "tier": "ootg"
+      },
+      {
+        "name": "Kamran Akmal",
+        "wiki": "Kamran Akmal",
+        "verified": {
+          "wiki": "Kamran Akmal",
+          "date": "2026-12-15",
+          "key": "1gyd8jc"
+        },
+        "views": 72889,
+        "tier": "two"
+      },
+      {
+        "name": "Misbah-ul-Haq",
+        "wiki": "Misbah-ul-Haq",
+        "verified": {
+          "wiki": "Misbah-ul-Haq",
+          "date": "2026-12-15",
+          "key": "1nu3rrq"
+        },
+        "views": 68749,
+        "tier": "two"
+      },
+      {
+        "name": "Mohammad Amir",
+        "wiki": "Mohammad Amir",
+        "verified": {
+          "wiki": "Mohammad Amir",
+          "date": "2026-12-15",
+          "key": "gld5vy"
+        },
+        "views": 189212,
+        "tier": "single"
+      },
+      {
+        "name": "Saeed Ajmal",
+        "wiki": "Saeed Ajmal",
+        "verified": {
+          "wiki": "Saeed Ajmal",
+          "date": "2026-12-15",
+          "key": "1iwcn0e"
+        },
+        "views": 41114,
+        "tier": "four"
+      },
+      {
+        "name": "Salman Butt",
+        "wiki": "Salman Butt",
+        "verified": {
+          "wiki": "Salman Butt",
+          "date": "2026-12-15",
+          "key": "1y4s66u"
+        },
+        "views": 62988,
+        "tier": "two"
+      },
+      {
+        "name": "Shahid Afridi",
+        "wiki": "Shahid Afridi",
+        "verified": {
+          "wiki": "Shahid Afridi",
+          "date": "2026-12-15",
+          "key": "1y9izds"
+        },
+        "views": 216902,
+        "tier": "single"
+      },
+      {
+        "name": "Shahzaib Hasan",
+        "wiki": "Shahzaib Hasan",
+        "verified": {
+          "wiki": "Shahzaib Hasan",
+          "date": "2026-12-15",
+          "key": "176v2lc"
+        },
+        "views": 5426,
+        "tier": "six"
+      },
+      {
+        "name": "Shoaib Malik",
+        "wiki": "Shoaib Malik",
+        "verified": {
+          "wiki": "Shoaib Malik",
+          "date": "2026-12-15",
+          "key": "1ljy974"
+        },
+        "views": 216746,
+        "tier": "single"
+      },
+      {
+        "name": "Sohail Tanvir",
+        "wiki": "Sohail Tanvir",
+        "verified": {
+          "wiki": "Sohail Tanvir",
+          "date": "2026-12-15",
+          "key": "1479h0w"
+        },
+        "views": 32553,
+        "tier": "four"
+      },
+      {
+        "name": "Umar Gul",
+        "wiki": "Umar Gul",
+        "verified": {
+          "wiki": "Umar Gul",
+          "date": "2026-12-15",
+          "key": "v8g6qw"
+        },
+        "views": 39579,
+        "tier": "four"
+      },
+      {
+        "name": "Yasir Arafat",
+        "wiki": "Yasir Arafat (cricketer)",
+        "verified": {
+          "wiki": "Yasir Arafat (cricketer)",
+          "date": "2026-12-15",
+          "key": "t2y4zd"
+        },
+        "views": 10127,
+        "tier": "six"
+      },
+      {
+        "name": "Abdul Razzaq",
+        "wiki": "Abdul Razzaq (cricketer)",
+        "verified": {
+          "wiki": "Abdul Razzaq (cricketer)",
+          "date": "2026-12-15",
+          "key": "1x8nfvx"
+        },
+        "views": 54939,
+        "tier": "two"
+      }
+    ]
+  },
+  {
+    "id": "sa-t20-world-cup-squad-2009",
+    "prompt": "Name a player in South Africa's 2009 men's T20 World Cup squad",
+    "category": "South Africa T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "south-africa"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2009_ICC_World_Twenty20_squads"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Flipper",
+    "answers": [
+      {
+        "name": "Graeme Smith",
+        "wiki": "Graeme Smith",
+        "verified": {
+          "wiki": "Graeme Smith",
+          "date": "2026-12-15",
+          "key": "7eac4s"
+        },
+        "views": 98915,
+        "tier": "two"
+      },
+      {
+        "name": "Yusuf Abdulla",
+        "wiki": "Yusuf Abdulla",
+        "verified": {
+          "wiki": "Yusuf Abdulla",
+          "date": "2026-12-15",
+          "key": "12qnivi"
+        },
+        "views": 1706,
+        "tier": "ootg"
+      },
+      {
+        "name": "Johan Botha",
+        "wiki": "Johan Botha (cricketer)",
+        "verified": {
+          "wiki": "Johan Botha (cricketer)",
+          "date": "2026-12-15",
+          "key": "13nu29t"
+        },
+        "views": 18452,
+        "tier": "six"
+      },
+      {
+        "name": "Mark Boucher",
+        "wiki": "Mark Boucher",
+        "verified": {
+          "wiki": "Mark Boucher",
+          "date": "2026-12-15",
+          "key": "x5sd2w"
+        },
+        "views": 54218,
+        "tier": "four"
+      },
+      {
+        "name": "AB de Villiers",
+        "wiki": "AB de Villiers",
+        "verified": {
+          "wiki": "AB de Villiers",
+          "date": "2026-12-15",
+          "key": "1uiy6e8"
+        },
+        "views": 253377,
+        "tier": "single"
+      },
+      {
+        "name": "JP Duminy",
+        "wiki": "JP Duminy",
+        "verified": {
+          "wiki": "JP Duminy",
+          "date": "2026-12-15",
+          "key": "14un9uk"
+        },
+        "views": 38438,
+        "tier": "four"
+      },
+      {
+        "name": "Herschelle Gibbs",
+        "wiki": "Herschelle Gibbs",
+        "verified": {
+          "wiki": "Herschelle Gibbs",
+          "date": "2026-12-15",
+          "key": "qdl774"
+        },
+        "views": 75489,
+        "tier": "two"
+      },
+      {
+        "name": "Jacques Kallis",
+        "wiki": "Jacques Kallis",
+        "verified": {
+          "wiki": "Jacques Kallis",
+          "date": "2026-12-15",
+          "key": "ol8yg0"
+        },
+        "views": 251973,
+        "tier": "single"
+      },
+      {
+        "name": "Albie Morkel",
+        "wiki": "Albie Morkel",
+        "verified": {
+          "wiki": "Albie Morkel",
+          "date": "2026-12-15",
+          "key": "1tjq1f0"
+        },
+        "views": 55371,
+        "tier": "four"
+      },
+      {
+        "name": "Morné Morkel",
+        "wiki": "Morné Morkel",
+        "verified": {
+          "wiki": "Morné Morkel",
+          "date": "2026-12-15",
+          "key": "1bx3rt0"
+        },
+        "views": 104922,
+        "tier": "two"
+      },
+      {
+        "name": "Justin Ontong",
+        "wiki": "Justin Ontong",
+        "verified": {
+          "wiki": "Justin Ontong",
+          "date": "2026-12-15",
+          "key": "13y7j9s"
+        },
+        "views": 2601,
+        "tier": "six"
+      },
+      {
+        "name": "Wayne Parnell",
+        "wiki": "Wayne Parnell",
+        "verified": {
+          "wiki": "Wayne Parnell",
+          "date": "2026-12-15",
+          "key": "1i5htww"
+        },
+        "views": 30896,
+        "tier": "four"
+      },
+      {
+        "name": "Robin Peterson",
+        "wiki": "Robin Peterson",
+        "verified": {
+          "wiki": "Robin Peterson",
+          "date": "2026-12-15",
+          "key": "p7gxc"
+        },
+        "views": 11891,
+        "tier": "six"
+      },
+      {
+        "name": "Dale Steyn",
+        "wiki": "Dale Steyn",
+        "verified": {
+          "wiki": "Dale Steyn",
+          "date": "2026-12-15",
+          "key": "ld1gvk"
+        },
+        "views": 156800,
+        "tier": "single"
+      },
+      {
+        "name": "Roelof van der Merwe",
+        "wiki": "Roelof van der Merwe",
+        "verified": {
+          "wiki": "Roelof van der Merwe",
+          "date": "2026-12-15",
+          "key": "lxea64"
+        },
+        "views": 61610,
+        "tier": "two"
+      }
+    ]
+  },
+  {
+    "id": "aus-t20-world-cup-squad-2010",
+    "prompt": "Name a player in Australia's 2010 men's T20 World Cup squad",
+    "category": "Australia T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "australia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_ICC_World_Twenty20_squads",
+      "https://en.wikipedia.org/wiki/Ryan_Harris_(cricketer)"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Bouncer",
+    "answers": [
+      {
+        "name": "Michael Clarke",
+        "wiki": "Michael Clarke (cricketer)",
+        "verified": {
+          "wiki": "Michael Clarke (cricketer)",
+          "date": "2026-12-15",
+          "key": "1hc2hp4"
+        },
+        "views": 166866,
+        "tier": "single"
+      },
+      {
+        "name": "Dan Christian",
+        "wiki": "Dan Christian",
+        "verified": {
+          "wiki": "Dan Christian",
+          "date": "2026-12-15",
+          "key": "78acjl"
+        },
+        "views": 11489,
+        "tier": "ootg"
+      },
+      {
+        "name": "Brad Haddin",
+        "wiki": "Brad Haddin",
+        "verified": {
+          "wiki": "Brad Haddin",
+          "date": "2026-12-15",
+          "key": "1uv1yx3"
+        },
+        "views": 51156,
+        "tier": "four"
+      },
+      {
+        "name": "Nathan Hauritz",
+        "wiki": "Nathan Hauritz",
+        "verified": {
+          "wiki": "Nathan Hauritz",
+          "date": "2026-12-15",
+          "key": "htspcd"
+        },
+        "views": 13446,
+        "tier": "six"
+      },
+      {
+        "name": "David Hussey",
+        "wiki": "David Hussey",
+        "verified": {
+          "wiki": "David Hussey",
+          "date": "2026-12-15",
+          "key": "1aefywh"
+        },
+        "views": 31520,
+        "tier": "six"
+      },
+      {
+        "name": "Michael Hussey",
+        "wiki": "Michael Hussey",
+        "verified": {
+          "wiki": "Michael Hussey",
+          "date": "2026-12-15",
+          "key": "16ztysh"
+        },
+        "views": 134575,
+        "tier": "two"
+      },
+      {
+        "name": "Mitchell Johnson",
+        "wiki": "Mitchell Johnson",
+        "verified": {
+          "wiki": "Mitchell Johnson",
+          "date": "2026-12-15",
+          "key": "5fhul1"
+        },
+        "views": 114545,
+        "tier": "two"
+      },
+      {
+        "name": "Brett Lee",
+        "wiki": "Brett Lee",
+        "verified": {
+          "wiki": "Brett Lee",
+          "date": "2026-12-15",
+          "key": "bi3fen"
+        },
+        "views": 197296,
+        "tier": "single"
+      },
+      {
+        "name": "Dirk Nannes",
+        "wiki": "Dirk Nannes",
+        "verified": {
+          "wiki": "Dirk Nannes",
+          "date": "2026-12-15",
+          "key": "1cu6tgn"
+        },
+        "views": 19328,
+        "tier": "six"
+      },
+      {
+        "name": "Tim Paine",
+        "wiki": "Tim Paine",
+        "verified": {
+          "wiki": "Tim Paine",
+          "date": "2026-12-15",
+          "key": "5b2y4r"
+        },
+        "views": 101984,
+        "tier": "two"
+      },
+      {
+        "name": "Steve Smith",
+        "wiki": "Steve Smith (cricketer)",
+        "verified": {
+          "wiki": "Steve Smith (cricketer)",
+          "date": "2026-12-15",
+          "key": "qknx3s"
+        },
+        "views": 619131,
+        "tier": "single"
+      },
+      {
+        "name": "Shaun Tait",
+        "wiki": "Shaun Tait",
+        "verified": {
+          "wiki": "Shaun Tait",
+          "date": "2026-12-15",
+          "key": "qk7k2h"
+        },
+        "views": 60623,
+        "tier": "four"
+      },
+      {
+        "name": "David Warner",
+        "wiki": "David Warner (cricketer)",
+        "verified": {
+          "wiki": "David Warner (cricketer)",
+          "date": "2026-12-15",
+          "key": "ijqd9o"
+        },
+        "views": 240165,
+        "tier": "single"
+      },
+      {
+        "name": "Shane Watson",
+        "wiki": "Shane Watson",
+        "verified": {
+          "wiki": "Shane Watson",
+          "date": "2026-12-15",
+          "key": "2vdn51"
+        },
+        "views": 126768,
+        "tier": "two"
+      },
+      {
+        "name": "Cameron White",
+        "wiki": "Cameron White",
+        "verified": {
+          "wiki": "Cameron White",
+          "date": "2026-12-15",
+          "key": "1y4oo1"
+        },
+        "views": 33017,
+        "tier": "four"
+      },
+      {
+        "name": "Ryan Harris",
+        "wiki": "Ryan Harris (cricketer)",
+        "verified": {
+          "wiki": "Ryan Harris (cricketer)",
+          "date": "2026-12-15",
+          "key": "1v09uuy"
+        },
+        "views": 33133,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "eng-t20-world-cup-squad-2010",
+    "prompt": "Name a player in England's 2010 men's T20 World Cup squad",
+    "category": "England T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_ICC_World_Twenty20_squads"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Knuckle ball",
+    "answers": [
+      {
+        "name": "Paul Collingwood",
+        "wiki": "Paul Collingwood",
+        "verified": {
+          "wiki": "Paul Collingwood",
+          "date": "2026-12-15",
+          "key": "1qoatau"
+        },
+        "views": 53637,
+        "tier": "two"
+      },
+      {
+        "name": "James Anderson",
+        "wiki": "James Anderson (cricketer)",
+        "verified": {
+          "wiki": "James Anderson (cricketer)",
+          "date": "2026-12-15",
+          "key": "10nsriv"
+        },
+        "views": 249104,
+        "tier": "single"
+      },
+      {
+        "name": "Ravi Bopara",
+        "wiki": "Ravi Bopara",
+        "verified": {
+          "wiki": "Ravi Bopara",
+          "date": "2026-12-15",
+          "key": "14x7nz8"
+        },
+        "views": 70813,
+        "tier": "two"
+      },
+      {
+        "name": "Tim Bresnan",
+        "wiki": "Tim Bresnan",
+        "verified": {
+          "wiki": "Tim Bresnan",
+          "date": "2026-12-15",
+          "key": "nv2b5c"
+        },
+        "views": 22318,
+        "tier": "four"
+      },
+      {
+        "name": "Stuart Broad",
+        "wiki": "Stuart Broad",
+        "verified": {
+          "wiki": "Stuart Broad",
+          "date": "2026-12-15",
+          "key": "30tqay"
+        },
+        "views": 283903,
+        "tier": "single"
+      },
+      {
+        "name": "Craig Kieswetter",
+        "wiki": "Craig Kieswetter",
+        "verified": {
+          "wiki": "Craig Kieswetter",
+          "date": "2026-12-15",
+          "key": "e8jy5i"
+        },
+        "views": 26000,
+        "tier": "four"
+      },
+      {
+        "name": "Michael Lumb",
+        "wiki": "Michael Lumb (cricketer)",
+        "verified": {
+          "wiki": "Michael Lumb (cricketer)",
+          "date": "2026-12-15",
+          "key": "1otwzar"
+        },
+        "views": 8018,
+        "tier": "six"
+      },
+      {
+        "name": "Eoin Morgan",
+        "wiki": "Eoin Morgan",
+        "verified": {
+          "wiki": "Eoin Morgan",
+          "date": "2026-12-15",
+          "key": "1qr9dqc"
+        },
+        "views": 118432,
+        "tier": "two"
+      },
+      {
+        "name": "Kevin Pietersen",
+        "wiki": "Kevin Pietersen",
+        "verified": {
+          "wiki": "Kevin Pietersen",
+          "date": "2026-12-15",
+          "key": "1h0tbri"
+        },
+        "views": 272737,
+        "tier": "single"
+      },
+      {
+        "name": "Ajmal Shahzad",
+        "wiki": "Ajmal Shahzad",
+        "verified": {
+          "wiki": "Ajmal Shahzad",
+          "date": "2026-12-15",
+          "key": "1u5yl66"
+        },
+        "views": 8740,
+        "tier": "six"
+      },
+      {
+        "name": "Ryan Sidebottom",
+        "wiki": "Ryan Sidebottom",
+        "verified": {
+          "wiki": "Ryan Sidebottom",
+          "date": "2026-12-15",
+          "key": "1nxz6y"
+        },
+        "views": 23668,
+        "tier": "four"
+      },
+      {
+        "name": "Graeme Swann",
+        "wiki": "Graeme Swann",
+        "verified": {
+          "wiki": "Graeme Swann",
+          "date": "2026-12-15",
+          "key": "fqnhem"
+        },
+        "views": 98184,
+        "tier": "two"
+      },
+      {
+        "name": "James Tredwell",
+        "wiki": "James Tredwell",
+        "verified": {
+          "wiki": "James Tredwell",
+          "date": "2026-12-15",
+          "key": "j91y0m"
+        },
+        "views": 7866,
+        "tier": "ootg"
+      },
+      {
+        "name": "Luke Wright",
+        "wiki": "Luke Wright",
+        "verified": {
+          "wiki": "Luke Wright",
+          "date": "2026-12-15",
+          "key": "x42l8e"
+        },
+        "views": 17228,
+        "tier": "four"
+      },
+      {
+        "name": "Michael Yardy",
+        "wiki": "Michael Yardy",
+        "verified": {
+          "wiki": "Michael Yardy",
+          "date": "2026-12-15",
+          "key": "69whnu"
+        },
+        "views": 8999,
+        "tier": "six"
+      }
+    ]
+  },
+  {
+    "id": "wi-t20-world-cup-squad-2012",
+    "prompt": "Name a player in West Indies' 2012 men's T20 World Cup squad",
+    "category": "West Indies T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "west-indies"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012_ICC_World_Twenty20_squads"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Doosra",
+    "answers": [
+      {
+        "name": "Daren Sammy",
+        "wiki": "Daren Sammy",
+        "verified": {
+          "wiki": "Daren Sammy",
+          "date": "2026-12-15",
+          "key": "1wv7n1i"
+        },
+        "views": 95731,
+        "tier": "two"
+      },
+      {
+        "name": "Dwayne Bravo",
+        "wiki": "Dwayne Bravo",
+        "verified": {
+          "wiki": "Dwayne Bravo",
+          "date": "2026-12-15",
+          "key": "1sdj0ws"
+        },
+        "views": 92259,
+        "tier": "two"
+      },
+      {
+        "name": "Samuel Badree",
+        "wiki": "Samuel Badree",
+        "verified": {
+          "wiki": "Samuel Badree",
+          "date": "2026-12-15",
+          "key": "11adc78"
+        },
+        "views": 15013,
+        "tier": "ootg"
+      },
+      {
+        "name": "Darren Bravo",
+        "wiki": "Darren Bravo",
+        "verified": {
+          "wiki": "Darren Bravo",
+          "date": "2026-12-15",
+          "key": "10hsswk"
+        },
+        "views": 24788,
+        "tier": "four"
+      },
+      {
+        "name": "Johnson Charles",
+        "wiki": "Johnson Charles",
+        "verified": {
+          "wiki": "Johnson Charles",
+          "date": "2026-12-15",
+          "key": "16ju1o2"
+        },
+        "views": 17392,
+        "tier": "six"
+      },
+      {
+        "name": "Fidel Edwards",
+        "wiki": "Fidel Edwards",
+        "verified": {
+          "wiki": "Fidel Edwards",
+          "date": "2026-12-15",
+          "key": "1c2amls"
+        },
+        "views": 16403,
+        "tier": "six"
+      },
+      {
+        "name": "Chris Gayle",
+        "wiki": "Chris Gayle",
+        "verified": {
+          "wiki": "Chris Gayle",
+          "date": "2026-12-15",
+          "key": "y0ksmy"
+        },
+        "views": 289548,
+        "tier": "single"
+      },
+      {
+        "name": "Sunil Narine",
+        "wiki": "Sunil Narine",
+        "verified": {
+          "wiki": "Sunil Narine",
+          "date": "2026-12-15",
+          "key": "17o1h6s"
+        },
+        "views": 210002,
+        "tier": "single"
+      },
+      {
+        "name": "Kieron Pollard",
+        "wiki": "Kieron Pollard",
+        "verified": {
+          "wiki": "Kieron Pollard",
+          "date": "2026-12-15",
+          "key": "v4uthg"
+        },
+        "views": 115912,
+        "tier": "single"
+      },
+      {
+        "name": "Denesh Ramdin",
+        "wiki": "Denesh Ramdin",
+        "verified": {
+          "wiki": "Denesh Ramdin",
+          "date": "2026-12-15",
+          "key": "m4vuzo"
+        },
+        "views": 21088,
+        "tier": "four"
+      },
+      {
+        "name": "Ravi Rampaul",
+        "wiki": "Ravi Rampaul",
+        "verified": {
+          "wiki": "Ravi Rampaul",
+          "date": "2026-12-15",
+          "key": "1vxg1ns"
+        },
+        "views": 22591,
+        "tier": "four"
+      },
+      {
+        "name": "Andre Russell",
+        "wiki": "Andre Russell",
+        "verified": {
+          "wiki": "Andre Russell",
+          "date": "2026-12-15",
+          "key": "1904fl0"
+        },
+        "views": 98494,
+        "tier": "two"
+      },
+      {
+        "name": "Marlon Samuels",
+        "wiki": "Marlon Samuels",
+        "verified": {
+          "wiki": "Marlon Samuels",
+          "date": "2026-12-15",
+          "key": "x7ebvg"
+        },
+        "views": 34297,
+        "tier": "two"
+      },
+      {
+        "name": "Lendl Simmons",
+        "wiki": "Lendl Simmons",
+        "verified": {
+          "wiki": "Lendl Simmons",
+          "date": "2026-12-15",
+          "key": "oovbzq"
+        },
+        "views": 20778,
+        "tier": "four"
+      },
+      {
+        "name": "Dwayne Smith",
+        "wiki": "Dwayne Smith",
+        "verified": {
+          "wiki": "Dwayne Smith",
+          "date": "2026-12-15",
+          "key": "1jz0z1s"
+        },
+        "views": 17338,
+        "tier": "six"
+      }
+    ]
+  },
+  {
+    "id": "ind-t20-world-cup-squad-2014",
+    "prompt": "Name a player in India's 2014 men's T20 World Cup squad",
+    "category": "India T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "india"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_ICC_World_Twenty20_squads"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Doosra",
+    "answers": [
+      {
+        "name": "MS Dhoni",
+        "wiki": "MS Dhoni",
+        "verified": {
+          "wiki": "MS Dhoni",
+          "date": "2026-12-15",
+          "key": "1wfudoy"
+        },
+        "views": 1256871,
+        "tier": "single"
+      },
+      {
+        "name": "Virat Kohli",
+        "wiki": "Virat Kohli",
+        "verified": {
+          "wiki": "Virat Kohli",
+          "date": "2026-12-15",
+          "key": "itt928"
+        },
+        "views": 3396194,
+        "tier": "single"
+      },
+      {
+        "name": "Varun Aaron",
+        "wiki": "Varun Aaron",
+        "verified": {
+          "wiki": "Varun Aaron",
+          "date": "2026-12-15",
+          "key": "o2itco"
+        },
+        "views": 81660,
+        "tier": "six"
+      },
+      {
+        "name": "Ravichandran Ashwin",
+        "wiki": "Ravichandran Ashwin",
+        "verified": {
+          "wiki": "Ravichandran Ashwin",
+          "date": "2026-12-15",
+          "key": "f30ras"
+        },
+        "views": 228075,
+        "tier": "four"
+      },
+      {
+        "name": "Stuart Binny",
+        "wiki": "Stuart Binny",
+        "verified": {
+          "wiki": "Stuart Binny",
+          "date": "2026-12-15",
+          "key": "1vrvdsm"
+        },
+        "views": 116901,
+        "tier": "six"
+      },
+      {
+        "name": "Shikhar Dhawan",
+        "wiki": "Shikhar Dhawan",
+        "verified": {
+          "wiki": "Shikhar Dhawan",
+          "date": "2026-12-15",
+          "key": "180jnbm"
+        },
+        "views": 347160,
+        "tier": "two"
+      },
+      {
+        "name": "Ravindra Jadeja",
+        "wiki": "Ravindra Jadeja",
+        "verified": {
+          "wiki": "Ravindra Jadeja",
+          "date": "2026-12-15",
+          "key": "110yv9y"
+        },
+        "views": 552124,
+        "tier": "two"
+      },
+      {
+        "name": "Bhuvneshwar Kumar",
+        "wiki": "Bhuvneshwar Kumar",
+        "verified": {
+          "wiki": "Bhuvneshwar Kumar",
+          "date": "2026-12-15",
+          "key": "9jxkw0"
+        },
+        "views": 408543,
+        "tier": "two"
+      },
+      {
+        "name": "Amit Mishra",
+        "wiki": "Amit Mishra",
+        "verified": {
+          "wiki": "Amit Mishra",
+          "date": "2026-12-15",
+          "key": "2n5y78"
+        },
+        "views": 46851,
+        "tier": "six"
+      },
+      {
+        "name": "Mohammed Shami",
+        "wiki": "Mohammed Shami",
+        "verified": {
+          "wiki": "Mohammed Shami",
+          "date": "2026-12-15",
+          "key": "gcz3s2"
+        },
+        "views": 288476,
+        "tier": "four"
+      },
+      {
+        "name": "Ajinkya Rahane",
+        "wiki": "Ajinkya Rahane",
+        "verified": {
+          "wiki": "Ajinkya Rahane",
+          "date": "2026-12-15",
+          "key": "ryhu1y"
+        },
+        "views": 278386,
+        "tier": "four"
+      },
+      {
+        "name": "Suresh Raina",
+        "wiki": "Suresh Raina",
+        "verified": {
+          "wiki": "Suresh Raina",
+          "date": "2026-12-15",
+          "key": "12jz14a"
+        },
+        "views": 202746,
+        "tier": "four"
+      },
+      {
+        "name": "Mohit Sharma",
+        "wiki": "Mohit Sharma",
+        "verified": {
+          "wiki": "Mohit Sharma",
+          "date": "2026-12-15",
+          "key": "pt1hkm"
+        },
+        "views": 46682,
+        "tier": "ootg"
+      },
+      {
+        "name": "Rohit Sharma",
+        "wiki": "Rohit Sharma",
+        "verified": {
+          "wiki": "Rohit Sharma",
+          "date": "2026-12-15",
+          "key": "7ck7tm"
+        },
+        "views": 1247259,
+        "tier": "single"
+      },
+      {
+        "name": "Yuvraj Singh",
+        "wiki": "Yuvraj Singh",
+        "verified": {
+          "wiki": "Yuvraj Singh",
+          "date": "2026-12-15",
+          "key": "mzh576"
+        },
+        "views": 481124,
+        "tier": "two"
+      }
+    ]
+  },
+  {
+    "id": "sl-t20-world-cup-squad-2014",
+    "prompt": "Name a player in Sri Lanka's 2014 men's T20 World Cup squad",
+    "category": "Sri Lanka T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "sri-lanka"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_ICC_World_Twenty20_squads"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Slower ball",
+    "answers": [
+      {
+        "name": "Dinesh Chandimal",
+        "wiki": "Dinesh Chandimal",
+        "verified": {
+          "wiki": "Dinesh Chandimal",
+          "date": "2026-12-15",
+          "key": "1ulceaa"
+        },
+        "views": 52899,
+        "tier": "two"
+      },
+      {
+        "name": "Lasith Malinga",
+        "wiki": "Lasith Malinga",
+        "verified": {
+          "wiki": "Lasith Malinga",
+          "date": "2026-12-15",
+          "key": "kpv0r2"
+        },
+        "views": 159720,
+        "tier": "single"
+      },
+      {
+        "name": "Tillakaratne Dilshan",
+        "wiki": "Tillakaratne Dilshan",
+        "verified": {
+          "wiki": "Tillakaratne Dilshan",
+          "date": "2026-12-15",
+          "key": "4qn4s2"
+        },
+        "views": 87103,
+        "tier": "two"
+      },
+      {
+        "name": "Rangana Herath",
+        "wiki": "Rangana Herath",
+        "verified": {
+          "wiki": "Rangana Herath",
+          "date": "2026-12-15",
+          "key": "1egupvi"
+        },
+        "views": 33688,
+        "tier": "four"
+      },
+      {
+        "name": "Mahela Jayawardene",
+        "wiki": "Mahela Jayawardene",
+        "verified": {
+          "wiki": "Mahela Jayawardene",
+          "date": "2026-12-15",
+          "key": "1uzwb36"
+        },
+        "views": 110336,
+        "tier": "single"
+      },
+      {
+        "name": "Nuwan Kulasekara",
+        "wiki": "Nuwan Kulasekara",
+        "verified": {
+          "wiki": "Nuwan Kulasekara",
+          "date": "2026-12-15",
+          "key": "1xls4oe"
+        },
+        "views": 21439,
+        "tier": "four"
+      },
+      {
+        "name": "Suranga Lakmal",
+        "wiki": "Suranga Lakmal",
+        "verified": {
+          "wiki": "Suranga Lakmal",
+          "date": "2026-12-15",
+          "key": "pabxw2"
+        },
+        "views": 9640,
+        "tier": "six"
+      },
+      {
+        "name": "Angelo Mathews",
+        "wiki": "Angelo Mathews",
+        "verified": {
+          "wiki": "Angelo Mathews",
+          "date": "2026-12-15",
+          "key": "3smip6"
+        },
+        "views": 47939,
+        "tier": "two"
+      },
+      {
+        "name": "Ajantha Mendis",
+        "wiki": "Ajantha Mendis",
+        "verified": {
+          "wiki": "Ajantha Mendis",
+          "date": "2026-12-15",
+          "key": "c1h8xy"
+        },
+        "views": 50460,
+        "tier": "two"
+      },
+      {
+        "name": "Kusal Perera",
+        "wiki": "Kusal Perera",
+        "verified": {
+          "wiki": "Kusal Perera",
+          "date": "2026-12-15",
+          "key": "v8rs1a"
+        },
+        "views": 26852,
+        "tier": "four"
+      },
+      {
+        "name": "Thisara Perera",
+        "wiki": "Thisara Perera",
+        "verified": {
+          "wiki": "Thisara Perera",
+          "date": "2026-12-15",
+          "key": "pfuiua"
+        },
+        "views": 21662,
+        "tier": "four"
+      },
+      {
+        "name": "Seekkuge Prasanna",
+        "wiki": "Seekkuge Prasanna",
+        "verified": {
+          "wiki": "Seekkuge Prasanna",
+          "date": "2026-12-15",
+          "key": "r4dx2q"
+        },
+        "views": 2065,
+        "tier": "ootg"
+      },
+      {
+        "name": "Kumar Sangakkara",
+        "wiki": "Kumar Sangakkara",
+        "verified": {
+          "wiki": "Kumar Sangakkara",
+          "date": "2026-12-15",
+          "key": "1buhq0a"
+        },
+        "views": 238897,
+        "tier": "single"
+      },
+      {
+        "name": "Sachithra Senanayake",
+        "wiki": "Sachithra Senanayake",
+        "verified": {
+          "wiki": "Sachithra Senanayake",
+          "date": "2026-12-15",
+          "key": "rnta0q"
+        },
+        "views": 3697,
+        "tier": "six"
+      },
+      {
+        "name": "Lahiru Thirimanne",
+        "wiki": "Lahiru Thirimanne",
+        "verified": {
+          "wiki": "Lahiru Thirimanne",
+          "date": "2026-12-15",
+          "key": "i724he"
+        },
+        "views": 9262,
+        "tier": "six"
+      }
+    ]
+  },
+  {
+    "id": "sa-t20-world-cup-squad-2014",
+    "prompt": "Name a player in South Africa's 2014 men's T20 World Cup squad",
+    "category": "South Africa T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "south-africa"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_ICC_World_Twenty20_squads"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Flipper",
+    "answers": [
+      {
+        "name": "Faf du Plessis",
+        "wiki": "Faf du Plessis",
+        "verified": {
+          "wiki": "Faf du Plessis",
+          "date": "2026-12-15",
+          "key": "kyiam"
+        },
+        "views": 124938,
+        "tier": "two"
+      },
+      {
+        "name": "Hashim Amla",
+        "wiki": "Hashim Amla",
+        "verified": {
+          "wiki": "Hashim Amla",
+          "date": "2026-12-15",
+          "key": "1yfeijo"
+        },
+        "views": 121184,
+        "tier": "two"
+      },
+      {
+        "name": "Farhaan Behardien",
+        "wiki": "Farhaan Behardien",
+        "verified": {
+          "wiki": "Farhaan Behardien",
+          "date": "2026-12-15",
+          "key": "ofzrrw"
+        },
+        "views": 5478,
+        "tier": "six"
+      },
+      {
+        "name": "Quinton de Kock",
+        "wiki": "Quinton de Kock",
+        "verified": {
+          "wiki": "Quinton de Kock",
+          "date": "2026-12-15",
+          "key": "yezxrg"
+        },
+        "views": 207207,
+        "tier": "single"
+      },
+      {
+        "name": "AB de Villiers",
+        "wiki": "AB de Villiers",
+        "verified": {
+          "wiki": "AB de Villiers",
+          "date": "2026-12-15",
+          "key": "x4agwy"
+        },
+        "views": 253377,
+        "tier": "single"
+      },
+      {
+        "name": "JP Duminy",
+        "wiki": "JP Duminy",
+        "verified": {
+          "wiki": "JP Duminy",
+          "date": "2026-12-15",
+          "key": "1cgxbfq"
+        },
+        "views": 38438,
+        "tier": "four"
+      },
+      {
+        "name": "Beuran Hendricks",
+        "wiki": "Beuran Hendricks",
+        "verified": {
+          "wiki": "Beuran Hendricks",
+          "date": "2026-12-15",
+          "key": "erez4a"
+        },
+        "views": 3799,
+        "tier": "six"
+      },
+      {
+        "name": "Imran Tahir",
+        "wiki": "Imran Tahir",
+        "verified": {
+          "wiki": "Imran Tahir",
+          "date": "2026-12-15",
+          "key": "7hmjuo"
+        },
+        "views": 73176,
+        "tier": "four"
+      },
+      {
+        "name": "David Miller",
+        "wiki": "David Miller (South African cricketer)",
+        "verified": {
+          "wiki": "David Miller (South African cricketer)",
+          "date": "2026-12-15",
+          "key": "xpyeaq"
+        },
+        "views": 177158,
+        "tier": "single"
+      },
+      {
+        "name": "Albie Morkel",
+        "wiki": "Albie Morkel",
+        "verified": {
+          "wiki": "Albie Morkel",
+          "date": "2026-12-15",
+          "key": "r3r1y"
+        },
+        "views": 55371,
+        "tier": "four"
+      },
+      {
+        "name": "Morné Morkel",
+        "wiki": "Morné Morkel",
+        "verified": {
+          "wiki": "Morné Morkel",
+          "date": "2026-12-15",
+          "key": "1dd1tq"
+        },
+        "views": 104922,
+        "tier": "two"
+      },
+      {
+        "name": "Wayne Parnell",
+        "wiki": "Wayne Parnell",
+        "verified": {
+          "wiki": "Wayne Parnell",
+          "date": "2026-12-15",
+          "key": "h7mqwi"
+        },
+        "views": 30896,
+        "tier": "four"
+      },
+      {
+        "name": "Aaron Phangiso",
+        "wiki": "Aaron Phangiso",
+        "verified": {
+          "wiki": "Aaron Phangiso",
+          "date": "2026-12-15",
+          "key": "q1vhta"
+        },
+        "views": 2236,
+        "tier": "ootg"
+      },
+      {
+        "name": "Dale Steyn",
+        "wiki": "Dale Steyn",
+        "verified": {
+          "wiki": "Dale Steyn",
+          "date": "2026-12-15",
+          "key": "1jgafua"
+        },
+        "views": 156800,
+        "tier": "two"
+      },
+      {
+        "name": "Lonwabo Tsotsobe",
+        "wiki": "Lonwabo Tsotsobe",
+        "verified": {
+          "wiki": "Lonwabo Tsotsobe",
+          "date": "2026-12-15",
+          "key": "1drrqr6"
+        },
+        "views": 9444,
+        "tier": "six"
+      }
+    ]
+  },
+  {
+    "id": "wi-t20-world-cup-squad-2016",
+    "prompt": "Name a player in West Indies' 2016 men's T20 World Cup squad",
+    "category": "West Indies T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "west-indies"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_ICC_World_Twenty20_squads"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Flipper",
+    "answers": [
+      {
+        "name": "Daren Sammy",
+        "wiki": "Daren Sammy",
+        "verified": {
+          "wiki": "Daren Sammy",
+          "date": "2026-12-15",
+          "key": "ye3zyy"
+        },
+        "views": 95731,
+        "tier": "single"
+      },
+      {
+        "name": "Jason Holder",
+        "wiki": "Jason Holder",
+        "verified": {
+          "wiki": "Jason Holder",
+          "date": "2026-12-15",
+          "key": "xgm7cg"
+        },
+        "views": 157415,
+        "tier": "single"
+      },
+      {
+        "name": "Chris Gayle",
+        "wiki": "Chris Gayle",
+        "verified": {
+          "wiki": "Chris Gayle",
+          "date": "2026-12-15",
+          "key": "9ostja"
+        },
+        "views": 289548,
+        "tier": "single"
+      },
+      {
+        "name": "Samuel Badree",
+        "wiki": "Samuel Badree",
+        "verified": {
+          "wiki": "Samuel Badree",
+          "date": "2026-12-15",
+          "key": "1cb31k"
+        },
+        "views": 15013,
+        "tier": "four"
+      },
+      {
+        "name": "Sulieman Benn",
+        "wiki": "Sulieman Benn",
+        "verified": {
+          "wiki": "Sulieman Benn",
+          "date": "2026-12-15",
+          "key": "1ufzdpe"
+        },
+        "views": 9382,
+        "tier": "six"
+      },
+      {
+        "name": "Carlos Brathwaite",
+        "wiki": "Carlos Brathwaite",
+        "verified": {
+          "wiki": "Carlos Brathwaite",
+          "date": "2026-12-15",
+          "key": "1ro8poi"
+        },
+        "views": 64758,
+        "tier": "two"
+      },
+      {
+        "name": "Dwayne Bravo",
+        "wiki": "Dwayne Bravo",
+        "verified": {
+          "wiki": "Dwayne Bravo",
+          "date": "2026-12-15",
+          "key": "j3jgcg"
+        },
+        "views": 92259,
+        "tier": "two"
+      },
+      {
+        "name": "Johnson Charles",
+        "wiki": "Johnson Charles",
+        "verified": {
+          "wiki": "Johnson Charles",
+          "date": "2026-12-15",
+          "key": "vzaxge"
+        },
+        "views": 17392,
+        "tier": "four"
+      },
+      {
+        "name": "Evin Lewis",
+        "wiki": "Evin Lewis",
+        "verified": {
+          "wiki": "Evin Lewis",
+          "date": "2026-12-15",
+          "key": "d2o6mw"
+        },
+        "views": 16210,
+        "tier": "four"
+      },
+      {
+        "name": "Ashley Nurse",
+        "wiki": "Ashley Nurse",
+        "verified": {
+          "wiki": "Ashley Nurse",
+          "date": "2026-12-15",
+          "key": "1ifinqo"
+        },
+        "views": 3537,
+        "tier": "ootg"
+      },
+      {
+        "name": "Denesh Ramdin",
+        "wiki": "Denesh Ramdin",
+        "verified": {
+          "wiki": "Denesh Ramdin",
+          "date": "2026-12-15",
+          "key": "takaq0"
+        },
+        "views": 21088,
+        "tier": "two"
+      },
+      {
+        "name": "Andre Russell",
+        "wiki": "Andre Russell",
+        "verified": {
+          "wiki": "Andre Russell",
+          "date": "2026-12-15",
+          "key": "15n59qg"
+        },
+        "views": 98494,
+        "tier": "single"
+      },
+      {
+        "name": "Marlon Samuels",
+        "wiki": "Marlon Samuels",
+        "verified": {
+          "wiki": "Marlon Samuels",
+          "date": "2026-12-15",
+          "key": "6d3yyo"
+        },
+        "views": 34297,
+        "tier": "two"
+      },
+      {
+        "name": "Lendl Simmons",
+        "wiki": "Lendl Simmons",
+        "verified": {
+          "wiki": "Lendl Simmons",
+          "date": "2026-12-15",
+          "key": "1mk6gtm"
+        },
+        "views": 20778,
+        "tier": "four"
+      },
+      {
+        "name": "Jerome Taylor",
+        "wiki": "Jerome Taylor",
+        "verified": {
+          "wiki": "Jerome Taylor",
+          "date": "2026-12-15",
+          "key": "1x0trdy"
+        },
+        "views": 10369,
+        "tier": "six"
+      },
+      {
+        "name": "Andre Fletcher",
+        "wiki": "Andre Fletcher",
+        "verified": {
+          "wiki": "Andre Fletcher",
+          "date": "2026-12-15",
+          "key": "12deqso"
+        },
+        "views": 14315,
+        "tier": "six"
+      }
+    ]
+  },
+  {
+    "id": "sl-t20-world-cup-squad-2016",
+    "prompt": "Name a player in Sri Lanka's 2016 men's T20 World Cup squad",
+    "category": "Sri Lanka T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "sri-lanka"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_ICC_World_Twenty20_squads"
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Slower ball",
+    "answers": [
+      {
+        "name": "Angelo Mathews",
+        "wiki": "Angelo Mathews",
+        "verified": {
+          "wiki": "Angelo Mathews",
+          "date": "2026-12-15",
+          "key": "13mgp34"
+        },
+        "views": 47939,
+        "tier": "two"
+      },
+      {
+        "name": "Dinesh Chandimal",
+        "wiki": "Dinesh Chandimal",
+        "verified": {
+          "wiki": "Dinesh Chandimal",
+          "date": "2026-12-15",
+          "key": "1t6y348"
+        },
+        "views": 52899,
+        "tier": "single"
+      },
+      {
+        "name": "Dushmantha Chameera",
+        "wiki": "Dushmantha Chameera",
+        "verified": {
+          "wiki": "Dushmantha Chameera",
+          "date": "2026-12-15",
+          "key": "1xkvw9a"
+        },
+        "views": 23658,
+        "tier": "two"
+      },
+      {
+        "name": "Tillakaratne Dilshan",
+        "wiki": "Tillakaratne Dilshan",
+        "verified": {
+          "wiki": "Tillakaratne Dilshan",
+          "date": "2026-12-15",
+          "key": "9lrmjs"
+        },
+        "views": 87103,
+        "tier": "single"
+      },
+      {
+        "name": "Rangana Herath",
+        "wiki": "Rangana Herath",
+        "verified": {
+          "wiki": "Rangana Herath",
+          "date": "2026-12-15",
+          "key": "198pap0"
+        },
+        "views": 33688,
+        "tier": "two"
+      },
+      {
+        "name": "Shehan Jayasuriya",
+        "wiki": "Shehan Jayasuriya",
+        "verified": {
+          "wiki": "Shehan Jayasuriya",
+          "date": "2026-12-15",
+          "key": "1i15kla"
+        },
+        "views": 43075,
+        "tier": "two"
+      },
+      {
+        "name": "Chamara Kapugedera",
+        "wiki": "Chamara Kapugedera",
+        "verified": {
+          "wiki": "Chamara Kapugedera",
+          "date": "2026-12-15",
+          "key": "18iwk2k"
+        },
+        "views": 6386,
+        "tier": "six"
+      },
+      {
+        "name": "Nuwan Kulasekara",
+        "wiki": "Nuwan Kulasekara",
+        "verified": {
+          "wiki": "Nuwan Kulasekara",
+          "date": "2026-12-15",
+          "key": "1coqnkk"
+        },
+        "views": 21439,
+        "tier": "four"
+      },
+      {
+        "name": "Suranga Lakmal",
+        "wiki": "Suranga Lakmal",
+        "verified": {
+          "wiki": "Suranga Lakmal",
+          "date": "2026-12-15",
+          "key": "nvxmq0"
+        },
+        "views": 9640,
+        "tier": "four"
+      },
+      {
+        "name": "Thisara Perera",
+        "wiki": "Thisara Perera",
+        "verified": {
+          "wiki": "Thisara Perera",
+          "date": "2026-12-15",
+          "key": "zrjrvc"
+        },
+        "views": 21662,
+        "tier": "four"
+      },
+      {
+        "name": "Sachithra Senanayake",
+        "wiki": "Sachithra Senanayake",
+        "verified": {
+          "wiki": "Sachithra Senanayake",
+          "date": "2026-12-15",
+          "key": "5n5zps"
+        },
+        "views": 3697,
+        "tier": "six"
+      },
+      {
+        "name": "Dasun Shanaka",
+        "wiki": "Dasun Shanaka",
+        "verified": {
+          "wiki": "Dasun Shanaka",
+          "date": "2026-12-15",
+          "key": "18gymio"
+        },
+        "views": 90336,
+        "tier": "single"
+      },
+      {
+        "name": "Milinda Siriwardana",
+        "wiki": "Milinda Siriwardana",
+        "verified": {
+          "wiki": "Milinda Siriwardana",
+          "date": "2026-12-15",
+          "key": "1q9h3cq"
+        },
+        "views": 1469,
+        "tier": "ootg"
+      },
+      {
+        "name": "Lahiru Thirimanne",
+        "wiki": "Lahiru Thirimanne",
+        "verified": {
+          "wiki": "Lahiru Thirimanne",
+          "date": "2026-12-15",
+          "key": "l61eso"
+        },
+        "views": 9262,
+        "tier": "four"
+      },
+      {
+        "name": "Jeffrey Vandersay",
+        "wiki": "Jeffrey Vandersay",
+        "verified": {
+          "wiki": "Jeffrey Vandersay",
+          "date": "2026-12-15",
+          "key": "rogh80"
+        },
+        "views": 6207,
+        "tier": "six"
+      },
+      {
+        "name": "Lasith Malinga",
+        "wiki": "Lasith Malinga",
+        "verified": {
+          "wiki": "Lasith Malinga",
+          "date": "2026-12-15",
+          "key": "1aajws4"
+        },
+        "views": 159720,
+        "tier": "single"
+      }
+    ]
+  },
+  {
+    "id": "aus-t20-world-cup-squad-2021",
+    "prompt": "Name a player in Australia's 2021 men's T20 World Cup squad",
+    "category": "Australia T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "australia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_ICC_Men%27s_T20_World_Cup_squads"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Knuckle ball",
+    "answers": [
+      {
+        "name": "Aaron Finch",
+        "wiki": "Aaron Finch",
+        "verified": {
+          "wiki": "Aaron Finch",
+          "date": "2026-12-15",
+          "key": "3w9tou"
+        },
+        "views": 79070,
+        "tier": "four"
+      },
+      {
+        "name": "Pat Cummins",
+        "wiki": "Pat Cummins",
+        "verified": {
+          "wiki": "Pat Cummins",
+          "date": "2026-12-15",
+          "key": "ckjn8a"
+        },
+        "views": 354518,
+        "tier": "single"
+      },
+      {
+        "name": "Ashton Agar",
+        "wiki": "Ashton Agar",
+        "verified": {
+          "wiki": "Ashton Agar",
+          "date": "2026-12-15",
+          "key": "13ermnc"
+        },
+        "views": 41854,
+        "tier": "six"
+      },
+      {
+        "name": "Josh Hazlewood",
+        "wiki": "Josh Hazlewood",
+        "verified": {
+          "wiki": "Josh Hazlewood",
+          "date": "2026-12-15",
+          "key": "qapdjs"
+        },
+        "views": 204229,
+        "tier": "two"
+      },
+      {
+        "name": "Josh Inglis",
+        "wiki": "Josh Inglis",
+        "verified": {
+          "wiki": "Josh Inglis",
+          "date": "2026-12-15",
+          "key": "zolvs0"
+        },
+        "views": 171086,
+        "tier": "four"
+      },
+      {
+        "name": "Mitchell Marsh",
+        "wiki": "Mitchell Marsh",
+        "verified": {
+          "wiki": "Mitchell Marsh",
+          "date": "2026-12-15",
+          "key": "1235les"
+        },
+        "views": 208253,
+        "tier": "two"
+      },
+      {
+        "name": "Glenn Maxwell",
+        "wiki": "Glenn Maxwell",
+        "verified": {
+          "wiki": "Glenn Maxwell",
+          "date": "2026-12-15",
+          "key": "3k591c"
+        },
+        "views": 206897,
+        "tier": "two"
+      },
+      {
+        "name": "Kane Richardson",
+        "wiki": "Kane Richardson",
+        "verified": {
+          "wiki": "Kane Richardson",
+          "date": "2026-12-15",
+          "key": "1ivkvms"
+        },
+        "views": 21513,
+        "tier": "six"
+      },
+      {
+        "name": "Steve Smith",
+        "wiki": "Steve Smith (cricketer)",
+        "verified": {
+          "wiki": "Steve Smith (cricketer)",
+          "date": "2026-12-15",
+          "key": "17z8tdb"
+        },
+        "views": 619131,
+        "tier": "single"
+      },
+      {
+        "name": "Mitchell Starc",
+        "wiki": "Mitchell Starc",
+        "verified": {
+          "wiki": "Mitchell Starc",
+          "date": "2026-12-15",
+          "key": "k9qsh8"
+        },
+        "views": 645734,
+        "tier": "single"
+      },
+      {
+        "name": "Marcus Stoinis",
+        "wiki": "Marcus Stoinis",
+        "verified": {
+          "wiki": "Marcus Stoinis",
+          "date": "2026-12-15",
+          "key": "1f7zcqk"
+        },
+        "views": 112282,
+        "tier": "four"
+      },
+      {
+        "name": "Mitchell Swepson",
+        "wiki": "Mitchell Swepson",
+        "verified": {
+          "wiki": "Mitchell Swepson",
+          "date": "2026-12-15",
+          "key": "p6qvyg"
+        },
+        "views": 15002,
+        "tier": "ootg"
+      },
+      {
+        "name": "Matthew Wade",
+        "wiki": "Matthew Wade",
+        "verified": {
+          "wiki": "Matthew Wade",
+          "date": "2026-12-15",
+          "key": "bba1nc"
+        },
+        "views": 55284,
+        "tier": "six"
+      },
+      {
+        "name": "David Warner",
+        "wiki": "David Warner (cricketer)",
+        "verified": {
+          "wiki": "David Warner (cricketer)",
+          "date": "2026-12-15",
+          "key": "xmms6b"
+        },
+        "views": 240165,
+        "tier": "two"
+      },
+      {
+        "name": "Adam Zampa",
+        "wiki": "Adam Zampa",
+        "verified": {
+          "wiki": "Adam Zampa",
+          "date": "2026-12-15",
+          "key": "1y6n7io"
+        },
+        "views": 89444,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "nz-t20-world-cup-squad-2021",
+    "prompt": "Name a player in New Zealand's 2021 men's T20 World Cup squad",
+    "category": "New Zealand T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "new-zealand"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_ICC_Men%27s_T20_World_Cup_squads"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Yorker",
+    "answers": [
+      {
+        "name": "Kane Williamson",
+        "wiki": "Kane Williamson",
+        "verified": {
+          "wiki": "Kane Williamson",
+          "date": "2026-12-15",
+          "key": "pm2qjk"
+        },
+        "views": 344027,
+        "tier": "single"
+      },
+      {
+        "name": "Tim Southee",
+        "wiki": "Tim Southee",
+        "verified": {
+          "wiki": "Tim Southee",
+          "date": "2026-12-15",
+          "key": "mmz7fu"
+        },
+        "views": 74727,
+        "tier": "four"
+      },
+      {
+        "name": "Todd Astle",
+        "wiki": "Todd Astle",
+        "verified": {
+          "wiki": "Todd Astle",
+          "date": "2026-12-15",
+          "key": "1aew394"
+        },
+        "views": 5983,
+        "tier": "ootg"
+      },
+      {
+        "name": "Trent Boult",
+        "wiki": "Trent Boult",
+        "verified": {
+          "wiki": "Trent Boult",
+          "date": "2026-12-15",
+          "key": "rzldb6"
+        },
+        "views": 101635,
+        "tier": "four"
+      },
+      {
+        "name": "Mark Chapman",
+        "wiki": "Mark Chapman (cricketer)",
+        "verified": {
+          "wiki": "Mark Chapman (cricketer)",
+          "date": "2026-12-15",
+          "key": "1ycp9if"
+        },
+        "views": 58956,
+        "tier": "six"
+      },
+      {
+        "name": "Martin Guptill",
+        "wiki": "Martin Guptill",
+        "verified": {
+          "wiki": "Martin Guptill",
+          "date": "2026-12-15",
+          "key": "1c3yvcw"
+        },
+        "views": 55852,
+        "tier": "six"
+      },
+      {
+        "name": "Kyle Jamieson",
+        "wiki": "Kyle Jamieson",
+        "verified": {
+          "wiki": "Kyle Jamieson",
+          "date": "2026-12-15",
+          "key": "q11ihq"
+        },
+        "views": 106538,
+        "tier": "two"
+      },
+      {
+        "name": "Adam Milne",
+        "wiki": "Adam Milne",
+        "verified": {
+          "wiki": "Adam Milne",
+          "date": "2026-12-15",
+          "key": "1bgfdow"
+        },
+        "views": 34736,
+        "tier": "six"
+      },
+      {
+        "name": "Daryl Mitchell",
+        "wiki": "Daryl Mitchell (New Zealand cricketer)",
+        "verified": {
+          "wiki": "Daryl Mitchell (New Zealand cricketer)",
+          "date": "2026-12-15",
+          "key": "1ihvk3m"
+        },
+        "views": 196384,
+        "tier": "single"
+      },
+      {
+        "name": "James Neesham",
+        "wiki": "James Neesham",
+        "verified": {
+          "wiki": "James Neesham",
+          "date": "2026-12-15",
+          "key": "wz43ci"
+        },
+        "views": 92246,
+        "tier": "four"
+      },
+      {
+        "name": "Glenn Phillips",
+        "wiki": "Glenn Phillips (cricketer)",
+        "verified": {
+          "wiki": "Glenn Phillips (cricketer)",
+          "date": "2026-12-15",
+          "key": "weroun"
+        },
+        "views": 196806,
+        "tier": "single"
+      },
+      {
+        "name": "Tim Seifert",
+        "wiki": "Tim Seifert",
+        "verified": {
+          "wiki": "Tim Seifert",
+          "date": "2026-12-15",
+          "key": "jpqpvk"
+        },
+        "views": 135450,
+        "tier": "two"
+      },
+      {
+        "name": "Mitchell Santner",
+        "wiki": "Mitchell Santner",
+        "verified": {
+          "wiki": "Mitchell Santner",
+          "date": "2026-12-15",
+          "key": "15ihxm0"
+        },
+        "views": 143213,
+        "tier": "single"
+      },
+      {
+        "name": "Ish Sodhi",
+        "wiki": "Ish Sodhi",
+        "verified": {
+          "wiki": "Ish Sodhi",
+          "date": "2026-12-15",
+          "key": "1huoydm"
+        },
+        "views": 135564,
+        "tier": "two"
+      },
+      {
+        "name": "Lockie Ferguson",
+        "wiki": "Lockie Ferguson",
+        "verified": {
+          "wiki": "Lockie Ferguson",
+          "date": "2026-12-15",
+          "key": "1uspok0"
+        },
+        "views": 67899,
+        "tier": "four"
+      },
+      {
+        "name": "Devon Conway",
+        "wiki": "Devon Conway",
+        "verified": {
+          "wiki": "Devon Conway",
+          "date": "2026-12-15",
+          "key": "1svzev4"
+        },
+        "views": 110973,
+        "tier": "two"
+      }
+    ]
+  },
+  {
+    "id": "pak-t20-world-cup-squad-2022",
+    "prompt": "Name a player in Pakistan's 2022 men's T20 World Cup squad",
+    "category": "Pakistan T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "pakistan"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_ICC_Men%27s_T20_World_Cup_squads"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Knuckle ball",
+    "answers": [
+      {
+        "name": "Babar Azam",
+        "wiki": "Babar Azam",
+        "verified": {
+          "wiki": "Babar Azam",
+          "date": "2026-12-15",
+          "key": "2903q5"
+        },
+        "views": 670693,
+        "tier": "single"
+      },
+      {
+        "name": "Shadab Khan",
+        "wiki": "Shadab Khan",
+        "verified": {
+          "wiki": "Shadab Khan",
+          "date": "2026-12-15",
+          "key": "mvzjwn"
+        },
+        "views": 134418,
+        "tier": "single"
+      },
+      {
+        "name": "Shaheen Afridi",
+        "wiki": "Shaheen Shah Afridi",
+        "verified": {
+          "wiki": "Shaheen Shah Afridi",
+          "date": "2026-12-15",
+          "key": "1v9vobh"
+        },
+        "views": 113838,
+        "tier": "single"
+      },
+      {
+        "name": "Iftikhar Ahmed",
+        "wiki": "Iftikhar Ahmed (cricketer)",
+        "verified": {
+          "wiki": "Iftikhar Ahmed (cricketer)",
+          "date": "2026-12-15",
+          "key": "e6t602"
+        },
+        "views": 24951,
+        "tier": "four"
+      },
+      {
+        "name": "Asif Ali",
+        "wiki": "Asif Ali (cricketer)",
+        "verified": {
+          "wiki": "Asif Ali (cricketer)",
+          "date": "2026-12-15",
+          "key": "rrhuoi"
+        },
+        "views": 5487,
+        "tier": "six"
+      },
+      {
+        "name": "Haider Ali",
+        "wiki": "Haider Ali (cricketer, born 2000)",
+        "verified": {
+          "wiki": "Haider Ali (cricketer, born 2000)",
+          "date": "2026-12-15",
+          "key": "3cgda7"
+        },
+        "views": 3344,
+        "tier": "ootg"
+      },
+      {
+        "name": "Mohammad Haris",
+        "wiki": "Mohammad Haris",
+        "verified": {
+          "wiki": "Mohammad Haris",
+          "date": "2026-12-15",
+          "key": "1w1mp9"
+        },
+        "views": 12106,
+        "tier": "six"
+      },
+      {
+        "name": "Mohammad Hasnain",
+        "wiki": "Mohammad Hasnain",
+        "verified": {
+          "wiki": "Mohammad Hasnain",
+          "date": "2026-12-15",
+          "key": "7uck0t"
+        },
+        "views": 13690,
+        "tier": "four"
+      },
+      {
+        "name": "Shan Masood",
+        "wiki": "Shan Masood",
+        "verified": {
+          "wiki": "Shan Masood",
+          "date": "2026-12-15",
+          "key": "r7mgz7"
+        },
+        "views": 80191,
+        "tier": "two"
+      },
+      {
+        "name": "Mohammad Nawaz",
+        "wiki": "Mohammad Nawaz (cricketer)",
+        "verified": {
+          "wiki": "Mohammad Nawaz (cricketer)",
+          "date": "2026-12-15",
+          "key": "9j3cpq"
+        },
+        "views": 38649,
+        "tier": "four"
+      },
+      {
+        "name": "Haris Rauf",
+        "wiki": "Haris Rauf",
+        "verified": {
+          "wiki": "Haris Rauf",
+          "date": "2026-12-15",
+          "key": "jftqh1"
+        },
+        "views": 68249,
+        "tier": "two"
+      },
+      {
+        "name": "Mohammad Rizwan",
+        "wiki": "Mohammad Rizwan",
+        "verified": {
+          "wiki": "Mohammad Rizwan",
+          "date": "2026-12-15",
+          "key": "2d9t07"
+        },
+        "views": 128271,
+        "tier": "single"
+      },
+      {
+        "name": "Khushdil Shah",
+        "wiki": "Khushdil Shah",
+        "verified": {
+          "wiki": "Khushdil Shah",
+          "date": "2026-12-15",
+          "key": "1usjuhp"
+        },
+        "views": 8888,
+        "tier": "six"
+      },
+      {
+        "name": "Naseem Shah",
+        "wiki": "Naseem Shah",
+        "verified": {
+          "wiki": "Naseem Shah",
+          "date": "2026-12-15",
+          "key": "15jobxn"
+        },
+        "views": 75433,
+        "tier": "two"
+      },
+      {
+        "name": "Mohammad Wasim",
+        "wiki": "Mohammad Wasim Jr.",
+        "verified": {
+          "wiki": "Mohammad Wasim Jr.",
+          "date": "2026-12-15",
+          "key": "2obt6z"
+        },
+        "views": 25953,
+        "tier": "four"
+      },
+      {
+        "name": "Fakhar Zaman",
+        "wiki": "Fakhar Zaman (cricketer)",
+        "verified": {
+          "wiki": "Fakhar Zaman (cricketer)",
+          "date": "2026-12-15",
+          "key": "1357202"
+        },
+        "views": 99085,
+        "tier": "two"
+      }
+    ]
+  },
+  {
+    "id": "eng-t20-world-cup-squad-2022",
+    "prompt": "Name a player in England's 2022 men's T20 World Cup squad",
+    "category": "England T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_ICC_Men%27s_T20_World_Cup_squads"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Reverse swing",
+    "answers": [
+      {
+        "name": "Jos Buttler",
+        "wiki": "Jos Buttler",
+        "verified": {
+          "wiki": "Jos Buttler",
+          "date": "2026-12-15",
+          "key": "1uxsrt9"
+        },
+        "views": 273064,
+        "tier": "single"
+      },
+      {
+        "name": "Moeen Ali",
+        "wiki": "Moeen Ali",
+        "verified": {
+          "wiki": "Moeen Ali",
+          "date": "2026-12-15",
+          "key": "h3legd"
+        },
+        "views": 141630,
+        "tier": "two"
+      },
+      {
+        "name": "Harry Brook",
+        "wiki": "Harry Brook",
+        "verified": {
+          "wiki": "Harry Brook",
+          "date": "2026-12-15",
+          "key": "1pj0zaf"
+        },
+        "views": 429768,
+        "tier": "single"
+      },
+      {
+        "name": "Sam Curran",
+        "wiki": "Sam Curran",
+        "verified": {
+          "wiki": "Sam Curran",
+          "date": "2026-12-15",
+          "key": "8mhug1"
+        },
+        "views": 241150,
+        "tier": "single"
+      },
+      {
+        "name": "Alex Hales",
+        "wiki": "Alex Hales",
+        "verified": {
+          "wiki": "Alex Hales",
+          "date": "2026-12-15",
+          "key": "132ifct"
+        },
+        "views": 65737,
+        "tier": "four"
+      },
+      {
+        "name": "Chris Jordan",
+        "wiki": "Chris Jordan (cricketer)",
+        "verified": {
+          "wiki": "Chris Jordan (cricketer)",
+          "date": "2026-12-15",
+          "key": "13tj4tm"
+        },
+        "views": 46156,
+        "tier": "six"
+      },
+      {
+        "name": "Liam Livingstone",
+        "wiki": "Liam Livingstone",
+        "verified": {
+          "wiki": "Liam Livingstone",
+          "date": "2026-12-15",
+          "key": "ye22nd"
+        },
+        "views": 80988,
+        "tier": "four"
+      },
+      {
+        "name": "Dawid Malan",
+        "wiki": "Dawid Malan",
+        "verified": {
+          "wiki": "Dawid Malan",
+          "date": "2026-12-15",
+          "key": "1q8z011"
+        },
+        "views": 61512,
+        "tier": "four"
+      },
+      {
+        "name": "Tymal Mills",
+        "wiki": "Tymal Mills",
+        "verified": {
+          "wiki": "Tymal Mills",
+          "date": "2026-12-15",
+          "key": "1fe2px9"
+        },
+        "views": 29541,
+        "tier": "six"
+      },
+      {
+        "name": "Adil Rashid",
+        "wiki": "Adil Rashid",
+        "verified": {
+          "wiki": "Adil Rashid",
+          "date": "2026-12-15",
+          "key": "3jfk2v"
+        },
+        "views": 186865,
+        "tier": "two"
+      },
+      {
+        "name": "Phil Salt",
+        "wiki": "Phil Salt",
+        "verified": {
+          "wiki": "Phil Salt",
+          "date": "2026-12-15",
+          "key": "53qgxv"
+        },
+        "views": 147063,
+        "tier": "two"
+      },
+      {
+        "name": "Ben Stokes",
+        "wiki": "Ben Stokes",
+        "verified": {
+          "wiki": "Ben Stokes",
+          "date": "2026-12-15",
+          "key": "12rxwph"
+        },
+        "views": 820241,
+        "tier": "single"
+      },
+      {
+        "name": "David Willey",
+        "wiki": "David Willey (cricketer)",
+        "verified": {
+          "wiki": "David Willey (cricketer)",
+          "date": "2026-12-15",
+          "key": "1qcymgm"
+        },
+        "views": 39955,
+        "tier": "six"
+      },
+      {
+        "name": "Chris Woakes",
+        "wiki": "Chris Woakes",
+        "verified": {
+          "wiki": "Chris Woakes",
+          "date": "2026-12-15",
+          "key": "8fccd1"
+        },
+        "views": 70893,
+        "tier": "four"
+      },
+      {
+        "name": "Mark Wood",
+        "wiki": "Mark Wood (cricketer)",
+        "verified": {
+          "wiki": "Mark Wood (cricketer)",
+          "date": "2026-12-15",
+          "key": "1b190uu"
+        },
+        "views": 135562,
+        "tier": "two"
+      },
+      {
+        "name": "Reece Topley",
+        "wiki": "Reece Topley",
+        "verified": {
+          "wiki": "Reece Topley",
+          "date": "2026-12-15",
+          "key": "td5w4h"
+        },
+        "views": 28307,
+        "tier": "ootg"
+      }
+    ]
+  },
+  {
+    "id": "sl-t20-world-cup-squad-2022",
+    "prompt": "Name a player in Sri Lanka's 2022 men's T20 World Cup squad",
+    "category": "Sri Lanka T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "sri-lanka"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_ICC_Men%27s_T20_World_Cup_squads"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Flipper",
+    "answers": [
+      {
+        "name": "Dasun Shanaka",
+        "wiki": "Dasun Shanaka",
+        "verified": {
+          "wiki": "Dasun Shanaka",
+          "date": "2026-12-15",
+          "key": "15pgaet"
+        },
+        "views": 90336,
+        "tier": "single"
+      },
+      {
+        "name": "Charith Asalanka",
+        "wiki": "Charith Asalanka",
+        "verified": {
+          "wiki": "Charith Asalanka",
+          "date": "2026-12-15",
+          "key": "19oqwcd"
+        },
+        "views": 27035,
+        "tier": "two"
+      },
+      {
+        "name": "Ashen Bandara",
+        "wiki": "Ashen Bandara",
+        "verified": {
+          "wiki": "Ashen Bandara",
+          "date": "2026-12-15",
+          "key": "1t8j0rp"
+        },
+        "views": 3051,
+        "tier": "ootg"
+      },
+      {
+        "name": "Dhananjaya de Silva",
+        "wiki": "Dhananjaya de Silva",
+        "verified": {
+          "wiki": "Dhananjaya de Silva",
+          "date": "2026-12-15",
+          "key": "p7dxg3"
+        },
+        "views": 44263,
+        "tier": "single"
+      },
+      {
+        "name": "Asitha Fernando",
+        "wiki": "Asitha Fernando",
+        "verified": {
+          "wiki": "Asitha Fernando",
+          "date": "2026-12-15",
+          "key": "ei8zij"
+        },
+        "views": 22208,
+        "tier": "two"
+      },
+      {
+        "name": "Wanindu Hasaranga",
+        "wiki": "Wanindu Hasaranga",
+        "verified": {
+          "wiki": "Wanindu Hasaranga",
+          "date": "2026-12-15",
+          "key": "dl9mu5"
+        },
+        "views": 42478,
+        "tier": "single"
+      },
+      {
+        "name": "Chamika Karunaratne",
+        "wiki": "Chamika Karunaratne",
+        "verified": {
+          "wiki": "Chamika Karunaratne",
+          "date": "2026-12-15",
+          "key": "dwa3yl"
+        },
+        "views": 12668,
+        "tier": "four"
+      },
+      {
+        "name": "Lahiru Kumara",
+        "wiki": "Lahiru Kumara",
+        "verified": {
+          "wiki": "Lahiru Kumara",
+          "date": "2026-12-15",
+          "key": "u9f01h"
+        },
+        "views": 14874,
+        "tier": "four"
+      },
+      {
+        "name": "Pramod Madushan",
+        "wiki": "Pramod Madushan",
+        "verified": {
+          "wiki": "Pramod Madushan",
+          "date": "2026-12-15",
+          "key": "140pxt9"
+        },
+        "views": 4221,
+        "tier": "six"
+      },
+      {
+        "name": "Kusal Mendis",
+        "wiki": "Kusal Mendis",
+        "verified": {
+          "wiki": "Kusal Mendis",
+          "date": "2026-12-15",
+          "key": "vv7yi5"
+        },
+        "views": 80323,
+        "tier": "single"
+      },
+      {
+        "name": "Pathum Nissanka",
+        "wiki": "Pathum Nissanka",
+        "verified": {
+          "wiki": "Pathum Nissanka",
+          "date": "2026-12-15",
+          "key": "1d95twj"
+        },
+        "views": 132566,
+        "tier": "single"
+      },
+      {
+        "name": "Bhanuka Rajapaksa",
+        "wiki": "Bhanuka Rajapaksa",
+        "verified": {
+          "wiki": "Bhanuka Rajapaksa",
+          "date": "2026-12-15",
+          "key": "1jlqe3x"
+        },
+        "views": 12708,
+        "tier": "four"
+      },
+      {
+        "name": "Kasun Rajitha",
+        "wiki": "Kasun Rajitha",
+        "verified": {
+          "wiki": "Kasun Rajitha",
+          "date": "2026-12-15",
+          "key": "vdum03"
+        },
+        "views": 4358,
+        "tier": "six"
+      },
+      {
+        "name": "Maheesh Theekshana",
+        "wiki": "Maheesh Theekshana",
+        "verified": {
+          "wiki": "Maheesh Theekshana",
+          "date": "2026-12-15",
+          "key": "vonorl"
+        },
+        "views": 26840,
+        "tier": "two"
+      },
+      {
+        "name": "Jeffrey Vandersay",
+        "wiki": "Jeffrey Vandersay",
+        "verified": {
+          "wiki": "Jeffrey Vandersay",
+          "date": "2026-12-15",
+          "key": "1uq7pdx"
+        },
+        "views": 6207,
+        "tier": "six"
+      },
+      {
+        "name": "Dushmantha Chameera",
+        "wiki": "Dushmantha Chameera",
+        "verified": {
+          "wiki": "Dushmantha Chameera",
+          "date": "2026-12-15",
+          "key": "1436c9j"
+        },
+        "views": 23658,
+        "tier": "two"
+      },
+      {
+        "name": "Binura Fernando",
+        "wiki": "Binura Fernando",
+        "verified": {
+          "wiki": "Binura Fernando",
+          "date": "2026-12-15",
+          "key": "voxcj9"
+        },
+        "views": 6972,
+        "tier": "four"
+      },
+      {
+        "name": "Danushka Gunathilaka",
+        "wiki": "Danushka Gunathilaka",
+        "verified": {
+          "wiki": "Danushka Gunathilaka",
+          "date": "2026-12-15",
+          "key": "1jloxtx"
+        },
+        "views": 11658,
+        "tier": "four"
+      },
+      {
+        "name": "Dilshan Madushanka",
+        "wiki": "Dilshan Madushanka",
+        "verified": {
+          "wiki": "Dilshan Madushanka",
+          "date": "2026-12-15",
+          "key": "1oc24ih"
+        },
+        "views": 27297,
+        "tier": "two"
+      }
+    ]
+  },
+  {
+    "id": "aus-t20-world-cup-squad-2024",
+    "prompt": "Name a player in Australia's 2024 men's T20 World Cup squad",
+    "category": "Australia T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "australia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_ICC_Men%27s_T20_World_Cup_squads"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Googly",
+    "answers": [
+      {
+        "name": "Mitchell Marsh",
+        "wiki": "Mitchell Marsh",
+        "verified": {
+          "wiki": "Mitchell Marsh",
+          "date": "2026-12-15",
+          "key": "d02fsn"
+        },
+        "views": 208253,
+        "tier": "two"
+      },
+      {
+        "name": "Nathan Ellis",
+        "wiki": "Nathan Ellis",
+        "verified": {
+          "wiki": "Nathan Ellis",
+          "date": "2026-12-15",
+          "key": "1nba3z"
+        },
+        "views": 63317,
+        "tier": "six"
+      },
+      {
+        "name": "Matthew Wade",
+        "wiki": "Matthew Wade",
+        "verified": {
+          "wiki": "Matthew Wade",
+          "date": "2026-12-15",
+          "key": "115m0tf"
+        },
+        "views": 55284,
+        "tier": "six"
+      },
+      {
+        "name": "Marcus Stoinis",
+        "wiki": "Marcus Stoinis",
+        "verified": {
+          "wiki": "Marcus Stoinis",
+          "date": "2026-12-15",
+          "key": "1j1oyen"
+        },
+        "views": 112282,
+        "tier": "four"
+      },
+      {
+        "name": "Pat Cummins",
+        "wiki": "Pat Cummins",
+        "verified": {
+          "wiki": "Pat Cummins",
+          "date": "2026-12-15",
+          "key": "1vey71p"
+        },
+        "views": 354518,
+        "tier": "single"
+      },
+      {
+        "name": "David Warner",
+        "wiki": "David Warner (cricketer)",
+        "verified": {
+          "wiki": "David Warner (cricketer)",
+          "date": "2026-12-15",
+          "key": "7sat08"
+        },
+        "views": 240165,
+        "tier": "two"
+      },
+      {
+        "name": "Glenn Maxwell",
+        "wiki": "Glenn Maxwell",
+        "verified": {
+          "wiki": "Glenn Maxwell",
+          "date": "2026-12-15",
+          "key": "lx8jfv"
+        },
+        "views": 206897,
+        "tier": "four"
+      },
+      {
+        "name": "Josh Hazlewood",
+        "wiki": "Josh Hazlewood",
+        "verified": {
+          "wiki": "Josh Hazlewood",
+          "date": "2026-12-15",
+          "key": "1g51cpv"
+        },
+        "views": 204229,
+        "tier": "four"
+      },
+      {
+        "name": "Cameron Green",
+        "wiki": "Cameron Green",
+        "verified": {
+          "wiki": "Cameron Green",
+          "date": "2026-12-15",
+          "key": "1mt6hvf"
+        },
+        "views": 255222,
+        "tier": "two"
+      },
+      {
+        "name": "Ashton Agar",
+        "wiki": "Ashton Agar",
+        "verified": {
+          "wiki": "Ashton Agar",
+          "date": "2026-12-15",
+          "key": "1y0pvar"
+        },
+        "views": 41854,
+        "tier": "ootg"
+      },
+      {
+        "name": "Josh Inglis",
+        "wiki": "Josh Inglis",
+        "verified": {
+          "wiki": "Josh Inglis",
+          "date": "2026-12-15",
+          "key": "13jr4ej"
+        },
+        "views": 171086,
+        "tier": "four"
+      },
+      {
+        "name": "Mitchell Starc",
+        "wiki": "Mitchell Starc",
+        "verified": {
+          "wiki": "Mitchell Starc",
+          "date": "2026-12-15",
+          "key": "f9yp7j"
+        },
+        "views": 645734,
+        "tier": "single"
+      },
+      {
+        "name": "Travis Head",
+        "wiki": "Travis Head",
+        "verified": {
+          "wiki": "Travis Head",
+          "date": "2026-12-15",
+          "key": "1fnqz6p"
+        },
+        "views": 447401,
+        "tier": "single"
+      },
+      {
+        "name": "Tim David",
+        "wiki": "Tim David",
+        "verified": {
+          "wiki": "Tim David",
+          "date": "2026-12-15",
+          "key": "winia3"
+        },
+        "views": 208134,
+        "tier": "two"
+      },
+      {
+        "name": "Adam Zampa",
+        "wiki": "Adam Zampa",
+        "verified": {
+          "wiki": "Adam Zampa",
+          "date": "2026-12-15",
+          "key": "17xcv97"
+        },
+        "views": 89444,
+        "tier": "six"
+      }
+    ]
+  },
+  {
+    "id": "ind-t20-world-cup-squad-2024",
+    "prompt": "Name a player in India's 2024 men's T20 World Cup squad",
+    "category": "India T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "india"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_ICC_Men%27s_T20_World_Cup_squads"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Bouncer",
+    "answers": [
+      {
+        "name": "Arshdeep Singh",
+        "wiki": "Arshdeep Singh",
+        "verified": {
+          "wiki": "Arshdeep Singh",
+          "date": "2026-12-15",
+          "key": "15mzpff"
+        },
+        "views": 292686,
+        "tier": "six"
+      },
+      {
+        "name": "Yuzvendra Chahal",
+        "wiki": "Yuzvendra Chahal",
+        "verified": {
+          "wiki": "Yuzvendra Chahal",
+          "date": "2026-12-15",
+          "key": "1pbfxkz"
+        },
+        "views": 276197,
+        "tier": "six"
+      },
+      {
+        "name": "Ravindra Jadeja",
+        "wiki": "Ravindra Jadeja",
+        "verified": {
+          "wiki": "Ravindra Jadeja",
+          "date": "2026-12-15",
+          "key": "1n1f3gn"
+        },
+        "views": 552124,
+        "tier": "four"
+      },
+      {
+        "name": "Sanju Samson",
+        "wiki": "Sanju Samson",
+        "verified": {
+          "wiki": "Sanju Samson",
+          "date": "2026-12-15",
+          "key": "4d7tdv"
+        },
+        "views": 1592628,
+        "tier": "single"
+      },
+      {
+        "name": "Rishabh Pant",
+        "wiki": "Rishabh Pant",
+        "verified": {
+          "wiki": "Rishabh Pant",
+          "date": "2026-12-15",
+          "key": "18jebh7"
+        },
+        "views": 320113,
+        "tier": "four"
+      },
+      {
+        "name": "Virat Kohli",
+        "wiki": "Virat Kohli",
+        "verified": {
+          "wiki": "Virat Kohli",
+          "date": "2026-12-15",
+          "key": "b7etlx"
+        },
+        "views": 3396194,
+        "tier": "single"
+      },
+      {
+        "name": "Axar Patel",
+        "wiki": "Axar Patel",
+        "verified": {
+          "wiki": "Axar Patel",
+          "date": "2026-12-15",
+          "key": "s5bszz"
+        },
+        "views": 294562,
+        "tier": "six"
+      },
+      {
+        "name": "Kuldeep Yadav",
+        "wiki": "Kuldeep Yadav",
+        "verified": {
+          "wiki": "Kuldeep Yadav",
+          "date": "2026-12-15",
+          "key": "1i8dgbl"
+        },
+        "views": 254071,
+        "tier": "ootg"
+      },
+      {
+        "name": "Shivam Dube",
+        "wiki": "Shivam Dube",
+        "verified": {
+          "wiki": "Shivam Dube",
+          "date": "2026-12-15",
+          "key": "5xz5qj"
+        },
+        "views": 673472,
+        "tier": "two"
+      },
+      {
+        "name": "Hardik Pandya",
+        "wiki": "Hardik Pandya",
+        "verified": {
+          "wiki": "Hardik Pandya",
+          "date": "2026-12-15",
+          "key": "idxiyz"
+        },
+        "views": 901042,
+        "tier": "two"
+      },
+      {
+        "name": "Rohit Sharma",
+        "wiki": "Rohit Sharma",
+        "verified": {
+          "wiki": "Rohit Sharma",
+          "date": "2026-12-15",
+          "key": "53gtwz"
+        },
+        "views": 1247259,
+        "tier": "single"
+      },
+      {
+        "name": "Suryakumar Yadav",
+        "wiki": "Suryakumar Yadav",
+        "verified": {
+          "wiki": "Suryakumar Yadav",
+          "date": "2026-12-15",
+          "key": "vso89v"
+        },
+        "views": 842150,
+        "tier": "two"
+      },
+      {
+        "name": "Yashasvi Jaiswal",
+        "wiki": "Yashasvi Jaiswal",
+        "verified": {
+          "wiki": "Yashasvi Jaiswal",
+          "date": "2026-12-15",
+          "key": "w7rp77"
+        },
+        "views": 534868,
+        "tier": "four"
+      },
+      {
+        "name": "Mohammed Siraj",
+        "wiki": "Mohammed Siraj",
+        "verified": {
+          "wiki": "Mohammed Siraj",
+          "date": "2026-12-15",
+          "key": "1od5kib"
+        },
+        "views": 336053,
+        "tier": "four"
+      },
+      {
+        "name": "Jasprit Bumrah",
+        "wiki": "Jasprit Bumrah",
+        "verified": {
+          "wiki": "Jasprit Bumrah",
+          "date": "2026-12-15",
+          "key": "1tbnq3v"
+        },
+        "views": 1017575,
+        "tier": "two"
+      }
+    ]
+  },
+  {
+    "id": "wi-t20-world-cup-squad-2024",
+    "prompt": "Name a player in West Indies' 2024 men's T20 World Cup squad",
+    "category": "West Indies T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "west-indies"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_ICC_Men%27s_T20_World_Cup_squads"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Doosra",
+    "answers": [
+      {
+        "name": "Shimron Hetmyer",
+        "wiki": "Shimron Hetmyer",
+        "verified": {
+          "wiki": "Shimron Hetmyer",
+          "date": "2026-12-15",
+          "key": "rsn61n"
+        },
+        "views": 78974,
+        "tier": "two"
+      },
+      {
+        "name": "Shai Hope",
+        "wiki": "Shai Hope",
+        "verified": {
+          "wiki": "Shai Hope",
+          "date": "2026-12-15",
+          "key": "1lorpx5"
+        },
+        "views": 216760,
+        "tier": "single"
+      },
+      {
+        "name": "Akeal Hosein",
+        "wiki": "Akeal Hosein",
+        "verified": {
+          "wiki": "Akeal Hosein",
+          "date": "2026-12-15",
+          "key": "1b9k5rn"
+        },
+        "views": 199072,
+        "tier": "single"
+      },
+      {
+        "name": "Alzarri Joseph",
+        "wiki": "Alzarri Joseph",
+        "verified": {
+          "wiki": "Alzarri Joseph",
+          "date": "2026-12-15",
+          "key": "1dc0sq3"
+        },
+        "views": 36946,
+        "tier": "four"
+      },
+      {
+        "name": "Roston Chase",
+        "wiki": "Roston Chase",
+        "verified": {
+          "wiki": "Roston Chase",
+          "date": "2026-12-15",
+          "key": "1oi8ru3"
+        },
+        "views": 66140,
+        "tier": "four"
+      },
+      {
+        "name": "Andre Russell",
+        "wiki": "Andre Russell",
+        "verified": {
+          "wiki": "Andre Russell",
+          "date": "2026-12-15",
+          "key": "3q4eez"
+        },
+        "views": 98494,
+        "tier": "two"
+      },
+      {
+        "name": "Romario Shepherd",
+        "wiki": "Romario Shepherd",
+        "verified": {
+          "wiki": "Romario Shepherd",
+          "date": "2026-12-15",
+          "key": "ixy0jv"
+        },
+        "views": 76326,
+        "tier": "two"
+      },
+      {
+        "name": "Johnson Charles",
+        "wiki": "Johnson Charles",
+        "verified": {
+          "wiki": "Johnson Charles",
+          "date": "2026-12-15",
+          "key": "p09v0h"
+        },
+        "views": 17392,
+        "tier": "six"
+      },
+      {
+        "name": "Nicholas Pooran",
+        "wiki": "Nicholas Pooran",
+        "verified": {
+          "wiki": "Nicholas Pooran",
+          "date": "2026-12-15",
+          "key": "1uc0eyj"
+        },
+        "views": 158941,
+        "tier": "single"
+      },
+      {
+        "name": "Rovman Powell",
+        "wiki": "Rovman Powell",
+        "verified": {
+          "wiki": "Rovman Powell",
+          "date": "2026-12-15",
+          "key": "4wp4ov"
+        },
+        "views": 58434,
+        "tier": "four"
+      },
+      {
+        "name": "Obed McCoy",
+        "wiki": "Obed McCoy",
+        "verified": {
+          "wiki": "Obed McCoy",
+          "date": "2026-12-15",
+          "key": "1ehqwof"
+        },
+        "views": 5430,
+        "tier": "ootg"
+      },
+      {
+        "name": "Gudakesh Motie",
+        "wiki": "Gudakesh Motie",
+        "verified": {
+          "wiki": "Gudakesh Motie",
+          "date": "2026-12-15",
+          "key": "1wmxqqz"
+        },
+        "views": 108614,
+        "tier": "single"
+      },
+      {
+        "name": "Sherfane Rutherford",
+        "wiki": "Sherfane Rutherford",
+        "verified": {
+          "wiki": "Sherfane Rutherford",
+          "date": "2026-12-15",
+          "key": "1ykjrsh"
+        },
+        "views": 94777,
+        "tier": "two"
+      },
+      {
+        "name": "Shamar Joseph",
+        "wiki": "Shamar Joseph",
+        "verified": {
+          "wiki": "Shamar Joseph",
+          "date": "2026-12-15",
+          "key": "1y6afex"
+        },
+        "views": 70086,
+        "tier": "four"
+      },
+      {
+        "name": "Kyle Mayers",
+        "wiki": "Kyle Mayers",
+        "verified": {
+          "wiki": "Kyle Mayers",
+          "date": "2026-12-15",
+          "key": "1ie9n"
+        },
+        "views": 13136,
+        "tier": "six"
+      },
+      {
+        "name": "Brandon King",
+        "wiki": "Brandon King (cricketer)",
+        "verified": {
+          "wiki": "Brandon King (cricketer)",
+          "date": "2026-12-15",
+          "key": "14a6wps"
+        },
+        "views": 29654,
+        "tier": "six"
+      }
+    ]
+  },
+  {
+    "id": "pak-t20-world-cup-squad-2024",
+    "prompt": "Name a player in Pakistan's 2024 men's T20 World Cup squad",
+    "category": "Pakistan T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "pakistan"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_ICC_Men%27s_T20_World_Cup_squads"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Knuckle ball",
+    "answers": [
+      {
+        "name": "Mohammad Amir",
+        "wiki": "Mohammad Amir",
+        "verified": {
+          "wiki": "Mohammad Amir",
+          "date": "2026-12-15",
+          "key": "1o7ujph"
+        },
+        "views": 189212,
+        "tier": "single"
+      },
+      {
+        "name": "Shadab Khan",
+        "wiki": "Shadab Khan",
+        "verified": {
+          "wiki": "Shadab Khan",
+          "date": "2026-12-15",
+          "key": "co5hs1"
+        },
+        "views": 134418,
+        "tier": "single"
+      },
+      {
+        "name": "Imad Wasim",
+        "wiki": "Imad Wasim",
+        "verified": {
+          "wiki": "Imad Wasim",
+          "date": "2026-12-15",
+          "key": "gmam57"
+        },
+        "views": 67583,
+        "tier": "four"
+      },
+      {
+        "name": "Shaheen Afridi",
+        "wiki": "Shaheen Shah Afridi",
+        "verified": {
+          "wiki": "Shaheen Shah Afridi",
+          "date": "2026-12-15",
+          "key": "1rb3cnf"
+        },
+        "views": 113838,
+        "tier": "two"
+      },
+      {
+        "name": "Mohammad Rizwan",
+        "wiki": "Mohammad Rizwan",
+        "verified": {
+          "wiki": "Mohammad Rizwan",
+          "date": "2026-12-15",
+          "key": "n0etch"
+        },
+        "views": 128271,
+        "tier": "two"
+      },
+      {
+        "name": "Fakhar Zaman",
+        "wiki": "Fakhar Zaman (cricketer)",
+        "verified": {
+          "wiki": "Fakhar Zaman (cricketer)",
+          "date": "2026-12-15",
+          "key": "hsee54"
+        },
+        "views": 99085,
+        "tier": "two"
+      },
+      {
+        "name": "Abrar Ahmed",
+        "wiki": "Abrar Ahmed",
+        "verified": {
+          "wiki": "Abrar Ahmed",
+          "date": "2026-12-15",
+          "key": "1ifmec9"
+        },
+        "views": 42677,
+        "tier": "six"
+      },
+      {
+        "name": "Abbas Afridi",
+        "wiki": "Abbas Afridi (cricketer)",
+        "verified": {
+          "wiki": "Abbas Afridi (cricketer)",
+          "date": "2026-12-15",
+          "key": "1g6rcsk"
+        },
+        "views": 20899,
+        "tier": "ootg"
+      },
+      {
+        "name": "Babar Azam",
+        "wiki": "Babar Azam",
+        "verified": {
+          "wiki": "Babar Azam",
+          "date": "2026-12-15",
+          "key": "1xbbu17"
+        },
+        "views": 670693,
+        "tier": "single"
+      },
+      {
+        "name": "Saim Ayub",
+        "wiki": "Saim Ayub",
+        "verified": {
+          "wiki": "Saim Ayub",
+          "date": "2026-12-15",
+          "key": "ugv861"
+        },
+        "views": 116173,
+        "tier": "two"
+      },
+      {
+        "name": "Naseem Shah",
+        "wiki": "Naseem Shah",
+        "verified": {
+          "wiki": "Naseem Shah",
+          "date": "2026-12-15",
+          "key": "gbr665"
+        },
+        "views": 75433,
+        "tier": "four"
+      },
+      {
+        "name": "Azam Khan",
+        "wiki": "Azam Khan (cricketer, born 1998)",
+        "verified": {
+          "wiki": "Azam Khan (cricketer, born 1998)",
+          "date": "2026-12-15",
+          "key": "oou5mc"
+        },
+        "views": 52236,
+        "tier": "six"
+      },
+      {
+        "name": "Usman Khan",
+        "wiki": "Usman Khan (cricketer)",
+        "verified": {
+          "wiki": "Usman Khan (cricketer)",
+          "date": "2026-12-15",
+          "key": "sr19gk"
+        },
+        "views": 52949,
+        "tier": "four"
+      },
+      {
+        "name": "Iftikhar Ahmed",
+        "wiki": "Iftikhar Ahmed (cricketer)",
+        "verified": {
+          "wiki": "Iftikhar Ahmed (cricketer)",
+          "date": "2026-12-15",
+          "key": "l8xuxk"
+        },
+        "views": 24951,
+        "tier": "six"
+      },
+      {
+        "name": "Haris Rauf",
+        "wiki": "Haris Rauf",
+        "verified": {
+          "wiki": "Haris Rauf",
+          "date": "2026-12-15",
+          "key": "1bgzq43"
+        },
+        "views": 68249,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "eng-t20-world-cup-squad-2024",
+    "prompt": "Name a player in England's 2024 men's T20 World Cup squad",
+    "category": "England T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_ICC_Men%27s_T20_World_Cup_squads"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Yorker",
+    "answers": [
+      {
+        "name": "Ben Duckett",
+        "wiki": "Ben Duckett",
+        "verified": {
+          "wiki": "Ben Duckett",
+          "date": "2026-12-15",
+          "key": "1xnuctp"
+        },
+        "views": 197782,
+        "tier": "two"
+      },
+      {
+        "name": "Moeen Ali",
+        "wiki": "Moeen Ali",
+        "verified": {
+          "wiki": "Moeen Ali",
+          "date": "2026-12-15",
+          "key": "lhsbrv"
+        },
+        "views": 141630,
+        "tier": "four"
+      },
+      {
+        "name": "Jofra Archer",
+        "wiki": "Jofra Archer",
+        "verified": {
+          "wiki": "Jofra Archer",
+          "date": "2026-12-15",
+          "key": "2h0q3r"
+        },
+        "views": 387153,
+        "tier": "single"
+      },
+      {
+        "name": "Liam Livingstone",
+        "wiki": "Liam Livingstone",
+        "verified": {
+          "wiki": "Liam Livingstone",
+          "date": "2026-12-15",
+          "key": "1oqwiof"
+        },
+        "views": 80988,
+        "tier": "six"
+      },
+      {
+        "name": "Mark Wood",
+        "wiki": "Mark Wood (cricketer)",
+        "verified": {
+          "wiki": "Mark Wood (cricketer)",
+          "date": "2026-12-15",
+          "key": "11cutys"
+        },
+        "views": 135562,
+        "tier": "four"
+      },
+      {
+        "name": "Chris Jordan",
+        "wiki": "Chris Jordan (cricketer)",
+        "verified": {
+          "wiki": "Chris Jordan (cricketer)",
+          "date": "2026-12-15",
+          "key": "9pdp6o"
+        },
+        "views": 46156,
+        "tier": "six"
+      },
+      {
+        "name": "Reece Topley",
+        "wiki": "Reece Topley",
+        "verified": {
+          "wiki": "Reece Topley",
+          "date": "2026-12-15",
+          "key": "fnpjqf"
+        },
+        "views": 28307,
+        "tier": "six"
+      },
+      {
+        "name": "Jonny Bairstow",
+        "wiki": "Jonny Bairstow",
+        "verified": {
+          "wiki": "Jonny Bairstow",
+          "date": "2026-12-15",
+          "key": "1pklow7"
+        },
+        "views": 147834,
+        "tier": "four"
+      },
+      {
+        "name": "Sam Curran",
+        "wiki": "Sam Curran",
+        "verified": {
+          "wiki": "Sam Curran",
+          "date": "2026-12-15",
+          "key": "1ty5k13"
+        },
+        "views": 241150,
+        "tier": "two"
+      },
+      {
+        "name": "Phil Salt",
+        "wiki": "Phil Salt",
+        "verified": {
+          "wiki": "Phil Salt",
+          "date": "2026-12-15",
+          "key": "1yy6kwl"
+        },
+        "views": 147063,
+        "tier": "four"
+      },
+      {
+        "name": "Jos Buttler",
+        "wiki": "Jos Buttler",
+        "verified": {
+          "wiki": "Jos Buttler",
+          "date": "2026-12-15",
+          "key": "dxqzcr"
+        },
+        "views": 273064,
+        "tier": "single"
+      },
+      {
+        "name": "Tom Hartley",
+        "wiki": "Tom Hartley (cricketer)",
+        "verified": {
+          "wiki": "Tom Hartley (cricketer)",
+          "date": "2026-12-15",
+          "key": "lwjh1u"
+        },
+        "views": 14800,
+        "tier": "ootg"
+      },
+      {
+        "name": "Will Jacks",
+        "wiki": "Will Jacks",
+        "verified": {
+          "wiki": "Will Jacks",
+          "date": "2026-12-15",
+          "key": "q6wlyz"
+        },
+        "views": 190941,
+        "tier": "two"
+      },
+      {
+        "name": "Harry Brook",
+        "wiki": "Harry Brook",
+        "verified": {
+          "wiki": "Harry Brook",
+          "date": "2026-12-15",
+          "key": "47d9pd"
+        },
+        "views": 429768,
+        "tier": "single"
+      },
+      {
+        "name": "Adil Rashid",
+        "wiki": "Adil Rashid",
+        "verified": {
+          "wiki": "Adil Rashid",
+          "date": "2026-12-15",
+          "key": "by5ich"
+        },
+        "views": 186865,
+        "tier": "two"
+      }
+    ]
+  },
+  {
+    "id": "nz-t20-world-cup-squad-2024",
+    "prompt": "Name a player in New Zealand's 2024 men's T20 World Cup squad",
+    "category": "New Zealand T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "new-zealand"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_ICC_Men%27s_T20_World_Cup_squads"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Knuckle ball",
+    "answers": [
+      {
+        "name": "Michael Bracewell",
+        "wiki": "Michael Bracewell (cricketer)",
+        "verified": {
+          "wiki": "Michael Bracewell (cricketer)",
+          "date": "2026-12-15",
+          "key": "xslvdo"
+        },
+        "views": 90541,
+        "tier": "six"
+      },
+      {
+        "name": "Rachin Ravindra",
+        "wiki": "Rachin Ravindra",
+        "verified": {
+          "wiki": "Rachin Ravindra",
+          "date": "2026-12-15",
+          "key": "83f8df"
+        },
+        "views": 342705,
+        "tier": "single"
+      },
+      {
+        "name": "Finn Allen",
+        "wiki": "Finn Allen",
+        "verified": {
+          "wiki": "Finn Allen",
+          "date": "2026-12-15",
+          "key": "1p1apob"
+        },
+        "views": 351171,
+        "tier": "single"
+      },
+      {
+        "name": "Trent Boult",
+        "wiki": "Trent Boult",
+        "verified": {
+          "wiki": "Trent Boult",
+          "date": "2026-12-15",
+          "key": "12eie9h"
+        },
+        "views": 101635,
+        "tier": "four"
+      },
+      {
+        "name": "Matt Henry",
+        "wiki": "Matt Henry (cricketer)",
+        "verified": {
+          "wiki": "Matt Henry (cricketer)",
+          "date": "2026-12-15",
+          "key": "qeje3g"
+        },
+        "views": 143661,
+        "tier": "two"
+      },
+      {
+        "name": "Kane Williamson",
+        "wiki": "Kane Williamson",
+        "verified": {
+          "wiki": "Kane Williamson",
+          "date": "2026-12-15",
+          "key": "pj3kjv"
+        },
+        "views": 344027,
+        "tier": "single"
+      },
+      {
+        "name": "Glenn Phillips",
+        "wiki": "Glenn Phillips (cricketer)",
+        "verified": {
+          "wiki": "Glenn Phillips (cricketer)",
+          "date": "2026-12-15",
+          "key": "nnidr0"
+        },
+        "views": 196806,
+        "tier": "two"
+      },
+      {
+        "name": "Tim Southee",
+        "wiki": "Tim Southee",
+        "verified": {
+          "wiki": "Tim Southee",
+          "date": "2026-12-15",
+          "key": "1vmijgd"
+        },
+        "views": 74727,
+        "tier": "six"
+      },
+      {
+        "name": "James Neesham",
+        "wiki": "James Neesham",
+        "verified": {
+          "wiki": "James Neesham",
+          "date": "2026-12-15",
+          "key": "t2aiv9"
+        },
+        "views": 92246,
+        "tier": "four"
+      },
+      {
+        "name": "Ish Sodhi",
+        "wiki": "Ish Sodhi",
+        "verified": {
+          "wiki": "Ish Sodhi",
+          "date": "2026-12-15",
+          "key": "1ae0nfh"
+        },
+        "views": 135564,
+        "tier": "four"
+      },
+      {
+        "name": "Lockie Ferguson",
+        "wiki": "Lockie Ferguson",
+        "verified": {
+          "wiki": "Lockie Ferguson",
+          "date": "2026-12-15",
+          "key": "uvzl6j"
+        },
+        "views": 67899,
+        "tier": "six"
+      },
+      {
+        "name": "Mitchell Santner",
+        "wiki": "Mitchell Santner",
+        "verified": {
+          "wiki": "Mitchell Santner",
+          "date": "2026-12-15",
+          "key": "13c4ab"
+        },
+        "views": 143213,
+        "tier": "two"
+      },
+      {
+        "name": "Daryl Mitchell",
+        "wiki": "Daryl Mitchell (New Zealand cricketer)",
+        "verified": {
+          "wiki": "Daryl Mitchell (New Zealand cricketer)",
+          "date": "2026-12-15",
+          "key": "olu651"
+        },
+        "views": 196384,
+        "tier": "two"
+      },
+      {
+        "name": "Mark Chapman",
+        "wiki": "Mark Chapman (cricketer)",
+        "verified": {
+          "wiki": "Mark Chapman (cricketer)",
+          "date": "2026-12-15",
+          "key": "yox7mc"
+        },
+        "views": 58956,
+        "tier": "ootg"
+      },
+      {
+        "name": "Devon Conway",
+        "wiki": "Devon Conway",
+        "verified": {
+          "wiki": "Devon Conway",
+          "date": "2026-12-15",
+          "key": "c7ynaj"
+        },
+        "views": 110973,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "sa-t20-world-cup-squad-2024",
+    "prompt": "Name a player in South Africa's 2024 men's T20 World Cup squad",
+    "category": "South Africa T20 World Cup squads",
+    "answerType": "player",
+    "squad": true,
+    "tags": [
+      "men",
+      "t20",
+      "international",
+      "south-africa"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_ICC_Men%27s_T20_World_Cup_squads"
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 2
+    },
+    "delivery": "Yorker",
+    "answers": [
+      {
+        "name": "Aiden Markram",
+        "wiki": "Aiden Markram",
+        "verified": {
+          "wiki": "Aiden Markram",
+          "date": "2026-12-15",
+          "key": "1uindkn"
+        },
+        "views": 164936,
+        "tier": "two"
+      },
+      {
+        "name": "David Miller",
+        "wiki": "David Miller (South African cricketer)",
+        "verified": {
+          "wiki": "David Miller (South African cricketer)",
+          "date": "2026-12-15",
+          "key": "1rximzv"
+        },
+        "views": 177158,
+        "tier": "single"
+      },
+      {
+        "name": "Quinton de Kock",
+        "wiki": "Quinton de Kock",
+        "verified": {
+          "wiki": "Quinton de Kock",
+          "date": "2026-12-15",
+          "key": "1a48bvd"
+        },
+        "views": 207207,
+        "tier": "single"
+      },
+      {
+        "name": "Keshav Maharaj",
+        "wiki": "Keshav Maharaj",
+        "verified": {
+          "wiki": "Keshav Maharaj",
+          "date": "2026-12-15",
+          "key": "18paeyv"
+        },
+        "views": 164209,
+        "tier": "two"
+      },
+      {
+        "name": "Reeza Hendricks",
+        "wiki": "Reeza Hendricks",
+        "verified": {
+          "wiki": "Reeza Hendricks",
+          "date": "2026-12-15",
+          "key": "1qxqpwb"
+        },
+        "views": 44027,
+        "tier": "four"
+      },
+      {
+        "name": "Anrich Nortje",
+        "wiki": "Anrich Nortje",
+        "verified": {
+          "wiki": "Anrich Nortje",
+          "date": "2026-12-15",
+          "key": "11nh9q9"
+        },
+        "views": 40552,
+        "tier": "four"
+      },
+      {
+        "name": "Kagiso Rabada",
+        "wiki": "Kagiso Rabada",
+        "verified": {
+          "wiki": "Kagiso Rabada",
+          "date": "2026-12-15",
+          "key": "1oablbh"
+        },
+        "views": 157710,
+        "tier": "two"
+      },
+      {
+        "name": "Tabraiz Shamsi",
+        "wiki": "Tabraiz Shamsi",
+        "verified": {
+          "wiki": "Tabraiz Shamsi",
+          "date": "2026-12-15",
+          "key": "28jv5j"
+        },
+        "views": 29422,
+        "tier": "six"
+      },
+      {
+        "name": "Tristan Stubbs",
+        "wiki": "Tristan Stubbs",
+        "verified": {
+          "wiki": "Tristan Stubbs",
+          "date": "2026-12-15",
+          "key": "idrhir"
+        },
+        "views": 77044,
+        "tier": "four"
+      },
+      {
+        "name": "Ottniel Baartman",
+        "wiki": "Ottniel Baartman",
+        "verified": {
+          "wiki": "Ottniel Baartman",
+          "date": "2026-12-15",
+          "key": "5sc59n"
+        },
+        "views": 22617,
+        "tier": "six"
+      },
+      {
+        "name": "Ryan Rickelton",
+        "wiki": "Ryan Rickelton",
+        "verified": {
+          "wiki": "Ryan Rickelton",
+          "date": "2026-12-15",
+          "key": "1a8swmf"
+        },
+        "views": 123862,
+        "tier": "four"
+      },
+      {
+        "name": "Heinrich Klaasen",
+        "wiki": "Heinrich Klaasen",
+        "verified": {
+          "wiki": "Heinrich Klaasen",
+          "date": "2026-12-15",
+          "key": "1517uw7"
+        },
+        "views": 154678,
+        "tier": "two"
+      },
+      {
+        "name": "Gerald Coetzee",
+        "wiki": "Gerald Coetzee",
+        "verified": {
+          "wiki": "Gerald Coetzee",
+          "date": "2026-12-15",
+          "key": "13bjl2z"
+        },
+        "views": 27435,
+        "tier": "six"
+      },
+      {
+        "name": "Marco Jansen",
+        "wiki": "Marco Jansen",
+        "verified": {
+          "wiki": "Marco Jansen",
+          "date": "2026-12-15",
+          "key": "1a3qt63"
+        },
+        "views": 240586,
+        "tier": "single"
+      },
+      {
+        "name": "Bjorn Fortuin",
+        "wiki": "Bjorn Fortuin",
+        "verified": {
+          "wiki": "Bjorn Fortuin",
+          "date": "2026-12-15",
+          "key": "2plod7"
+        },
+        "views": 15889,
+        "tier": "ootg"
+      }
+    ]
+  }
+]

@@ -269,9 +269,14 @@ async function verify() {
     const problems: string[] = [];
     const articles = new Map<string, string[]>();
     // Evidence is the name and real aliases, never listed misspellings.
+    // One-word shared aliases ("Jamaica", "Hanif") turn up in sources that mean something else.
     const full = withShared(q, readShared()).answers;
     const named = (a: Answer) =>
-      [a.name, ...(full[q.answers.indexOf(a)]?.aliases ?? [])]
+      [
+        a.name,
+        ...(a.aliases ?? []),
+        ...(full[q.answers.indexOf(a)]?.aliases ?? []).filter((x) => /\S\s+\S/.test(x)),
+      ]
         .map((n) => words(n).join(" "))
         .filter((n) => n.length >= 3);
 

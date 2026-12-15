@@ -1395,7 +1395,7 @@
         ],
         "verified": {
           "wiki": "Bankstown District Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "eqmeul"
         },
         "views": 1290,
@@ -1409,7 +1409,7 @@
         ],
         "verified": {
           "wiki": "Blacktown Grade Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "90cr0e"
         },
         "views": 559,
@@ -1423,7 +1423,7 @@
         ],
         "verified": {
           "wiki": "Campbelltown-Camden District Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1b08yo5"
         },
         "views": 722,
@@ -1437,7 +1437,7 @@
         ],
         "verified": {
           "wiki": "Eastern Suburbs Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1jeuzb1"
         },
         "views": 1281,
@@ -1451,7 +1451,7 @@
         ],
         "verified": {
           "wiki": "Fairfield-Liverpool Grade Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1piw6pu"
         },
         "views": 535,
@@ -1465,7 +1465,7 @@
         ],
         "verified": {
           "wiki": "Gordon District Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1b1c93v"
         },
         "views": 911,
@@ -1479,7 +1479,7 @@
         ],
         "verified": {
           "wiki": "Hawkesbury Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "z56q51"
         },
         "views": 600,
@@ -1493,7 +1493,7 @@
         ],
         "verified": {
           "wiki": "Manly Warringah District Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1e9ftzn"
         },
         "views": 1596,
@@ -1507,7 +1507,7 @@
         ],
         "verified": {
           "wiki": "Mosman Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "epe199"
         },
         "views": 1320,
@@ -1521,7 +1521,7 @@
         ],
         "verified": {
           "wiki": "North Sydney Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "2n31h9"
         },
         "views": 1173,
@@ -1535,7 +1535,7 @@
         ],
         "verified": {
           "wiki": "Northern District Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "17vso6x"
         },
         "views": 1098,
@@ -1549,7 +1549,7 @@
         ],
         "verified": {
           "wiki": "Parramatta District Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1yq0xwv"
         },
         "views": 1487,
@@ -1562,12 +1562,13 @@
           3
         ],
         "verified": {
-          "wiki": "NSW Premier Cricket",
-          "date": "2026-12-07",
+          "wiki": "Penrith Cricket Club",
+          "date": "2026-12-15",
           "key": "1rr69u3"
         },
         "views": 10204,
-        "tier": "two"
+        "tier": "two",
+        "viewsFrom": "NSW Premier Cricket"
       },
       {
         "name": "Randwick Petersham",
@@ -1581,7 +1582,7 @@
         ],
         "verified": {
           "wiki": "Randwick Petersham Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "45jbfj"
         },
         "views": 1781,
@@ -1594,12 +1595,13 @@
           18
         ],
         "verified": {
-          "wiki": "NSW Premier Cricket",
-          "date": "2026-12-07",
+          "wiki": "St George District Cricket Club",
+          "date": "2026-12-15",
           "key": "essutd"
         },
         "views": 10204,
-        "tier": "single"
+        "tier": "single",
+        "viewsFrom": "NSW Premier Cricket"
       },
       {
         "name": "Sutherland",
@@ -1609,7 +1611,7 @@
         ],
         "verified": {
           "wiki": "Sutherland District Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1m5dowb"
         },
         "views": 1073,
@@ -1623,7 +1625,7 @@
         ],
         "verified": {
           "wiki": "Sydney Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "xz88kx"
         },
         "views": 1903,
@@ -1637,7 +1639,7 @@
         ],
         "verified": {
           "wiki": "Sydney University Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "reaqp"
         },
         "views": 1069,
@@ -1651,7 +1653,7 @@
         ],
         "verified": {
           "wiki": "University of NSW Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "8scovr"
         },
         "views": 751,
@@ -1665,7 +1667,7 @@
         ],
         "verified": {
           "wiki": "Western Suburbs District Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "k3ildr"
         },
         "views": 1706,
@@ -1679,7 +1681,7 @@
         ],
         "verified": {
           "wiki": "Camberwell Magpies Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1uyhul5"
         },
         "views": 711,
@@ -1693,7 +1695,7 @@
         ],
         "verified": {
           "wiki": "Carlton Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1b7nod7"
         },
         "views": 1159,
@@ -1707,7 +1709,7 @@
         ],
         "verified": {
           "wiki": "Casey-South Melbourne Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "17r3plt"
         },
         "views": 900,
@@ -1721,7 +1723,7 @@
         ],
         "verified": {
           "wiki": "Dandenong Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1l2nro9"
         },
         "views": 698,
@@ -1735,7 +1737,7 @@
         ],
         "verified": {
           "wiki": "Essendon Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "2hszx"
         },
         "views": 903,
@@ -1749,7 +1751,7 @@
         ],
         "verified": {
           "wiki": "Fitzroy Doncaster Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1qyr3td"
         },
         "views": 1305,
@@ -1763,7 +1765,7 @@
         ],
         "verified": {
           "wiki": "Footscray Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "12ffn65"
         },
         "views": 923,
@@ -1777,7 +1779,7 @@
         ],
         "verified": {
           "wiki": "Frankston Peninsula Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1qqwuzf"
         },
         "views": 861,
@@ -1791,7 +1793,7 @@
         ],
         "verified": {
           "wiki": "Geelong Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "upzy8r"
         },
         "views": 1309,
@@ -1809,7 +1811,7 @@
         ],
         "verified": {
           "wiki": "Greenvale Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "d3ka1i"
         },
         "views": 576,
@@ -1823,7 +1825,7 @@
         ],
         "verified": {
           "wiki": "Kingston Hawthorn Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1jq5k05"
         },
         "views": 805,
@@ -1840,7 +1842,7 @@
         ],
         "verified": {
           "wiki": "Melbourne Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "qlsmyb"
         },
         "views": 15653,
@@ -1854,7 +1856,7 @@
         ],
         "verified": {
           "wiki": "Northcote Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1tfvti1"
         },
         "views": 696,
@@ -1868,7 +1870,7 @@
         ],
         "verified": {
           "wiki": "Prahran Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "15bo2k9"
         },
         "views": 691,
@@ -1882,7 +1884,7 @@
         ],
         "verified": {
           "wiki": "Richmond Cricket Club (Melbourne)",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1rvhip7"
         },
         "views": 904,
@@ -1896,7 +1898,7 @@
         ],
         "verified": {
           "wiki": "Ringwood Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1h5gsol"
         },
         "views": 686,
@@ -1910,7 +1912,7 @@
         ],
         "verified": {
           "wiki": "St Kilda Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1cg0f9t"
         },
         "views": 2260,
@@ -1924,7 +1926,7 @@
         ],
         "verified": {
           "wiki": "Melbourne University Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1nhs2pn"
         },
         "views": 297,
@@ -2304,7 +2306,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "k050uc"
         },
         "mentions": 17,
@@ -2321,7 +2323,7 @@
         ],
         "verified": {
           "wiki": "Pudsey St Lawrence Cricket Club",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "12iy52a"
         },
         "mentions": 38,
@@ -2335,7 +2337,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "ahqus6"
         },
         "mentions": 57,
@@ -2349,7 +2351,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "14nsdd4"
         },
         "mentions": 14,
@@ -2363,7 +2365,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "15541la"
         },
         "mentions": 8,
@@ -2377,7 +2379,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "mso3c6"
         },
         "mentions": 10,
@@ -2391,7 +2393,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "22f5a2"
         },
         "mentions": 7,
@@ -2408,7 +2410,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "csn03y"
         },
         "mentions": 10,
@@ -2422,7 +2424,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1xc0wnq"
         },
         "mentions": 11,
@@ -2436,7 +2438,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "v1lprg"
         },
         "mentions": 5,
@@ -2450,7 +2452,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1mvxdfy"
         },
         "mentions": 8,
@@ -2464,7 +2466,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1pnebly"
         },
         "mentions": 8,
@@ -2478,7 +2480,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1wm29my"
         },
         "mentions": 5,
@@ -2492,7 +2494,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "v1g1s6"
         },
         "mentions": 5,
@@ -2506,7 +2508,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1upsrde"
         },
         "mentions": 5,
@@ -2520,7 +2522,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1mojl9w"
         },
         "mentions": 6,
@@ -2534,7 +2536,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "fmbsgu"
         },
         "mentions": 3,
@@ -2548,7 +2550,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "f0lvqq"
         },
         "mentions": 4,
@@ -2562,7 +2564,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1dd9qce"
         },
         "mentions": 3,
@@ -2576,7 +2578,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1s80akw"
         },
         "mentions": 3,
@@ -2590,7 +2592,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "7n9i9q"
         },
         "mentions": 3,
@@ -2604,7 +2606,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1mjhet0"
         },
         "mentions": 4,
@@ -2618,7 +2620,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1ya3azg"
         },
         "mentions": 2,
@@ -2632,7 +2634,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "yov1zq"
         },
         "mentions": 2,
@@ -2646,7 +2648,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "145nu5s"
         },
         "mentions": 1,
@@ -2659,8 +2661,8 @@
           1
         ],
         "verified": {
-          "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "wiki": "Farsley",
+          "date": "2026-12-15",
           "key": "1m8qtxy"
         },
         "mentions": 3,
@@ -2674,7 +2676,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "gjht9y"
         },
         "mentions": 1,
@@ -2688,7 +2690,7 @@
         ],
         "verified": {
           "wiki": "Bradford Premier League",
-          "date": "2026-12-07",
+          "date": "2026-12-15",
           "key": "1csru2e"
         },
         "mentions": 4,

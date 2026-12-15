@@ -147,7 +147,17 @@ async function search(text: string): Promise<string[]> {
   return data.query.search.map((r) => r.title);
 }
 
+/** Recently renamed articles: the year's views are still counted under the old title. */
+const RENAMED: Record<string, string> = {
+  "Arbab Niaz Cricket Stadium": "Imran Khan Cricket Stadium",
+};
+
 async function monthlyViews(title: string): Promise<number> {
+  const before = RENAMED[title];
+  return (await titleViews(title)) + (before ? await titleViews(before) : 0);
+}
+
+async function titleViews(title: string): Promise<number> {
   const end = new Date();
   end.setUTCDate(1);
   const start = new Date(end);
@@ -212,6 +222,15 @@ function writeCompletenessReport(q: Question, pages: SourcePage[]) {
   );
 }
 
+/** Records (or clears) an answer's article, noting which one its views came from if that changes. */
+function setVerified(a: Answer, verified?: NonNullable<Answer["verified"]>) {
+  const from = a.viewsFrom ?? a.verified?.wiki;
+  if (a.views !== undefined && from && from !== verified?.wiki) a.viewsFrom = from;
+  else delete a.viewsFrom;
+  if (verified) a.verified = verified;
+  else delete a.verified;
+}
+
 async function verify() {
   let failures = 0;
   for (const { pf, q } of selected()) {
@@ -250,13 +269,21 @@ async function verify() {
     const problems: string[] = [];
     const articles = new Map<string, string[]>();
     // Evidence is the name and real aliases, never listed misspellings.
+    // One-word shared aliases ("Jamaica", "Hanif") turn up in sources that mean something else.
+    const full = withShared(q, readShared()).answers;
     const named = (a: Answer) =>
-      [a.name, ...(a.aliases ?? [])].map((n) => words(n).join(" ")).filter((n) => n.length >= 3);
+      [
+        a.name,
+        ...(a.aliases ?? []),
+        ...(full[q.answers.indexOf(a)]?.aliases ?? []).filter((x) => /\S\s+\S/.test(x)),
+      ]
+        .map((n) => words(n).join(" "))
+        .filter((n) => n.length >= 3);
 
     for (const a of q.answers) {
       const key = verificationKey(q, a);
       const stamp = (wiki: string) => {
-        a.verified = { wiki, date: today, key };
+        setVerified(a, { wiki, date: today, key });
         articles.set(wiki, [...(articles.get(wiki) ?? []), a.name]);
       };
       // The article must be one a source actually links to, so a same-named article on
@@ -269,6 +296,9 @@ async function verify() {
             r &&
             !r.missing &&
             !r.disambiguation &&
+            // A small ground's name often redirects to its national side, whose views aren't its own.
+            !(q.answerType === "ground" && r.title.endsWith(" cricket team")) &&
+            !r.title.startsWith("List of ") &&
             pages.some((p) => p.links.has(normalise(r.title)) || p.links.has(normalise(t))),
         )?.r;
       if (linked) {
@@ -279,14 +309,23 @@ async function verify() {
       // as whole words, on a source page is still verifiable on Wikipedia.
       const mentionedIn = pages.find((p) => named(a).some((n) => p.wordText.includes(` ${n} `)));
       if (mentionedIn) {
-        stamp(mentionedIn.title);
+        // Named but linked some other way: the article the author chose still says how well known
+        // a player or ground is, which the list's own views don't.
+        const chosen = a.wiki ? resolved.get(a.wiki) : undefined;
+        const own =
+          chosen &&
+          (q.answerType === "player" || q.answerType === "ground") &&
+          !chosen.missing &&
+          !chosen.disambiguation &&
+          !/^List of | cricket team$/.test(chosen.title);
+        stamp(own ? chosen.title : mentionedIn.title);
         continue;
       }
       const hints = await search(`${a.name} cricket`);
       problems.push(
         `"${a.name}" isn't linked or named in the sources: set "wiki", add an alias or source, or drop it (try: ${hints.join(" | ")})`,
       );
-      delete a.verified;
+      setVerified(a);
     }
     writeCompletenessReport(q, pages);
     for (const [title, names] of articles) {
@@ -443,12 +482,12 @@ async function verifyCricsheet(q: Question): Promise<number> {
         `"${a.name}" has no Wikipedia cricket article to rank by: set "wiki" or drop it`,
       );
     } else if (queryOk) {
-      a.verified = { wiki: r.title, date: today, key: verificationKey(q, a) };
+      setVerified(a, { wiki: r.title, date: today, key: verificationKey(q, a) });
       continue;
     }
-    delete a.verified;
+    setVerified(a);
   }
-  if (!queryOk) for (const a of q.answers) delete a.verified;
+  if (!queryOk) for (const a of q.answers) setVerified(a);
   console.log(
     `${problems.length ? "✗" : "✓"} ${q.id} (${q.answers.filter((a) => a.verified).length}/${q.answers.length} verified against Cricsheet)`,
   );
@@ -522,7 +561,29 @@ function countMentions(text: string, keys: string[]): number {
   return total;
 }
 
+/** Page views already in the bank, by article: Wikimedia allows only about 10 lookups a minute. */
+function knownViews(): Map<string, number> {
+  const known = new Map<string, number>();
+  if (process.argv.includes("--fresh")) return known;
+  const doubtful = new Set<string>();
+  for (const q of readPool().flatMap((pf) => pf.questions)) {
+    if (q.popularity === "mentions") continue;
+    for (const a of q.answers) {
+      const from = a.viewsFrom ?? a.verified?.wiki;
+      if (!from || a.views === undefined) continue;
+      const other = known.get(from);
+      // Figures drift by the month, but this far apart one belongs to another article.
+      if (other !== undefined && Math.max(other, a.views) > 2 * Math.min(other, a.views))
+        doubtful.add(from);
+      known.set(from, a.views);
+    }
+  }
+  for (const article of doubtful) known.delete(article);
+  return known;
+}
+
 async function rank() {
+  const known = knownViews();
   for (const { pf, q } of selected()) {
     const unverified = q.answers.filter((a) => !a.verified);
     if (unverified.length) {
@@ -540,10 +601,18 @@ async function rank() {
       q.answers.forEach((a, i) => {
         const keys = answerKeys(full[i] ?? a);
         a.mentions = pages.reduce((sum, p) => sum + countMentions(p.text, keys), 0);
+        delete a.views;
+        delete a.viewsFrom;
       });
     } else {
       delete q.popularity;
-      for (const a of q.answers) a.views = await monthlyViews(a.verified?.wiki ?? a.name);
+      for (const a of q.answers) {
+        const article = a.verified?.wiki ?? a.name;
+        const views = known.get(article) ?? (await monthlyViews(article));
+        known.set(article, views);
+        a.views = views;
+        delete a.viewsFrom;
+      }
     }
     const tiers = computeTiers(q);
     for (const a of q.answers) a.tier = tiers.get(a.name) ?? a.tier;

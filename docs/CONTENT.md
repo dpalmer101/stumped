@@ -366,7 +366,7 @@ Variety matters most within a day, then within a week. After a week, similar que
   counts towards each. Days 1–4 were played before this rule and keep their clashes.
 - **One women's cricket question:** at most one question tagged `women` without `men`. Questions
   open to men's and women's answers don't count. Days 1–3 were played before this rule.
-- **Different answer types:** at most one question per `answerType`, except players (up to two).
+- **Different answer types:** at most one question per `answerType`, except players (up to three).
 - **Not too much general knowledge:** at most 2 questions tagged `general` (laws, kit, shots,
   positions).
 - **Mixed formats:** at most 3 questions share a format tag (`test`, `odi`, `t20`).

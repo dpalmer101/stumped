@@ -662,7 +662,7 @@ function gaps() {
     "other",
   ];
   console.log(`Unused questions: ${unused.length}. New days they can fill: ${fits}.\n`);
-  console.log("Unused by answer type (a day takes at most 2 players and 1 of each other type):");
+  console.log("Unused by answer type (a day takes at most 3 players and 1 of each other type):");
   for (const t of types) {
     const n = unused.filter((q) => q.answerType === t).length;
     console.log(`  ${t.padEnd(10)} ${String(n).padStart(3)}${n === 0 ? "  <- none waiting" : ""}`);

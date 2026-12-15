@@ -6,8 +6,8 @@ import { BALLS_PER_INNINGS, COUNTRIES, type Question, type Tag } from "./types";
 const FORMATS: Tag[] = ["test", "odi", "t20"];
 /** Anything other than men's international cricket. */
 const BROADER: Tag[] = ["women", "domestic", "franchise", "general"];
-/** One question per answer type a day; players, the heart of most cricket trivia, may have two. */
-const maxOfType = (type: string) => (type === "player" ? 2 : 1);
+/** One question per answer type a day; players, the heart of most cricket trivia, may have three. */
+const maxOfType = (type: string) => (type === "player" ? 3 : 1);
 const MAX_SAME_FORMAT = 3;
 const MAX_GENERAL = 2;
 const WEEK = 7;

@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { freeHitFileName, schedule } from "../../src/data";
+import { schedule } from "../../src/data";
 import {
   bullseye,
   FREE_HIT_BANDS,
@@ -159,10 +159,11 @@ describe("the Free Hit bank", () => {
     expect(q.prompt + q.unit).not.toMatch(/[<>&"]/);
   });
 
-  it("publishes a file for each, without its source", () => {
-    const file = JSON.parse(readFileSync(`public/${freeHitFileName(1)}`, "utf8"));
-    expect(Object.keys(file)).toEqual(["id", "prompt", "unit", "answer"]);
-    expect(file.answer).toBe(bank[0]?.answer);
+  it("publishes each without its source", () => {
+    const [first] = bank;
+    if (!first) throw new Error("no questions");
+    const { id, prompt, unit, answer } = first;
+    expect(playableFreeHit(first)).toEqual({ id, prompt, unit, answer });
   });
 });
 

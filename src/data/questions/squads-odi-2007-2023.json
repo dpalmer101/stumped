@@ -1753,7 +1753,7 @@
       "breadth": 2,
       "conditions": 2
     },
-    "delivery": "Bouncer",
+    "delivery": "Slower ball",
     "answers": [
       {
         "name": "Kumar Sangakkara",
@@ -4377,10 +4377,13 @@
         "verified": {
           "wiki": "Dhananjaya de Silva",
           "date": "2026-12-15",
-          "key": "lvch34"
+          "key": "12cxw4f"
         },
         "views": 44263,
-        "tier": "single"
+        "tier": "single",
+        "aliases": [
+          "Silva"
+        ]
       },
       {
         "name": "Angelo Mathews",

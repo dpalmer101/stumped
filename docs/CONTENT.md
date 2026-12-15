@@ -138,7 +138,8 @@ Rules for the question:
 - **A closed set.** Choose a question with a fixed, listable set of 20–60 correct answers (16–60 for
   county questions) and list **all** of them. A correct answer that's missing counts as a miss for the player.
   Easy questions, where nearly any sensible guess is right, can go up to about 110 when a source
-  keeps a complete list.
+  keeps a complete list. Career milestones for one country ("10 Test matches for England") take
+  everyone who qualifies, over 300 for some.
 - **Squads.** One side's squad for one event has only 14–19 players, so set `"squad": true`, which
   lowers the minimum to 14. Anyone in the squad once the event began counts, replacements included.
   Reserves and players who pulled out beforehand don't. Wikipedia's squad pages list both, and miss some
@@ -148,6 +149,11 @@ Rules for the question:
   the answer set never goes stale. Use `asOf` only if a bound is impossible.
 - **Wikipedia-backed.** `sources` are English Wikipedia pages that list the answers, usually a
   "List of …" article or the relevant section. Every answer must be checkable from them.
+- **Career milestones for a country.** Wikipedia's "List of <country> … cricketers" pages carry each
+  player's matches, runs and wickets, but each is correct only to its own date and some rows lag
+  behind it. Add the Cricsheet matches since that date, and compare the figures near the cut-off with
+  the player's own article: Cricsheet has no Afghanistan matches and few women's ones before 2019.
+  If the prompt doesn't say men or women, list both.
 - **Aliases** for the names players will really type: short names, old names, abbreviations,
   sponsor and non-sponsor names of grounds. Surname-only matching for players is automatic when the
   surname is unique within the question and no decoy shares it, so list a same-surname player

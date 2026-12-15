@@ -23,6 +23,7 @@ import {
 } from "./cricsheet";
 import { checkPushed, checkSpellings, lock, readShared } from "./days";
 import { draft } from "./draft";
+import { checkFreeHits, verifyFreeHits } from "./free-hit";
 import { promptIssues } from "./prompts";
 import { API, getJson, parsePage, titleFromUrl } from "./wiki";
 
@@ -851,15 +852,17 @@ const run: Record<string, () => unknown> = {
   prompts,
   "cricsheet-fetch": fetchCricsheet,
   lock: () => lock(),
+  "free-hit": () => verifyFreeHits(),
   "check-pushed": async () => {
     await checkPushed(process.argv[3] || undefined);
     await checkSpellings(process.argv[3] || undefined);
+    await checkFreeHits(process.argv[3] || undefined);
   },
 };
 const fn = command ? run[command] : undefined;
 if (!fn) {
   console.log(
-    "Usage: tsx tools/content.ts <draft ID URL…|gaps|import FILE|cricsheet-fetch|cricsheet [ids]|prompts [ids]|verify [ids]|rank [ids]|report [ids]|difficulty|deliveries|spellings [ids]|schedule [--days=N]|lock|check-pushed [url]>",
+    "Usage: tsx tools/content.ts <draft ID URL…|gaps|import FILE|cricsheet-fetch|cricsheet [ids]|prompts [ids]|verify [ids]|rank [ids]|report [ids]|difficulty|deliveries|spellings [ids]|schedule [--days=N]|lock|free-hit|check-pushed [url]>",
   );
   process.exitCode = 1;
 } else {

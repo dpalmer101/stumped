@@ -1,8 +1,23 @@
 import { claimEvent, countEvent, countVisit, eventKey, type PlayEvent } from "../analytics";
-import { loadDay, schedule } from "../data";
+import { forcedFreeHit, loadDay, loadFreeHit, schedule } from "../data";
 import { type Ball, ballMs, guess, MAX_GUESS, startBall, tick, timeLeft } from "../engine/ball";
 import { deliveryHint, deliveryMs } from "../engine/delivery";
 import { TIMED_OUT } from "../engine/dismissal";
+import {
+  type Bullseye,
+  bullseye,
+  FREE_HIT_MS,
+  type FreeHitPlay,
+  type FreeHitQuestion,
+  formatNumber,
+  freeHitBand,
+  freeHitDone,
+  freeHitTimeLeft,
+  mergeFreeHits,
+  parseGuess,
+  playFreeHit,
+  tickFreeHit,
+} from "../engine/free-hit";
 import {
   canRevealAnswers,
   currentBallIndex,
@@ -39,15 +54,27 @@ import {
 } from "../engine/types";
 import { browserStore, load, readRaw, type Saved, STORAGE_KEY, save, THEME_KEYS } from "../storage";
 import { Sound } from "./audio";
+import { Flight } from "./flight";
+import {
+  FREE_HIT_HINT,
+  freeHitCall,
+  freeHitCard,
+  freeHitQuestion,
+  freeHitReady,
+  freeHitResult,
+  freeHitReveal,
+  freeHitSpoken,
+  spin,
+} from "./free-hit";
 import { WinterFreeze } from "./freeze";
 import { HomeIdle } from "./idle";
 import { bowledBall } from "./pixels";
 import { pickQuote } from "./quotes";
-import { duckSvg, Pitch, sceneSvg } from "./scene";
+import { duckSvg, type Night, Pitch, sceneSvg } from "./scene";
 import { bannerHtml, garlandHtml, SEASON_QUOTES, skyArt, snowHtml } from "./season";
 import { THEMES } from "./themes";
 
-type View = "home" | "play" | "scorecard" | "answers" | "archive";
+type View = "home" | "play" | "scorecard" | "answers" | "archive" | "free-hit";
 
 const CALL: Record<Tier, string> = {
   ootg: "Out of the ground!",
@@ -139,7 +166,7 @@ const HOW_TO_PLAY = `<div class="sheet-backdrop">
       )
       .join("")}</ul>
     <p>Wrong guesses are misses: they cost time, not runs. Run out of time and you're <b>out</b>.</p>
-    <p>One over a day, the same for everyone.</p>
+    <p>One over a day, the same for everyone. On Sundays there's a <b>Free Hit</b> too: guess a stat, like a player's career runs, just for fun.</p>
     <p class="credit">Questions are checked against <a href="https://en.wikipedia.org" target="_blank" rel="noopener">Wikipedia</a> and <a href="https://cricsheet.org" target="_blank" rel="noopener">Cricsheet</a>.</p>
     <p class="privacy">We count visits and overs played, anonymously: no cookies, no personal data.</p>
     <button class="btn wide" data-act="help-close">Got it</button>
@@ -239,6 +266,8 @@ export class App {
   private readonly wheelSwipe = new WheelSwipe();
   private busy = false;
   private pitch: Pitch | null = null;
+  /** Free Hit's shot, in the air or come to rest. */
+  private flight: Flight | null = null;
   private raf = 0;
   private lastBeat = 0;
   private announced = new Set<number>();
@@ -261,6 +290,8 @@ export class App {
   /** Questions for the day in play, fetched from its day file. */
   private questions = new Map<string, PlayableQuestion>();
   private loadedPuzzle = 0;
+  /** The loaded day's Free Hit question, if it's a Sunday with one. */
+  private freeHit: FreeHitQuestion | null = null;
   /** A new one each page load, not each redraw. */
   private readonly quote = pickQuote();
   /** `?theme=christmas` and friends: a season's home screen on any day, for testing. */
@@ -320,7 +351,11 @@ export class App {
     this.sound = new Sound(this.saved.muted);
     root.addEventListener("click", (e) => this.onClick(e));
     root.addEventListener("submit", (e) => this.onSubmit(e));
+    root.addEventListener("input", (e) => this.onInput(e));
     document.addEventListener("keydown", (e) => {
+      // The keyboard's version of tapping to bring the Free Hit's ball down. Not a held-down Enter.
+      if (this.busy && this.flight && !e.repeat && ["Enter", " ", "Escape"].includes(e.key))
+        return this.flight.skip();
       if (
         (e.key === "ArrowLeft" || e.key === "ArrowRight") &&
         !(e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) &&
@@ -438,6 +473,8 @@ export class App {
   private screen(html: string) {
     this.pitch?.stop();
     this.pitch = null;
+    this.flight?.stop();
+    this.flight = null;
     this.root.innerHTML = html;
   }
 
@@ -457,9 +494,16 @@ export class App {
 
   private async ensureDay(puzzle: number) {
     if (this.loadedPuzzle === puzzle) return;
+    const bonus = loadFreeHit(puzzle);
     const questions = await loadDay(puzzle);
+    // Only a player past the over needs the Free Hit yet; nobody else waits for it.
+    const own = this.saved.innings;
+    const needed = this.freeHitUnfinished(puzzle) || (own?.puzzle === puzzle && isComplete(own));
+    const freeHit = needed ? await bonus : null;
     this.questions = new Map(questions.map((q) => [q.id, q]));
+    this.freeHit = freeHit;
     this.loadedPuzzle = puzzle;
+    if (!needed) void bonus.then((q) => this.addFreeHit(puzzle, q));
   }
 
   private todayPuzzle(): number {
@@ -471,8 +515,8 @@ export class App {
   }
 
   /**
-   * Re-read storage before acting. Returns true if another tab changed today's innings, in which
-   * case the caller should re-render instead of acting on stale state.
+   * Re-read storage before acting. Returns true if another tab changed today's innings or this
+   * day's Free Hit, in which case the caller should re-render instead of acting on stale state.
    */
   private sync(): boolean {
     // Compare the raw string, so blocked or full storage (which never changes) can't wipe the
@@ -481,6 +525,10 @@ export class App {
     if (raw === this.lastRaw) return false;
     this.lastRaw = raw;
     const fresh = load(this.store);
+    // Not the innings: there is none yet if the first load failed.
+    const puzzleNow = this.loadedPuzzle;
+    const freeHitChanged =
+      JSON.stringify(fresh.freeHits[puzzleNow]) !== JSON.stringify(this.saved.freeHits[puzzleNow]);
     const changed = JSON.stringify(fresh.innings) !== JSON.stringify(this.saved.innings);
     this.saved = fresh;
     this.sound.muted = fresh.muted;
@@ -491,11 +539,11 @@ export class App {
       this.showing = null;
       if (this.view === "play" && isComplete(this.innings)) this.view = "scorecard";
       // Another tab reset today's over (see resetToday).
-      if ((this.view === "scorecard" || this.view === "answers") && !isComplete(this.innings)) {
+      if (["scorecard", "answers", "free-hit"].includes(this.view) && !isComplete(this.innings)) {
         this.view = "home";
       }
     }
-    return changed;
+    return changed || freeHitChanged;
   }
 
   /** Midnight passed with the page open: move on, but never pull a finished scorecard away. */
@@ -591,6 +639,23 @@ export class App {
     }
     const before = this.saved.innings;
     this.innings = this.loadInnings(before, puzzle);
+    // Midnight passed during yesterday's Free Hit: the archive can still go back to it.
+    if (
+      before &&
+      before.puzzle < puzzle &&
+      isComplete(before) &&
+      this.freeHitUnfinished(before.puzzle) &&
+      (!this.saved.archive || isComplete(this.saved.archive.innings))
+    ) {
+      this.saved.archive = { innings: before, counts: false };
+      save(this.store, this.saved);
+    }
+    // Trying it out locally: each load is a new go, or it could only be seen once a day.
+    if (forcedFreeHit() && freeHitDone(this.freeHitPlay())) {
+      const { [puzzle]: _, ...others } = this.saved.freeHits;
+      this.saved.freeHits = others;
+      save(this.store, this.saved);
+    }
     this.showing = null;
     this.view = "home";
 
@@ -601,7 +666,8 @@ export class App {
         this.showing = timedOut;
         this.view = "play";
       } else if (isComplete(this.innings)) {
-        this.view = "scorecard";
+        // Back to a Free Hit left part-way, whether or not its time has run out since.
+        this.view = this.freeHit && this.freeHitUnfinished(puzzle) ? "free-hit" : "scorecard";
       } else if (this.liveBall()) {
         this.view = "play";
       }
@@ -613,6 +679,7 @@ export class App {
 
   private persist() {
     const stored = load(this.store);
+    this.saved.freeHits = mergeFreeHits(stored.freeHits, this.saved.freeHits);
     if (this.archive) {
       const history = { ...stored.history, ...this.saved.history };
       this.saved.history = this.archiveCounts
@@ -736,6 +803,7 @@ export class App {
         sheet.querySelector<HTMLButtonElement>(".btn.wide")?.focus();
       }
     } else if (this.view === "play") this.renderPlay();
+    else if (this.view === "free-hit") this.renderFreeHit();
     else if (this.view === "scorecard") this.renderScorecard();
     else if (this.view === "archive") this.screen(this.archiveHtml());
     else this.screen(this.answersHtml());
@@ -876,11 +944,11 @@ export class App {
 
   private archivePlay(puzzle: number) {
     const a = this.saved.archive;
-    return a?.innings.puzzle === puzzle &&
-      !isComplete(a.innings) &&
-      a.innings.balls.some((b) => b.startedAt !== undefined)
-      ? a
-      : null;
+    if (a?.innings.puzzle !== puzzle) return null;
+    const resumable = isComplete(a.innings)
+      ? this.freeHitUnfinished(puzzle)
+      : a.innings.balls.some((b) => b.startedAt !== undefined);
+    return resumable ? a : null;
   }
 
   /** Bumped by each archive navigation, so a slow day load can't take over after the player moved on. */
@@ -927,7 +995,8 @@ export class App {
       ? this.innings.balls.findIndex((b, i) => b.result && !resume.innings.balls[i]?.result)
       : -1;
     this.showing = timedOut >= 0 ? timedOut : null;
-    this.view = "play";
+    const toFreeHit = resume && isComplete(resume.innings) && this.freeHit;
+    this.view = toFreeHit ? "free-hit" : "play";
     this.persist();
     this.render();
   }
@@ -944,6 +1013,28 @@ export class App {
     this.render();
   }
 
+  private night(): boolean {
+    // Dev server only: ?night forces the night scene for trying it out by day.
+    return (
+      isNight(new Date()) ||
+      (import.meta.env.DEV && new URLSearchParams(location.search).has("night"))
+    );
+  }
+
+  /** The pitch, and the panel under it that the ball's question and result go in. */
+  private pitchHtml(night?: Night) {
+    return `<div class="scene">${sceneSvg(this.saved.theme, night)}
+        <div class="track" id="track" aria-hidden="true"><div class="bar" id="bar"></div></div>
+        <div class="callout" id="callout" aria-hidden="true"></div></div>
+      <section class="panel" id="panel" aria-live="polite"></section>
+      <div class="sr-only" id="announce" aria-live="assertive"></div>`;
+  }
+
+  private startPitch() {
+    const svg = this.root.querySelector<SVGSVGElement>(".scene svg");
+    this.pitch = svg ? new Pitch(svg) : null;
+  }
+
   private renderPlay() {
     const idx = this.showing ?? currentBallIndex(this.innings);
     const ball = this.innings.balls[idx];
@@ -952,22 +1043,14 @@ export class App {
       return this.render();
     }
     const live = this.showing === null && ball.startedAt !== undefined && !ball.result;
-    // Dev server only: ?night forces the night scene for trying it out by day.
-    const night =
-      isNight(new Date()) ||
-      (import.meta.env.DEV && new URLSearchParams(location.search).has("night"));
+    const night = this.night();
     // The lights come on as the player walks out to the first ball, never during a timed one, and
     // only once: redrawing that screen keeps them on.
     const dark =
       night && !this.redraw && idx === 0 && this.showing === null && ball.startedAt === undefined;
     this.screen(`${this.topBar(true, !live)}${this.pips(this.showing === null ? idx : -1)}
-      <div class="scene">${sceneSvg(this.saved.theme, dark ? "dark" : night ? "lit" : undefined)}
-        <div class="track" id="track" aria-hidden="true"><div class="bar" id="bar"></div></div>
-        <div class="callout" id="callout" aria-hidden="true"></div></div>
-      <section class="panel" id="panel" aria-live="polite"></section>
-      <div class="sr-only" id="announce" aria-live="assertive"></div>`);
-    const svg = this.root.querySelector<SVGSVGElement>(".scene svg");
-    this.pitch = svg ? new Pitch(svg) : null;
+      ${this.pitchHtml(dark ? "dark" : night ? "lit" : undefined)}`);
+    this.startPitch();
     if (dark) this.pitch?.lightsOn(LIGHTS_ON_MS);
     this.renderPanel(idx, ball);
   }
@@ -1075,7 +1158,184 @@ export class App {
     track?.classList.toggle("final", msLeft > 0 && msLeft <= 5000);
   }
 
+  private freeHitPlay(): FreeHitPlay | undefined {
+    return this.saved.freeHits[this.innings.puzzle];
+  }
+
+  private freeHitUnfinished(puzzle: number): boolean {
+    const play = this.saved.freeHits[puzzle];
+    return !!play && !freeHitDone(play);
+  }
+
+  /** A Free Hit that didn't load with the over gets another chance once the over is done. */
+  private async retryFreeHit() {
+    const puzzle = this.loadedPuzzle;
+    this.addFreeHit(puzzle, await loadFreeHit(puzzle));
+  }
+
+  /**
+   * Takes a question that arrived after its day did. The card is slotted into a scorecard already
+   * on screen, as drawing it all again would lose the player's place.
+   */
+  private addFreeHit(puzzle: number, q: FreeHitQuestion | null) {
+    if (!q || this.freeHit || this.loadedPuzzle !== puzzle) return;
+    this.freeHit = q;
+    const total = this.root.querySelector("#flip");
+    if (this.view !== "scorecard" || !total) return;
+    this.settleFreeHit();
+    total.after(fragment(this.freeHitCardHtml(q)));
+    const share = this.root.querySelector("#shareText");
+    if (share) share.textContent = this.shareText();
+  }
+
+  private freeHitCardHtml(q: FreeHitQuestion) {
+    const today = this.innings.puzzle === this.todayPuzzle();
+    return freeHitCard(q, this.freeHitPlay(), today);
+  }
+
+  private setFreeHit(play: FreeHitPlay) {
+    this.saved.freeHits = { ...this.saved.freeHits, [this.innings.puzzle]: play };
+    this.persist();
+  }
+
+  /** Ends a Free Hit whose time ran out while the player was elsewhere. */
+  private settleFreeHit() {
+    const play = this.freeHitPlay();
+    if (!play) return;
+    const now = tickFreeHit(play, Date.now());
+    if (now !== play) this.setFreeHit(now);
+  }
+
+  private faceFreeHit() {
+    if (!this.freeHitPlay()) this.setFreeHit({ startedAt: Date.now() });
+    this.view = "free-hit";
+    this.render();
+  }
+
+  /** Sunday's bonus ball, from the scorecard: ready, live, then its result. */
+  private renderFreeHit() {
+    const q = this.freeHit;
+    if (!q || !isComplete(this.innings)) {
+      this.view = "scorecard";
+      return this.render();
+    }
+    this.settleFreeHit();
+    const play = this.freeHitPlay();
+    const live = !!play && !freeHitDone(play);
+    this.screen(`${this.topBar(false, !live)}${this.pitchHtml(this.night() ? "lit" : undefined)}`);
+    this.startPitch();
+    const panel = this.root.querySelector<HTMLElement>("#panel");
+    if (!panel) return;
+    if (!play) {
+      this.setBar(FREE_HIT_MS, FREE_HIT_MS);
+      panel.innerHTML = freeHitReady();
+      return this.wideButton(panel, "free-hit-face", "Face the free hit", FREE_HIT_HINT);
+    }
+    if (freeHitDone(play)) {
+      if (play.guess !== null) this.newFlight(q, play.guess)?.still();
+      return this.showFreeHitResult(q, play.guess);
+    }
+    panel.innerHTML = freeHitQuestion(q);
+    this.root.classList.add("live");
+    this.freeze.thaw();
+    this.pitch?.bowl(Date.now() - play.startedAt, FREE_HIT_MS);
+    this.root.querySelector<HTMLInputElement>("#guess")?.focus();
+    this.startFreeHitLoop();
+  }
+
+  private startFreeHitLoop() {
+    this.stopLoop();
+    this.startBeat();
+    const frame = () => {
+      const play = this.freeHitPlay();
+      if (!play || freeHitDone(play)) return;
+      const now = Date.now();
+      this.beat(freeHitTimeLeft(play, now), FREE_HIT_MS);
+      const typed = this.root.querySelector<HTMLInputElement>("#guess")?.value;
+      const ticked = tickFreeHit(play, now, typed);
+      if (freeHitDone(ticked)) {
+        this.setFreeHit(ticked);
+        return void this.resolveFreeHit(ticked.guess);
+      }
+      this.raf = requestAnimationFrame(frame);
+    };
+    this.raf = requestAnimationFrame(frame);
+  }
+
+  private newFlight(q: FreeHitQuestion, guess: number): Flight | null {
+    const scene = this.root.querySelector<HTMLElement>(".scene");
+    if (!scene) return null;
+    const { mark, runs } = freeHitBand(guess, q.answer);
+    this.root.querySelector("#track")?.remove();
+    this.flight = new Flight(scene, {
+      theme: this.saved.theme,
+      night: this.night(),
+      mark,
+      guess,
+      answer: q.answer,
+      onProgress: (t, ms) => {
+        // The crowd plays on after the result has replaced the reel.
+        const reel = this.root.querySelector("#panel [aria-hidden] #reel");
+        if (reel) reel.textContent = spin(q.answer, t, ms);
+      },
+      onStrike: () => this.sound.crack(),
+      onLand: () => {
+        this.callout(freeHitCall(guess, q.answer), mark);
+        this.announce(freeHitSpoken(q, guess));
+        if (runs) this.sound.hit(runs);
+        else this.sound.out();
+      },
+    });
+    return this.flight;
+  }
+
+  private async resolveFreeHit(guess: number | null) {
+    const q = this.freeHit;
+    const panel = this.root.querySelector<HTMLElement>("#panel");
+    if (!q || !panel || this.busy) return;
+    this.busy = true;
+    this.stopLoop();
+    this.root.classList.remove("live");
+    if (guess === null) {
+      this.setBar(0);
+      this.sound.out();
+      this.callout(TIMED_OUT, "out");
+      this.announce(freeHitSpoken(q, guess));
+      await this.pitch?.out(TIMED_OUT);
+    } else {
+      panel.innerHTML = `<div aria-hidden="true">${freeHitReveal(q, guess, "?")}</div>`;
+      const flight = this.newFlight(q, guess);
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        flight?.still();
+        this.announce(freeHitSpoken(q, guess));
+        const { runs } = freeHitBand(guess, q.answer);
+        if (runs) this.sound.hit(runs);
+        else this.sound.out();
+      } else {
+        void this.pitch?.hit("two");
+        await flight?.play();
+      }
+    }
+    this.busy = false;
+    if (this.sync()) return this.render();
+    if (this.view !== "free-hit") return;
+    this.root.querySelector(".top")?.replaceWith(fragment(this.topBar(false)));
+    this.showFreeHitResult(q, guess);
+  }
+
+  private showFreeHitResult(q: FreeHitQuestion, guess: number | null) {
+    const panel = this.root.querySelector<HTMLElement>("#panel");
+    if (!panel) return;
+    const { mark } = freeHitBand(guess, q.answer);
+    if (guess === null) this.setBar(0);
+    this.callout(guess === null ? TIMED_OUT : freeHitCall(guess, q.answer), mark, false);
+    panel.innerHTML = freeHitResult(q, guess);
+    this.wideButton(panel, "back", "See scorecard");
+  }
+
   private renderScorecard() {
+    if (this.freeHit) this.settleFreeHit();
+    else void this.retryFreeHit();
     const { runs, wickets } = total(this.innings);
     const boundaries = this.innings.balls.filter((b) =>
       ["four", "six", "ootg"].includes(mark(b) ?? ""),
@@ -1114,6 +1374,7 @@ export class App {
         <div class="face"><div class="lbl">Innings total</div><div class="big" id="total">${runs}/${wickets}</div>
         <div class="lbl">1 over · ${plural(boundaries, "boundary", "boundaries")}</div></div>
       </div>${runs === 0 ? `<div class="duck" aria-hidden="true">${duckSvg()}</div>` : ""}</div>
+      ${this.freeHit ? this.freeHitCardHtml(this.freeHit) : ""}
       ${this.pips(-1)}<table aria-label="Scorecard">${rows}</table>
       <div class="share" id="shareText">${esc(this.shareText())}</div>
       <div class="two"><button class="btn" data-act="share">Share</button><button class="btn ghost" data-act="answers">Answers</button></div>
@@ -1309,7 +1570,8 @@ export class App {
     this.sound.cheer();
     void this.pitch?.knockBails();
     // Keep the keyboard up if a ball is live.
-    if (this.liveBall()) this.root.querySelector<HTMLInputElement>("#guess")?.focus();
+    if (this.root.classList.contains("live"))
+      this.root.querySelector<HTMLInputElement>("#guess")?.focus();
   }
 
   /** Clears today's over and its stats entry, so it can be played again. */
@@ -1318,9 +1580,10 @@ export class App {
     if (puzzle !== this.todayPuzzle()) return;
     const stored = load(this.store);
     const { [puzzle]: _, ...history } = { ...stored.history, ...this.saved.history };
+    const { [puzzle]: __, ...freeHits } = { ...stored.freeHits, ...this.saved.freeHits };
     // A replay of today begun before the reset would otherwise come back as "Resume".
     const archive = this.saved.archive?.innings.puzzle === puzzle ? null : this.saved.archive;
-    this.saved = { ...this.saved, history, innings: null, archive };
+    this.saved = { ...this.saved, history, innings: null, archive, freeHits };
     save(this.store, this.saved);
     this.lastRaw = readRaw(this.store);
     this.startDay();
@@ -1377,7 +1640,16 @@ export class App {
       this.innings,
       new URL(import.meta.env.BASE_URL, window.location.origin).href,
       streak,
+      this.freeHitMark(),
     );
+  }
+
+  private freeHitMark(): BallMark | Bullseye | undefined {
+    const play = this.freeHitPlay();
+    return this.freeHit && freeHitDone(play)
+      ? (bullseye(play.guess, this.freeHit.answer) ??
+          freeHitBand(play.guess, this.freeHit.answer).mark)
+      : undefined;
   }
 
   /** Whether an input event belongs to the answers screen, not to anything laid over it like the winter ice. */
@@ -1416,28 +1688,37 @@ export class App {
       <button class="btn wide answers-back" data-act="back">Back to scorecard</button></main>`;
   }
 
-  private startLoop(ball: Ball) {
-    this.stopLoop();
+  private startBeat() {
     this.lastBeat = Date.now();
     this.announced.clear();
+  }
+
+  /** A live clock's bar, spoken warnings and pulse. Called every frame. */
+  private beat(left: number, length: number) {
+    this.setBar(left, length);
+    for (const secs of [10, 5]) {
+      if (left <= secs * 1000 && left > 0 && !this.announced.has(secs)) {
+        this.announced.add(secs);
+        this.announce(`${secs} seconds left`);
+      }
+    }
+    const now = Date.now();
+    const interval = left <= 5000 ? 250 : left <= 10_000 ? 500 : 1000;
+    if (left > 0 && now - this.lastBeat >= interval) {
+      this.lastBeat = now;
+      this.sound.pulse(left);
+      replay(this.root.querySelector("#track"), "pulse");
+    }
+  }
+
+  private startLoop(ball: Ball) {
+    this.stopLoop();
+    this.startBeat();
     const frame = () => {
       const now = Date.now();
       const current = this.innings.balls[ball.index];
       if (!current || current.result) return;
-      const left = timeLeft(current, now);
-      this.setBar(left, ballMs(current));
-      for (const secs of [10, 5]) {
-        if (left <= secs * 1000 && left > 0 && !this.announced.has(secs)) {
-          this.announced.add(secs);
-          this.announce(`${secs} seconds left`);
-        }
-      }
-      const interval = left <= 5000 ? 250 : left <= 10_000 ? 500 : 1000;
-      if (left > 0 && now - this.lastBeat >= interval) {
-        this.lastBeat = now;
-        this.sound.pulse(left);
-        replay(this.root.querySelector("#track"), "pulse");
-      }
+      this.beat(timeLeft(current, now), ballMs(current));
       const typed = this.root.querySelector<HTMLInputElement>("#guess")?.value ?? "";
       const ticked = tick(
         current,
@@ -1499,6 +1780,7 @@ export class App {
 
   private onSubmit(e: Event) {
     const form = e.target as HTMLFormElement;
+    if (form.id === "freeHitForm") return this.onFreeHitSubmit(e, form);
     if (form.id !== "ansForm") return;
     e.preventDefault();
     const input = form.querySelector<HTMLInputElement>("#guess");
@@ -1547,7 +1829,41 @@ export class App {
     void this.resolve(next);
   }
 
+  private onFreeHitSubmit(e: Event, form: HTMLFormElement) {
+    e.preventDefault();
+    if (this.busy) return;
+    if (this.sync()) return this.render();
+    const play = this.freeHitPlay();
+    const typed = form.querySelector<HTMLInputElement>("#guess")?.value ?? "";
+    if (!play || freeHitDone(play)) return;
+    if (parseGuess(typed) === null) {
+      const hint = this.root.querySelector("#hint");
+      if (hint) hint.textContent = "Type a number first";
+      return replay(form, "shake");
+    }
+    const done = playFreeHit(play, typed);
+    this.setFreeHit(done);
+    void this.resolveFreeHit(done.guess ?? null);
+  }
+
+  /** Puts the commas in as the number's typed, keeping the cursor after the same digit. */
+  private onInput(e: Event) {
+    const input = e.target as HTMLInputElement;
+    if (!input.closest("#freeHitForm")) return;
+    const before = input.value
+      .slice(0, input.selectionStart ?? undefined)
+      .replace(/\D/g, "").length;
+    const n = parseGuess(input.value);
+    input.value = n === null ? "" : formatNumber(n);
+    let at = 0;
+    for (let seen = 0; seen < before && at < input.value.length; at++)
+      if (/\d/.test(input.value[at] ?? "")) seen++;
+    input.setSelectionRange(at, at);
+  }
+
   private onClick(e: Event) {
+    if (this.busy && this.flight && !(e.target as Element).closest?.("button"))
+      return this.flight.skip();
     if ((e.target as Element).closest?.('[data-part="stumps-hit"]')) return this.tapStumps();
     if ((e.target as Element).closest?.(".home .logo")) return this.knockLogo();
     const target = (e.target as HTMLElement).closest<HTMLElement>("button");
@@ -1558,7 +1874,7 @@ export class App {
       !this.busy &&
       act !== "mute" &&
       this.sync() &&
-      ["face", "face-next", "next"].includes(act)
+      ["face", "face-next", "next", "free-hit", "free-hit-face"].includes(act)
     ) {
       return this.render();
     }
@@ -1590,6 +1906,13 @@ export class App {
         this.showing = null;
         this.sound.unlock();
         return this.faceNext();
+      case "free-hit":
+        this.sound.unlock();
+        this.view = "free-hit";
+        return this.render();
+      case "free-hit-face":
+        this.sound.unlock();
+        return this.faceFreeHit();
       case "help":
         this.helpOpen = true;
         return this.render();

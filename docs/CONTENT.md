@@ -476,6 +476,23 @@ it, and finished days are someone's scorecard.
 The build turns each scheduled day into its own file (`days/N.json`) that the page fetches, so
 changes to questions or the schedule reach players on the next build and deploy.
 
+## Free Hit (Sundays)
+
+The bank is `src/data/free-hit.json`, in Sunday order: the first is for 20 December 2026, the next
+for a week later, and so on. It doesn't loop, so add more before it runs out. The 52 there last until
+12 December 2027.
+
+- **Ask for a figure nobody just knows** but a fan can estimate: at least 40, better in the hundreds
+  or thousands. Avoid famous numbers.
+- **The figure must not move.** Use retired players, as a started Sunday's answer can't change.
+- `source` says where the answer is: the Wikipedia `article`, the `format` (the article its infobox
+  column links to, such as "First-class cricket") and the `stat`.
+- Leave `answer` at 0 and run `npm run content:free-hit`, which fills it in from Wikipedia and sets
+  `verified`. Finish with `-- --fresh`. Never type an answer in by hand.
+- **Started Sundays are locked**: prompt, unit, answer and place in the list.
+  `npm run content:check-pushed` compares them with the live site. Add new ones at the end.
+- They aren't part of the question pool, so the dashboard doesn't need a refresh.
+
 ## Dashboard
 
 The [question bank dashboard](https://claude.ai/artifact/YWNssFBbrT6WhhmPkVz4R6) (a private

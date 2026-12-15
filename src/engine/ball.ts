@@ -31,7 +31,10 @@ export function newBall(
   return { puzzle, index, questionId, timeMs, misses: [] };
 }
 
-export const ballMs = (ball: Ball): number => ball.timeMs ?? BALL_MS;
+/** The part of a ball its clock needs, so Free Hit can keep time the same way. */
+export type Timed = Pick<Ball, "startedAt" | "timeMs">;
+
+export const ballMs = (ball: Timed): number => ball.timeMs ?? BALL_MS;
 
 export function startBall(ball: Ball, now: number): Ball {
   if (ball.startedAt !== undefined) return ball;
@@ -40,7 +43,7 @@ export function startBall(ball: Ball, now: number): Ball {
 
 const CLOCK_DRIFT_MS = 5000;
 
-export function timeLeft(ball: Ball, now: number): number {
+export function timeLeft(ball: Timed, now: number): number {
   const total = ballMs(ball);
   if (ball.startedAt === undefined) return total;
   // A clock set back must not buy extra time; a few seconds of drift between tabs or devices is fine.

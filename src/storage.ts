@@ -1,5 +1,6 @@
 import type { Ball, BallResult } from "./engine/ball";
 import { BANDS } from "./engine/delivery";
+import type { FreeHitPlay } from "./engine/free-hit";
 import type { Innings } from "./engine/innings";
 import type { History, InningsRecord } from "./engine/stats";
 import { BALLS_PER_INNINGS, RUNS, TIERS, type Tier } from "./engine/types";
@@ -24,6 +25,8 @@ export interface Saved {
   history: History;
   /** The latest archive innings, so one can be resumed. `counts`: it's that day's first play. */
   archive: ArchivePlay | null;
+  /** Free Hit goes, by puzzle number. Each Sunday's can be played once, ever. */
+  freeHits: Record<string, FreeHitPlay>;
 }
 
 export interface ArchivePlay {
@@ -42,6 +45,7 @@ export function defaults(): Saved {
     innings: null,
     history: {},
     archive: null,
+    freeHits: {},
   };
 }
 
@@ -111,6 +115,18 @@ function cleanHistory(value: unknown): History {
   return out;
 }
 
+function cleanFreeHits(value: unknown): Record<string, FreeHitPlay> {
+  if (!value || typeof value !== "object") return {};
+  const out: Record<string, FreeHitPlay> = {};
+  for (const [k, p] of Object.entries(value as Record<string, FreeHitPlay>)) {
+    if (!/^\d+$/.test(k) || !p || !isNum(p.startedAt)) continue;
+    if (p.guess === undefined) out[k] = { startedAt: p.startedAt };
+    else if (p.guess === null || (isNum(p.guess) && p.guess >= 0))
+      out[k] = { startedAt: p.startedAt, guess: p.guess };
+  }
+  return out;
+}
+
 /** Never throws: missing, corrupt or old-version data falls back to defaults. */
 export function load(store: KeyValueStore | undefined): Saved {
   const base = defaults();
@@ -137,6 +153,7 @@ export function load(store: KeyValueStore | undefined): Saved {
         data.archive && isInnings(data.archive.innings) && typeof data.archive.counts === "boolean"
           ? { innings: data.archive.innings, counts: data.archive.counts }
           : null,
+      freeHits: cleanFreeHits(data.freeHits),
     };
   } catch {
     return base;

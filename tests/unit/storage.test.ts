@@ -50,6 +50,20 @@ describe("storage", () => {
     expect(loaded.history[1]?.runs).toBe(5);
   });
 
+  it("keeps Free Hit goes, dropping any that make no sense", () => {
+    const freeHits = {
+      27: { startedAt: 5, guess: 900 },
+      34: { startedAt: 6, guess: null },
+      41: { startedAt: 7 },
+      48: { startedAt: 8, guess: "900" },
+      55: { guess: 3 },
+      sunday: { startedAt: 9 },
+    };
+    const loaded = load(memoryStore(JSON.stringify({ version: 1, freeHits })));
+    expect(loaded.freeHits).toEqual({ 27: freeHits[27], 34: freeHits[34], 41: freeHits[41] });
+    expect(load(memoryStore(JSON.stringify({ version: 1 }))).freeHits).toEqual({});
+  });
+
   it("keeps the seen news ids, and treats an older save as having seen none", () => {
     const raw = (extra: object) => JSON.stringify({ version: 1, seenHelp: true, ...extra });
     expect(load(memoryStore(raw({ seenNews: ["deliveries", 3] }))).seenNews).toEqual([

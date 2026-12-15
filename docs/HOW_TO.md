@@ -24,10 +24,19 @@ Open http://localhost:5173/stumped/. Useful URL parameters (local only unless no
 
 - `?night`: floodlights, whatever the time.
 - `?reset`: clears saved progress.
+- `?freehit`: a Free Hit on any day, once the over is finished; reload for another go. `?freehit=12`
+  picks the twelfth question.
 - `?theme=christmas` (or another season day, or `none`): a seasonal home screen on any day. Works
   on the live site too.
 - `?freeze`: the winter freeze outside winter (a screen left a minute frosts over). Works on the
   live site too.
+
+## Add Free Hit questions
+
+1. Add entries at the end of `src/data/free-hit.json`, with `answer` 0 and a `source`
+   ([CONTENT.md, Free Hit](CONTENT.md#free-hit-sundays)).
+2. Run `npm run content:free-hit -- --fresh` to fill in the answers from Wikipedia.
+3. Run `npm run days` and `npm test`.
 
 ## Add more questions
 

@@ -138,6 +138,28 @@ test("the logo goes home from any screen, and play resumes where it left off", a
   await expect(page.getByRole("button", { name: "Scorecard", exact: true })).toBeVisible();
 });
 
+test("trying again after a failed load keeps balls played in another tab", async ({ context }) => {
+  await context.route("**/days/*.json", (route) => route.abort());
+  const stuck = await open(context, LAUNCH);
+  await expect(stuck.getByText("Couldn't load today's over")).toBeVisible();
+  await context.unroute("**/days/*.json");
+  const other = await open(context, LAUNCH);
+  await other.getByRole("button", { name: "Walk out to bat" }).click();
+  await other.getByRole("button", { name: "Face ball" }).click();
+  await other.clock.runFor(21_000);
+  await expect(other.locator(".res")).toBeVisible();
+
+  await stuck.getByRole("button", { name: "Try again" }).click();
+  await expect(stuck.getByRole("button", { name: "Resume innings" })).toBeVisible();
+  const played = await stuck.evaluate(
+    () =>
+      JSON.parse(localStorage.getItem("stumped") ?? "{}").innings.balls.filter(
+        (b: { result?: unknown }) => b.result,
+      ).length,
+  );
+  expect(played).toBe(1);
+});
+
 test("a tab still on yesterday's over can't wipe today's innings in another tab", async ({
   context,
 }) => {

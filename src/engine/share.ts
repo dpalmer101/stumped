@@ -1,12 +1,23 @@
+import type { Bullseye } from "./free-hit";
 import { type Innings, total } from "./innings";
+import type { BallMark } from "./stats";
 import type { Tier } from "./types";
 
-const EMOJI: Record<Tier, string> = {
+const EMOJI: Record<BallMark, string> = {
   ootg: "🏟️",
   six: "6️⃣",
   four: "4️⃣",
   two: "2️⃣",
   single: "1️⃣",
+  out: "☝️",
+};
+
+const FREE_HIT_EMOJI: Record<BallMark | Bullseye, string> = {
+  ...EMOJI,
+  // Nobody is out off a free hit.
+  out: "0️⃣",
+  exact: "🎯",
+  one: "🤏",
 };
 
 /** One line that gives friends something to react to, without giving answers away. */
@@ -27,14 +38,21 @@ export function verdict(innings: Innings): string {
   return `${runs} off the over`;
 }
 
-export function shareText(innings: Innings, url: string, streak = 0): string {
+/** `freeHit` is how Sunday's Free Hit went, once played: a line of its own, never in the total. */
+export function shareText(
+  innings: Innings,
+  url: string,
+  streak = 0,
+  freeHit?: BallMark | Bullseye,
+): string {
   const { runs, wickets } = total(innings);
   const balls = innings.balls
     .map((b) => {
       if (!b.result) return "▫️";
-      return b.result.kind === "out" ? "☝️" : EMOJI[b.result.tier];
+      return EMOJI[b.result.kind === "out" ? "out" : b.result.tier];
     })
     .join(" ");
   const streakText = streak >= 2 ? ` · 🔥 ${streak}-day streak` : "";
-  return `Stumped #${innings.puzzle} 🏏 ${runs}/${wickets}\n${balls}\n${verdict(innings)}${streakText}\n${url}`;
+  const freeHitLine = freeHit ? `\n➕ Free Hit ${FREE_HIT_EMOJI[freeHit]}` : "";
+  return `Stumped #${innings.puzzle} 🏏 ${runs}/${wickets}\n${balls}${freeHitLine}\n${verdict(innings)}${streakText}\n${url}`;
 }

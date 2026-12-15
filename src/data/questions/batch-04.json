@@ -28,12 +28,6 @@
     "answers": [
       {
         "name": "Leeds",
-        "aliases": [
-          "Headingley",
-          "Holbeck",
-          "Hunslet",
-          "Horsforth"
-        ],
         "values": [
           2023
         ],
@@ -41,15 +35,12 @@
         "verified": {
           "wiki": "Leeds",
           "date": "2026-11-24",
-          "key": "1sv5oeb"
+          "key": "f5t8av"
         },
         "views": 566378
       },
       {
         "name": "Scarborough",
-        "aliases": [
-          "North Marine Road"
-        ],
         "wiki": "Scarborough, North Yorkshire",
         "values": [
           2024
@@ -58,17 +49,12 @@
         "verified": {
           "wiki": "Scarborough, North Yorkshire",
           "date": "2026-11-24",
-          "key": "1o5l70n"
+          "key": "h06t7u"
         },
         "views": 135665
       },
       {
         "name": "Bradford",
-        "aliases": [
-          "Park Avenue",
-          "Bradford Park Avenue",
-          "Great Horton Road"
-        ],
         "values": [
           1996
         ],
@@ -76,16 +62,12 @@
         "verified": {
           "wiki": "Bradford",
           "date": "2026-11-24",
-          "key": "xtkh35"
+          "key": "11ypgu6"
         },
         "views": 258127
       },
       {
         "name": "Sheffield",
-        "aliases": [
-          "Bramall Lane",
-          "Abbeydale Park"
-        ],
         "values": [
           1996
         ],
@@ -93,34 +75,25 @@
         "verified": {
           "wiki": "Sheffield",
           "date": "2026-11-24",
-          "key": "fmhm98"
+          "key": "77emae"
         },
         "views": 455309
       },
       {
         "name": "Middlesbrough",
-        "aliases": [
-          "Acklam Park"
-        ],
         "values": [
           1996
-        ],
-        "misspellings": [
-          "Middlesborough"
         ],
         "tier": "two",
         "verified": {
           "wiki": "Middlesbrough",
           "date": "2026-11-24",
-          "key": "1dknqxc"
+          "key": "1kgreft"
         },
         "views": 300971
       },
       {
         "name": "Harrogate",
-        "aliases": [
-          "St George's Road"
-        ],
         "values": [
           1996
         ],
@@ -128,16 +101,12 @@
         "verified": {
           "wiki": "Harrogate",
           "date": "2026-11-24",
-          "key": "lnhqhb"
+          "key": "107p9mn"
         },
         "views": 137718
       },
       {
         "name": "Hull",
-        "aliases": [
-          "Kingston upon Hull",
-          "The Circle"
-        ],
         "wiki": "Kingston upon Hull",
         "values": [
           1990
@@ -146,15 +115,12 @@
         "verified": {
           "wiki": "Kingston upon Hull",
           "date": "2026-11-24",
-          "key": "9z7eb9"
+          "key": "y9q904"
         },
         "views": 402884
       },
       {
         "name": "York",
-        "aliases": [
-          "Clifton Park"
-        ],
         "values": [
           2023
         ],
@@ -162,15 +128,12 @@
         "verified": {
           "wiki": "York",
           "date": "2026-11-24",
-          "key": "1wz97gu"
+          "key": "1u6vczb"
         },
         "views": 496975
       },
       {
         "name": "Huddersfield",
-        "aliases": [
-          "Fartown"
-        ],
         "values": [
           1982
         ],
@@ -178,15 +141,12 @@
         "verified": {
           "wiki": "Huddersfield",
           "date": "2026-11-24",
-          "key": "na1r4w"
+          "key": "yuabff"
         },
         "views": 114292
       },
       {
         "name": "Barnsley",
-        "aliases": [
-          "Shaw Lane"
-        ],
         "values": [
           1978
         ],
@@ -194,7 +154,7 @@
         "verified": {
           "wiki": "Barnsley",
           "date": "2026-11-24",
-          "key": "1sd61vt"
+          "key": "1vy2olq"
         },
         "views": 112323
       },
@@ -213,9 +173,6 @@
       },
       {
         "name": "Dewsbury",
-        "aliases": [
-          "Crow Nest"
-        ],
         "values": [
           1933
         ],
@@ -223,15 +180,12 @@
         "verified": {
           "wiki": "Dewsbury",
           "date": "2026-11-24",
-          "key": "fplpkg"
+          "key": "slhhjd"
         },
         "views": 55074
       },
       {
         "name": "Halifax",
-        "aliases": [
-          "Thrum Hall"
-        ],
         "wiki": "Halifax, West Yorkshire",
         "values": [
           1897
@@ -240,7 +194,7 @@
         "verified": {
           "wiki": "Halifax, West Yorkshire",
           "date": "2026-11-24",
-          "key": "1a7ec09"
+          "key": "jp79le"
         },
         "views": 191337
       },
@@ -259,9 +213,6 @@
       },
       {
         "name": "Chester-le-Street",
-        "aliases": [
-          "Riverside Ground"
-        ],
         "values": [
           2021
         ],
@@ -269,16 +220,12 @@
         "verified": {
           "wiki": "Chester-le-Street",
           "date": "2026-11-24",
-          "key": "yuib1o"
+          "key": "1jqqa40"
         },
         "views": 52900
       },
       {
         "name": "Manchester",
-        "aliases": [
-          "Old Trafford",
-          "Emirates Old Trafford"
-        ],
         "values": [
           2026
         ],
@@ -286,16 +233,12 @@
         "verified": {
           "wiki": "Manchester",
           "date": "2026-11-24",
-          "key": "1j61l90"
+          "key": "1gyfm0g"
         },
         "views": 1003112
       },
       {
         "name": "Liverpool",
-        "aliases": [
-          "Aigburth",
-          "Wavertree"
-        ],
         "values": [
           2017
         ],
@@ -303,15 +246,12 @@
         "verified": {
           "wiki": "Liverpool",
           "date": "2026-11-24",
-          "key": "vfqxg7"
+          "key": "13vxdbw"
         },
         "views": 876725
       },
       {
         "name": "Southport",
-        "aliases": [
-          "Trafalgar Road"
-        ],
         "values": [
           2026
         ],
@@ -319,15 +259,12 @@
         "verified": {
           "wiki": "Southport",
           "date": "2026-11-24",
-          "key": "1782u2w"
+          "key": "7btbns"
         },
         "views": 143182
       },
       {
         "name": "Blackpool",
-        "aliases": [
-          "Stanley Park"
-        ],
         "values": [
           2011
         ],
@@ -335,16 +272,12 @@
         "verified": {
           "wiki": "Blackpool",
           "date": "2026-11-24",
-          "key": "1c5s9rf"
+          "key": "o8jxol"
         },
         "views": 244633
       },
       {
         "name": "Lytham St Annes",
-        "aliases": [
-          "Lytham",
-          "St Annes"
-        ],
         "values": [
           1998
         ],
@@ -352,15 +285,12 @@
         "verified": {
           "wiki": "Lytham St Annes",
           "date": "2026-11-24",
-          "key": "13wz3n2"
+          "key": "1dta9m3"
         },
         "views": 53249
       },
       {
         "name": "Lancaster",
-        "aliases": [
-          "Lune Road"
-        ],
         "wiki": "Lancaster, Lancashire",
         "values": [
           1914
@@ -369,15 +299,12 @@
         "verified": {
           "wiki": "Lancaster, Lancashire",
           "date": "2026-11-24",
-          "key": "1yqa5bb"
+          "key": "3u6j7n"
         },
         "views": 123002
       },
       {
         "name": "Nelson",
-        "aliases": [
-          "Seedhill"
-        ],
         "wiki": "Nelson, Lancashire",
         "values": [
           1938
@@ -386,15 +313,12 @@
         "verified": {
           "wiki": "Nelson, Lancashire",
           "date": "2026-11-24",
-          "key": "6cs6a3"
+          "key": "12keqrd"
         },
         "views": 25637
       },
       {
         "name": "Blackburn",
-        "aliases": [
-          "Alexandra Meadows"
-        ],
         "values": [
           1935
         ],
@@ -402,15 +326,12 @@
         "verified": {
           "wiki": "Blackburn",
           "date": "2026-11-24",
-          "key": "z1wwyc"
+          "key": "6rk7gw"
         },
         "views": 147486
       },
       {
         "name": "Preston",
-        "aliases": [
-          "West Cliff"
-        ],
         "wiki": "Preston, Lancashire",
         "values": [
           1952
@@ -419,15 +340,12 @@
         "verified": {
           "wiki": "Preston, Lancashire",
           "date": "2026-11-24",
-          "key": "mpk86"
+          "key": "jfhg27"
         },
         "views": 177687
       },
       {
         "name": "Rochdale",
-        "aliases": [
-          "Castleton"
-        ],
         "values": [
           1876
         ],
@@ -435,7 +353,7 @@
         "verified": {
           "wiki": "Rochdale",
           "date": "2026-11-24",
-          "key": "vow8hz"
+          "key": "pw2cre"
         },
         "views": 96416
       },
@@ -455,9 +373,6 @@
       },
       {
         "name": "Alderley Edge",
-        "aliases": [
-          "Moss Lane"
-        ],
         "values": [
           2008
         ],
@@ -465,15 +380,12 @@
         "verified": {
           "wiki": "Alderley Edge",
           "date": "2026-11-24",
-          "key": "1d2g5wz"
+          "key": "1tt5b3j"
         },
         "views": 41866
       },
       {
         "name": "Sedbergh",
-        "aliases": [
-          "Sedbergh School"
-        ],
         "values": [
           2019
         ],
@@ -481,7 +393,7 @@
         "verified": {
           "wiki": "Sedbergh",
           "date": "2026-11-24",
-          "key": "s10n74"
+          "key": "c3wiv0"
         },
         "views": 19752
       },
@@ -489,9 +401,6 @@
         "name": "Farington",
         "values": [
           2026
-        ],
-        "misspellings": [
-          "Farrington"
         ],
         "tier": "two",
         "verified": {
@@ -532,10 +441,6 @@
     "answers": [
       {
         "name": "Taunton",
-        "aliases": [
-          "County Ground, Taunton",
-          "Taunton Vale"
-        ],
         "values": [
           2026
         ],
@@ -543,19 +448,12 @@
         "verified": {
           "wiki": "Taunton",
           "date": "2026-11-24",
-          "key": "1pevbga"
+          "key": "228pzz"
         },
         "views": 93740
       },
       {
         "name": "Bristol",
-        "aliases": [
-          "Nevil Road",
-          "Clifton",
-          "Clifton College",
-          "Durdham Down",
-          "County Ground, Bristol"
-        ],
         "values": [
           2026
         ],
@@ -563,14 +461,13 @@
         "verified": {
           "wiki": "Bristol",
           "date": "2026-11-24",
-          "key": "w3efev"
+          "key": "uaobod"
         },
         "views": 659450
       },
       {
         "name": "Cheltenham",
         "aliases": [
-          "Cheltenham College",
           "College Ground"
         ],
         "values": [
@@ -580,16 +477,12 @@
         "verified": {
           "wiki": "Cheltenham",
           "date": "2026-11-24",
-          "key": "1olmw4b"
+          "key": "vwy13"
         },
         "views": 170503
       },
       {
         "name": "Bath",
-        "aliases": [
-          "Recreation Ground, Bath",
-          "Combe Park"
-        ],
         "wiki": "Bath, Somerset",
         "values": [
           2011
@@ -598,16 +491,12 @@
         "verified": {
           "wiki": "Bath, Somerset",
           "date": "2026-11-24",
-          "key": "1yhzjqt"
+          "key": "jvxpsn"
         },
         "views": 574202
       },
       {
         "name": "Weston-super-Mare",
-        "aliases": [
-          "Weston",
-          "Clarence Park"
-        ],
         "values": [
           1996
         ],
@@ -615,16 +504,12 @@
         "verified": {
           "wiki": "Weston-super-Mare",
           "date": "2026-11-24",
-          "key": "gxic85"
+          "key": "jtrc68"
         },
         "views": 139037
       },
       {
         "name": "Gloucester",
-        "aliases": [
-          "Archdeacon Meadow",
-          "Wagon Works"
-        ],
         "values": [
           2011
         ],
@@ -632,7 +517,7 @@
         "verified": {
           "wiki": "Gloucester",
           "date": "2026-11-24",
-          "key": "gq4qbu"
+          "key": "1hjc4gx"
         },
         "views": 168677
       },
@@ -709,10 +594,6 @@
       },
       {
         "name": "Stratton-on-the-Fosse",
-        "aliases": [
-          "Downside School",
-          "Downside"
-        ],
         "values": [
           1934
         ],
@@ -720,7 +601,7 @@
         "verified": {
           "wiki": "Stratton-on-the-Fosse",
           "date": "2026-11-24",
-          "key": "161lqs8"
+          "key": "10neeog"
         },
         "views": 4545
       },
@@ -739,9 +620,6 @@
       },
       {
         "name": "Cirencester",
-        "aliases": [
-          "Cirencester Park"
-        ],
         "values": [
           1879
         ],
@@ -749,15 +627,12 @@
         "verified": {
           "wiki": "Cirencester",
           "date": "2026-11-24",
-          "key": "sdh79e"
+          "key": "1w6yrh3"
         },
         "views": 136472
       },
       {
         "name": "Moreton-in-Marsh",
-        "aliases": [
-          "Moreton"
-        ],
         "values": [
           1996
         ],
@@ -765,7 +640,7 @@
         "verified": {
           "wiki": "Moreton-in-Marsh",
           "date": "2026-11-24",
-          "key": "i3lzfw"
+          "key": "1a8iuuo"
         },
         "views": 60663
       },
@@ -810,9 +685,6 @@
       },
       {
         "name": "Tewkesbury",
-        "aliases": [
-          "Swilgate"
-        ],
         "values": [
           1973
         ],
@@ -820,7 +692,7 @@
         "verified": {
           "wiki": "Tewkesbury",
           "date": "2026-11-24",
-          "key": "164vzor"
+          "key": "1y49h4b"
         },
         "views": 62900
       },
@@ -868,10 +740,6 @@
     "answers": [
       {
         "name": "Canterbury",
-        "aliases": [
-          "St Lawrence Ground",
-          "Beverley Ground"
-        ],
         "values": [
           2025
         ],
@@ -879,7 +747,7 @@
         "verified": {
           "wiki": "Canterbury",
           "date": "2026-11-24",
-          "key": "o6tp58"
+          "key": "tlke0k"
         },
         "views": 226609
       },
@@ -919,9 +787,6 @@
       },
       {
         "name": "Maidstone",
-        "aliases": [
-          "Mote Park"
-        ],
         "values": [
           2005
         ],
@@ -929,15 +794,12 @@
         "verified": {
           "wiki": "Maidstone",
           "date": "2026-11-24",
-          "key": "g6rb1i"
+          "key": "wyiuo1"
         },
         "views": 97728
       },
       {
         "name": "Folkestone",
-        "aliases": [
-          "Cheriton Road"
-        ],
         "values": [
           1995
         ],
@@ -945,15 +807,12 @@
         "verified": {
           "wiki": "Folkestone",
           "date": "2026-11-24",
-          "key": "dfcm9j"
+          "key": "1u6y56v"
         },
         "views": 93012
       },
       {
         "name": "Dartford",
-        "aliases": [
-          "Hesketh Park"
-        ],
         "values": [
           1990
         ],
@@ -961,15 +820,12 @@
         "verified": {
           "wiki": "Dartford",
           "date": "2026-11-24",
-          "key": "1doaet5"
+          "key": "7q5f31"
         },
         "views": 89939
       },
       {
         "name": "Dover",
-        "aliases": [
-          "Crabble"
-        ],
         "values": [
           1976
         ],
@@ -977,15 +833,12 @@
         "verified": {
           "wiki": "Dover",
           "date": "2026-11-24",
-          "key": "1iefz3q"
+          "key": "1iershz"
         },
         "views": 103877
       },
       {
         "name": "Blackheath",
-        "aliases": [
-          "Rectory Field"
-        ],
         "wiki": "Blackheath, London",
         "values": [
           1972
@@ -994,7 +847,7 @@
         "verified": {
           "wiki": "Blackheath, London",
           "date": "2026-11-24",
-          "key": "1b88qa2"
+          "key": "9eqen4"
         },
         "views": 67792
       },
@@ -1031,9 +884,6 @@
       },
       {
         "name": "Tonbridge",
-        "aliases": [
-          "Angel Ground"
-        ],
         "values": [
           1939
         ],
@@ -1041,7 +891,7 @@
         "verified": {
           "wiki": "Tonbridge",
           "date": "2026-11-24",
-          "key": "1vdeq01"
+          "key": "1pg1hbh"
         },
         "views": 39371
       },
@@ -1194,9 +1044,6 @@
       },
       {
         "name": "The Oval",
-        "aliases": [
-          "Kennington"
-        ],
         "values": [
           2010
         ],
@@ -1204,16 +1051,12 @@
         "verified": {
           "wiki": "The Oval",
           "date": "2026-11-24",
-          "key": "hdtm8h"
+          "key": "6ezx1s"
         },
         "views": 117145
       },
       {
         "name": "Hove",
-        "aliases": [
-          "County Ground, Hove",
-          "1st Central County Ground"
-        ],
         "values": [
           2025
         ],
@@ -1221,15 +1064,12 @@
         "verified": {
           "wiki": "Hove",
           "date": "2026-11-24",
-          "key": "uwa936"
+          "key": "8oftkx"
         },
         "views": 54645
       },
       {
         "name": "Arundel",
-        "aliases": [
-          "Arundel Castle"
-        ],
         "values": [
           2025
         ],
@@ -1237,7 +1077,7 @@
         "verified": {
           "wiki": "Arundel",
           "date": "2026-11-24",
-          "key": "lc3el3"
+          "key": "k8i5ao"
         },
         "views": 70439
       },
@@ -1256,9 +1096,6 @@
       },
       {
         "name": "Eastbourne",
-        "aliases": [
-          "The Saffrons"
-        ],
         "values": [
           2020
         ],
@@ -1266,16 +1103,12 @@
         "verified": {
           "wiki": "Eastbourne",
           "date": "2026-11-24",
-          "key": "dczz04"
+          "key": "1m1ikat"
         },
         "views": 105472
       },
       {
         "name": "Hastings",
-        "aliases": [
-          "Horntye Park",
-          "Central Recreation Ground"
-        ],
         "values": [
           2001
         ],
@@ -1283,7 +1116,7 @@
         "verified": {
           "wiki": "Hastings",
           "date": "2026-11-24",
-          "key": "l48k4p"
+          "key": "feobos"
         },
         "views": 171641
       },
@@ -1315,9 +1148,6 @@
       },
       {
         "name": "Chichester",
-        "aliases": [
-          "Priory Park"
-        ],
         "values": [
           1950
         ],
@@ -1325,15 +1155,12 @@
         "verified": {
           "wiki": "Chichester",
           "date": "2026-11-24",
-          "key": "19s76xq"
+          "key": "ttwjhd"
         },
         "views": 146961
       },
       {
         "name": "Lewes",
-        "aliases": [
-          "Dripping Pan"
-        ],
         "values": [
           1860
         ],
@@ -1341,15 +1168,12 @@
         "verified": {
           "wiki": "Lewes",
           "date": "2026-11-24",
-          "key": "1a9obut"
+          "key": "gawet1"
         },
         "views": 100290
       },
       {
         "name": "St Leonards-on-Sea",
-        "aliases": [
-          "St Leonards"
-        ],
         "values": [
           1857
         ],
@@ -1357,7 +1181,7 @@
         "verified": {
           "wiki": "St Leonards-on-Sea",
           "date": "2026-11-24",
-          "key": "q29dcr"
+          "key": "16vpine"
         },
         "views": 42594
       },
@@ -1417,10 +1241,6 @@
     "answers": [
       {
         "name": "Sharjah Cricket Stadium",
-        "aliases": [
-          "Sharjah",
-          "Sharjah Cricket Association Stadium"
-        ],
         "values": [
           257
         ],
@@ -1428,17 +1248,12 @@
         "verified": {
           "wiki": "Sharjah Cricket Stadium",
           "date": "2026-11-24",
-          "key": "pyotp1"
+          "key": "q4j656"
         },
         "views": 21929
       },
       {
         "name": "Dubai International Cricket Stadium",
-        "aliases": [
-          "Dubai",
-          "Dubai Sports City",
-          "DICS"
-        ],
         "values": [
           66
         ],
@@ -1446,17 +1261,12 @@
         "verified": {
           "wiki": "Dubai International Cricket Stadium",
           "date": "2026-11-24",
-          "key": "262xyv"
+          "key": "194bqfo"
         },
         "views": 20522
       },
       {
         "name": "Sheikh Zayed Cricket Stadium",
-        "aliases": [
-          "Abu Dhabi",
-          "Zayed Cricket Stadium",
-          "Sheikh Zayed Stadium"
-        ],
         "values": [
           58
         ],
@@ -1464,7 +1274,7 @@
         "verified": {
           "wiki": "Sheikh Zayed Cricket Stadium",
           "date": "2026-11-24",
-          "key": "fqah4d"
+          "key": "1b3dl6"
         },
         "views": 10445
       },
@@ -1488,7 +1298,6 @@
       {
         "name": "Gymkhana Club Ground",
         "aliases": [
-          "Nairobi Gymkhana",
           "Nairobi"
         ],
         "values": [
@@ -1498,7 +1307,7 @@
         "verified": {
           "wiki": "Gymkhana Club Ground",
           "date": "2026-11-24",
-          "key": "1dtkpaq"
+          "key": "t28rna"
         },
         "views": 4417
       },
@@ -1520,9 +1329,6 @@
       },
       {
         "name": "Aga Khan Sports Club Ground",
-        "aliases": [
-          "Aga Khan"
-        ],
         "values": [
           4
         ],
@@ -1530,15 +1336,12 @@
         "verified": {
           "wiki": "Aga Khan Sports Club Ground",
           "date": "2026-11-24",
-          "key": "jdfc6b"
+          "key": "1ctpkbm"
         },
         "views": 585
       },
       {
         "name": "Simba Union Ground",
-        "aliases": [
-          "Simba Union"
-        ],
         "values": [
           1
         ],
@@ -1546,15 +1349,12 @@
         "verified": {
           "wiki": "Simba Union Ground",
           "date": "2026-11-24",
-          "key": "1pglo7q"
+          "key": "1517j25"
         },
         "views": 572
       },
       {
         "name": "Jaffery Sports Club Ground",
-        "aliases": [
-          "Jaffery"
-        ],
         "values": [
           5
         ],
@@ -1562,15 +1362,12 @@
         "verified": {
           "wiki": "Jaffery Sports Club Ground",
           "date": "2026-11-24",
-          "key": "8u1zkj"
+          "key": "1nnxmja"
         },
         "views": 1452
       },
       {
         "name": "Ruaraka Sports Club Ground",
-        "aliases": [
-          "Ruaraka"
-        ],
         "values": [
           5
         ],
@@ -1578,7 +1375,7 @@
         "verified": {
           "wiki": "Ruaraka Sports Club Ground",
           "date": "2026-11-24",
-          "key": "y0s8tf"
+          "key": "vxp9tm"
         },
         "views": 1726
       },
@@ -1617,9 +1414,6 @@
       },
       {
         "name": "Titwood",
-        "aliases": [
-          "Glasgow"
-        ],
         "values": [
           6
         ],
@@ -1627,16 +1421,12 @@
         "verified": {
           "wiki": "Titwood",
           "date": "2026-11-24",
-          "key": "odz6s1"
+          "key": "km4snd"
         },
         "views": 2056
       },
       {
         "name": "Cambusdoon New Ground",
-        "aliases": [
-          "Cambusdoon",
-          "Ayr"
-        ],
         "values": [
           9
         ],
@@ -1644,16 +1434,12 @@
         "verified": {
           "wiki": "Cambusdoon New Ground",
           "date": "2026-11-24",
-          "key": "1hxbywu"
+          "key": "in5e5p"
         },
         "views": 867
       },
       {
         "name": "Mannofield Park",
-        "aliases": [
-          "Mannofield",
-          "Aberdeen"
-        ],
         "values": [
           22
         ],
@@ -1661,15 +1447,12 @@
         "verified": {
           "wiki": "Mannofield Park",
           "date": "2026-11-24",
-          "key": "rmjs69"
+          "key": "ecplba"
         },
         "views": 1313
       },
       {
         "name": "Forthill",
-        "aliases": [
-          "Dundee"
-        ],
         "values": [
           16
         ],
@@ -1677,7 +1460,7 @@
         "verified": {
           "wiki": "Forthill",
           "date": "2026-11-24",
-          "key": "1cu4uc"
+          "key": "1qniplr"
         },
         "views": 2260
       },
@@ -1700,10 +1483,6 @@
       },
       {
         "name": "Hazelaarweg Stadion",
-        "aliases": [
-          "Hazelaarweg",
-          "Rotterdam"
-        ],
         "values": [
           18
         ],
@@ -1711,17 +1490,12 @@
         "verified": {
           "wiki": "Hazelaarweg Stadion",
           "date": "2026-11-24",
-          "key": "rq59wn"
+          "key": "91kz5a"
         },
         "views": 4083
       },
       {
         "name": "Sportpark Westvliet",
-        "aliases": [
-          "Westvliet",
-          "The Hague",
-          "Voorburg"
-        ],
         "values": [
           9
         ],
@@ -1729,16 +1503,12 @@
         "verified": {
           "wiki": "Sportpark Westvliet",
           "date": "2026-11-24",
-          "key": "44oyse"
+          "key": "1bbrtau"
         },
         "views": 8292
       },
       {
         "name": "Sportpark Thurlede",
-        "aliases": [
-          "Thurlede",
-          "Schiedam"
-        ],
         "values": [
           2
         ],
@@ -1746,17 +1516,12 @@
         "verified": {
           "wiki": "Sportpark Thurlede",
           "date": "2026-11-24",
-          "key": "nfnf7n"
+          "key": "1tbn7uc"
         },
         "views": 593
       },
       {
         "name": "Sportpark Het Schootsveld",
-        "aliases": [
-          "Het Schootsveld",
-          "Schootsveld",
-          "Deventer"
-        ],
         "values": [
           2
         ],
@@ -1764,16 +1529,12 @@
         "verified": {
           "wiki": "Sportpark Het Schootsveld",
           "date": "2026-11-24",
-          "key": "1a2s6pi"
+          "key": "75t0ti"
         },
         "views": 580
       },
       {
         "name": "Sportpark Maarschalkerweerd",
-        "aliases": [
-          "Maarschalkerweerd",
-          "Utrecht"
-        ],
         "values": [
           12
         ],
@@ -1781,16 +1542,12 @@
         "verified": {
           "wiki": "Sportpark Maarschalkerweerd",
           "date": "2026-11-24",
-          "key": "tah8ay"
+          "key": "17tx9fo"
         },
         "views": 3117
       },
       {
         "name": "Toronto Cricket, Skating and Curling Club Ground",
-        "aliases": [
-          "Toronto Cricket Club",
-          "Toronto"
-        ],
         "values": [
           30
         ],
@@ -1798,7 +1555,7 @@
         "verified": {
           "wiki": "Toronto Cricket, Skating and Curling Club Ground",
           "date": "2026-11-24",
-          "key": "1m31gd"
+          "key": "1yrbs8i"
         },
         "views": 2754
       },
@@ -1839,11 +1596,6 @@
       },
       {
         "name": "Moosa Stadium",
-        "aliases": [
-          "Moosa",
-          "Pearland",
-          "Houston"
-        ],
         "values": [
           12
         ],
@@ -1851,16 +1603,12 @@
         "verified": {
           "wiki": "Moosa Stadium",
           "date": "2026-11-24",
-          "key": "1v3nuev"
+          "key": "peufxz"
         },
         "views": 3514
       },
       {
         "name": "Grand Prairie Stadium",
-        "aliases": [
-          "Grand Prairie",
-          "Dallas"
-        ],
         "values": [
           12
         ],
@@ -1868,17 +1616,12 @@
         "verified": {
           "wiki": "Grand Prairie Stadium",
           "date": "2026-11-24",
-          "key": "qzkldl"
+          "key": "uahqlc"
         },
         "views": 27392
       },
       {
         "name": "Singapore Cricket Club Ground",
-        "aliases": [
-          "Singapore Cricket Club",
-          "Padang",
-          "Singapore"
-        ],
         "values": [
           4
         ],
@@ -1886,15 +1629,12 @@
         "verified": {
           "wiki": "Singapore Cricket Club Ground",
           "date": "2026-11-24",
-          "key": "dz2a6d"
+          "key": "1ogsl1f"
         },
         "views": 1541
       },
       {
         "name": "Kallang Ground",
-        "aliases": [
-          "Kallang"
-        ],
         "values": [
           10
         ],
@@ -1902,16 +1642,12 @@
         "verified": {
           "wiki": "Kallang Ground",
           "date": "2026-11-24",
-          "key": "ymapoa"
+          "key": "16ndkxy"
         },
         "views": 1288
       },
       {
         "name": "Kinrara Academy Oval",
-        "aliases": [
-          "Kinrara",
-          "Kuala Lumpur"
-        ],
         "values": [
           10
         ],
@@ -1919,16 +1655,12 @@
         "verified": {
           "wiki": "Kinrara Academy Oval",
           "date": "2026-11-24",
-          "key": "enzqq6"
+          "key": "torjfp"
         },
         "views": 3076
       },
       {
         "name": "Bayuemas Oval",
-        "aliases": [
-          "Bayuemas",
-          "Pandamaran"
-        ],
         "values": [
           3
         ],
@@ -1936,17 +1668,12 @@
         "verified": {
           "wiki": "Bayuemas Oval",
           "date": "2026-11-24",
-          "key": "1v4ro5e"
+          "key": "fqboui"
         },
         "views": 3380
       },
       {
         "name": "Mission Road Ground",
-        "aliases": [
-          "Mission Road",
-          "Mong Kok",
-          "Hong Kong"
-        ],
         "values": [
           4
         ],
@@ -1954,15 +1681,12 @@
         "verified": {
           "wiki": "Mission Road Ground",
           "date": "2026-11-24",
-          "key": "1r72m3t"
+          "key": "1dsdvwm"
         },
         "views": 8593
       },
       {
         "name": "Amini Park",
-        "aliases": [
-          "Port Moresby"
-        ],
         "values": [
           8
         ],
@@ -1970,16 +1694,12 @@
         "verified": {
           "wiki": "Amini Park",
           "date": "2026-11-24",
-          "key": "tfsb9l"
+          "key": "1eyoixl"
         },
         "views": 1357
       },
       {
         "name": "Wanderers Cricket Ground",
-        "aliases": [
-          "Windhoek",
-          "Windhoek Wanderers"
-        ],
         "values": [
           22
         ],
@@ -1987,15 +1707,12 @@
         "verified": {
           "wiki": "Wanderers Cricket Ground",
           "date": "2026-11-24",
-          "key": "1yghk8j"
+          "key": "1o4tb8q"
         },
         "views": 7134
       },
       {
         "name": "United Ground",
-        "aliases": [
-          "United Cricket Ground"
-        ],
         "values": [
           19
         ],
@@ -2003,15 +1720,12 @@
         "verified": {
           "wiki": "United Ground",
           "date": "2026-11-24",
-          "key": "1v503y"
+          "key": "1h1sjmn"
         },
         "views": 5354
       },
       {
         "name": "Affies Park",
-        "aliases": [
-          "Affies"
-        ],
         "values": [
           1
         ],
@@ -2019,7 +1733,7 @@
         "verified": {
           "wiki": "Affies Park",
           "date": "2026-11-24",
-          "key": "1tzs2oh"
+          "key": "1m3qboz"
         },
         "views": 398
       },
@@ -2076,12 +1790,6 @@
       },
       {
         "name": "Tribhuvan University International Cricket Ground",
-        "aliases": [
-          "TU Cricket Ground",
-          "Tribhuvan University",
-          "Kirtipur",
-          "Kathmandu"
-        ],
         "values": [
           46
         ],
@@ -2089,15 +1797,12 @@
         "verified": {
           "wiki": "Tribhuvan University International Cricket Ground",
           "date": "2026-11-24",
-          "key": "av4mgr"
+          "key": "xii3t0"
         },
         "views": 21071
       },
       {
         "name": "Mulpani Cricket Stadium",
-        "aliases": [
-          "Mulpani"
-        ],
         "values": [
           1
         ],
@@ -2105,16 +1810,12 @@
         "verified": {
           "wiki": "Mulpani Cricket Stadium",
           "date": "2026-11-24",
-          "key": "1fbzawn"
+          "key": "eeoho9"
         },
         "views": 5412
       },
       {
         "name": "West End Park International Cricket Stadium",
-        "aliases": [
-          "West End Park",
-          "Doha"
-        ],
         "values": [
           3
         ],
@@ -2122,7 +1823,7 @@
         "verified": {
           "wiki": "West End Park International Cricket Stadium",
           "date": "2026-11-24",
-          "key": "11ufi43"
+          "key": "5wuxir"
         },
         "views": 12101
       }
@@ -2163,10 +1864,6 @@
     "answers": [
       {
         "name": "Chennai Super Kings",
-        "aliases": [
-          "CSK",
-          "Chennai"
-        ],
         "values": [
           5
         ],
@@ -2174,7 +1871,7 @@
         "verified": {
           "wiki": "Chennai Super Kings",
           "date": "2026-11-24",
-          "key": "uwogqn"
+          "key": "tvyo28"
         },
         "views": 603658
       },
@@ -2196,10 +1893,6 @@
       },
       {
         "name": "Kolkata Knight Riders",
-        "aliases": [
-          "KKR",
-          "Kolkata"
-        ],
         "values": [
           3
         ],
@@ -2207,18 +1900,12 @@
         "verified": {
           "wiki": "Kolkata Knight Riders",
           "date": "2026-11-24",
-          "key": "1f0wa9t"
+          "key": "1g8j9o"
         },
         "views": 449890
       },
       {
         "name": "Royal Challengers Bengaluru",
-        "aliases": [
-          "Royal Challengers Bangalore",
-          "RCB",
-          "Bangalore",
-          "Bengaluru"
-        ],
         "values": [
           2
         ],
@@ -2226,15 +1913,12 @@
         "verified": {
           "wiki": "Royal Challengers Bengaluru",
           "date": "2026-11-24",
-          "key": "v87pru"
+          "key": "b6vdjt"
         },
         "views": 881356
       },
       {
         "name": "Rajasthan Royals",
-        "aliases": [
-          "Rajasthan"
-        ],
         "values": [
           1
         ],
@@ -2242,15 +1926,12 @@
         "verified": {
           "wiki": "Rajasthan Royals",
           "date": "2026-11-24",
-          "key": "gdhm55"
+          "key": "1b2all5"
         },
         "views": 458906
       },
       {
         "name": "Deccan Chargers",
-        "aliases": [
-          "Deccan"
-        ],
         "values": [
           1
         ],
@@ -2258,16 +1939,12 @@
         "verified": {
           "wiki": "Deccan Chargers",
           "date": "2026-11-24",
-          "key": "1x21ezw"
+          "key": "he0wui"
         },
         "views": 181143
       },
       {
         "name": "Sunrisers Hyderabad",
-        "aliases": [
-          "SRH",
-          "Hyderabad"
-        ],
         "values": [
           1
         ],
@@ -2275,16 +1952,12 @@
         "verified": {
           "wiki": "Sunrisers Hyderabad",
           "date": "2026-11-24",
-          "key": "19fxa9u"
+          "key": "j3g337"
         },
         "views": 397293
       },
       {
         "name": "Gujarat Titans",
-        "aliases": [
-          "Gujarat",
-          "Titans"
-        ],
         "values": [
           1
         ],
@@ -2292,16 +1965,12 @@
         "verified": {
           "wiki": "Gujarat Titans",
           "date": "2026-11-24",
-          "key": "z6r7bf"
+          "key": "13i48h0"
         },
         "views": 383485
       },
       {
         "name": "Perth Scorchers",
-        "aliases": [
-          "Scorchers",
-          "Perth"
-        ],
         "values": [
           6
         ],
@@ -2309,14 +1978,13 @@
         "verified": {
           "wiki": "Perth Scorchers",
           "date": "2026-11-24",
-          "key": "tjrhdf"
+          "key": "io4rh4"
         },
         "views": 81751
       },
       {
         "name": "Sydney Sixers",
         "aliases": [
-          "Sixers",
           "Sydney"
         ],
         "values": [
@@ -2326,16 +1994,12 @@
         "verified": {
           "wiki": "Sydney Sixers",
           "date": "2026-11-24",
-          "key": "1khx29x"
+          "key": "vdoy0j"
         },
         "views": 76561
       },
       {
         "name": "Brisbane Heat",
-        "aliases": [
-          "Heat",
-          "Brisbane"
-        ],
         "values": [
           2
         ],
@@ -2343,15 +2007,12 @@
         "verified": {
           "wiki": "Brisbane Heat",
           "date": "2026-11-24",
-          "key": "18s74b9"
+          "key": "122yw61"
         },
         "views": 44742
       },
       {
         "name": "Sydney Thunder",
-        "aliases": [
-          "Thunder"
-        ],
         "values": [
           1
         ],
@@ -2359,16 +2020,12 @@
         "verified": {
           "wiki": "Sydney Thunder",
           "date": "2026-11-24",
-          "key": "11v8jf1"
+          "key": "tvanrl"
         },
         "views": 52975
       },
       {
         "name": "Adelaide Strikers",
-        "aliases": [
-          "Strikers",
-          "Adelaide"
-        ],
         "values": [
           1
         ],
@@ -2376,16 +2033,12 @@
         "verified": {
           "wiki": "Adelaide Strikers",
           "date": "2026-11-24",
-          "key": "1ul97sp"
+          "key": "tl2wk9"
         },
         "views": 48150
       },
       {
         "name": "Melbourne Renegades",
-        "aliases": [
-          "Renegades",
-          "Melbourne"
-        ],
         "values": [
           1
         ],
@@ -2393,16 +2046,12 @@
         "verified": {
           "wiki": "Melbourne Renegades",
           "date": "2026-11-24",
-          "key": "16jwjjn"
+          "key": "nqwa74"
         },
         "views": 58056
       },
       {
         "name": "Hobart Hurricanes",
-        "aliases": [
-          "Hurricanes",
-          "Hobart"
-        ],
         "values": [
           1
         ],
@@ -2410,16 +2059,12 @@
         "verified": {
           "wiki": "Hobart Hurricanes",
           "date": "2026-11-24",
-          "key": "1lfqy5h"
+          "key": "1a5185p"
         },
         "views": 56570
       },
       {
         "name": "Lahore Qalandars",
-        "aliases": [
-          "Qalandars",
-          "Lahore"
-        ],
         "values": [
           3
         ],
@@ -2427,15 +2072,12 @@
         "verified": {
           "wiki": "Lahore Qalandars",
           "date": "2026-11-24",
-          "key": "1gzdpzp"
+          "key": "1ot41rd"
         },
         "views": 80698
       },
       {
         "name": "Islamabad United",
-        "aliases": [
-          "Islamabad"
-        ],
         "values": [
           3
         ],
@@ -2443,16 +2085,12 @@
         "verified": {
           "wiki": "Islamabad United",
           "date": "2026-11-24",
-          "key": "b6oh4s"
+          "key": "fxhngg"
         },
         "views": 69208
       },
       {
         "name": "Peshawar Zalmi",
-        "aliases": [
-          "Zalmi",
-          "Peshawar"
-        ],
         "values": [
           2
         ],
@@ -2460,16 +2098,12 @@
         "verified": {
           "wiki": "Peshawar Zalmi",
           "date": "2026-11-24",
-          "key": "19af0rl"
+          "key": "c269s5"
         },
         "views": 82713
       },
       {
         "name": "Quetta Gladiators",
-        "aliases": [
-          "Gladiators",
-          "Quetta"
-        ],
         "values": [
           1
         ],
@@ -2477,15 +2111,12 @@
         "verified": {
           "wiki": "Quetta Gladiators",
           "date": "2026-11-24",
-          "key": "8te155"
+          "key": "wqeutp"
         },
         "views": 61392
       },
       {
         "name": "Karachi Kings",
-        "aliases": [
-          "Karachi"
-        ],
         "values": [
           1
         ],
@@ -2493,16 +2124,12 @@
         "verified": {
           "wiki": "Karachi Kings",
           "date": "2026-11-24",
-          "key": "xhw15j"
+          "key": "1j5nqcy"
         },
         "views": 64134
       },
       {
         "name": "Multan Sultans",
-        "aliases": [
-          "Sultans",
-          "Multan"
-        ],
         "values": [
           1
         ],
@@ -2510,17 +2137,13 @@
         "verified": {
           "wiki": "Multan Sultans",
           "date": "2026-11-24",
-          "key": "dpd2wv"
+          "key": "rbdpaa"
         },
         "views": 94813
       },
       {
         "name": "Trinbago Knight Riders",
         "aliases": [
-          "TKR",
-          "Trinidad & Tobago Red Steel",
-          "Red Steel",
-          "Trinbago",
           "Trinidad"
         ],
         "values": [
@@ -2530,16 +2153,12 @@
         "verified": {
           "wiki": "Trinbago Knight Riders",
           "date": "2026-11-24",
-          "key": "3xarr4"
+          "key": "em1tkm"
         },
         "views": 73178
       },
       {
         "name": "Jamaica Tallawahs",
-        "aliases": [
-          "Tallawahs",
-          "Jamaica"
-        ],
         "values": [
           3
         ],
@@ -2547,17 +2166,12 @@
         "verified": {
           "wiki": "Jamaica Tallawahs",
           "date": "2026-11-24",
-          "key": "157tpjj"
+          "key": "9wybm6"
         },
         "views": 24960
       },
       {
         "name": "Barbados Tridents",
-        "aliases": [
-          "Barbados Royals",
-          "Tridents",
-          "Barbados"
-        ],
         "values": [
           2
         ],
@@ -2565,16 +2179,12 @@
         "verified": {
           "wiki": "Barbados Tridents",
           "date": "2026-11-24",
-          "key": "50kuun"
+          "key": "17tj0gw"
         },
         "views": 24283
       },
       {
         "name": "St Kitts & Nevis Patriots",
-        "aliases": [
-          "Patriots",
-          "St Kitts"
-        ],
         "wiki": "St Kitts & Nevis Patriots",
         "values": [
           1
@@ -2583,16 +2193,12 @@
         "verified": {
           "wiki": "St Kitts & Nevis Patriots",
           "date": "2026-11-24",
-          "key": "6xrybk"
+          "key": "1porrie"
         },
         "views": 22472
       },
       {
         "name": "Guyana Amazon Warriors",
-        "aliases": [
-          "Amazon Warriors",
-          "Guyana"
-        ],
         "values": [
           1
         ],
@@ -2600,17 +2206,12 @@
         "verified": {
           "wiki": "Guyana Amazon Warriors",
           "date": "2026-11-24",
-          "key": "l22gdx"
+          "key": "1ei4i7j"
         },
         "views": 52079
       },
       {
         "name": "Saint Lucia Kings",
-        "aliases": [
-          "St Lucia Kings",
-          "St Lucia Zouks",
-          "St Lucia"
-        ],
         "values": [
           1
         ],
@@ -2618,16 +2219,12 @@
         "verified": {
           "wiki": "Saint Lucia Kings",
           "date": "2026-11-24",
-          "key": "1a8bq0r"
+          "key": "47ud50"
         },
         "views": 37270
       },
       {
         "name": "Antigua & Barbuda Falcons",
-        "aliases": [
-          "Falcons",
-          "Antigua"
-        ],
         "values": [
           1
         ],
@@ -2635,16 +2232,12 @@
         "verified": {
           "wiki": "Antigua & Barbuda Falcons",
           "date": "2026-11-24",
-          "key": "16gl6w8"
+          "key": "x6nxtn"
         },
         "views": 28320
       },
       {
         "name": "Sunrisers Eastern Cape",
-        "aliases": [
-          "SEC",
-          "Eastern Cape"
-        ],
         "values": [
           3
         ],
@@ -2652,15 +2245,12 @@
         "verified": {
           "wiki": "Sunrisers Eastern Cape",
           "date": "2026-11-24",
-          "key": "6uqpl0"
+          "key": "18w4e4g"
         },
         "views": 97425
       },
       {
         "name": "MI Cape Town",
-        "aliases": [
-          "Cape Town"
-        ],
         "values": [
           1
         ],
@@ -2668,7 +2258,7 @@
         "verified": {
           "wiki": "MI Cape Town",
           "date": "2026-11-24",
-          "key": "v00rh9"
+          "key": "pxy3iw"
         },
         "views": 56538
       },
@@ -2687,9 +2277,6 @@
       },
       {
         "name": "MI Emirates",
-        "aliases": [
-          "Emirates"
-        ],
         "values": [
           1
         ],
@@ -2697,15 +2284,12 @@
         "verified": {
           "wiki": "MI Emirates",
           "date": "2026-11-24",
-          "key": "1d2pst9"
+          "key": "wgyg8x"
         },
         "views": 55587
       },
       {
         "name": "Dubai Capitals",
-        "aliases": [
-          "Dubai"
-        ],
         "values": [
           1
         ],
@@ -2713,15 +2297,12 @@
         "verified": {
           "wiki": "Dubai Capitals",
           "date": "2026-11-24",
-          "key": "132vqy6"
+          "key": "591jyh"
         },
         "views": 40224
       },
       {
         "name": "Desert Vipers",
-        "aliases": [
-          "Vipers"
-        ],
         "values": [
           1
         ],
@@ -2729,15 +2310,12 @@
         "verified": {
           "wiki": "Desert Vipers",
           "date": "2026-11-24",
-          "key": "10zajvs"
+          "key": "5ujted"
         },
         "views": 67265
       },
       {
         "name": "MI New York",
-        "aliases": [
-          "New York"
-        ],
         "values": [
           2
         ],
@@ -2745,7 +2323,7 @@
         "verified": {
           "wiki": "MI New York",
           "date": "2026-11-24",
-          "key": "14f26fp"
+          "key": "ss7m0k"
         },
         "views": 83527
       },
@@ -2768,10 +2346,6 @@
       },
       {
         "name": "Los Angeles Knight Riders",
-        "aliases": [
-          "LA Knight Riders",
-          "Los Angeles"
-        ],
         "values": [
           1
         ],
@@ -2779,16 +2353,12 @@
         "verified": {
           "wiki": "Los Angeles Knight Riders",
           "date": "2026-11-24",
-          "key": "1a4gv30"
+          "key": "9kha0q"
         },
         "views": 82174
       },
       {
         "name": "Oval Invincibles",
-        "aliases": [
-          "Invincibles",
-          "MI London"
-        ],
         "values": [
           3
         ],
@@ -2796,15 +2366,12 @@
         "verified": {
           "wiki": "MI London",
           "date": "2026-11-24",
-          "key": "jzxhxd"
+          "key": "8u8je9"
         },
         "views": 162097
       },
       {
         "name": "Southern Brave",
-        "aliases": [
-          "Brave"
-        ],
         "values": [
           1
         ],
@@ -2812,16 +2379,12 @@
         "verified": {
           "wiki": "Southern Brave",
           "date": "2026-11-24",
-          "key": "1jmkv2p"
+          "key": "hrzmkt"
         },
         "views": 98141
       },
       {
         "name": "Trent Rockets",
-        "aliases": [
-          "Rockets",
-          "Nottingham"
-        ],
         "values": [
           1
         ],
@@ -2829,16 +2392,12 @@
         "verified": {
           "wiki": "Trent Rockets",
           "date": "2026-11-24",
-          "key": "vnrudz"
+          "key": "1nzd0fd"
         },
         "views": 84587
       },
       {
         "name": "Manchester Super Giants",
-        "aliases": [
-          "Manchester Originals",
-          "Manchester"
-        ],
         "values": [
           1
         ],
@@ -2846,7 +2405,7 @@
         "verified": {
           "wiki": "Manchester Super Giants",
           "date": "2026-11-24",
-          "key": "913gcq"
+          "key": "18ewpve"
         },
         "views": 154706
       }
@@ -2879,27 +2438,21 @@
     "answers": [
       {
         "name": "Southern Vipers",
-        "aliases": [
-          "Vipers"
-        ],
         "tier": "single",
         "verified": {
           "wiki": "Southern Vipers",
           "date": "2026-11-24",
-          "key": "j9spsv"
+          "key": "4fi9h0"
         },
         "views": 4771
       },
       {
         "name": "Northern Diamonds",
-        "aliases": [
-          "Diamonds"
-        ],
         "tier": "four",
         "verified": {
           "wiki": "Northern Diamonds",
           "date": "2026-11-24",
-          "key": "zrt9hp"
+          "key": "7l1g7e"
         },
         "views": 1725
       },
@@ -2915,27 +2468,21 @@
       },
       {
         "name": "North West Thunder",
-        "aliases": [
-          "Thunder"
-        ],
         "tier": "four",
         "verified": {
           "wiki": "North West Thunder",
           "date": "2026-11-24",
-          "key": "1qppuyn"
+          "key": "k0v9dr"
         },
         "views": 2149
       },
       {
         "name": "South East Stars",
-        "aliases": [
-          "Stars"
-        ],
         "tier": "six",
         "verified": {
           "wiki": "South East Stars",
           "date": "2026-11-24",
-          "key": "1xg25xx"
+          "key": "cu6vvq"
         },
         "views": 1440
       },
@@ -2952,28 +2499,22 @@
       },
       {
         "name": "The Blaze",
-        "aliases": [
-          "Lightning"
-        ],
         "wiki": "The Blaze (women's cricket)",
         "tier": "single",
         "verified": {
           "wiki": "The Blaze (women's cricket)",
           "date": "2026-11-24",
-          "key": "1jw9ls0"
+          "key": "1whrt7a"
         },
         "views": 23034
       },
       {
         "name": "Western Storm",
-        "aliases": [
-          "Storm"
-        ],
         "tier": "single",
         "verified": {
           "wiki": "Western Storm",
           "date": "2026-11-24",
-          "key": "1akmw7h"
+          "key": "1y0331q"
         },
         "views": 4712
       },
@@ -2995,15 +2536,12 @@
       },
       {
         "name": "Victoria",
-        "aliases": [
-          "Vic"
-        ],
         "wiki": "Victoria women's cricket team",
         "tier": "two",
         "verified": {
           "wiki": "Victoria women's cricket team",
           "date": "2026-11-24",
-          "key": "101axxw"
+          "key": "18pmyxe"
         },
         "views": 2960
       },
@@ -3024,16 +2562,12 @@
       },
       {
         "name": "South Australia",
-        "aliases": [
-          "South Australian Scorpions",
-          "Scorpions"
-        ],
         "wiki": "South Australia women's cricket team",
         "tier": "four",
         "verified": {
           "wiki": "South Australia women's cricket team",
           "date": "2026-11-24",
-          "key": "v763ih"
+          "key": "8kvcyw"
         },
         "views": 1571
       },
@@ -3054,16 +2588,12 @@
       },
       {
         "name": "Western Australia",
-        "aliases": [
-          "Western Fury",
-          "WA"
-        ],
         "wiki": "Western Australia women's cricket team",
         "tier": "four",
         "verified": {
           "wiki": "Western Australia women's cricket team",
           "date": "2026-11-24",
-          "key": "1otbl8m"
+          "key": "1oxwyba"
         },
         "views": 2288
       },
@@ -3086,86 +2616,62 @@
       },
       {
         "name": "Auckland Hearts",
-        "aliases": [
-          "Auckland",
-          "Hearts"
-        ],
         "tier": "two",
         "verified": {
           "wiki": "Auckland Hearts",
           "date": "2026-11-24",
-          "key": "1hntit1"
+          "key": "1hqrlqx"
         },
         "views": 2470
       },
       {
         "name": "Canterbury Magicians",
-        "aliases": [
-          "Canterbury",
-          "Magicians"
-        ],
         "tier": "two",
         "verified": {
           "wiki": "Canterbury Magicians",
           "date": "2026-11-24",
-          "key": "1jyuz43"
+          "key": "magzku"
         },
         "views": 3594
       },
       {
         "name": "Central Hinds",
-        "aliases": [
-          "Hinds",
-          "Central Districts"
-        ],
         "tier": "two",
         "verified": {
           "wiki": "Central Hinds",
           "date": "2026-11-24",
-          "key": "181553a"
+          "key": "5uj4bi"
         },
         "views": 3110
       },
       {
         "name": "Northern Districts",
-        "aliases": [
-          "Northern Brave"
-        ],
         "wiki": "Northern Districts women's cricket team",
         "tier": "two",
         "verified": {
           "wiki": "Northern Districts women's cricket team",
           "date": "2026-11-24",
-          "key": "1j5cujq"
+          "key": "15csbvm"
         },
-        "views": 3204,
-        "misspellings": [
-          "Northern District"
-        ]
+        "views": 3204
       },
       {
         "name": "Otago Sparks",
-        "aliases": [
-          "Otago"
-        ],
         "tier": "two",
         "verified": {
           "wiki": "Otago Sparks",
           "date": "2026-11-24",
-          "key": "1rykyln"
+          "key": "v9ql99"
         },
         "views": 3182
       },
       {
         "name": "Wellington Blaze",
-        "aliases": [
-          "Wellington"
-        ],
         "tier": "single",
         "verified": {
           "wiki": "Wellington Blaze",
           "date": "2026-11-24",
-          "key": "avgrvj"
+          "key": "f7186w"
         },
         "views": 4899
       }
@@ -3288,16 +2794,12 @@
       },
       {
         "name": "Combined Campuses and Colleges",
-        "aliases": [
-          "CCC",
-          "Combined Campuses"
-        ],
         "wiki": "Combined Campuses and Colleges cricket team",
         "tier": "four",
         "verified": {
           "wiki": "Combined Campuses and Colleges cricket team",
           "date": "2026-11-24",
-          "key": "h3lnfw"
+          "key": "100owzh"
         },
         "views": 5407
       },
@@ -3317,161 +2819,119 @@
       },
       {
         "name": "Dhaka Division",
-        "aliases": [
-          "Dhaka"
-        ],
         "wiki": "Dhaka Division cricket team",
         "tier": "six",
         "verified": {
           "wiki": "Dhaka Division cricket team",
           "date": "2026-11-24",
-          "key": "1992xle"
+          "key": "n227c9"
         },
         "views": 1277
       },
       {
         "name": "Chattogram Division",
-        "aliases": [
-          "Chattogram",
-          "Chittagong",
-          "Chittagong Division"
-        ],
         "wiki": "Chittagong Division cricket team",
         "tier": "four",
         "verified": {
           "wiki": "Chittagong Division cricket team",
           "date": "2026-11-24",
-          "key": "2yboqw"
+          "key": "rc3wdj"
         },
         "views": 3214
       },
       {
         "name": "Khulna Division",
-        "aliases": [
-          "Khulna"
-        ],
         "wiki": "Khulna Division cricket team",
         "tier": "four",
         "verified": {
           "wiki": "Khulna Division cricket team",
           "date": "2026-11-24",
-          "key": "aczz5i"
+          "key": "rsty5t"
         },
         "views": 1910
       },
       {
         "name": "Rajshahi Division",
-        "aliases": [
-          "Rajshahi"
-        ],
         "wiki": "Rajshahi Division cricket team",
         "tier": "four",
         "verified": {
           "wiki": "Rajshahi Division cricket team",
           "date": "2026-11-24",
-          "key": "198isd1"
+          "key": "1pfnea3"
         },
         "views": 1895
       },
       {
         "name": "Sylhet Division",
-        "aliases": [
-          "Sylhet"
-        ],
         "wiki": "Sylhet Division cricket team",
         "tier": "six",
         "verified": {
           "wiki": "Sylhet Division cricket team",
           "date": "2026-11-24",
-          "key": "efurnk"
+          "key": "1upoedp"
         },
         "views": 1451
       },
       {
         "name": "Barishal Division",
-        "aliases": [
-          "Barishal",
-          "Barisal",
-          "Barisal Division"
-        ],
         "wiki": "Barisal Division cricket team",
         "tier": "six",
         "verified": {
           "wiki": "Barisal Division cricket team",
           "date": "2026-11-24",
-          "key": "w3922w"
+          "key": "1xmm257"
         },
         "views": 1113
       },
       {
         "name": "Rangpur Division",
-        "aliases": [
-          "Rangpur"
-        ],
         "wiki": "Rangpur Division cricket team",
         "tier": "six",
         "verified": {
           "wiki": "Rangpur Division cricket team",
           "date": "2026-11-24",
-          "key": "16st07o"
+          "key": "1da8pq5"
         },
         "views": 1158
       },
       {
         "name": "Mymensingh Division",
-        "aliases": [
-          "Mymensingh"
-        ],
         "wiki": "Mymensingh Division cricket team",
         "tier": "ootg",
         "verified": {
           "wiki": "Mymensingh Division cricket team",
           "date": "2026-11-24",
-          "key": "1usfucm"
+          "key": "3gh11l"
         },
         "views": 697
       },
       {
         "name": "Mashonaland Eagles",
-        "aliases": [
-          "Mashonaland",
-          "Harare"
-        ],
         "tier": "two",
         "verified": {
           "wiki": "Mashonaland Eagles",
           "date": "2026-11-24",
-          "key": "dqtf5o"
+          "key": "1s1bab1"
         },
         "views": 7898
       },
       {
         "name": "Matabeleland Tuskers",
-        "aliases": [
-          "Matabeleland",
-          "Tuskers",
-          "Bulawayo"
-        ],
         "tier": "four",
         "verified": {
           "wiki": "Matabeleland Tuskers",
           "date": "2026-11-24",
-          "key": "1edon66"
+          "key": "j7454b"
         },
         "views": 4583
       },
       {
         "name": "Mid West Rhinos",
-        "aliases": [
-          "Rhinos",
-          "Kwekwe",
-          "Mid West"
-        ],
         "tier": "two",
         "verified": {
           "wiki": "Mid West Rhinos",
           "date": "2026-11-24",
-          "key": "l9gtom"
+          "key": "1chsmx2"
         },
         "views": 5992
       },
@@ -3491,15 +2951,11 @@
       },
       {
         "name": "Southern Rocks",
-        "aliases": [
-          "Rocks",
-          "Masvingo"
-        ],
         "tier": "two",
         "verified": {
           "wiki": "Southern Rocks",
           "date": "2026-11-24",
-          "key": "d6hat8"
+          "key": "1mx7ano"
         },
         "views": 7623
       }
@@ -3767,28 +3223,21 @@
       },
       {
         "name": "Water and Power Development Authority",
-        "aliases": [
-          "WAPDA"
-        ],
         "tier": "four",
         "verified": {
           "wiki": "Water and Power Development Authority cricket team",
           "date": "2026-11-24",
-          "key": "jqpth6"
+          "key": "7ic92t"
         },
         "mentions": 1
       },
       {
         "name": "Sui Northern Gas Pipelines Limited",
-        "aliases": [
-          "SNGPL",
-          "Sui Northern Gas"
-        ],
         "tier": "single",
         "verified": {
           "wiki": "Sui Northern Gas Pipelines Limited cricket team",
           "date": "2026-11-24",
-          "key": "1ulrns1"
+          "key": "nz03h5"
         },
         "mentions": 2
       },
@@ -4054,9 +3503,6 @@
       },
       {
         "name": "Antigua and Barbuda",
-        "aliases": [
-          "Antigua"
-        ],
         "values": [
           1
         ],
@@ -4064,7 +3510,7 @@
         "verified": {
           "wiki": "Antigua and Barbuda national cricket team",
           "date": "2026-11-24",
-          "key": "4zva0q"
+          "key": "1ncfj5j"
         },
         "views": 3162
       },
@@ -4096,9 +3542,6 @@
       },
       {
         "name": "Northern Ireland",
-        "aliases": [
-          "N Ireland"
-        ],
         "values": [
           1
         ],
@@ -4106,7 +3549,7 @@
         "verified": {
           "wiki": "Northern Ireland national cricket team",
           "date": "2026-11-24",
-          "key": "4er1h8"
+          "key": "1j7r7vb"
         },
         "views": 3353
       },
@@ -4229,9 +3672,6 @@
       },
       {
         "name": "South Korea",
-        "aliases": [
-          "Korea"
-        ],
         "values": [
           2
         ],
@@ -4239,7 +3679,7 @@
         "verified": {
           "wiki": "South Korea",
           "date": "2026-11-24",
-          "key": "159f45z"
+          "key": "1rv3ml"
         },
         "views": 2335546
       },
@@ -4498,11 +3938,6 @@
       },
       {
         "name": "United States",
-        "aliases": [
-          "USA",
-          "United States of America",
-          "America"
-        ],
         "values": [
           2
         ],
@@ -4510,7 +3945,7 @@
         "verified": {
           "wiki": "United States",
           "date": "2026-11-24",
-          "key": "g6anso"
+          "key": "1g2dn2x"
         },
         "mentions": 89
       },
@@ -4690,14 +4125,11 @@
       },
       {
         "name": "Netherlands",
-        "aliases": [
-          "Holland"
-        ],
         "tier": "single",
         "verified": {
           "wiki": "Netherlands",
           "date": "2026-11-24",
-          "key": "7bdkex"
+          "key": "x7x4y9"
         },
         "views": 3179229
       },
@@ -4793,14 +4225,11 @@
       },
       {
         "name": "United Arab Emirates",
-        "aliases": [
-          "UAE"
-        ],
         "tier": "six",
         "verified": {
           "wiki": "United Arab Emirates national cricket team",
           "date": "2026-11-24",
-          "key": "1pe4jz"
+          "key": "ezxs2a"
         },
         "views": 50809
       },
@@ -4816,29 +4245,21 @@
       },
       {
         "name": "United States",
-        "aliases": [
-          "USA",
-          "United States of America",
-          "America"
-        ],
         "tier": "six",
         "verified": {
           "wiki": "United States national cricket team",
           "date": "2026-11-24",
-          "key": "1h5dktz"
+          "key": "14fb2yq"
         },
         "views": 186106
       },
       {
         "name": "Antigua and Barbuda",
-        "aliases": [
-          "Antigua"
-        ],
         "tier": "six",
         "verified": {
           "wiki": "Antigua and Barbuda",
           "date": "2026-11-24",
-          "key": "3wtgmj"
+          "key": "1cmwinc"
         },
         "views": 573659
       },
@@ -4884,56 +4305,41 @@
       },
       {
         "name": "Saint Kitts and Nevis",
-        "aliases": [
-          "St Kitts and Nevis",
-          "St Kitts"
-        ],
         "tier": "four",
         "verified": {
           "wiki": "Saint Kitts and Nevis",
           "date": "2026-11-24",
-          "key": "50s897"
+          "key": "2shckx"
         },
         "views": 725862
       },
       {
         "name": "Saint Lucia",
-        "aliases": [
-          "St Lucia"
-        ],
         "tier": "four",
         "verified": {
           "wiki": "Saint Lucia",
           "date": "2026-11-24",
-          "key": "1qvvkc3"
+          "key": "1u4j446"
         },
         "views": 845895
       },
       {
         "name": "Trinidad and Tobago",
-        "aliases": [
-          "Trinidad"
-        ],
         "tier": "four",
         "verified": {
           "wiki": "Trinidad and Tobago",
           "date": "2026-11-24",
-          "key": "98t66e"
+          "key": "4uwj87"
         },
         "views": 1268861
       },
       {
         "name": "Saint Vincent and the Grenadines",
-        "aliases": [
-          "St Vincent",
-          "Saint Vincent",
-          "St Vincent and the Grenadines"
-        ],
         "tier": "six",
         "verified": {
           "wiki": "Saint Vincent and the Grenadines",
           "date": "2026-11-24",
-          "key": "1bito9p"
+          "key": "r4ocvh"
         },
         "views": 573896
       }
@@ -4979,15 +4385,12 @@
       },
       {
         "name": "Women's One-Day Cup",
-        "aliases": [
-          "Rachael Heyhoe Flint Trophy"
-        ],
         "wiki": "Women's One-Day Cup",
         "tier": "single",
         "verified": {
           "wiki": "Women's One-Day Cup",
           "date": "2026-11-24",
-          "key": "1fl4yvn"
+          "key": "84t8tu"
         },
         "views": 5774
       },
@@ -5010,14 +4413,11 @@
       },
       {
         "name": "Women's National Cricket League",
-        "aliases": [
-          "WNCL"
-        ],
         "tier": "single",
         "verified": {
           "wiki": "Women's National Cricket League",
           "date": "2026-11-24",
-          "key": "1m5w1vp"
+          "key": "nbwvkn"
         },
         "views": 9468
       },
@@ -5043,27 +4443,21 @@
       },
       {
         "name": "Vijay Hazare Trophy",
-        "aliases": [
-          "Vijay Hazare"
-        ],
         "tier": "single",
         "verified": {
           "wiki": "Vijay Hazare Trophy",
           "date": "2026-11-24",
-          "key": "xvswdf"
+          "key": "1con1st"
         },
         "views": 266482
       },
       {
         "name": "Deodhar Trophy",
-        "aliases": [
-          "Deodhar"
-        ],
         "tier": "single",
         "verified": {
           "wiki": "Deodhar Trophy",
           "date": "2026-11-24",
-          "key": "mh64nx"
+          "key": "1c553ww"
         },
         "views": 23724
       },
@@ -5143,14 +4537,11 @@
       },
       {
         "name": "Women's Super50 Cup",
-        "aliases": [
-          "Women's Super50"
-        ],
         "tier": "four",
         "verified": {
           "wiki": "Women's Super50 Cup",
           "date": "2026-11-24",
-          "key": "twv8l3"
+          "key": "1vd7qbj"
         },
         "views": 1169
       },
@@ -5231,15 +4622,11 @@
       },
       {
         "name": "Dhaka Premier Division Cricket League",
-        "aliases": [
-          "Dhaka Premier League",
-          "DPL"
-        ],
         "tier": "single",
         "verified": {
           "wiki": "Dhaka Premier Division Cricket League",
           "date": "2026-11-24",
-          "key": "im65af"
+          "key": "1jgk2bz"
         },
         "views": 7730
       },
@@ -5255,14 +4642,11 @@
       },
       {
         "name": "Ghazi Amanullah Khan Regional One Day Tournament",
-        "aliases": [
-          "Ghazi Amanullah Khan"
-        ],
         "tier": "four",
         "verified": {
           "wiki": "Ghazi Amanullah Khan Regional One Day Tournament",
           "date": "2026-11-24",
-          "key": "cdkkiz"
+          "key": "o0wnw9"
         },
         "views": 1765
       },
@@ -5289,14 +4673,11 @@
       },
       {
         "name": "Pro50 Championship",
-        "aliases": [
-          "Pro50"
-        ],
         "tier": "two",
         "verified": {
           "wiki": "Pro50 Championship",
           "date": "2026-11-24",
-          "key": "1k25mga"
+          "key": "7yn67o"
         },
         "views": 2118
       },
@@ -5491,9 +4872,6 @@
       },
       {
         "name": "Gloucestershire",
-        "aliases": [
-          "Glos"
-        ],
         "values": [
           13
         ],
@@ -5501,7 +4879,7 @@
         "verified": {
           "wiki": "Gloucestershire County Cricket Club",
           "date": "2026-11-24",
-          "key": "epx69z"
+          "key": "u6pbx2"
         },
         "mentions": 4
       },
@@ -5796,9 +5174,6 @@
       },
       {
         "name": "Wiltshire",
-        "aliases": [
-          "Wilts"
-        ],
         "values": [
           19
         ],
@@ -5806,7 +5181,7 @@
         "verified": {
           "wiki": "Wiltshire County Cricket Club",
           "date": "2026-11-24",
-          "key": "1grnyg6"
+          "key": "12tlx8j"
         },
         "mentions": 8
       },
@@ -5886,48 +5261,31 @@
       },
       {
         "name": "NatWest",
-        "aliases": [
-          "NatWest Trophy",
-          "National Westminster Bank",
-          "National Westminster",
-          "NatWest Pro40",
-          "NatWest T20 Blast"
-        ],
         "tier": "two",
         "verified": {
           "wiki": "NatWest",
           "date": "2026-11-24",
-          "key": "14u4gij"
+          "key": "ey0v78"
         },
         "views": 92973
       },
       {
         "name": "Benson & Hedges",
-        "aliases": [
-          "B&H",
-          "Benson & Hedges Cup"
-        ],
         "tier": "two",
         "verified": {
           "wiki": "Benson & Hedges",
           "date": "2026-11-24",
-          "key": "gzthxk"
+          "key": "1tbziof"
         },
         "views": 96930
       },
       {
         "name": "John Player",
-        "aliases": [
-          "John Player League",
-          "John Player Special",
-          "JPS",
-          "John Player & Sons"
-        ],
         "tier": "two",
         "verified": {
           "wiki": "John Player & Sons",
           "date": "2026-11-24",
-          "key": "1hg2x0q"
+          "key": "187kx6q"
         },
         "views": 65292
       },
@@ -5947,17 +5305,11 @@
       },
       {
         "name": "AXA",
-        "aliases": [
-          "AXA Equity & Law",
-          "AXA Life",
-          "AXA PPP healthcare",
-          "PPP healthcare"
-        ],
         "tier": "single",
         "verified": {
           "wiki": "Axa",
           "date": "2026-11-24",
-          "key": "fnsonv"
+          "key": "150qigs"
         },
         "views": 103853
       },
@@ -5976,42 +5328,31 @@
       },
       {
         "name": "Norwich Union",
-        "aliases": [
-          "Norwich Union League"
-        ],
         "tier": "four",
         "verified": {
           "wiki": "Norwich Union",
           "date": "2026-11-24",
-          "key": "c05zet"
+          "key": "15mymmp"
         },
         "views": 13564
       },
       {
         "name": "totesport",
-        "aliases": [
-          "Tote",
-          "totesport League"
-        ],
         "tier": "six",
         "verified": {
           "wiki": "The Tote",
           "date": "2026-11-24",
-          "key": "6d3ntz"
+          "key": "r5kxd0"
         },
         "views": 12787
       },
       {
         "name": "Cheltenham & Gloucester",
-        "aliases": [
-          "C&G",
-          "C&G Trophy"
-        ],
         "tier": "six",
         "verified": {
           "wiki": "Cheltenham & Gloucester",
           "date": "2026-11-24",
-          "key": "15nt544"
+          "key": "uy896"
         },
         "views": 7040
       },
@@ -6112,27 +5453,21 @@
       },
       {
         "name": "Schweppes",
-        "aliases": [
-          "Schweppes County Championship"
-        ],
         "tier": "single",
         "verified": {
           "wiki": "Schweppes",
           "date": "2026-11-24",
-          "key": "1a4vzqj"
+          "key": "1ud4jlu"
         },
         "views": 171269
       },
       {
         "name": "Britannic Assurance",
-        "aliases": [
-          "Britannic"
-        ],
         "tier": "six",
         "verified": {
           "wiki": "Britannic Assurance",
           "date": "2026-11-24",
-          "key": "i2udar"
+          "key": "18qmn6r"
         },
         "views": 1710
       },
@@ -6161,28 +5496,21 @@
       },
       {
         "name": "Liverpool Victoria",
-        "aliases": [
-          "LV=",
-          "LV= Insurance"
-        ],
         "tier": "four",
         "verified": {
           "wiki": "Liverpool Victoria",
           "date": "2026-11-24",
-          "key": "zg09fd"
+          "key": "oi00x5"
         },
         "views": 14280
       },
       {
         "name": "Specsavers",
-        "aliases": [
-          "Specsavers County Championship"
-        ],
         "tier": "two",
         "verified": {
           "wiki": "Specsavers",
           "date": "2026-11-24",
-          "key": "f8dcu1"
+          "key": "ariagf"
         },
         "views": 58457
       },

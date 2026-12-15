@@ -6,6 +6,7 @@ import {
   latestStartedPuzzle,
   lockDays,
   lockProblems,
+  lostSpellings,
   oldestLivePuzzle,
   playable,
 } from "../../src/engine/locks";
@@ -47,6 +48,25 @@ describe("locked days", () => {
     );
     d[0] = [{ ...g, answers }];
     expect(lockProblems(locked, LAUNCH, d, now)).toEqual([]);
+  });
+
+  it("reports a spelling a started day would lose or give to another answer", () => {
+    const [first, second] = p.answers;
+    if (!first || !second) throw new Error("fixture needs two answers");
+    const live = [{ ...p, answers: [{ ...first, aliases: ["Zedders"] }, second] }];
+    expect(lostSpellings(live, live)).toEqual([]);
+    expect(lostSpellings(live, [p])).toEqual([
+      `"Zedders" no longer counts as ${first.name} (${p.id})`,
+    ]);
+    const swapped = [{ ...p, answers: [first, { ...second, aliases: ["Zedders"] }] }];
+    expect(lostSpellings(live, swapped)).toHaveLength(1);
+  });
+
+  it("reports a surname a new decoy would refuse", () => {
+    const bravo = { ...p, answers: [{ name: "Dwayne Bravo", tier: "single" as const }] };
+    expect(lostSpellings([bravo], [{ ...bravo, decoys: ["DM Bravo"] }])).toEqual([
+      `"bravo" no longer counts as Dwayne Bravo (${p.id})`,
+    ]);
   });
 
   it("accepts a recorded change to a started day, and only that change", () => {

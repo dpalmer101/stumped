@@ -22,6 +22,7 @@
       "conditions": 1
     },
     "delivery": "Off cutter",
+    "ownSpellings": true,
     "answers": [
       {
         "name": "Cricket World Cup",
@@ -389,14 +390,12 @@
       {
         "name": "Women's Cricket World Cup",
         "aliases": [
-          "Women's World Cup",
-          "Women's ODI World Cup",
-          "ICC Women's Cricket World Cup"
+          "Women's World Cup"
         ],
         "verified": {
           "wiki": "Women's Cricket World Cup",
           "date": "2026-12-07",
-          "key": "vixwmg"
+          "key": "2d5gp8"
         },
         "views": 454270,
         "tier": "single"
@@ -406,13 +405,12 @@
         "aliases": [
           "Women's World Twenty20",
           "Women's World T20",
-          "Women's Twenty20 World Cup",
-          "ICC Women's T20 World Cup"
+          "Women's Twenty20 World Cup"
         ],
         "verified": {
           "wiki": "Women's T20 World Cup",
           "date": "2026-12-07",
-          "key": "dnzkm0"
+          "key": "1ikuzj3"
         },
         "views": 676418,
         "tier": "single"
@@ -433,57 +431,42 @@
       {
         "name": "Women's Cricket World Cup Qualifier",
         "aliases": [
-          "Women's World Cup Qualifier",
-          "IWCC Trophy"
+          "Women's World Cup Qualifier"
         ],
         "verified": {
           "wiki": "Women's Cricket World Cup Qualifier",
           "date": "2026-12-07",
-          "key": "17legh8"
+          "key": "bl4g0o"
         },
         "views": 2029,
         "tier": "four"
       },
       {
         "name": "Women's T20 World Cup Global Qualifier",
-        "aliases": [
-          "Women's T20 World Cup Qualifier",
-          "Women's World Twenty20 Qualifier"
-        ],
         "verified": {
           "wiki": "Women's T20 World Cup Global Qualifier",
           "date": "2026-12-07",
-          "key": "1euml77"
+          "key": "81kob6"
         },
         "views": 1310,
         "tier": "six"
       },
       {
         "name": "Under-19 Women's T20 World Cup",
-        "aliases": [
-          "Women's Under-19 World Cup",
-          "Under-19 Women's World Cup",
-          "U19 Women's World Cup",
-          "Women's U19 World Cup"
-        ],
         "verified": {
           "wiki": "Under-19 Women's T20 World Cup",
           "date": "2026-12-07",
-          "key": "166yww8"
+          "key": "150qnsq"
         },
         "views": 92816,
         "tier": "single"
       },
       {
         "name": "ICC Women's Emerging Nations Trophy",
-        "aliases": [
-          "Emerging Nations Trophy",
-          "Women's Emerging Nations Trophy"
-        ],
         "verified": {
           "wiki": "ICC Women's Emerging Nations Trophy",
           "date": "2026-12-07",
-          "key": "1b1qaei"
+          "key": "3388j6"
         },
         "views": 3765,
         "tier": "four"
@@ -505,86 +488,60 @@
       },
       {
         "name": "ACC Women's Premier Cup",
-        "aliases": [
-          "Women's Premier Cup"
-        ],
         "verified": {
           "wiki": "ACC Women's Premier Cup",
           "date": "2026-12-07",
-          "key": "1xamkzu"
+          "key": "1vh02hm"
         },
         "views": 5434,
         "tier": "two"
       },
       {
         "name": "Women's Asia Cup Rising Stars",
-        "aliases": [
-          "Rising Stars",
-          "Women's Emerging Teams Asia Cup",
-          "ACC Women's Emerging Teams Asia Cup"
-        ],
         "verified": {
           "wiki": "Women's Asia Cup Rising Stars",
           "date": "2026-12-07",
-          "key": "4h63m4"
+          "key": "1cgkxe6"
         },
         "views": 13759,
         "tier": "two"
       },
       {
         "name": "Under-19 Women's T20 Asia Cup",
-        "aliases": [
-          "Women's Under-19 Asia Cup",
-          "U19 Women's Asia Cup",
-          "Under-19 Women's Asia Cup"
-        ],
         "verified": {
           "wiki": "Under-19 Women's T20 Asia Cup",
           "date": "2026-12-07",
-          "key": "1skt8xx"
+          "key": "422gu2"
         },
         "views": 19345,
         "tier": "two"
       },
       {
         "name": "Women's European Cricket Championship",
-        "aliases": [
-          "European Championship",
-          "Women's European Championship",
-          "European Cricket Championship"
-        ],
         "verified": {
           "wiki": "Women's European Cricket Championship",
           "date": "2026-12-07",
-          "key": "i8g3if"
+          "key": "15trcpw"
         },
         "views": 1431,
         "tier": "six"
       },
       {
         "name": "Kwibuka T20 Tournament",
-        "aliases": [
-          "Kwibuka",
-          "Kwibuka Cricket for Peace"
-        ],
         "verified": {
           "wiki": "Kwibuka T20 Tournament",
           "date": "2026-12-07",
-          "key": "1mt93ns"
+          "key": "6d97pq"
         },
         "views": 1529,
         "tier": "four"
       },
       {
         "name": "Twenty20 East Asia Cup",
-        "aliases": [
-          "East Asia Cup",
-          "Women's East Asia Cup"
-        ],
         "verified": {
           "wiki": "Twenty20 East Asia Cup",
           "date": "2026-12-07",
-          "key": "12rf1nj"
+          "key": "k3amtl"
         },
         "views": 1290,
         "tier": "six"
@@ -743,51 +700,32 @@
       },
       {
         "name": "Irani Cup",
-        "aliases": [
-          "Irani Trophy",
-          "Z R Irani Trophy"
-        ],
         "wiki": "Irani Trophy",
         "verified": {
           "wiki": "Irani Trophy",
           "date": "2026-12-07",
-          "key": "1hz3bc5"
+          "key": "vhcapb"
         },
         "views": 29344,
         "tier": "single"
       },
       {
         "name": "Moin-ud-Dowlah Gold Cup Tournament",
-        "aliases": [
-          "Moin-ud-Dowlah Gold Cup",
-          "Moin-ud-Dowlah Trophy",
-          "Moin-ud-Dowlah"
-        ],
-        "misspellings": [
-          "Moin-ud-Daula Gold Cup",
-          "Moin ud Doula"
-        ],
         "verified": {
           "wiki": "Moin-ud-Dowlah Gold Cup Tournament",
           "date": "2026-12-07",
-          "key": "gws9nh"
+          "key": "1quqnck"
         },
         "views": 1526,
         "tier": "six"
       },
       {
         "name": "Bombay Tournament",
-        "aliases": [
-          "Bombay Quadrangular",
-          "Bombay Pentangular",
-          "Bombay Triangular",
-          "Bombay Presidency Matches"
-        ],
         "wiki": "Bombay Tournament (cricket)",
         "verified": {
           "wiki": "Bombay Tournament (cricket)",
           "date": "2026-12-07",
-          "key": "1t01ldv"
+          "key": "1cj4s6f"
         },
         "views": 5877,
         "tier": "two"
@@ -804,30 +742,20 @@
       },
       {
         "name": "Senior Women's Inter Zonal Multi-Day Trophy",
-        "aliases": [
-          "Women's Inter Zonal Multi-Day Trophy",
-          "Senior Women's Multi-Day Trophy",
-          "Women's Multi-Day Trophy"
-        ],
         "verified": {
           "wiki": "Senior Women's Inter Zonal Multi-Day Trophy",
           "date": "2026-12-07",
-          "key": "2tn1jm"
+          "key": "gg4bcc"
         },
         "views": 1797,
         "tier": "six"
       },
       {
         "name": "Quaid-e-Azam Trophy",
-        "aliases": [
-          "Quaid-i-Azam Trophy",
-          "Qaid-i-Azam Trophy",
-          "QeA Trophy"
-        ],
         "verified": {
           "wiki": "Quaid-e-Azam Trophy",
           "date": "2026-12-07",
-          "key": "b3zgfg"
+          "key": "gs22gy"
         },
         "views": 18184,
         "tier": "single"
@@ -883,53 +811,42 @@
       {
         "name": "Pentangular Trophy",
         "aliases": [
-          "Pentangular Cup",
           "Pentangular"
         ],
         "verified": {
           "wiki": "Pentangular Trophy",
           "date": "2026-12-07",
-          "key": "1tirakp"
+          "key": "nxnra4"
         },
         "views": 551,
         "tier": "six"
       },
       {
         "name": "Champions Pentagular",
-        "aliases": [
-          "Champions Pentangular"
-        ],
         "verified": {
           "wiki": "Champions Pentagular",
           "date": "2026-12-07",
-          "key": "auwxhu"
+          "key": "rnf2wf"
         },
         "views": 965,
         "tier": "six"
       },
       {
         "name": "National Cricket League",
-        "aliases": [
-          "NCL",
-          "Bangladesh National Cricket League"
-        ],
         "verified": {
           "wiki": "National Cricket League",
           "date": "2026-12-07",
-          "key": "1cjia5a"
+          "key": "1xc9t2i"
         },
         "views": 6771,
         "tier": "two"
       },
       {
         "name": "Bangladesh Cricket League",
-        "aliases": [
-          "BCL"
-        ],
         "verified": {
           "wiki": "Bangladesh Cricket League",
           "date": "2026-12-07",
-          "key": "k2fan6"
+          "key": "y38s0j"
         },
         "views": 5227,
         "tier": "four"
@@ -961,13 +878,10 @@
       },
       {
         "name": "Inter-Provincial Championship",
-        "aliases": [
-          "Irish Inter-Provincial Championship"
-        ],
         "verified": {
           "wiki": "Inter-Provincial Championship",
           "date": "2026-12-07",
-          "key": "1qb4jt5"
+          "key": "1a37et9"
         },
         "views": 3505,
         "tier": "four"

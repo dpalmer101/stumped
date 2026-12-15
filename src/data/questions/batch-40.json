@@ -1081,9 +1081,6 @@
       },
       {
         "name": "Chester Boughton Hall",
-        "aliases": [
-          "Boughton Hall"
-        ],
         "wiki": "Chester Boughton Hall Cricket Club",
         "values": [
           7
@@ -1093,7 +1090,7 @@
         "verified": {
           "wiki": "Chester Boughton Hall Cricket Club",
           "date": "2026-12-14",
-          "key": "1dn80d0"
+          "key": "1cq28yx"
         }
       },
       {
@@ -1171,9 +1168,6 @@
       },
       {
         "name": "Sefton Park",
-        "aliases": [
-          "Sefton"
-        ],
         "wiki": "Sefton Park Cricket Club",
         "values": [
           2
@@ -1183,7 +1177,7 @@
         "verified": {
           "wiki": "Sefton Park Cricket Club",
           "date": "2026-12-14",
-          "key": "1dtuc2"
+          "key": "1yz4mg1"
         }
       },
       {
@@ -1778,9 +1772,6 @@
       },
       {
         "name": "England A",
-        "aliases": [
-          "England Lions"
-        ],
         "wiki": "England Lions cricket team",
         "values": [
           4
@@ -1790,7 +1781,7 @@
         "verified": {
           "wiki": "England Lions cricket team",
           "date": "2026-12-14",
-          "key": "l96c8"
+          "key": "1rm7tvo"
         }
       },
       {
@@ -2209,9 +2200,6 @@
       },
       {
         "name": "Sandiacre Town",
-        "aliases": [
-          "Sandiacre"
-        ],
         "wiki": "Sandiacre Town Cricket Club",
         "values": [
           6
@@ -2221,7 +2209,7 @@
         "verified": {
           "wiki": "Sandiacre Town Cricket Club",
           "date": "2026-12-14",
-          "key": "vru48"
+          "key": "17rm18a"
         }
       },
       {
@@ -2426,9 +2414,6 @@
       },
       {
         "name": "Sturt",
-        "aliases": [
-          "Unley"
-        ],
         "wiki": "Sturt Cricket Club",
         "values": [
           14
@@ -2438,7 +2423,7 @@
         "verified": {
           "wiki": "Sturt Cricket Club",
           "date": "2026-12-14",
-          "key": "8n2ejs"
+          "key": "hrio57"
         }
       },
       {
@@ -2541,9 +2526,6 @@
       },
       {
         "name": "Adelaide University",
-        "aliases": [
-          "Adelaide Uni"
-        ],
         "wiki": "Adelaide University Cricket Club",
         "values": [
           5
@@ -2553,7 +2535,7 @@
         "verified": {
           "wiki": "Adelaide University Cricket Club",
           "date": "2026-12-14",
-          "key": "fmpii8"
+          "key": "1029vp9"
         }
       },
       {
@@ -2628,9 +2610,6 @@
       },
       {
         "name": "Northern Districts",
-        "aliases": [
-          "Northern Jets"
-        ],
         "wiki": "Northern Districts Cricket Club",
         "values": [
           1
@@ -2640,14 +2619,11 @@
         "verified": {
           "wiki": "Northern Districts Cricket Club",
           "date": "2026-12-14",
-          "key": "1ie6lid"
+          "key": "sqbm1j"
         }
       },
       {
         "name": "Southern Districts",
-        "aliases": [
-          "Southern District"
-        ],
         "wiki": "Southern Districts Cricket Club",
         "values": [
           1
@@ -2657,7 +2633,7 @@
         "verified": {
           "wiki": "Southern Districts Cricket Club",
           "date": "2026-12-14",
-          "key": "1dt3ne5"
+          "key": "17zy3af"
         }
       },
       {
@@ -2711,9 +2687,7 @@
       {
         "name": "University of Queensland",
         "aliases": [
-          "University",
-          "UQ",
-          "Queensland University"
+          "University"
         ],
         "wiki": "University of Queensland Cricket Club",
         "values": [
@@ -2724,7 +2698,7 @@
         "verified": {
           "wiki": "University of Queensland Cricket Club",
           "date": "2026-12-14",
-          "key": "18jpw07"
+          "key": "1a20s7j"
         }
       },
       {
@@ -3290,6 +3264,7 @@
       "Bihar",
       "Punjab"
     ],
+    "ownSpellings": true,
     "answers": [
       {
         "name": "Army",
@@ -3784,9 +3759,6 @@
       },
       {
         "name": "Hermes DVS",
-        "aliases": [
-          "Hermes"
-        ],
         "values": [
           2
         ],
@@ -3795,7 +3767,7 @@
         "verified": {
           "wiki": "Hermes DVS",
           "date": "2026-12-14",
-          "key": "4uv8vj"
+          "key": "1rjt3qt"
         }
       },
       {
@@ -3829,9 +3801,6 @@
       },
       {
         "name": "USV Hercules",
-        "aliases": [
-          "Hercules"
-        ],
         "values": [
           1
         ],
@@ -3840,7 +3809,7 @@
         "verified": {
           "wiki": "USV Hercules",
           "date": "2026-12-14",
-          "key": "1iuz986"
+          "key": "18qiz3n"
         }
       },
       {
@@ -3941,11 +3910,6 @@
       },
       {
         "name": "Koninklijke UD",
-        "aliases": [
-          "Kon. UD",
-          "UD Deventer",
-          "Deventer"
-        ],
         "values": [
           1
         ],
@@ -3954,7 +3918,7 @@
         "verified": {
           "wiki": "Koninklijke UD",
           "date": "2026-12-14",
-          "key": "1pnyjs6"
+          "key": "2orgjc"
         }
       },
       {

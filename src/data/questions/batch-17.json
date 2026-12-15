@@ -46,19 +46,13 @@
     "answers": [
       {
         "name": "M. A. Chidambaram Stadium",
-        "aliases": [
-          "Chepauk",
-          "Chennai",
-          "Chidambaram",
-          "Madras"
-        ],
         "values": [
           13
         ],
         "verified": {
           "wiki": "M. A. Chidambaram Stadium",
           "date": "2026-11-28",
-          "key": "1cvrru7"
+          "key": "1iwrm2l"
         },
         "views": 102895,
         "tier": "single"
@@ -66,8 +60,7 @@
       {
         "name": "Wankhede Stadium",
         "aliases": [
-          "Mumbai",
-          "Bombay"
+          "Mumbai"
         ],
         "values": [
           16
@@ -75,113 +68,78 @@
         "verified": {
           "wiki": "Wankhede Stadium",
           "date": "2026-11-28",
-          "key": "vknn4g"
+          "key": "eft44y"
         },
         "views": 150283,
         "tier": "single"
       },
       {
         "name": "Punjab Cricket Association IS Bindra Stadium",
-        "aliases": [
-          "Mohali",
-          "PCA Stadium",
-          "IS Bindra Stadium",
-          "Bindra",
-          "Punjab Cricket Association Stadium"
-        ],
         "values": [
           12
         ],
         "verified": {
           "wiki": "I. S. Bindra Stadium",
           "date": "2026-11-28",
-          "key": "ggar61"
+          "key": "1uttmpk"
         },
         "views": 22619,
         "tier": "two"
       },
       {
         "name": "Eden Gardens",
-        "aliases": [
-          "Kolkata",
-          "Calcutta"
-        ],
         "values": [
           16
         ],
         "verified": {
           "wiki": "Eden Gardens",
           "date": "2026-11-28",
-          "key": "1xs9m5f"
+          "key": "1q2a2yr"
         },
         "views": 154038,
         "tier": "single"
       },
       {
         "name": "M. Chinnaswamy Stadium",
-        "aliases": [
-          "Chinnaswamy",
-          "Bengaluru",
-          "Bangalore"
-        ],
         "values": [
           15
         ],
         "verified": {
           "wiki": "M. Chinnaswamy Stadium",
           "date": "2026-11-28",
-          "key": "w4x66b"
+          "key": "1rvbuhj"
         },
         "views": 95811,
         "tier": "single"
       },
       {
         "name": "DY Patil Stadium",
-        "aliases": [
-          "DY Patil",
-          "Navi Mumbai",
-          "Nerul"
-        ],
         "values": [
           4
         ],
         "verified": {
           "wiki": "DY Patil Stadium",
           "date": "2026-11-28",
-          "key": "15slyub"
+          "key": "xpevgn"
         },
         "views": 79926,
         "tier": "single"
       },
       {
         "name": "Rajiv Gandhi International Cricket Stadium",
-        "aliases": [
-          "Uppal",
-          "Hyderabad",
-          "Rajiv Gandhi Stadium",
-          "Rajiv Gandhi International Stadium"
-        ],
         "values": [
           14
         ],
         "verified": {
           "wiki": "Rajiv Gandhi International Cricket Stadium",
           "date": "2026-11-28",
-          "key": "10lnj14"
+          "key": "1ooz1g2"
         },
         "views": 63452,
         "tier": "single"
       },
       {
         "name": "Arun Jaitley Stadium",
-        "aliases": [
-          "Feroz Shah Kotla",
-          "Kotla",
-          "Delhi",
-          "New Delhi",
-          "Arun Jaitley Cricket Stadium",
-          "Feroz Shah Kotla Ground"
-        ],
         "wiki": "Arun Jaitley Cricket Stadium",
         "values": [
           16
@@ -189,36 +147,26 @@
         "verified": {
           "wiki": "Arun Jaitley Cricket Stadium",
           "date": "2026-11-28",
-          "key": "avo5uf"
+          "key": "auzzqf"
         },
         "views": 72890,
         "tier": "single"
       },
       {
         "name": "Sawai Mansingh Stadium",
-        "aliases": [
-          "Jaipur",
-          "SMS Stadium"
-        ],
         "values": [
           11
         ],
         "verified": {
           "wiki": "Sawai Mansingh Stadium",
           "date": "2026-11-28",
-          "key": "sge9dl"
+          "key": "vc5ula"
         },
         "views": 35883,
         "tier": "two"
       },
       {
         "name": "Kingsmead",
-        "aliases": [
-          "Durban",
-          "Sahara Stadium Kingsmead",
-          "Hollywoodbets Kingsmead",
-          "Kingsmead Cricket Ground"
-        ],
         "wiki": "Kingsmead Cricket Ground",
         "values": [
           1
@@ -226,7 +174,7 @@
         "verified": {
           "wiki": "Kingsmead Cricket Ground",
           "date": "2026-11-28",
-          "key": "yk4gr7"
+          "key": "1revcy6"
         },
         "views": 17194,
         "tier": "six"
@@ -251,33 +199,19 @@
       },
       {
         "name": "Wanderers Stadium",
-        "aliases": [
-          "Johannesburg",
-          "Wanderers",
-          "Bullring",
-          "New Wanderers Stadium",
-          "Imperial Wanderers",
-          "DP World Wanderers"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Wanderers Stadium",
           "date": "2026-11-28",
-          "key": "1o7br64"
+          "key": "1u4v4wb"
         },
         "views": 43896,
         "tier": "four"
       },
       {
         "name": "Newlands",
-        "aliases": [
-          "Cape Town",
-          "Newlands Cricket Ground",
-          "PPC Newlands",
-          "Sahara Park Newlands"
-        ],
         "wiki": "Newlands Cricket Ground",
         "values": [
           1
@@ -285,7 +219,7 @@
         "verified": {
           "wiki": "Newlands Cricket Ground",
           "date": "2026-11-28",
-          "key": "1bpb3gm"
+          "key": "htmpt0"
         },
         "views": 31985,
         "tier": "six"
@@ -312,27 +246,19 @@
       },
       {
         "name": "Buffalo Park",
-        "aliases": [
-          "East London"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Buffalo Park",
           "date": "2026-11-28",
-          "key": "1jy009"
+          "key": "1cbb5sm"
         },
         "views": 10577,
         "tier": "six"
       },
       {
         "name": "Diamond Oval",
-        "aliases": [
-          "De Beers Diamond Oval",
-          "De Beers Oval",
-          "Kimberley"
-        ],
         "wiki": "De Beers Diamond Oval",
         "values": [
           1
@@ -340,130 +266,91 @@
         "verified": {
           "wiki": "De Beers Diamond Oval",
           "date": "2026-11-28",
-          "key": "1jflkv6"
+          "key": "18lmzmm"
         },
         "views": 4604,
         "tier": "ootg"
       },
       {
         "name": "Mangaung Oval",
-        "aliases": [
-          "Bloemfontein",
-          "OUTsurance Oval",
-          "Goodyear Park",
-          "Chevrolet Park",
-          "Springbok Park"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Mangaung Oval",
           "date": "2026-11-28",
-          "key": "1nj1kzd"
+          "key": "1ebowvj"
         },
         "views": 9286,
         "tier": "six"
       },
       {
         "name": "Brabourne Stadium",
-        "aliases": [
-          "Brabourne",
-          "CCI",
-          "Cricket Club of India"
-        ],
         "values": [
           3
         ],
         "verified": {
           "wiki": "Brabourne Stadium",
           "date": "2026-11-28",
-          "key": "1po27i"
+          "key": "6fr21k"
         },
         "views": 39285,
         "tier": "two"
       },
       {
         "name": "Narendra Modi Stadium",
-        "aliases": [
-          "Motera",
-          "Ahmedabad",
-          "Sardar Patel Stadium",
-          "Motera Stadium",
-          "Sardar Patel Gujarat Stadium"
-        ],
         "values": [
           9
         ],
         "verified": {
           "wiki": "Narendra Modi Stadium",
           "date": "2026-11-28",
-          "key": "tl93u0"
+          "key": "1gglcf8"
         },
         "views": 620850,
         "tier": "single"
       },
       {
         "name": "Barabati Stadium",
-        "aliases": [
-          "Cuttack",
-          "Barabati"
-        ],
         "values": [
           3
         ],
         "verified": {
           "wiki": "Barabati Stadium",
           "date": "2026-11-28",
-          "key": "8putpn"
+          "key": "1au7s9s"
         },
         "views": 38632,
         "tier": "four"
       },
       {
         "name": "Vidarbha Cricket Association Stadium",
-        "aliases": [
-          "VCA Stadium",
-          "Jamtha",
-          "Nagpur"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Vidarbha Cricket Association Stadium",
           "date": "2026-11-28",
-          "key": "5i5zfw"
+          "key": "wnckfp"
         },
         "views": 28533,
         "tier": "six"
       },
       {
         "name": "Himachal Pradesh Cricket Association Stadium",
-        "aliases": [
-          "HPCA Stadium",
-          "HPCA",
-          "Dharamsala",
-          "Dharamshala"
-        ],
         "values": [
           8
         ],
         "verified": {
           "wiki": "Himachal Pradesh Cricket Association Stadium",
           "date": "2026-11-28",
-          "key": "iyq6ql"
+          "key": "6pxjio"
         },
         "views": 65056,
         "tier": "single"
       },
       {
         "name": "Jawaharlal Nehru Stadium, Kochi",
-        "aliases": [
-          "Kochi",
-          "Cochin",
-          "Kaloor"
-        ],
         "wiki": "Jawaharlal Nehru Stadium (Kochi)",
         "values": [
           1
@@ -471,18 +358,13 @@
         "verified": {
           "wiki": "Jawaharlal Nehru Stadium (Kochi)",
           "date": "2026-11-28",
-          "key": "12jk2tb"
+          "key": "9vjfj7"
         },
         "views": 39802,
         "tier": "four"
       },
       {
         "name": "Holkar Cricket Stadium",
-        "aliases": [
-          "Holkar Stadium",
-          "Holkar",
-          "Indore"
-        ],
         "wiki": "Holkar Stadium",
         "values": [
           3
@@ -490,56 +372,39 @@
         "verified": {
           "wiki": "Holkar Stadium",
           "date": "2026-11-28",
-          "key": "1ezlvsh"
+          "key": "1xbzprn"
         },
         "views": 37094,
         "tier": "four"
       },
       {
         "name": "Maharashtra Cricket Association Stadium",
-        "aliases": [
-          "MCA Stadium",
-          "Gahunje",
-          "Pune",
-          "Subrata Roy Sahara Stadium",
-          "MCA International Stadium"
-        ],
         "values": [
           7
         ],
         "verified": {
           "wiki": "Maharashtra Cricket Association Stadium",
           "date": "2026-11-28",
-          "key": "vkk4cr"
+          "key": "66nvla"
         },
         "views": 26289,
         "tier": "two"
       },
       {
         "name": "ACA–VDCA Cricket Stadium",
-        "aliases": [
-          "ACA-VDCA Stadium",
-          "Visakhapatnam",
-          "Vizag",
-          "Y. S. Rajasekhara Reddy Stadium"
-        ],
         "values": [
           6
         ],
         "verified": {
           "wiki": "ACA–VDCA Cricket Stadium",
           "date": "2026-11-28",
-          "key": "1o8g03l"
+          "key": "1jrnrip"
         },
         "views": 42485,
         "tier": "two"
       },
       {
         "name": "JSCA International Cricket Stadium",
-        "aliases": [
-          "JSCA Stadium",
-          "Ranchi"
-        ],
         "wiki": "JSCA International Stadium Complex",
         "values": [
           3
@@ -547,89 +412,65 @@
         "verified": {
           "wiki": "JSCA International Stadium Complex",
           "date": "2026-11-28",
-          "key": "jece9g"
+          "key": "157lhmz"
         },
         "views": 46591,
         "tier": "two"
       },
       {
         "name": "Shaheed Veer Narayan Singh International Cricket Stadium",
-        "aliases": [
-          "Raipur",
-          "Shaheed Veer Narayan Singh Stadium",
-          "Raipur International Cricket Stadium"
-        ],
         "values": [
           4
         ],
         "verified": {
           "wiki": "Shaheed Veer Narayan Singh International Cricket Stadium",
           "date": "2026-11-28",
-          "key": "1c01qha"
+          "key": "1vge8hq"
         },
         "views": 85273,
         "tier": "single"
       },
       {
         "name": "Sheikh Zayed Cricket Stadium",
-        "aliases": [
-          "Abu Dhabi",
-          "Sheikh Zayed",
-          "Zayed Cricket Stadium",
-          "Sheikh Zayed Stadium"
-        ],
         "values": [
           3
         ],
         "verified": {
           "wiki": "Sheikh Zayed Cricket Stadium",
           "date": "2026-11-28",
-          "key": "nz7ngw"
+          "key": "sccbeu"
         },
         "views": 10445,
         "tier": "four"
       },
       {
         "name": "Dubai International Cricket Stadium",
-        "aliases": [
-          "Dubai",
-          "Dubai International Stadium",
-          "Dubai Sports City"
-        ],
         "values": [
           3
         ],
         "verified": {
           "wiki": "Dubai International Cricket Stadium",
           "date": "2026-11-28",
-          "key": "os1wjw"
+          "key": "k8r1ks"
         },
         "views": 20522,
         "tier": "four"
       },
       {
         "name": "Sharjah Cricket Stadium",
-        "aliases": [
-          "Sharjah",
-          "Sharjah Cricket Association Stadium"
-        ],
         "values": [
           3
         ],
         "verified": {
           "wiki": "Sharjah Cricket Stadium",
           "date": "2026-11-28",
-          "key": "1qo5iun"
+          "key": "13mlsom"
         },
         "views": 21929,
         "tier": "four"
       },
       {
         "name": "Green Park",
-        "aliases": [
-          "Kanpur",
-          "Green Park Stadium"
-        ],
         "wiki": "Green Park Stadium",
         "values": [
           2
@@ -637,7 +478,7 @@
         "verified": {
           "wiki": "Green Park Stadium",
           "date": "2026-11-28",
-          "key": "11wre9k"
+          "key": "11cd32r"
         },
         "views": 21243,
         "tier": "six"
@@ -664,20 +505,13 @@
       },
       {
         "name": "Ekana Cricket Stadium",
-        "aliases": [
-          "Ekana",
-          "Lucknow",
-          "Atal Bihari Vajpayee Ekana Cricket Stadium",
-          "BRSABV Ekana Cricket Stadium",
-          "Ekana Stadium"
-        ],
         "values": [
           4
         ],
         "verified": {
           "wiki": "Ekana Cricket Stadium",
           "date": "2026-11-28",
-          "key": "rmh9n5"
+          "key": "650jnd"
         },
         "views": 78892,
         "tier": "two"
@@ -685,10 +519,7 @@
       {
         "name": "Barsapara Cricket Stadium",
         "aliases": [
-          "Barsapara",
-          "Guwahati",
-          "ACA Stadium",
-          "Assam Cricket Association Stadium"
+          "ACA Stadium"
         ],
         "wiki": "Assam Cricket Association Stadium, Guwahati",
         "values": [
@@ -697,26 +528,20 @@
         "verified": {
           "wiki": "Assam Cricket Association Stadium",
           "date": "2026-11-28",
-          "key": "1o320b0"
+          "key": "1yp6sy5"
         },
         "views": 27787,
         "tier": "two"
       },
       {
         "name": "Maharaja Yadavindra Singh International Cricket Stadium",
-        "aliases": [
-          "Mullanpur",
-          "New Chandigarh",
-          "Maharaja Yadavindra Singh Stadium",
-          "Yadavindra Singh Stadium"
-        ],
         "values": [
           3
         ],
         "verified": {
           "wiki": "Maharaja Yadavindra Singh International Cricket Stadium",
           "date": "2026-11-28",
-          "key": "1ga7jfe"
+          "key": "1n8w8no"
         },
         "views": 127207,
         "tier": "two"
@@ -753,51 +578,32 @@
     "answers": [
       {
         "name": "Newlands",
-        "aliases": [
-          "Cape Town",
-          "Newlands Cricket Ground",
-          "PPC Newlands",
-          "Sahara Park Newlands"
-        ],
         "wiki": "Newlands Cricket Ground",
         "verified": {
           "wiki": "Newlands Cricket Ground",
           "date": "2026-11-28",
-          "key": "1ljri3m"
+          "key": "1rdwbwk"
         },
         "views": 31985,
         "tier": "two"
       },
       {
         "name": "Kingsmead",
-        "aliases": [
-          "Durban",
-          "Sahara Stadium Kingsmead",
-          "Hollywoodbets Kingsmead",
-          "Kingsmead Cricket Ground"
-        ],
         "wiki": "Kingsmead Cricket Ground",
         "verified": {
           "wiki": "Kingsmead Cricket Ground",
           "date": "2026-11-28",
-          "key": "1wnztqv"
+          "key": "kf7h6"
         },
         "views": 17194,
         "tier": "four"
       },
       {
         "name": "Wanderers Stadium",
-        "aliases": [
-          "Johannesburg",
-          "Wanderers",
-          "Bullring",
-          "Imperial Wanderers",
-          "DP World Wanderers"
-        ],
         "verified": {
           "wiki": "Wanderers Stadium",
           "date": "2026-11-28",
-          "key": "z1w282"
+          "key": "llzfgf"
         },
         "views": 43896,
         "tier": "two"
@@ -818,17 +624,10 @@
       },
       {
         "name": "The Oval",
-        "aliases": [
-          "Kennington Oval",
-          "Kia Oval",
-          "Brit Oval",
-          "Foster's Oval",
-          "Kennington"
-        ],
         "verified": {
           "wiki": "The Oval",
           "date": "2026-11-28",
-          "key": "ol7a93"
+          "key": "khp43c"
         },
         "views": 117145,
         "tier": "single"
@@ -848,91 +647,60 @@
       },
       {
         "name": "Daren Sammy Cricket Ground",
-        "aliases": [
-          "Beausejour",
-          "Beausejour Stadium",
-          "Daren Sammy Stadium",
-          "Gros Islet",
-          "St Lucia",
-          "Saint Lucia"
-        ],
         "verified": {
           "wiki": "Daren Sammy Cricket Ground",
           "date": "2026-11-28",
-          "key": "1peread"
+          "key": "1chv36k"
         },
         "views": 9583,
         "tier": "six"
       },
       {
         "name": "Kensington Oval",
-        "aliases": [
-          "Bridgetown",
-          "Barbados"
-        ],
         "verified": {
           "wiki": "Kensington Oval",
           "date": "2026-11-28",
-          "key": "1y7hq8c"
+          "key": "128sik1"
         },
         "views": 29813,
         "tier": "two"
       },
       {
         "name": "Providence Stadium",
-        "aliases": [
-          "Providence",
-          "Guyana",
-          "Guyana National Stadium"
-        ],
         "verified": {
           "wiki": "Providence Stadium",
           "date": "2026-11-28",
-          "key": "cwunt7"
+          "key": "neajgl"
         },
         "views": 17300,
         "tier": "four"
       },
       {
         "name": "Pallekele International Cricket Stadium",
-        "aliases": [
-          "Pallekele",
-          "Kandy"
-        ],
         "verified": {
           "wiki": "Pallekele International Cricket Stadium",
           "date": "2026-11-28",
-          "key": "1x1euhs"
+          "key": "1kixcn0"
         },
         "views": 40442,
         "tier": "two"
       },
       {
         "name": "R. Premadasa Stadium",
-        "aliases": [
-          "Premadasa",
-          "Khettarama",
-          "Colombo"
-        ],
         "verified": {
           "wiki": "R. Premadasa Stadium",
           "date": "2026-11-28",
-          "key": "12e5ipf"
+          "key": "16yzsgm"
         },
         "views": 81929,
         "tier": "two"
       },
       {
         "name": "Mahinda Rajapaksa International Cricket Stadium",
-        "aliases": [
-          "Hambantota",
-          "Sooriyawewa",
-          "Mahinda Rajapaksa"
-        ],
         "verified": {
           "wiki": "Mahinda Rajapaksa International Cricket Stadium",
           "date": "2026-11-28",
-          "key": "xjs4go"
+          "key": "1xh20x5"
         },
         "views": 11325,
         "tier": "six"
@@ -956,337 +724,222 @@
       },
       {
         "name": "Sher-e-Bangla National Cricket Stadium",
-        "aliases": [
-          "Sher-e-Bangla",
-          "Mirpur",
-          "Dhaka",
-          "Sher-e-Bangla National Stadium"
-        ],
         "verified": {
           "wiki": "Sher-e-Bangla National Cricket Stadium",
           "date": "2026-11-28",
-          "key": "1enr1x8"
+          "key": "1rg9zuh"
         },
         "views": 27323,
         "tier": "four"
       },
       {
         "name": "Sylhet International Cricket Stadium",
-        "aliases": [
-          "Sylhet",
-          "Sylhet Divisional Stadium"
-        ],
         "verified": {
           "wiki": "Sylhet International Cricket Stadium",
           "date": "2026-11-28",
-          "key": "18asog1"
+          "key": "1kjg5nw"
         },
         "views": 13088,
         "tier": "six"
       },
       {
         "name": "M. Chinnaswamy Stadium",
-        "aliases": [
-          "Chinnaswamy",
-          "Bengaluru",
-          "Bangalore"
-        ],
         "verified": {
           "wiki": "M. Chinnaswamy Stadium",
           "date": "2026-11-28",
-          "key": "161bvyf"
+          "key": "t3xk83"
         },
         "views": 95811,
         "tier": "single"
       },
       {
         "name": "Himachal Pradesh Cricket Association Stadium",
-        "aliases": [
-          "HPCA Stadium",
-          "HPCA",
-          "Dharamsala",
-          "Dharamshala"
-        ],
         "verified": {
           "wiki": "Himachal Pradesh Cricket Association Stadium",
           "date": "2026-11-28",
-          "key": "1ll5jz9"
+          "key": "y5lq2w"
         },
         "views": 65056,
         "tier": "two"
       },
       {
         "name": "Punjab Cricket Association IS Bindra Stadium",
-        "aliases": [
-          "Mohali",
-          "PCA Stadium",
-          "IS Bindra Stadium",
-          "Bindra",
-          "Punjab Cricket Association Stadium"
-        ],
         "verified": {
           "wiki": "I. S. Bindra Stadium",
           "date": "2026-11-28",
-          "key": "hhjjkp"
+          "key": "18ns9hc"
         },
         "views": 22619,
         "tier": "four"
       },
       {
         "name": "Eden Gardens",
-        "aliases": [
-          "Kolkata",
-          "Calcutta"
-        ],
         "verified": {
           "wiki": "Eden Gardens",
           "date": "2026-11-28",
-          "key": "1afgt7r"
+          "key": "viiwzr"
         },
         "views": 154038,
         "tier": "single"
       },
       {
         "name": "Wankhede Stadium",
-        "aliases": [
-          "Mumbai",
-          "Bombay"
-        ],
         "verified": {
           "wiki": "Wankhede Stadium",
           "date": "2026-11-28",
-          "key": "z19x1k"
+          "key": "xsi2fr"
         },
         "views": 150283,
         "tier": "single"
       },
       {
         "name": "Vidarbha Cricket Association Stadium",
-        "aliases": [
-          "VCA Stadium",
-          "Jamtha",
-          "Nagpur"
-        ],
         "verified": {
           "wiki": "Vidarbha Cricket Association Stadium",
           "date": "2026-11-28",
-          "key": "eqafwc"
+          "key": "qvxbm5"
         },
         "views": 28533,
         "tier": "two"
       },
       {
         "name": "Arun Jaitley Stadium",
-        "aliases": [
-          "Feroz Shah Kotla",
-          "Kotla",
-          "Delhi",
-          "New Delhi",
-          "Arun Jaitley Cricket Stadium",
-          "Feroz Shah Kotla Ground"
-        ],
         "wiki": "Arun Jaitley Cricket Stadium",
         "verified": {
           "wiki": "Arun Jaitley Cricket Stadium",
           "date": "2026-11-28",
-          "key": "1h5emub"
+          "key": "1kja0j"
         },
         "views": 72890,
         "tier": "two"
       },
       {
         "name": "Dubai International Cricket Stadium",
-        "aliases": [
-          "Dubai",
-          "Dubai International Stadium",
-          "Dubai Sports City"
-        ],
         "verified": {
           "wiki": "Dubai International Cricket Stadium",
           "date": "2026-11-28",
-          "key": "118dopo"
+          "key": "19wvpo"
         },
         "views": 20522,
         "tier": "four"
       },
       {
         "name": "Sharjah Cricket Stadium",
-        "aliases": [
-          "Sharjah",
-          "Sharjah Cricket Association Stadium"
-        ],
         "verified": {
           "wiki": "Sharjah Cricket Stadium",
           "date": "2026-11-28",
-          "key": "1dgsa5n"
+          "key": "9u8taq"
         },
         "views": 21929,
         "tier": "four"
       },
       {
         "name": "Sheikh Zayed Cricket Stadium",
-        "aliases": [
-          "Abu Dhabi",
-          "Sheikh Zayed",
-          "Zayed Cricket Stadium",
-          "Sheikh Zayed Stadium"
-        ],
         "verified": {
           "wiki": "Sheikh Zayed Cricket Stadium",
           "date": "2026-11-28",
-          "key": "d1f83s"
+          "key": "owuorm"
         },
         "views": 10445,
         "tier": "six"
       },
       {
         "name": "Oman Cricket Academy Ground",
-        "aliases": [
-          "Al Amerat",
-          "Muscat",
-          "Oman",
-          "Oman Cricket Academy"
-        ],
         "verified": {
           "wiki": "Oman Cricket Academy Ground",
           "date": "2026-11-28",
-          "key": "1ppvq2h"
+          "key": "cb1p28"
         },
         "views": 3978,
         "tier": "ootg"
       },
       {
         "name": "Sydney Cricket Ground",
-        "aliases": [
-          "SCG",
-          "Sydney"
-        ],
         "verified": {
           "wiki": "Sydney Cricket Ground",
           "date": "2026-11-28",
-          "key": "10d8i7a"
+          "key": "1g7v5md"
         },
         "views": 83269,
         "tier": "single"
       },
       {
         "name": "Melbourne Cricket Ground",
-        "aliases": [
-          "MCG",
-          "Melbourne",
-          "the G"
-        ],
         "verified": {
           "wiki": "Melbourne Cricket Ground",
           "date": "2026-11-28",
-          "key": "1g2xo1m"
+          "key": "uombfm"
         },
         "views": 310311,
         "tier": "single"
       },
       {
         "name": "Adelaide Oval",
-        "aliases": [
-          "Adelaide"
-        ],
         "verified": {
           "wiki": "Adelaide Oval",
           "date": "2026-11-28",
-          "key": "1og2d3h"
+          "key": "rwbeki"
         },
         "views": 83171,
         "tier": "single"
       },
       {
         "name": "The Gabba",
-        "aliases": [
-          "Brisbane",
-          "Brisbane Cricket Ground",
-          "Woolloongabba"
-        ],
         "verified": {
           "wiki": "The Gabba",
           "date": "2026-11-28",
-          "key": "vrdw6x"
+          "key": "1nlhriz"
         },
         "views": 132489,
         "tier": "single"
       },
       {
         "name": "Kardinia Park",
-        "aliases": [
-          "Geelong",
-          "GMHBA Stadium",
-          "Simonds Stadium"
-        ],
         "wiki": "Kardinia Park (stadium)",
         "verified": {
           "wiki": "Kardinia Park (stadium)",
           "date": "2026-11-28",
-          "key": "nsxiol"
+          "key": "lrofyy"
         },
         "views": 35983,
         "tier": "two"
       },
       {
         "name": "Bellerive Oval",
-        "aliases": [
-          "Hobart",
-          "Bellerive",
-          "Blundstone Arena",
-          "Ninja Stadium"
-        ],
         "verified": {
           "wiki": "Bellerive Oval",
           "date": "2026-11-28",
-          "key": "1i1j7kz"
+          "key": "1rrfwwv"
         },
         "views": 43969,
         "tier": "two"
       },
       {
         "name": "Perth Stadium",
-        "aliases": [
-          "Perth",
-          "Optus Stadium",
-          "Optus"
-        ],
         "verified": {
           "wiki": "Perth Stadium",
           "date": "2026-11-28",
-          "key": "1cgwi9x"
+          "key": "90s4qv"
         },
         "views": 149385,
         "tier": "single"
       },
       {
         "name": "Sir Vivian Richards Stadium",
-        "aliases": [
-          "Antigua",
-          "North Sound",
-          "Viv Richards Stadium",
-          "Vivian Richards Stadium"
-        ],
         "verified": {
           "wiki": "Sir Vivian Richards Stadium",
           "date": "2026-11-28",
-          "key": "sdqjfi"
+          "key": "1nf0adz"
         },
         "views": 21461,
         "tier": "four"
       },
       {
         "name": "Arnos Vale Stadium",
-        "aliases": [
-          "Arnos Vale",
-          "Kingstown",
-          "St Vincent",
-          "Saint Vincent"
-        ],
         "verified": {
           "wiki": "Arnos Vale Stadium",
           "date": "2026-11-28",
-          "key": "h5mcvo"
+          "key": "19wnup"
         },
         "views": 9800,
         "tier": "six"
@@ -1294,63 +947,42 @@
       {
         "name": "Brian Lara Cricket Academy",
         "aliases": [
-          "Brian Lara Stadium",
-          "Tarouba",
-          "San Fernando",
           "Trinidad"
         ],
         "verified": {
           "wiki": "Brian Lara Cricket Academy",
           "date": "2026-11-28",
-          "key": "1jfjz21"
+          "key": "wzw0sl"
         },
         "views": 11747,
         "tier": "six"
       },
       {
         "name": "Central Broward Park",
-        "aliases": [
-          "Lauderhill",
-          "Florida",
-          "Broward County Stadium",
-          "Central Broward Regional Park"
-        ],
         "verified": {
           "wiki": "Central Broward Park",
           "date": "2026-11-28",
-          "key": "3jw9i3"
+          "key": "q0dazl"
         },
         "views": 12458,
         "tier": "six"
       },
       {
         "name": "Nassau County International Cricket Stadium",
-        "aliases": [
-          "Nassau County",
-          "Nassau County Stadium",
-          "Eisenhower Park",
-          "New York",
-          "Long Island"
-        ],
         "verified": {
           "wiki": "Nassau County International Cricket Stadium",
           "date": "2026-11-28",
-          "key": "9gghwm"
+          "key": "q1di0c"
         },
         "views": 17696,
         "tier": "four"
       },
       {
         "name": "Grand Prairie Stadium",
-        "aliases": [
-          "Grand Prairie",
-          "Dallas",
-          "Texas"
-        ],
         "verified": {
           "wiki": "Grand Prairie Stadium",
           "date": "2026-11-28",
-          "key": "15w1vfw"
+          "key": "1xep6w"
         },
         "views": 27392,
         "tier": "four"
@@ -1393,27 +1025,19 @@
     "answers": [
       {
         "name": "Eden Gardens",
-        "aliases": [
-          "Kolkata",
-          "Calcutta"
-        ],
         "values": [
           3
         ],
         "verified": {
           "wiki": "Eden Gardens",
           "date": "2026-11-28",
-          "key": "1efzd7l"
+          "key": "1hs3u0x"
         },
         "views": 154038,
         "tier": "single"
       },
       {
         "name": "Green Park",
-        "aliases": [
-          "Kanpur",
-          "Green Park Stadium"
-        ],
         "wiki": "Green Park Stadium",
         "values": [
           1
@@ -1421,7 +1045,7 @@
         "verified": {
           "wiki": "Green Park Stadium",
           "date": "2026-11-28",
-          "key": "vk4ulw"
+          "key": "4lxb5d"
         },
         "views": 21243,
         "tier": "two"
@@ -1449,48 +1073,32 @@
       },
       {
         "name": "M. Chinnaswamy Stadium",
-        "aliases": [
-          "Chinnaswamy",
-          "Bengaluru",
-          "Bangalore"
-        ],
         "values": [
           3
         ],
         "verified": {
           "wiki": "M. Chinnaswamy Stadium",
           "date": "2026-11-28",
-          "key": "qgajep"
+          "key": "4tov6d"
         },
         "views": 95811,
         "tier": "single"
       },
       {
         "name": "M. A. Chidambaram Stadium",
-        "aliases": [
-          "Chepauk",
-          "Chennai",
-          "Chidambaram",
-          "Madras"
-        ],
         "values": [
           3
         ],
         "verified": {
           "wiki": "M. A. Chidambaram Stadium",
           "date": "2026-11-28",
-          "key": "1i9b565"
+          "key": "dlh62r"
         },
         "views": 102895,
         "tier": "single"
       },
       {
         "name": "Lal Bahadur Shastri Stadium",
-        "aliases": [
-          "Fateh Maidan",
-          "LB Stadium",
-          "Lal Bahadur Shastri Stadium, Hyderabad"
-        ],
         "wiki": "Lal Bahadur Shastri Stadium, Hyderabad",
         "values": [
           1
@@ -1498,194 +1106,143 @@
         "verified": {
           "wiki": "Lal Bahadur Shastri Stadium, Hyderabad",
           "date": "2026-11-28",
-          "key": "1qho66w"
+          "key": "ll2qvw"
         },
         "views": 16121,
         "tier": "four"
       },
       {
         "name": "Barabati Stadium",
-        "aliases": [
-          "Cuttack",
-          "Barabati"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Barabati Stadium",
           "date": "2026-11-28",
-          "key": "1gahb3d"
+          "key": "ggtlng"
         },
         "views": 38632,
         "tier": "two"
       },
       {
         "name": "Captain Roop Singh Stadium",
-        "aliases": [
-          "Roop Singh Stadium",
-          "Gwalior"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Captain Roop Singh Stadium",
           "date": "2026-11-28",
-          "key": "1jre9pi"
+          "key": "1o7n8wv"
         },
         "views": 7890,
         "tier": "six"
       },
       {
         "name": "Indira Priyadarshini Stadium",
-        "aliases": [
-          "Visakhapatnam",
-          "Vizag"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Indira Priyadarshini Stadium",
           "date": "2026-11-28",
-          "key": "rzi7fp"
+          "key": "1r9tvdu"
         },
         "views": 3932,
         "tier": "six"
       },
       {
         "name": "Moin-ul-Haq Stadium",
-        "aliases": [
-          "Patna"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Moin-ul-Haq Stadium",
           "date": "2026-11-28",
-          "key": "1tyne2i"
+          "key": "1yzvnzq"
         },
         "views": 20675,
         "tier": "two"
       },
       {
         "name": "Nehru Stadium, Pune",
-        "aliases": [
-          "Nehru Stadium"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Nehru Stadium, Pune",
           "date": "2026-11-28",
-          "key": "1gpl113"
+          "key": "606sza"
         },
         "views": 6153,
         "tier": "six"
       },
       {
         "name": "Wankhede Stadium",
-        "aliases": [
-          "Mumbai",
-          "Bombay"
-        ],
         "values": [
           3
         ],
         "verified": {
           "wiki": "Wankhede Stadium",
           "date": "2026-11-28",
-          "key": "oo0eek"
+          "key": "nc92cx"
         },
         "views": 150283,
         "tier": "single"
       },
       {
         "name": "Narendra Modi Stadium",
-        "aliases": [
-          "Motera",
-          "Ahmedabad",
-          "Sardar Patel Stadium",
-          "Motera Stadium",
-          "Sardar Patel Gujarat Stadium"
-        ],
         "values": [
           3
         ],
         "verified": {
           "wiki": "Narendra Modi Stadium",
           "date": "2026-11-28",
-          "key": "19his04"
+          "key": "1ff731c"
         },
         "views": 620850,
         "tier": "single"
       },
       {
         "name": "Reliance Stadium",
-        "aliases": [
-          "IPCL Ground",
-          "IPCL Sports Complex Ground",
-          "Vadodara",
-          "Baroda"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Reliance Stadium",
           "date": "2026-11-28",
-          "key": "tutqv"
+          "key": "1mhp31j"
         },
         "views": 7688,
         "tier": "six"
       },
       {
         "name": "Sawai Mansingh Stadium",
-        "aliases": [
-          "Jaipur",
-          "SMS Stadium"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Sawai Mansingh Stadium",
           "date": "2026-11-28",
-          "key": "3ix2kv"
+          "key": "n6k13m"
         },
         "views": 35883,
         "tier": "two"
       },
       {
         "name": "Vidarbha Cricket Association Ground",
-        "aliases": [
-          "VCA Ground",
-          "Civil Lines"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Vidarbha Cricket Association Ground",
           "date": "2026-11-28",
-          "key": "1pmoldg"
+          "key": "17wnmnd"
         },
         "views": 7465,
         "tier": "six"
       },
       {
         "name": "Arun Jaitley Stadium",
-        "aliases": [
-          "Feroz Shah Kotla",
-          "Kotla",
-          "Delhi",
-          "New Delhi",
-          "Arun Jaitley Cricket Stadium",
-          "Feroz Shah Kotla Ground"
-        ],
         "wiki": "Arun Jaitley Cricket Stadium",
         "values": [
           3
@@ -1693,7 +1250,7 @@
         "verified": {
           "wiki": "Arun Jaitley Cricket Stadium",
           "date": "2026-11-28",
-          "key": "jbixqt"
+          "key": "dpzl39"
         },
         "views": 72890,
         "tier": "single"
@@ -1701,10 +1258,7 @@
       {
         "name": "National Stadium, Karachi",
         "aliases": [
-          "Karachi",
-          "National Stadium",
-          "National Bank Stadium",
-          "National Bank Cricket Arena"
+          "National Stadium"
         ],
         "values": [
           1
@@ -1712,46 +1266,33 @@
         "verified": {
           "wiki": "National Stadium, Karachi",
           "date": "2026-11-28",
-          "key": "t0cgrm"
+          "key": "15h5s2i"
         },
         "views": 18434,
         "tier": "two"
       },
       {
         "name": "Gaddafi Stadium",
-        "aliases": [
-          "Gaddafi",
-          "Lahore"
-        ],
-        "misspellings": [
-          "Gadaffi Stadium",
-          "Qaddafi Stadium"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Gaddafi Stadium",
           "date": "2026-11-28",
-          "key": "xelhl1"
+          "key": "1rrwm4w"
         },
         "views": 65298,
         "tier": "single"
       },
       {
         "name": "Rawalpindi Cricket Stadium",
-        "aliases": [
-          "Rawalpindi",
-          "Pindi",
-          "Pindi Cricket Stadium"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Rawalpindi Cricket Stadium",
           "date": "2026-11-28",
-          "key": "hvg541"
+          "key": "1jryfsc"
         },
         "views": 25347,
         "tier": "two"
@@ -1781,33 +1322,26 @@
       },
       {
         "name": "Iqbal Stadium",
-        "aliases": [
-          "Faisalabad",
-          "Iqbal"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Iqbal Stadium",
           "date": "2026-11-28",
-          "key": "gipshc"
+          "key": "80p0fv"
         },
         "views": 23159,
         "tier": "two"
       },
       {
         "name": "Jinnah Stadium, Gujranwala",
-        "aliases": [
-          "Gujranwala"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Jinnah Stadium, Gujranwala",
           "date": "2026-11-28",
-          "key": "179p73u"
+          "key": "1dm2yt2"
         },
         "views": 4153,
         "tier": "six"
@@ -1840,26 +1374,19 @@
       },
       {
         "name": "Asgiriya Stadium",
-        "aliases": [
-          "Asgiriya"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Asgiriya Stadium",
           "date": "2026-11-28",
-          "key": "13sg2hi"
+          "key": "ld4v6x"
         },
         "views": 5872,
         "tier": "six"
       },
       {
         "name": "Edgbaston",
-        "aliases": [
-          "Birmingham",
-          "Edgbaston Cricket Ground"
-        ],
         "wiki": "Edgbaston Cricket Ground",
         "values": [
           2
@@ -1867,19 +1394,13 @@
         "verified": {
           "wiki": "Edgbaston Cricket Ground",
           "date": "2026-11-28",
-          "key": "15ilvh1"
+          "key": "1xv4bse"
         },
         "views": 42934,
         "tier": "single"
       },
       {
         "name": "County Ground, Bristol",
-        "aliases": [
-          "Bristol",
-          "Nevil Road",
-          "Seat Unique Stadium",
-          "Bristol County Ground"
-        ],
         "wiki": "Bristol County Ground",
         "values": [
           2
@@ -1887,24 +1408,20 @@
         "verified": {
           "wiki": "Bristol County Ground",
           "date": "2026-11-28",
-          "key": "wedhgi"
+          "key": "qkh69o"
         },
         "views": 22391,
         "tier": "single"
       },
       {
         "name": "St Lawrence Ground",
-        "aliases": [
-          "Canterbury",
-          "Spitfire Ground"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "St Lawrence Ground",
           "date": "2026-11-28",
-          "key": "10x6ieu"
+          "key": "1gkv2vi"
         },
         "views": 14888,
         "tier": "four"
@@ -1949,12 +1466,6 @@
       },
       {
         "name": "County Ground, Derby",
-        "aliases": [
-          "Derby",
-          "Racecourse Ground",
-          "Incora County Ground",
-          "County Cricket Ground, Derby"
-        ],
         "wiki": "County Cricket Ground, Derby",
         "values": [
           1
@@ -1962,7 +1473,7 @@
         "verified": {
           "wiki": "County Cricket Ground, Derby",
           "date": "2026-11-28",
-          "key": "1rulg49"
+          "key": "4oe64l"
         },
         "views": 11540,
         "tier": "four"
@@ -2007,17 +1518,13 @@
       },
       {
         "name": "Grace Road",
-        "aliases": [
-          "Leicester",
-          "Uptonsteel County Ground"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Grace Road",
           "date": "2026-11-28",
-          "key": "1g3hdvt"
+          "key": "l0a77n"
         },
         "views": 10562,
         "tier": "four"
@@ -2041,20 +1548,13 @@
       },
       {
         "name": "The Oval",
-        "aliases": [
-          "Kennington Oval",
-          "Kia Oval",
-          "Brit Oval",
-          "Foster's Oval",
-          "Kennington"
-        ],
         "values": [
           2
         ],
         "verified": {
           "wiki": "The Oval",
           "date": "2026-11-28",
-          "key": "kz9o0x"
+          "key": "1uwm264"
         },
         "views": 117145,
         "tier": "single"
@@ -2115,9 +1615,6 @@
       },
       {
         "name": "Northlands Road",
-        "aliases": [
-          "County Ground, Southampton"
-        ],
         "wiki": "County Ground, Southampton",
         "values": [
           1
@@ -2125,7 +1622,7 @@
         "verified": {
           "wiki": "County Ground, Southampton",
           "date": "2026-11-28",
-          "key": "3ufqmh"
+          "key": "wc250"
         },
         "views": 5961,
         "tier": "six"
@@ -2185,18 +1682,13 @@
       },
       {
         "name": "The Grange Club",
-        "aliases": [
-          "The Grange",
-          "Raeburn Place",
-          "Edinburgh"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "The Grange Club",
           "date": "2026-11-28",
-          "key": "dhm949"
+          "key": "vjkco"
         },
         "views": 10389,
         "tier": "four"
@@ -2248,32 +1740,19 @@
       },
       {
         "name": "Wanderers Stadium",
-        "aliases": [
-          "Johannesburg",
-          "Wanderers",
-          "Bullring",
-          "Imperial Wanderers",
-          "DP World Wanderers"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Wanderers Stadium",
           "date": "2026-11-28",
-          "key": "xtg2e2"
+          "key": "1tvhssp"
         },
         "views": 43896,
         "tier": "two"
       },
       {
         "name": "Kingsmead",
-        "aliases": [
-          "Durban",
-          "Sahara Stadium Kingsmead",
-          "Hollywoodbets Kingsmead",
-          "Kingsmead Cricket Ground"
-        ],
         "wiki": "Kingsmead Cricket Ground",
         "values": [
           1
@@ -2281,19 +1760,13 @@
         "verified": {
           "wiki": "Kingsmead Cricket Ground",
           "date": "2026-11-28",
-          "key": "1ysbik1"
+          "key": "1ehbv1e"
         },
         "views": 17194,
         "tier": "four"
       },
       {
         "name": "Newlands",
-        "aliases": [
-          "Cape Town",
-          "Newlands Cricket Ground",
-          "PPC Newlands",
-          "Sahara Park Newlands"
-        ],
         "wiki": "Newlands Cricket Ground",
         "values": [
           1
@@ -2301,56 +1774,39 @@
         "verified": {
           "wiki": "Newlands Cricket Ground",
           "date": "2026-11-28",
-          "key": "i6n1h6"
+          "key": "1uqsqhs"
         },
         "views": 31985,
         "tier": "two"
       },
       {
         "name": "Centurion Park",
-        "aliases": [
-          "Centurion",
-          "SuperSport Park"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Centurion Park",
           "date": "2026-11-28",
-          "key": "1p4qaqi"
+          "key": "16ccq42"
         },
         "views": 19576,
         "tier": "two"
       },
       {
         "name": "Mangaung Oval",
-        "aliases": [
-          "Bloemfontein",
-          "Goodyear Park",
-          "Springbok Park",
-          "Chevrolet Park",
-          "OUTsurance Oval"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Mangaung Oval",
           "date": "2026-11-28",
-          "key": "105cq71"
+          "key": "9rq0ml"
         },
         "views": 9286,
         "tier": "six"
       },
       {
         "name": "St George's Park",
-        "aliases": [
-          "Gqeberha",
-          "Port Elizabeth",
-          "St George's Oval",
-          "St George's Park Cricket Ground"
-        ],
         "wiki": "St George's Park Cricket Ground",
         "values": [
           1
@@ -2358,51 +1814,39 @@
         "verified": {
           "wiki": "St George's Park Cricket Ground",
           "date": "2026-11-28",
-          "key": "jdw934"
+          "key": "vnkiik"
         },
         "views": 20273,
         "tier": "two"
       },
       {
         "name": "JB Marks Oval",
-        "aliases": [
-          "Potchefstroom",
-          "Senwes Park",
-          "North West Cricket Stadium"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "JB Marks Oval",
           "date": "2026-11-28",
-          "key": "wwzdg3"
+          "key": "athaqf"
         },
         "views": 3753,
         "tier": "six"
       },
       {
         "name": "Buffalo Park",
-        "aliases": [
-          "East London"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Buffalo Park",
           "date": "2026-11-28",
-          "key": "6rwp33"
+          "key": "derwdm"
         },
         "views": 10577,
         "tier": "four"
       },
       {
         "name": "Diamond Oval",
-        "aliases": [
-          "De Beers Diamond Oval",
-          "Kimberley"
-        ],
         "wiki": "De Beers Diamond Oval",
         "values": [
           1
@@ -2410,75 +1854,59 @@
         "verified": {
           "wiki": "De Beers Diamond Oval",
           "date": "2026-11-28",
-          "key": "1hn9hxm"
+          "key": "1r3tiky"
         },
         "views": 4604,
         "tier": "six"
       },
       {
         "name": "Boland Park",
-        "aliases": [
-          "Paarl",
-          "Boland Bank Park"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Boland Park",
           "date": "2026-11-28",
-          "key": "26kbxb"
+          "key": "9mrddj"
         },
         "views": 11927,
         "tier": "four"
       },
       {
         "name": "Willowmoore Park",
-        "aliases": [
-          "Benoni",
-          "Willowmoore"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Willowmoore Park",
           "date": "2026-11-28",
-          "key": "130f7oa"
+          "key": "1ng2nmz"
         },
         "views": 4806,
         "tier": "six"
       },
       {
         "name": "City Oval",
-        "aliases": [
-          "Pietermaritzburg",
-          "Pietermaritzburg Oval",
-          "Alexandra Park"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "City Oval",
           "date": "2026-11-28",
-          "key": "t4d3zo"
+          "key": "bjsb5c"
         },
         "views": 3469,
         "tier": "ootg"
       },
       {
         "name": "Harare Sports Club",
-        "aliases": [
-          "Harare"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Harare Sports Club",
           "date": "2026-11-28",
-          "key": "x4dnho"
+          "key": "an5u1v"
         },
         "views": 24814,
         "tier": "two"
@@ -2486,7 +1914,6 @@
       {
         "name": "Queens Sports Club",
         "aliases": [
-          "Bulawayo",
           "Queens"
         ],
         "values": [
@@ -2495,18 +1922,13 @@
         "verified": {
           "wiki": "Queens Sports Club",
           "date": "2026-11-28",
-          "key": "c0l4vk"
+          "key": "1wxelsg"
         },
         "views": 13935,
         "tier": "four"
       },
       {
         "name": "Nairobi Gymkhana Club",
-        "aliases": [
-          "Nairobi",
-          "Gymkhana Club Ground",
-          "Nairobi Gymkhana"
-        ],
         "wiki": "Gymkhana Club Ground",
         "values": [
           1
@@ -2514,54 +1936,39 @@
         "verified": {
           "wiki": "Gymkhana Club Ground",
           "date": "2026-11-28",
-          "key": "xnr3fk"
+          "key": "1yxcf13"
         },
         "views": 4417,
         "tier": "six"
       },
       {
         "name": "Sir Vivian Richards Stadium",
-        "aliases": [
-          "Antigua",
-          "North Sound",
-          "Viv Richards Stadium",
-          "Vivian Richards Stadium"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Sir Vivian Richards Stadium",
           "date": "2026-11-28",
-          "key": "1wsc9r2"
+          "key": "158d9ip"
         },
         "views": 21461,
         "tier": "two"
       },
       {
         "name": "Kensington Oval",
-        "aliases": [
-          "Bridgetown",
-          "Barbados"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Kensington Oval",
           "date": "2026-11-28",
-          "key": "150i0oo"
+          "key": "1hnzf8n"
         },
         "views": 29813,
         "tier": "two"
       },
       {
         "name": "National Cricket Stadium, Grenada",
-        "aliases": [
-          "Grenada",
-          "Queen's Park, Grenada",
-          "Grenada National Stadium"
-        ],
         "wiki": "National Cricket Stadium (Grenada)",
         "values": [
           1
@@ -2569,55 +1976,39 @@
         "verified": {
           "wiki": "National Cricket Stadium (Grenada)",
           "date": "2026-11-28",
-          "key": "1lbhjum"
+          "key": "1ypclkp"
         },
         "views": 5257,
         "tier": "six"
       },
       {
         "name": "Providence Stadium",
-        "aliases": [
-          "Providence",
-          "Guyana",
-          "Guyana National Stadium"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Providence Stadium",
           "date": "2026-11-28",
-          "key": "15giufh"
+          "key": "1motozn"
         },
         "views": 17300,
         "tier": "four"
       },
       {
         "name": "Sabina Park",
-        "aliases": [
-          "Kingston",
-          "Jamaica",
-          "Sabina"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Sabina Park",
           "date": "2026-11-28",
-          "key": "uf9fpe"
+          "key": "dg9pm5"
         },
         "views": 18227,
         "tier": "four"
       },
       {
         "name": "Warner Park",
-        "aliases": [
-          "Basseterre",
-          "St Kitts",
-          "Saint Kitts",
-          "Warner Park Stadium"
-        ],
         "wiki": "Warner Park Sporting Complex",
         "values": [
           1
@@ -2625,7 +2016,7 @@
         "verified": {
           "wiki": "Warner Park Sporting Complex",
           "date": "2026-11-28",
-          "key": "1q9u8d2"
+          "key": "179iw7u"
         },
         "views": 10452,
         "tier": "four"
@@ -2658,9 +2049,7 @@
       {
         "name": "Queen's Park Oval",
         "aliases": [
-          "Port of Spain",
-          "Trinidad",
-          "QPO"
+          "Trinidad"
         ],
         "values": [
           1
@@ -2668,7 +2057,7 @@
         "verified": {
           "wiki": "Queen's Park Oval",
           "date": "2026-11-28",
-          "key": "y0o69l"
+          "key": "19nybow"
         },
         "views": 16429,
         "tier": "four"
@@ -2676,8 +2065,6 @@
       {
         "name": "Vidarbha Cricket Association Stadium",
         "aliases": [
-          "VCA Stadium",
-          "Jamtha",
           "Nagpur"
         ],
         "values": [
@@ -2686,7 +2073,7 @@
         "verified": {
           "wiki": "Vidarbha Cricket Association Stadium",
           "date": "2026-11-28",
-          "key": "qp8kg8"
+          "key": "1f1oy4a"
         },
         "views": 28533,
         "tier": "two"
@@ -2694,8 +2081,6 @@
       {
         "name": "R. Premadasa Stadium",
         "aliases": [
-          "Premadasa",
-          "Khettarama",
           "Colombo"
         ],
         "values": [
@@ -2704,7 +2089,7 @@
         "verified": {
           "wiki": "R. Premadasa Stadium",
           "date": "2026-11-28",
-          "key": "12mxtl1"
+          "key": "vqbacr"
         },
         "views": 81929,
         "tier": "single"
@@ -2712,7 +2097,6 @@
       {
         "name": "Pallekele International Cricket Stadium",
         "aliases": [
-          "Pallekele",
           "Kandy"
         ],
         "values": [
@@ -2721,218 +2105,163 @@
         "verified": {
           "wiki": "Pallekele International Cricket Stadium",
           "date": "2026-11-28",
-          "key": "12k7tzo"
+          "key": "1t4bej5"
         },
         "views": 40442,
         "tier": "two"
       },
       {
         "name": "Mahinda Rajapaksa International Cricket Stadium",
-        "aliases": [
-          "Hambantota",
-          "Sooriyawewa",
-          "Mahinda Rajapaksa"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Mahinda Rajapaksa International Cricket Stadium",
           "date": "2026-11-28",
-          "key": "2i9an0"
+          "key": "1yg8tyn"
         },
         "views": 11325,
         "tier": "four"
       },
       {
         "name": "Zahur Ahmed Chowdhury Stadium",
-        "aliases": [
-          "Chittagong",
-          "Chattogram",
-          "ZAC Stadium",
-          "Zohur Ahmed Chowdhury Stadium"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Bir Shrestho Flight Lieutenant Matiur Rahman Cricket Stadium",
           "date": "2026-11-28",
-          "key": "1lt9gcq"
+          "key": "1otu0x6"
         },
         "views": 16882,
         "tier": "four"
       },
       {
         "name": "Sher-e-Bangla National Cricket Stadium",
-        "aliases": [
-          "Sher-e-Bangla",
-          "Mirpur",
-          "Dhaka",
-          "Sher-e-Bangla National Stadium"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Sher-e-Bangla National Cricket Stadium",
           "date": "2026-11-28",
-          "key": "zdff9k"
+          "key": "fs9s9r"
         },
         "views": 27323,
         "tier": "two"
       },
       {
         "name": "Adelaide Oval",
-        "aliases": [
-          "Adelaide"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Adelaide Oval",
           "date": "2026-11-28",
-          "key": "6q1057"
+          "key": "p7zjdm"
         },
         "views": 83171,
         "tier": "single"
       },
       {
         "name": "The Gabba",
-        "aliases": [
-          "Brisbane",
-          "Brisbane Cricket Ground",
-          "Woolloongabba"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "The Gabba",
           "date": "2026-11-28",
-          "key": "1r7zilb"
+          "key": "ezzxj1"
         },
         "views": 132489,
         "tier": "single"
       },
       {
         "name": "Manuka Oval",
-        "aliases": [
-          "Canberra",
-          "Manuka"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Manuka Oval",
           "date": "2026-11-28",
-          "key": "1tlu7x1"
+          "key": "1vxhmq4"
         },
         "views": 21782,
         "tier": "two"
       },
       {
         "name": "Bellerive Oval",
-        "aliases": [
-          "Hobart",
-          "Bellerive",
-          "Blundstone Arena",
-          "Ninja Stadium"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Bellerive Oval",
           "date": "2026-11-28",
-          "key": "1it0dat"
+          "key": "anzm5l"
         },
         "views": 43969,
         "tier": "two"
       },
       {
         "name": "Melbourne Cricket Ground",
-        "aliases": [
-          "MCG",
-          "Melbourne",
-          "the G"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Melbourne Cricket Ground",
           "date": "2026-11-28",
-          "key": "17um5s2"
+          "key": "tc0rwa"
         },
         "views": 310311,
         "tier": "single"
       },
       {
         "name": "WACA Ground",
-        "aliases": [
-          "WACA",
-          "Perth"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "WACA Ground",
           "date": "2026-11-28",
-          "key": "123t7e5"
+          "key": "vbxuje"
         },
         "views": 63298,
         "tier": "two"
       },
       {
         "name": "Sydney Cricket Ground",
-        "aliases": [
-          "SCG",
-          "Sydney"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Sydney Cricket Ground",
           "date": "2026-11-28",
-          "key": "l648nq"
+          "key": "161wuj7"
         },
         "views": 83269,
         "tier": "single"
       },
       {
         "name": "Eden Park",
-        "aliases": [
-          "Auckland"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Eden Park",
           "date": "2026-11-28",
-          "key": "p49ht6"
+          "key": "1u08al3"
         },
         "views": 108504,
         "tier": "single"
       },
       {
         "name": "Hagley Oval",
-        "aliases": [
-          "Christchurch",
-          "Hagley"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Hagley Oval",
           "date": "2026-11-28",
-          "key": "u9qlwt"
+          "key": "txjvkf"
         },
         "views": 21018,
         "tier": "two"
@@ -2961,71 +2290,52 @@
       },
       {
         "name": "Seddon Park",
-        "aliases": [
-          "Hamilton",
-          "Seddon"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Seddon Park",
           "date": "2026-11-28",
-          "key": "do9s3r"
+          "key": "ma2fc6"
         },
         "views": 11830,
         "tier": "four"
       },
       {
         "name": "McLean Park",
-        "aliases": [
-          "Napier",
-          "McLean"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "McLean Park",
           "date": "2026-11-28",
-          "key": "54jqsg"
+          "key": "1jcfg5d"
         },
         "views": 13363,
         "tier": "four"
       },
       {
         "name": "Saxton Oval",
-        "aliases": [
-          "Nelson",
-          "Saxton",
-          "Saxton Field"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Saxton Oval",
           "date": "2026-11-28",
-          "key": "840owp"
+          "key": "177oox6"
         },
         "views": 6170,
         "tier": "six"
       },
       {
         "name": "Wellington Regional Stadium",
-        "aliases": [
-          "Wellington",
-          "Cake Tin",
-          "Sky Stadium",
-          "Westpac Stadium"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Wellington Regional Stadium",
           "date": "2026-11-28",
-          "key": "b5m2dw"
+          "key": "1lhdtpg"
         },
         "views": 71930,
         "tier": "single"
@@ -3033,10 +2343,7 @@
       {
         "name": "Rose Bowl",
         "aliases": [
-          "Southampton",
-          "Ageas Bowl",
-          "Utilita Bowl",
-          "Hampshire Bowl"
+          "Southampton"
         ],
         "wiki": "Rose Bowl (cricket ground)",
         "values": [
@@ -3045,26 +2352,20 @@
         "verified": {
           "wiki": "Rose Bowl (cricket ground)",
           "date": "2026-11-28",
-          "key": "1ru2hmd"
+          "key": "1hj6t6f"
         },
         "views": 49760,
         "tier": "two"
       },
       {
         "name": "Himachal Pradesh Cricket Association Stadium",
-        "aliases": [
-          "HPCA Stadium",
-          "HPCA",
-          "Dharamsala",
-          "Dharamshala"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Himachal Pradesh Cricket Association Stadium",
           "date": "2026-11-28",
-          "key": "1wy86xv"
+          "key": "zks4ks"
         },
         "views": 65056,
         "tier": "single"
@@ -3072,10 +2373,7 @@
       {
         "name": "Rajiv Gandhi International Cricket Stadium",
         "aliases": [
-          "Uppal",
-          "Hyderabad",
-          "Rajiv Gandhi Stadium",
-          "Rajiv Gandhi International Stadium"
+          "Hyderabad"
         ],
         "values": [
           1
@@ -3083,27 +2381,20 @@
         "verified": {
           "wiki": "Rajiv Gandhi International Cricket Stadium",
           "date": "2026-11-28",
-          "key": "uxl0us"
+          "key": "xwiwy"
         },
         "views": 63452,
         "tier": "two"
       },
       {
         "name": "Ekana Cricket Stadium",
-        "aliases": [
-          "Ekana",
-          "Lucknow",
-          "Atal Bihari Vajpayee Ekana Cricket Stadium",
-          "BRSABV Ekana Cricket Stadium",
-          "Ekana Stadium"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Ekana Cricket Stadium",
           "date": "2026-11-28",
-          "key": "1fxqnk7"
+          "key": "p7w6vj"
         },
         "views": 78892,
         "tier": "single"
@@ -3111,8 +2402,6 @@
       {
         "name": "Maharashtra Cricket Association Stadium",
         "aliases": [
-          "MCA Stadium",
-          "Gahunje",
           "Pune"
         ],
         "values": [
@@ -3121,7 +2410,7 @@
         "verified": {
           "wiki": "Maharashtra Cricket Association Stadium",
           "date": "2026-11-28",
-          "key": "1ktwhhq"
+          "key": "1cd45kk"
         },
         "views": 26289,
         "tier": "two"
@@ -3172,37 +2461,26 @@
       },
       {
         "name": "The Oval",
-        "aliases": [
-          "Kennington Oval",
-          "Kia Oval",
-          "Brit Oval",
-          "Foster's Oval",
-          "Kennington"
-        ],
         "values": [
           7
         ],
         "verified": {
           "wiki": "The Oval",
           "date": "2026-11-28",
-          "key": "18uti8n"
+          "key": "wrog1k"
         },
         "views": 117145,
         "tier": "single"
       },
       {
         "name": "St Lawrence Ground",
-        "aliases": [
-          "Canterbury",
-          "Spitfire Ground"
-        ],
         "values": [
           7
         ],
         "verified": {
           "wiki": "St Lawrence Ground",
           "date": "2026-11-28",
-          "key": "nnuu6a"
+          "key": "1nldncq"
         },
         "views": 14888,
         "tier": "two"
@@ -3227,12 +2505,6 @@
       },
       {
         "name": "Rose Bowl",
-        "aliases": [
-          "Southampton",
-          "Utilita Bowl",
-          "Ageas Bowl",
-          "Hampshire Bowl"
-        ],
         "wiki": "Rose Bowl (cricket ground)",
         "values": [
           7
@@ -3240,7 +2512,7 @@
         "verified": {
           "wiki": "Rose Bowl (cricket ground)",
           "date": "2026-11-28",
-          "key": "zmtmjh"
+          "key": "1tr0u2f"
         },
         "views": 49760,
         "tier": "single"
@@ -3285,27 +2557,19 @@
       },
       {
         "name": "Grace Road",
-        "aliases": [
-          "Leicester",
-          "Uptonsteel County Ground"
-        ],
         "values": [
           7
         ],
         "verified": {
           "wiki": "Grace Road",
           "date": "2026-11-28",
-          "key": "um8e73"
+          "key": "90jysp"
         },
         "views": 10562,
         "tier": "four"
       },
       {
         "name": "Edgbaston",
-        "aliases": [
-          "Birmingham",
-          "Edgbaston Cricket Ground"
-        ],
         "wiki": "Edgbaston Cricket Ground",
         "values": [
           7
@@ -3313,7 +2577,7 @@
         "verified": {
           "wiki": "Edgbaston Cricket Ground",
           "date": "2026-11-28",
-          "key": "1km4h4z"
+          "key": "3yu8yi"
         },
         "views": 42934,
         "tier": "single"
@@ -3430,12 +2694,6 @@
       },
       {
         "name": "County Ground, Derby",
-        "aliases": [
-          "Derby",
-          "Incora County Ground",
-          "Racecourse Ground",
-          "County Cricket Ground, Derby"
-        ],
         "wiki": "County Cricket Ground, Derby",
         "values": [
           6
@@ -3443,19 +2701,13 @@
         "verified": {
           "wiki": "County Cricket Ground, Derby",
           "date": "2026-11-28",
-          "key": "1lys1tl"
+          "key": "111hpgz"
         },
         "views": 11540,
         "tier": "four"
       },
       {
         "name": "County Ground, Bristol",
-        "aliases": [
-          "Bristol",
-          "Nevil Road",
-          "Seat Unique Stadium",
-          "Bristol County Ground"
-        ],
         "wiki": "Bristol County Ground",
         "values": [
           5
@@ -3463,7 +2715,7 @@
         "verified": {
           "wiki": "Bristol County Ground",
           "date": "2026-11-28",
-          "key": "ugbq1y"
+          "key": "4a5sqg"
         },
         "views": 22391,
         "tier": "four"
@@ -3508,28 +2760,19 @@
       },
       {
         "name": "College Ground, Cheltenham",
-        "aliases": [
-          "Cheltenham",
-          "Cheltenham College",
-          "College Ground"
-        ],
         "values": [
           2
         ],
         "verified": {
           "wiki": "College Ground, Cheltenham",
           "date": "2026-11-28",
-          "key": "z4ltlb"
+          "key": "13jiejs"
         },
         "views": 1315,
         "tier": "six"
       },
       {
         "name": "Stanley Park, Blackpool",
-        "aliases": [
-          "Blackpool",
-          "Stanley Park"
-        ],
         "wiki": "Stanley Park, Blackpool",
         "values": [
           1
@@ -3537,42 +2780,33 @@
         "verified": {
           "wiki": "Stanley Park, Blackpool",
           "date": "2026-11-28",
-          "key": "192rjkl"
+          "key": "1vzp5fs"
         },
         "views": 6925,
         "tier": "six"
       },
       {
         "name": "Queen's Park, Chesterfield",
-        "aliases": [
-          "Chesterfield",
-          "Queen's Park"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Queen's Park, Chesterfield",
           "date": "2026-11-28",
-          "key": "1467xwt"
+          "key": "1g9su9p"
         },
         "views": 2811,
         "tier": "six"
       },
       {
         "name": "Merchant Taylors' School, Northwood",
-        "aliases": [
-          "Northwood",
-          "Merchant Taylors'",
-          "Merchant Taylors' School Ground"
-        ],
         "values": [
           1
         ],
         "verified": {
           "wiki": "Merchant Taylors' School, Northwood",
           "date": "2026-11-28",
-          "key": "pij5x9"
+          "key": "1j96336"
         },
         "views": 95731,
         "tier": "six",
@@ -3583,11 +2817,6 @@
       },
       {
         "name": "Clifton Park, York",
-        "aliases": [
-          "York",
-          "Clifton Park",
-          "Clifton Park Ground"
-        ],
         "wiki": "Clifton Park Ground",
         "values": [
           1
@@ -3595,7 +2824,7 @@
         "verified": {
           "wiki": "Clifton Park Ground",
           "date": "2026-11-28",
-          "key": "1hwsd7a"
+          "key": "oj2bpo"
         },
         "views": 2200,
         "tier": "ootg"

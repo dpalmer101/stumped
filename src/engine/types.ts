@@ -66,9 +66,9 @@ export interface Metric {
 export interface Answer {
   name: string;
   tier: Tier;
-  /** Other correct names: nicknames, old names, sponsor names, abbreviations. */
+  /** Other correct names that only suit this question; the rest go in src/data/spellings.json. */
   aliases?: string[];
-  /** Common wrong spellings to accept that typo tolerance doesn't already catch. */
+  /** Likewise, wrong spellings typo tolerance doesn't catch. */
   misspellings?: string[];
   /** Wikipedia article title, when the name alone doesn't find the right one. */
   wiki?: string;
@@ -162,6 +162,8 @@ export interface Question {
   cricsheet?: CricsheetQuery;
   /** Wrong real names a typo of an answer could be, that aren't in the bank (see CONTENT.md). */
   decoys?: string[];
+  /** The question asks for a name itself (a former name, say), so shared spellings stay out of it. */
+  ownSpellings?: true;
   /** Only when the prompt can't be bounded in time (ISO date). */
   asOf?: string;
   /** How general obscurity is measured; "mentions" when answers share one Wikipedia article. */

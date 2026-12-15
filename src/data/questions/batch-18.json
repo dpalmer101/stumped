@@ -26,70 +26,50 @@
     "answers": [
       {
         "name": "Chennai Super Kings",
-        "aliases": [
-          "CSK",
-          "Chennai"
-        ],
         "verified": {
           "wiki": "Chennai Super Kings",
           "date": "2026-11-28",
-          "key": "1atlxnk"
+          "key": "141bilv"
         },
         "views": 603658,
         "tier": "single"
       },
       {
         "name": "Delhi Capitals",
-        "aliases": [
-          "Delhi Daredevils",
-          "Delhi"
-        ],
         "verified": {
           "wiki": "Delhi Capitals",
           "date": "2026-11-28",
-          "key": "1q85qi2"
+          "key": "hq5dcz"
         },
         "views": 250199,
         "tier": "single"
       },
       {
         "name": "Gujarat Titans",
-        "aliases": [
-          "Gujarat",
-          "Ahmedabad"
-        ],
         "verified": {
           "wiki": "Gujarat Titans",
           "date": "2026-11-28",
-          "key": "fqjk8g"
+          "key": "5gd2nz"
         },
         "views": 383485,
         "tier": "single"
       },
       {
         "name": "Kolkata Knight Riders",
-        "aliases": [
-          "KKR",
-          "Kolkata"
-        ],
         "verified": {
           "wiki": "Kolkata Knight Riders",
           "date": "2026-11-28",
-          "key": "7ale9a"
+          "key": "1dkm2mf"
         },
         "views": 449890,
         "tier": "single"
       },
       {
         "name": "Lucknow Super Giants",
-        "aliases": [
-          "LSG",
-          "Lucknow"
-        ],
         "verified": {
           "wiki": "Lucknow Super Giants",
           "date": "2026-11-28",
-          "key": "4os81h"
+          "key": "ws613a"
         },
         "views": 290683,
         "tier": "single"
@@ -97,59 +77,42 @@
       {
         "name": "Mumbai Indians",
         "aliases": [
-          "MI",
-          "Mumbai"
+          "MI"
         ],
         "verified": {
           "wiki": "Mumbai Indians",
           "date": "2026-11-28",
-          "key": "1jfv5pm"
+          "key": "15rninl"
         },
         "views": 394401,
         "tier": "single"
       },
       {
         "name": "Punjab Kings",
-        "aliases": [
-          "Kings XI Punjab",
-          "Kings XI",
-          "Punjab",
-          "Mohali"
-        ],
         "verified": {
           "wiki": "Punjab Kings",
           "date": "2026-11-28",
-          "key": "fkp23s"
+          "key": "j8k40k"
         },
         "views": 316902,
         "tier": "single"
       },
       {
         "name": "Rajasthan Royals",
-        "aliases": [
-          "Rajasthan",
-          "Jaipur"
-        ],
         "verified": {
           "wiki": "Rajasthan Royals",
           "date": "2026-11-28",
-          "key": "thx29z"
+          "key": "1psilti"
         },
         "views": 458906,
         "tier": "single"
       },
       {
         "name": "Royal Challengers Bengaluru",
-        "aliases": [
-          "Royal Challengers Bangalore",
-          "RCB",
-          "Bengaluru",
-          "Bangalore"
-        ],
         "verified": {
           "wiki": "Royal Challengers Bengaluru",
           "date": "2026-11-28",
-          "key": "1lbt01l"
+          "key": "3spkau"
         },
         "views": 881356,
         "tier": "single"
@@ -157,68 +120,52 @@
       {
         "name": "Sunrisers Hyderabad",
         "aliases": [
-          "SRH",
           "Hyderabad"
         ],
         "verified": {
           "wiki": "Sunrisers Hyderabad",
           "date": "2026-11-28",
-          "key": "14ozi29"
+          "key": "qrh0qe"
         },
         "views": 397293,
         "tier": "single"
       },
       {
         "name": "Adelaide Strikers",
-        "aliases": [
-          "Strikers",
-          "Adelaide"
-        ],
         "verified": {
           "wiki": "Adelaide Strikers",
           "date": "2026-11-28",
-          "key": "secr6u"
+          "key": "2foyrq"
         },
         "views": 48150,
         "tier": "six"
       },
       {
         "name": "Brisbane Heat",
-        "aliases": [
-          "Heat",
-          "Brisbane"
-        ],
         "verified": {
           "wiki": "Brisbane Heat",
           "date": "2026-11-28",
-          "key": "2ev2ze"
+          "key": "1fgm7ly"
         },
         "views": 44742,
         "tier": "six"
       },
       {
         "name": "Hobart Hurricanes",
-        "aliases": [
-          "Hurricanes",
-          "Hobart"
-        ],
         "verified": {
           "wiki": "Hobart Hurricanes",
           "date": "2026-11-28",
-          "key": "i5ddd6"
+          "key": "i08z1u"
         },
         "views": 56570,
         "tier": "four"
       },
       {
         "name": "Melbourne Renegades",
-        "aliases": [
-          "Renegades"
-        ],
         "verified": {
           "wiki": "Melbourne Renegades",
           "date": "2026-11-28",
-          "key": "136p4fn"
+          "key": "w59sn7"
         },
         "views": 58056,
         "tier": "four"
@@ -239,14 +186,10 @@
       },
       {
         "name": "Perth Scorchers",
-        "aliases": [
-          "Scorchers",
-          "Perth"
-        ],
         "verified": {
           "wiki": "Perth Scorchers",
           "date": "2026-11-28",
-          "key": "1b9wzto"
+          "key": "jr3bob"
         },
         "views": 81751,
         "tier": "two"
@@ -254,26 +197,22 @@
       {
         "name": "Sydney Sixers",
         "aliases": [
-          "Sixers",
           "Sydney"
         ],
         "verified": {
           "wiki": "Sydney Sixers",
           "date": "2026-11-28",
-          "key": "1xa3rii"
+          "key": "1tqxn8c"
         },
         "views": 76561,
         "tier": "two"
       },
       {
         "name": "Sydney Thunder",
-        "aliases": [
-          "Thunder"
-        ],
         "verified": {
           "wiki": "Sydney Thunder",
           "date": "2026-11-28",
-          "key": "2bymnm"
+          "key": "o86xku"
         },
         "views": 52975,
         "tier": "four"
@@ -290,188 +229,130 @@
       },
       {
         "name": "Islamabad United",
-        "aliases": [
-          "Islamabad"
-        ],
         "verified": {
           "wiki": "Islamabad United",
           "date": "2026-11-28",
-          "key": "ettxmf"
+          "key": "1n3ou77"
         },
         "views": 69208,
         "tier": "four"
       },
       {
         "name": "Karachi Kings",
-        "aliases": [
-          "Karachi"
-        ],
         "verified": {
           "wiki": "Karachi Kings",
           "date": "2026-11-28",
-          "key": "1xo5biw"
+          "key": "us7lk1"
         },
         "views": 64134,
         "tier": "four"
       },
       {
         "name": "Lahore Qalandars",
-        "aliases": [
-          "Qalandars",
-          "Lahore"
-        ],
         "verified": {
           "wiki": "Lahore Qalandars",
           "date": "2026-11-28",
-          "key": "7238d6"
+          "key": "1r5vnme"
         },
         "views": 80698,
         "tier": "two"
       },
       {
         "name": "Multan Sultans",
-        "aliases": [
-          "Sultans",
-          "Multan"
-        ],
         "verified": {
           "wiki": "Multan Sultans",
           "date": "2026-11-28",
-          "key": "zwoxcw"
+          "key": "7tmng1"
         },
         "views": 94813,
         "tier": "two"
       },
       {
         "name": "Peshawar Zalmi",
-        "aliases": [
-          "Zalmi",
-          "Peshawar"
-        ],
         "verified": {
           "wiki": "Peshawar Zalmi",
           "date": "2026-11-28",
-          "key": "s99bym"
+          "key": "imoz0q"
         },
         "views": 82713,
         "tier": "two"
       },
       {
         "name": "Quetta Gladiators",
-        "aliases": [
-          "Gladiators",
-          "Quetta"
-        ],
         "verified": {
           "wiki": "Quetta Gladiators",
           "date": "2026-11-28",
-          "key": "1165o52"
+          "key": "symxde"
         },
         "views": 61392,
         "tier": "four"
       },
       {
         "name": "Rawalpindiz",
-        "aliases": [
-          "Rawalpindi",
-          "Pindi"
-        ],
         "verified": {
           "wiki": "Rawalpindiz",
           "date": "2026-11-28",
-          "key": "1q0x4lg"
+          "key": "1x6jj9"
         },
         "views": 54429,
         "tier": "four"
       },
       {
         "name": "Antigua & Barbuda Falcons",
-        "aliases": [
-          "Antigua Falcons",
-          "Falcons",
-          "Antigua",
-          "Antigua and Barbuda"
-        ],
         "verified": {
           "wiki": "Antigua & Barbuda Falcons",
           "date": "2026-11-28",
-          "key": "wlremn"
+          "key": "16arif8"
         },
         "views": 28320,
         "tier": "six"
       },
       {
         "name": "Barbados Tridents",
-        "aliases": [
-          "Barbados Royals",
-          "Tridents",
-          "Barbados"
-        ],
         "verified": {
           "wiki": "Barbados Tridents",
           "date": "2026-11-28",
-          "key": "frozio"
+          "key": "1y0otdv"
         },
         "views": 24283,
         "tier": "six"
       },
       {
         "name": "Guyana Amazon Warriors",
-        "aliases": [
-          "Amazon Warriors",
-          "Guyana"
-        ],
         "verified": {
           "wiki": "Guyana Amazon Warriors",
           "date": "2026-11-28",
-          "key": "5ywk1m"
+          "key": "14aq18w"
         },
         "views": 52079,
         "tier": "four"
       },
       {
         "name": "Jamaica Kingsmen",
-        "aliases": [
-          "Jamaica"
-        ],
         "verified": {
           "wiki": "Jamaica Kingsmen",
           "date": "2026-11-28",
-          "key": "16619uu"
+          "key": "1e4y1y2"
         },
         "views": 28826,
         "tier": "six"
       },
       {
         "name": "St Kitts & Nevis Patriots",
-        "aliases": [
-          "Saint Kitts and Nevis Patriots",
-          "Patriots",
-          "St Kitts",
-          "St Kitts and Nevis"
-        ],
         "verified": {
           "wiki": "St Kitts & Nevis Patriots",
           "date": "2026-11-28",
-          "key": "2wsyen"
+          "key": "6m5waz"
         },
         "views": 22472,
         "tier": "ootg"
       },
       {
         "name": "Saint Lucia Kings",
-        "aliases": [
-          "St Lucia Kings",
-          "St Lucia Zouks",
-          "St Lucia Stars",
-          "Zouks",
-          "St Lucia",
-          "Saint Lucia"
-        ],
         "verified": {
           "wiki": "Saint Lucia Kings",
           "date": "2026-11-28",
-          "key": "1k7nonv"
+          "key": "1c4ewpr"
         },
         "views": 37270,
         "tier": "six"
@@ -479,118 +360,82 @@
       {
         "name": "Trinbago Knight Riders",
         "aliases": [
-          "TKR",
-          "Trinidad and Tobago Red Steel",
-          "Red Steel",
-          "Trinbago",
-          "Trinidad",
-          "Trinidad and Tobago"
+          "Trinidad"
         ],
         "verified": {
           "wiki": "Trinbago Knight Riders",
           "date": "2026-11-28",
-          "key": "1b6f2zk"
+          "key": "1c9nj4t"
         },
         "views": 73178,
         "tier": "two"
       },
       {
         "name": "Durban's Super Giants",
-        "aliases": [
-          "Durban Super Giants",
-          "DSG",
-          "Durban"
-        ],
         "verified": {
           "wiki": "Durban's Super Giants",
           "date": "2026-11-28",
-          "key": "1085sku"
+          "key": "ydm8ip"
         },
         "views": 63051,
         "tier": "four"
       },
       {
         "name": "Joburg Super Kings",
-        "aliases": [
-          "JSK",
-          "Johannesburg Super Kings",
-          "Joburg",
-          "Johannesburg"
-        ],
         "verified": {
           "wiki": "Joburg Super Kings",
           "date": "2026-11-28",
-          "key": "bjtuvy"
+          "key": "1jyyie2"
         },
         "views": 64900,
         "tier": "four"
       },
       {
         "name": "MI Cape Town",
-        "aliases": [
-          "MICT",
-          "Cape Town"
-        ],
         "verified": {
           "wiki": "MI Cape Town",
           "date": "2026-11-28",
-          "key": "fvz3mv"
+          "key": "145xjx7"
         },
         "views": 56538,
         "tier": "four"
       },
       {
         "name": "Paarl Royals",
-        "aliases": [
-          "Paarl"
-        ],
         "verified": {
           "wiki": "Paarl Royals",
           "date": "2026-11-28",
-          "key": "lbo55e"
+          "key": "13bazlg"
         },
         "views": 51645,
         "tier": "six"
       },
       {
         "name": "Pretoria Capitals",
-        "aliases": [
-          "Pretoria"
-        ],
         "verified": {
           "wiki": "Pretoria Capitals",
           "date": "2026-11-28",
-          "key": "15co5i5"
+          "key": "mdbbs1"
         },
         "views": 43897,
         "tier": "six"
       },
       {
         "name": "Sunrisers Eastern Cape",
-        "aliases": [
-          "SEC",
-          "Eastern Cape",
-          "Gqeberha",
-          "Port Elizabeth"
-        ],
         "verified": {
           "wiki": "Sunrisers Eastern Cape",
           "date": "2026-11-28",
-          "key": "1xv5otl"
+          "key": "13vj3oj"
         },
         "views": 97425,
         "tier": "two"
       },
       {
         "name": "Birmingham Phoenix",
-        "aliases": [
-          "Phoenix",
-          "Birmingham"
-        ],
         "verified": {
           "wiki": "Birmingham Phoenix",
           "date": "2026-11-28",
-          "key": "dlozvi"
+          "key": "1543tah"
         },
         "views": 140130,
         "tier": "two"
@@ -598,100 +443,72 @@
       {
         "name": "London Spirit",
         "aliases": [
-          "Spirit",
           "London"
         ],
         "verified": {
           "wiki": "London Spirit",
           "date": "2026-11-28",
-          "key": "yzvim2"
+          "key": "x10b7h"
         },
         "views": 112566,
         "tier": "two"
       },
       {
         "name": "MI London",
-        "aliases": [
-          "Oval Invincibles",
-          "Invincibles",
-          "Oval"
-        ],
         "verified": {
           "wiki": "MI London",
           "date": "2026-11-28",
-          "key": "1f9nkli"
+          "key": "dvgeco"
         },
         "views": 162097,
         "tier": "single"
       },
       {
         "name": "Manchester Super Giants",
-        "aliases": [
-          "Manchester Originals",
-          "Originals",
-          "Manchester"
-        ],
         "verified": {
           "wiki": "Manchester Super Giants",
           "date": "2026-11-28",
-          "key": "1nasdi9"
+          "key": "1a1uzhl"
         },
         "views": 154706,
         "tier": "single"
       },
       {
         "name": "Southern Brave",
-        "aliases": [
-          "Brave",
-          "Southampton"
-        ],
         "verified": {
           "wiki": "Southern Brave",
           "date": "2026-11-28",
-          "key": "h7z1ao"
+          "key": "n6bysy"
         },
         "views": 98141,
         "tier": "two"
       },
       {
         "name": "Sunrisers Leeds",
-        "aliases": [
-          "Northern Superchargers",
-          "Superchargers",
-          "Leeds"
-        ],
         "verified": {
           "wiki": "Sunrisers Leeds",
           "date": "2026-11-28",
-          "key": "kvmpwy"
+          "key": "bsql9b"
         },
         "views": 200980,
         "tier": "single"
       },
       {
         "name": "Trent Rockets",
-        "aliases": [
-          "Rockets",
-          "Nottingham"
-        ],
         "verified": {
           "wiki": "Trent Rockets",
           "date": "2026-11-28",
-          "key": "3de994"
+          "key": "1lifqhi"
         },
         "views": 84587,
         "tier": "two"
       },
       {
         "name": "Welsh Fire",
-        "aliases": [
-          "Cardiff",
-          "Wales"
-        ],
         "verified": {
           "wiki": "Welsh Fire",
           "date": "2026-11-28",
-          "key": "mdu2js"
+          "key": "6rz6v1"
         },
         "views": 74888,
         "tier": "two"
@@ -732,16 +549,10 @@
         "values": [
           235
         ],
-        "aliases": [
-          "Mahendra Singh Dhoni",
-          "MSD",
-          "Mahi",
-          "Thala"
-        ],
         "verified": {
           "wiki": "MS Dhoni",
-          "date": "2026-11-28",
-          "key": "1py0b2e"
+          "date": "2026-12-15",
+          "key": "xr22u0"
         },
         "views": 1256871,
         "tier": "single"
@@ -751,13 +562,10 @@
         "values": [
           158
         ],
-        "aliases": [
-          "Hitman"
-        ],
         "verified": {
           "wiki": "Rohit Sharma",
-          "date": "2026-11-28",
-          "key": "h02lcj"
+          "date": "2026-12-15",
+          "key": "o1svsu"
         },
         "views": 1247259,
         "tier": "single"
@@ -767,14 +575,10 @@
         "values": [
           143
         ],
-        "aliases": [
-          "Virat",
-          "King Kohli"
-        ],
         "verified": {
           "wiki": "Virat Kohli",
-          "date": "2026-11-28",
-          "key": "12oenkp"
+          "date": "2026-12-15",
+          "key": "18cvtnn"
         },
         "views": 3396194,
         "tier": "single"
@@ -784,13 +588,10 @@
         "values": [
           129
         ],
-        "aliases": [
-          "Gauti"
-        ],
         "verified": {
           "wiki": "Gautam Gambhir",
-          "date": "2026-11-28",
-          "key": "a46kwf"
+          "date": "2026-12-15",
+          "key": "obfk3b"
         },
         "views": 420153,
         "tier": "single"
@@ -802,7 +603,7 @@
         ],
         "verified": {
           "wiki": "Shreyas Iyer",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "1taw9lm"
         },
         "views": 728936,
@@ -816,7 +617,7 @@
         ],
         "verified": {
           "wiki": "David Warner (cricketer)",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "102hhw0"
         },
         "views": 240165,
@@ -827,13 +628,10 @@
         "values": [
           74
         ],
-        "aliases": [
-          "Gilly"
-        ],
         "verified": {
           "wiki": "Adam Gilchrist",
-          "date": "2026-11-28",
-          "key": "kfscal"
+          "date": "2026-12-15",
+          "key": "5bnape"
         },
         "views": 205538,
         "tier": "two"
@@ -845,7 +643,7 @@
         ],
         "verified": {
           "wiki": "Rishabh Pant",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "14d69zs"
         },
         "views": 320113,
@@ -856,13 +654,10 @@
         "values": [
           70
         ],
-        "aliases": [
-          "Hardik"
-        ],
         "verified": {
           "wiki": "Hardik Pandya",
-          "date": "2026-11-28",
-          "key": "1amh4g7"
+          "date": "2026-12-15",
+          "key": "12qg6i4"
         },
         "views": 901042,
         "tier": "single"
@@ -874,7 +669,7 @@
         ],
         "verified": {
           "wiki": "Sanju Samson",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "fin4l4"
         },
         "views": 1592628,
@@ -888,7 +683,7 @@
         "wiki": "K. L. Rahul",
         "verified": {
           "wiki": "KL Rahul",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "l2f09"
         },
         "views": 715023,
@@ -899,13 +694,10 @@
         "values": [
           55
         ],
-        "aliases": [
-          "Warney"
-        ],
         "verified": {
           "wiki": "Shane Warne",
-          "date": "2026-11-28",
-          "key": "1l5mhyq"
+          "date": "2026-12-15",
+          "key": "1yfrm2k"
         },
         "views": 715790,
         "tier": "single"
@@ -915,13 +707,10 @@
         "values": [
           53
         ],
-        "aliases": [
-          "Viru"
-        ],
         "verified": {
           "wiki": "Virender Sehwag",
-          "date": "2026-11-28",
-          "key": "u4kpme"
+          "date": "2026-12-15",
+          "key": "s5i7t6"
         },
         "views": 343710,
         "tier": "single"
@@ -931,13 +720,10 @@
         "values": [
           52
         ],
-        "aliases": [
-          "Jinks"
-        ],
         "verified": {
           "wiki": "Ajinkya Rahane",
-          "date": "2026-11-28",
-          "key": "u6y9h"
+          "date": "2026-12-15",
+          "key": "16qsstm"
         },
         "views": 278386,
         "tier": "two"
@@ -947,14 +733,10 @@
         "values": [
           51
         ],
-        "aliases": [
-          "Sachin",
-          "Little Master"
-        ],
         "verified": {
           "wiki": "Sachin Tendulkar",
-          "date": "2026-11-28",
-          "key": "mqn2k8"
+          "date": "2026-12-15",
+          "key": "r5i0mi"
         },
         "views": 1597040,
         "tier": "single"
@@ -964,13 +746,10 @@
         "values": [
           48
         ],
-        "aliases": [
-          "The Wall"
-        ],
         "verified": {
           "wiki": "Rahul Dravid",
-          "date": "2026-11-28",
-          "key": "d4giq5"
+          "date": "2026-12-15",
+          "key": "1me7agm"
         },
         "views": 357352,
         "tier": "single"
@@ -980,13 +759,10 @@
         "values": [
           47
         ],
-        "aliases": [
-          "Sanga"
-        ],
         "verified": {
           "wiki": "Kumar Sangakkara",
-          "date": "2026-11-28",
-          "key": "1akpfta"
+          "date": "2026-12-15",
+          "key": "2srjby"
         },
         "views": 238897,
         "tier": "two"
@@ -998,7 +774,7 @@
         ],
         "verified": {
           "wiki": "Kane Williamson",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "dhozv0"
         },
         "views": 344027,
@@ -1009,13 +785,10 @@
         "values": [
           44
         ],
-        "aliases": [
-          "Faf"
-        ],
         "verified": {
           "wiki": "Faf du Plessis",
-          "date": "2026-11-28",
-          "key": "p2ovbk"
+          "date": "2026-12-15",
+          "key": "1lbd8av"
         },
         "views": 135903,
         "tier": "two"
@@ -1025,13 +798,10 @@
         "values": [
           43
         ],
-        "aliases": [
-          "DK"
-        ],
         "verified": {
           "wiki": "Dinesh Karthik",
-          "date": "2026-11-28",
-          "key": "iiesmm"
+          "date": "2026-12-15",
+          "key": "159vi4h"
         },
         "views": 315346,
         "tier": "two"
@@ -1043,7 +813,7 @@
         ],
         "verified": {
           "wiki": "Shubman Gill",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "1bbkrk0"
         },
         "views": 1147923,
@@ -1055,13 +825,10 @@
         "values": [
           43
         ],
-        "aliases": [
-          "Steven Smith"
-        ],
         "verified": {
           "wiki": "Steve Smith (cricketer)",
-          "date": "2026-11-28",
-          "key": "wcp9io"
+          "date": "2026-12-15",
+          "key": "qb2yxk"
         },
         "views": 619131,
         "tier": "single"
@@ -1071,14 +838,10 @@
         "values": [
           43
         ],
-        "aliases": [
-          "Yuvi",
-          "Yuvraj"
-        ],
         "verified": {
           "wiki": "Yuvraj Singh",
-          "date": "2026-11-28",
-          "key": "14upj7i"
+          "date": "2026-12-15",
+          "key": "fxic08"
         },
         "views": 481124,
         "tier": "single"
@@ -1088,15 +851,11 @@
         "values": [
           42
         ],
-        "aliases": [
-          "Saurav Ganguly",
-          "Dada"
-        ],
         "wiki": "Sourav Ganguly",
         "verified": {
           "wiki": "Sourav Ganguly",
-          "date": "2026-11-28",
-          "key": "105vkj8"
+          "date": "2026-12-15",
+          "key": "rxjxtp"
         },
         "views": 360343,
         "tier": "single"
@@ -1108,7 +867,7 @@
         ],
         "verified": {
           "wiki": "Pat Cummins",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "12hhml9"
         },
         "views": 354518,
@@ -1121,7 +880,7 @@
         ],
         "verified": {
           "wiki": "Suresh Raina",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "uhml1d"
         },
         "views": 202746,
@@ -1134,7 +893,7 @@
         ],
         "verified": {
           "wiki": "Ruturaj Gaikwad",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "ijs7td"
         },
         "views": 363756,
@@ -1148,7 +907,7 @@
         ],
         "verified": {
           "wiki": "George Bailey (cricketer, born 1982)",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "1p8y4kv"
         },
         "views": 45431,
@@ -1159,13 +918,10 @@
         "values": [
           30
         ],
-        "aliases": [
-          "Mahela"
-        ],
         "verified": {
           "wiki": "Mahela Jayawardene",
-          "date": "2026-11-28",
-          "key": "l2jzln"
+          "date": "2026-12-15",
+          "key": "19z30nh"
         },
         "views": 110336,
         "tier": "four"
@@ -1177,7 +933,7 @@
         ],
         "verified": {
           "wiki": "Rajat Patidar",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "1tnawqh"
         },
         "views": 683286,
@@ -1188,14 +944,10 @@
         "values": [
           28
         ],
-        "aliases": [
-          "R Ashwin",
-          "Ravi Ashwin"
-        ],
         "verified": {
           "wiki": "Ravichandran Ashwin",
-          "date": "2026-11-28",
-          "key": "1pifukd"
+          "date": "2026-12-15",
+          "key": "n9aku7"
         },
         "views": 228075,
         "tier": "two"
@@ -1207,28 +959,21 @@
         ],
         "verified": {
           "wiki": "Axar Patel",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "68odna"
         },
         "views": 294562,
-        "tier": "two",
-        "misspellings": [
-          "Ajar Patel",
-          "Axaz Patel"
-        ]
+        "tier": "two"
       },
       {
         "name": "Shikhar Dhawan",
         "values": [
           27
         ],
-        "aliases": [
-          "Gabbar"
-        ],
         "verified": {
           "wiki": "Shikhar Dhawan",
-          "date": "2026-11-28",
-          "key": "qj588q"
+          "date": "2026-12-15",
+          "key": "bskbiv"
         },
         "views": 332773,
         "tier": "two"
@@ -1238,13 +983,10 @@
         "values": [
           26
         ],
-        "aliases": [
-          "Jumbo"
-        ],
         "verified": {
           "wiki": "Anil Kumble",
-          "date": "2026-11-28",
-          "key": "v2fqzt"
+          "date": "2026-12-15",
+          "key": "1h1wvvu"
         },
         "views": 220942,
         "tier": "two"
@@ -1256,7 +998,7 @@
         ],
         "verified": {
           "wiki": "Eoin Morgan",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "1d45tcj"
         },
         "views": 118432,
@@ -1267,13 +1009,10 @@
         "values": [
           24
         ],
-        "aliases": [
-          "Watto"
-        ],
         "verified": {
           "wiki": "Shane Watson",
-          "date": "2026-11-28",
-          "key": "o0uem0"
+          "date": "2026-12-15",
+          "key": "1o2s6wz"
         },
         "views": 133007,
         "tier": "four"
@@ -1285,15 +1024,11 @@
         ],
         "verified": {
           "wiki": "Zaheer Khan",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "jy40w5"
         },
         "views": 250095,
-        "tier": "two",
-        "misspellings": [
-          "Zahir Khan",
-          "Zahier Khan"
-        ]
+        "tier": "two"
       },
       {
         "name": "Daniel Vettori",
@@ -1302,14 +1037,11 @@
         ],
         "verified": {
           "wiki": "Daniel Vettori",
-          "date": "2026-11-28",
-          "key": "e2ui4u"
+          "date": "2026-12-15",
+          "key": "gb5hpc"
         },
         "views": 102290,
-        "tier": "four",
-        "aliases": [
-          "Dan Vettori"
-        ]
+        "tier": "four"
       },
       {
         "name": "Riyan Parag",
@@ -1318,7 +1050,7 @@
         ],
         "verified": {
           "wiki": "Riyan Parag",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "1ajnlj4"
         },
         "views": 274045,
@@ -1329,14 +1061,10 @@
         "values": [
           20
         ],
-        "aliases": [
-          "Bhajji",
-          "Harbhajan"
-        ],
         "verified": {
           "wiki": "Harbhajan Singh",
-          "date": "2026-11-28",
-          "key": "16hyhn3"
+          "date": "2026-12-15",
+          "key": "c80rwg"
         },
         "views": 292516,
         "tier": "two"
@@ -1346,13 +1074,10 @@
         "values": [
           17
         ],
-        "aliases": [
-          "KP"
-        ],
         "verified": {
           "wiki": "Kevin Pietersen",
-          "date": "2026-11-28",
-          "key": "1rrcszx"
+          "date": "2026-12-15",
+          "key": "b0k870"
         },
         "views": 272737,
         "tier": "two"
@@ -1362,13 +1087,10 @@
         "values": [
           16
         ],
-        "aliases": [
-          "Jean-Paul Duminy"
-        ],
         "verified": {
           "wiki": "JP Duminy",
-          "date": "2026-11-28",
-          "key": "4q0y6l"
+          "date": "2026-12-15",
+          "key": "1rhqyjm"
         },
         "views": 38438,
         "tier": "six"
@@ -1380,7 +1102,7 @@
         ],
         "verified": {
           "wiki": "Mayank Agarwal",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "mo2foe"
         },
         "views": 78875,
@@ -1391,14 +1113,10 @@
         "values": [
           14
         ],
-        "aliases": [
-          "Maxi",
-          "The Big Show"
-        ],
         "verified": {
           "wiki": "Glenn Maxwell",
-          "date": "2026-11-28",
-          "key": "xqt5xd"
+          "date": "2026-12-15",
+          "key": "uupikc"
         },
         "views": 195957,
         "tier": "four"
@@ -1410,7 +1128,7 @@
         ],
         "verified": {
           "wiki": "Nitish Rana",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "oas6t5"
         },
         "views": 80854,
@@ -1421,13 +1139,10 @@
         "values": [
           14
         ],
-        "aliases": [
-          "Baz"
-        ],
         "verified": {
           "wiki": "Brendon McCullum",
-          "date": "2026-11-28",
-          "key": "fpf22n"
+          "date": "2026-12-15",
+          "key": "65ifna"
         },
         "views": 260986,
         "tier": "four"
@@ -1439,7 +1154,7 @@
         ],
         "verified": {
           "wiki": "Aiden Markram",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "ihchbq"
         },
         "views": 176448,
@@ -1450,13 +1165,10 @@
         "values": [
           12
         ],
-        "aliases": [
-          "Cam White"
-        ],
         "verified": {
           "wiki": "Cameron White",
-          "date": "2026-11-28",
-          "key": "nn4v9s"
+          "date": "2026-12-15",
+          "key": "1nbqrbk"
         },
         "views": 33642,
         "tier": "six"
@@ -1468,7 +1180,7 @@
         ],
         "verified": {
           "wiki": "David Hussey",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "1v0bdqf"
         },
         "views": 32192,
@@ -1481,7 +1193,7 @@
         ],
         "verified": {
           "wiki": "Sam Curran",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "g9scga"
         },
         "views": 241150,
@@ -1494,7 +1206,7 @@
         ],
         "verified": {
           "wiki": "Aaron Finch",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "s3p56p"
         },
         "views": 79070,
@@ -1507,7 +1219,7 @@
         ],
         "verified": {
           "wiki": "Murali Vijay",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "a6wl1l"
         },
         "views": 158414,
@@ -1518,14 +1230,10 @@
         "values": [
           8
         ],
-        "aliases": [
-          "Bhuvi",
-          "Bhuvneshwar"
-        ],
         "verified": {
           "wiki": "Bhuvneshwar Kumar",
-          "date": "2026-11-28",
-          "key": "8vcz5w"
+          "date": "2026-12-15",
+          "key": "1sosxd5"
         },
         "views": 408543,
         "tier": "two"
@@ -1535,14 +1243,10 @@
         "values": [
           8
         ],
-        "aliases": [
-          "Jaddu",
-          "Ravi Jadeja"
-        ],
         "verified": {
           "wiki": "Ravindra Jadeja",
-          "date": "2026-11-28",
-          "key": "1tanefx"
+          "date": "2026-12-15",
+          "key": "xrg5g2"
         },
         "views": 552124,
         "tier": "two"
@@ -1554,7 +1258,7 @@
         ],
         "verified": {
           "wiki": "Ishan Kishan",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "9kovdr"
         },
         "views": 862802,
@@ -1567,7 +1271,7 @@
         ],
         "verified": {
           "wiki": "Kieron Pollard",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "5nhsmc"
         },
         "views": 112603,
@@ -1578,13 +1282,10 @@
         "values": [
           6
         ],
-        "aliases": [
-          "Krunal"
-        ],
         "verified": {
           "wiki": "Krunal Pandya",
-          "date": "2026-11-28",
-          "key": "1di23i3"
+          "date": "2026-12-15",
+          "key": "1awvluu"
         },
         "views": 205613,
         "tier": "four"
@@ -1595,13 +1296,10 @@
         "values": [
           6
         ],
-        "aliases": [
-          "Killer Miller"
-        ],
         "verified": {
           "wiki": "David Miller (South African cricketer)",
-          "date": "2026-11-28",
-          "key": "h17wz5"
+          "date": "2026-12-15",
+          "key": "1xedul1"
         },
         "views": 177307,
         "tier": "four"
@@ -1614,7 +1312,7 @@
         "wiki": "V. V. S. Laxman",
         "verified": {
           "wiki": "VVS Laxman",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "yc8pnh"
         },
         "views": 175808,
@@ -1625,13 +1323,10 @@
         "values": [
           6
         ],
-        "aliases": [
-          "Punter"
-        ],
         "verified": {
           "wiki": "Ricky Ponting",
-          "date": "2026-11-28",
-          "key": "1h3vhsf"
+          "date": "2026-12-15",
+          "key": "1j8sz0d"
         },
         "views": 307290,
         "tier": "four"
@@ -1641,14 +1336,10 @@
         "values": [
           5
         ],
-        "aliases": [
-          "SKY",
-          "Surya"
-        ],
         "verified": {
           "wiki": "Suryakumar Yadav",
-          "date": "2026-11-28",
-          "key": "4rzb24"
+          "date": "2026-12-15",
+          "key": "bllfuv"
         },
         "views": 842150,
         "tier": "two"
@@ -1660,14 +1351,11 @@
         ],
         "verified": {
           "wiki": "Angelo Mathews",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "1cazg67"
         },
         "views": 47939,
-        "tier": "six",
-        "misspellings": [
-          "Matthews"
-        ]
+        "tier": "six"
       },
       {
         "name": "Shaun Pollock",
@@ -1676,7 +1364,7 @@
         ],
         "verified": {
           "wiki": "Shaun Pollock",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "1idv20z"
         },
         "views": 86633,
@@ -1689,7 +1377,7 @@
         ],
         "verified": {
           "wiki": "Jitesh Sharma",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "ihwm3n"
         },
         "views": 204886,
@@ -1700,14 +1388,11 @@
         "values": [
           4
         ],
-        "aliases": [
-          "Darren Sammy"
-        ],
         "wiki": "Daren Sammy",
         "verified": {
           "wiki": "Daren Sammy",
-          "date": "2026-11-28",
-          "key": "1ub8amy"
+          "date": "2026-12-15",
+          "key": "1opdj3z"
         },
         "views": 95731,
         "tier": "six"
@@ -1719,7 +1404,7 @@
         ],
         "verified": {
           "wiki": "Karun Nair",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "k4il9z"
         },
         "views": 80145,
@@ -1732,15 +1417,11 @@
         ],
         "verified": {
           "wiki": "Rashid Khan",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "1v633qf"
         },
         "views": 329160,
-        "tier": "four",
-        "misspellings": [
-          "Arshid Khan",
-          "Rashad Khan"
-        ]
+        "tier": "four"
       },
       {
         "name": "James Hopes",
@@ -1749,7 +1430,7 @@
         ],
         "verified": {
           "wiki": "James Hopes",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "1f7uvfl"
         },
         "views": 16314,
@@ -1762,7 +1443,7 @@
         ],
         "verified": {
           "wiki": "Yashasvi Jaiswal",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "1ewedq1"
         },
         "views": 534868,
@@ -1775,7 +1456,7 @@
         ],
         "verified": {
           "wiki": "Jasprit Bumrah",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "1ys1slo"
         },
         "views": 1017575,
@@ -1788,7 +1469,7 @@
         ],
         "verified": {
           "wiki": "Nicholas Pooran",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "dvrx90"
         },
         "views": 161436,
@@ -1801,7 +1482,7 @@
         ],
         "verified": {
           "wiki": "Ross Taylor",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "1vwi40w"
         },
         "views": 58268,
@@ -1814,11 +1495,14 @@
         ],
         "verified": {
           "wiki": "Dwayne Bravo",
-          "date": "2026-11-28",
-          "key": "17ke1pi"
+          "date": "2026-12-15",
+          "key": "nndnf8"
         },
         "views": 92259,
-        "tier": "six"
+        "tier": "six",
+        "aliases": [
+          "Bravo"
+        ]
       },
       {
         "name": "Manish Pandey",
@@ -1827,7 +1511,7 @@
         ],
         "verified": {
           "wiki": "Manish Pandey",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "x4m1ux"
         },
         "views": 220541,
@@ -1840,7 +1524,7 @@
         ],
         "verified": {
           "wiki": "Parthiv Patel",
-          "date": "2026-11-28",
+          "date": "2026-12-15",
           "key": "1lm7l8g"
         },
         "views": 104121,
@@ -1884,13 +1568,10 @@
         "values": [
           116
         ],
-        "aliases": [
-          "Beefy"
-        ],
         "verified": {
           "wiki": "Ian Botham",
           "date": "2026-11-28",
-          "key": "s5de29"
+          "key": "nuv7cm"
         },
         "views": 291664,
         "tier": "two"
@@ -1900,13 +1581,10 @@
         "values": [
           125
         ],
-        "aliases": [
-          "Goochie"
-        ],
         "verified": {
           "wiki": "Graham Gooch",
           "date": "2026-11-28",
-          "key": "1xeb1a3"
+          "key": "15tn5pv"
         },
         "views": 80384,
         "tier": "four"
@@ -1942,14 +1620,10 @@
         "values": [
           103
         ],
-        "aliases": [
-          "Phil DeFreitas",
-          "Daffy"
-        ],
         "verified": {
           "wiki": "Phillip DeFreitas",
           "date": "2026-11-28",
-          "key": "ylu5f2"
+          "key": "1yby1h2"
         },
         "views": 17747,
         "tier": "six"
@@ -1959,13 +1633,10 @@
         "values": [
           170
         ],
-        "aliases": [
-          "Stewie"
-        ],
         "verified": {
           "wiki": "Alec Stewart",
           "date": "2026-11-28",
-          "key": "r930tp"
+          "key": "bdurmq"
         },
         "views": 55768,
         "tier": "four"
@@ -2015,15 +1686,10 @@
         "values": [
           138
         ],
-        "aliases": [
-          "Freddie",
-          "Freddie Flintoff",
-          "Fred Flintoff"
-        ],
         "verified": {
           "wiki": "Andrew Flintoff",
           "date": "2026-11-28",
-          "key": "d5icvl"
+          "key": "6o5aic"
         },
         "views": 400734,
         "tier": "two"
@@ -2033,14 +1699,10 @@
         "values": [
           123
         ],
-        "aliases": [
-          "Banger",
-          "Tres"
-        ],
         "verified": {
           "wiki": "Marcus Trescothick",
           "date": "2026-11-28",
-          "key": "z9cyc4"
+          "key": "7swrl9"
         },
         "views": 103406,
         "tier": "four"
@@ -2050,13 +1712,10 @@
         "values": [
           197
         ],
-        "aliases": [
-          "Colly"
-        ],
         "verified": {
           "wiki": "Paul Collingwood",
           "date": "2026-11-28",
-          "key": "8mnvut"
+          "key": "17dxkcu"
         },
         "views": 53637,
         "tier": "four"
@@ -2067,14 +1726,10 @@
         "values": [
           194
         ],
-        "aliases": [
-          "Jimmy Anderson",
-          "Jimmy"
-        ],
         "verified": {
           "wiki": "James Anderson (cricketer)",
           "date": "2026-11-28",
-          "key": "9akuab"
+          "key": "1ii0hc9"
         },
         "views": 249104,
         "tier": "single"
@@ -2084,13 +1739,10 @@
         "values": [
           127
         ],
-        "aliases": [
-          "Straussy"
-        ],
         "verified": {
           "wiki": "Andrew Strauss",
           "date": "2026-11-28",
-          "key": "1y8u3kl"
+          "key": "16znszb"
         },
         "views": 121992,
         "tier": "four"
@@ -2113,13 +1765,10 @@
         "values": [
           134
         ],
-        "aliases": [
-          "KP"
-        ],
         "verified": {
           "wiki": "Kevin Pietersen",
           "date": "2026-11-28",
-          "key": "14tyeic"
+          "key": "1mjysid"
         },
         "views": 272737,
         "tier": "two"
@@ -2129,13 +1778,10 @@
         "values": [
           121
         ],
-        "aliases": [
-          "Broady"
-        ],
         "verified": {
           "wiki": "Stuart Broad",
           "date": "2026-11-28",
-          "key": "lbnky5"
+          "key": "ofv7lw"
         },
         "views": 283903,
         "tier": "two"
@@ -2158,13 +1804,10 @@
         "values": [
           225
         ],
-        "aliases": [
-          "Morgs"
-        ],
         "verified": {
           "wiki": "Eoin Morgan",
           "date": "2026-11-28",
-          "key": "1u9509m"
+          "key": "h6szya"
         },
         "views": 118432,
         "tier": "two"
@@ -2213,13 +1856,10 @@
         "values": [
           107
         ],
-        "aliases": [
-          "Johnny Bairstow"
-        ],
         "verified": {
           "wiki": "Jonny Bairstow",
           "date": "2026-11-28",
-          "key": "1vu4orr"
+          "key": "t9u6ci"
         },
         "views": 147834,
         "tier": "six"
@@ -2255,14 +1895,10 @@
         "values": [
           138
         ],
-        "aliases": [
-          "Mo Ali",
-          "Moeen"
-        ],
         "verified": {
           "wiki": "Moeen Ali",
           "date": "2026-11-28",
-          "key": "7rqpx"
+          "key": "5m4zwd"
         },
         "views": 141630,
         "tier": "four"
@@ -2338,13 +1974,10 @@
         "values": [
           325
         ],
-        "aliases": [
-          "Tugga"
-        ],
         "verified": {
           "wiki": "Steve Waugh",
           "date": "2026-11-28",
-          "key": "122d3go"
+          "key": "t1ozf0"
         },
         "views": 170441,
         "tier": "single"
@@ -2407,13 +2040,10 @@
         "values": [
           208
         ],
-        "aliases": [
-          "Marto"
-        ],
         "verified": {
           "wiki": "Damien Martyn",
           "date": "2026-11-28",
-          "key": "18x2uax"
+          "key": "1lxoy8q"
         },
         "views": 146954,
         "tier": "two"
@@ -2423,13 +2053,10 @@
         "values": [
           193
         ],
-        "aliases": [
-          "Warney"
-        ],
         "verified": {
           "wiki": "Shane Warne",
           "date": "2026-11-28",
-          "key": "1iivba3"
+          "key": "n7ot79"
         },
         "views": 715790,
         "tier": "single"
@@ -2439,13 +2066,10 @@
         "values": [
           160
         ],
-        "aliases": [
-          "Haydos"
-        ],
         "verified": {
           "wiki": "Matthew Hayden",
           "date": "2026-11-28",
-          "key": "11bphew"
+          "key": "dd2r7o"
         },
         "views": 211089,
         "tier": "two"
@@ -2455,13 +2079,10 @@
         "values": [
           249
         ],
-        "aliases": [
-          "Pigeon"
-        ],
         "verified": {
           "wiki": "Glenn McGrath",
           "date": "2026-11-28",
-          "key": "wvbbat"
+          "key": "103iqln"
         },
         "views": 246237,
         "tier": "single"
@@ -2484,13 +2105,10 @@
         "values": [
           374
         ],
-        "aliases": [
-          "Punter"
-        ],
         "verified": {
           "wiki": "Ricky Ponting",
           "date": "2026-11-28",
-          "key": "to7hkm"
+          "key": "vx4w84"
         },
         "views": 307290,
         "tier": "single"
@@ -2513,13 +2131,10 @@
         "values": [
           117
         ],
-        "aliases": [
-          "Boof"
-        ],
         "verified": {
           "wiki": "Darren Lehmann",
           "date": "2026-11-28",
-          "key": "miomjy"
+          "key": "1yu2gvg"
         },
         "views": 74493,
         "tier": "six"
@@ -2529,13 +2144,10 @@
         "values": [
           286
         ],
-        "aliases": [
-          "Gilly"
-        ],
         "verified": {
           "wiki": "Adam Gilchrist",
           "date": "2026-11-28",
-          "key": "c5r3tw"
+          "key": "4hk7kr"
         },
         "views": 205538,
         "tier": "single"
@@ -2545,13 +2157,10 @@
         "values": [
           198
         ],
-        "aliases": [
-          "Roy Symonds"
-        ],
         "verified": {
           "wiki": "Andrew Symonds",
           "date": "2026-11-28",
-          "key": "8erq1u"
+          "key": "1ouqarb"
         },
         "views": 293804,
         "tier": "single"
@@ -2561,13 +2170,10 @@
         "values": [
           221
         ],
-        "aliases": [
-          "Binga"
-        ],
         "verified": {
           "wiki": "Brett Lee",
           "date": "2026-11-28",
-          "key": "1970z85"
+          "key": "hbalwy"
         },
         "views": 197296,
         "tier": "two"
@@ -2603,13 +2209,10 @@
         "values": [
           190
         ],
-        "aliases": [
-          "Watto"
-        ],
         "verified": {
           "wiki": "Shane Watson",
           "date": "2026-11-28",
-          "key": "1ce1smx"
+          "key": "myn2sy"
         },
         "views": 133007,
         "tier": "two"
@@ -2620,13 +2223,10 @@
         "values": [
           245
         ],
-        "aliases": [
-          "Pup"
-        ],
         "verified": {
           "wiki": "Michael Clarke (cricketer)",
           "date": "2026-11-28",
-          "key": "qiw4py"
+          "key": "1ns2ajx"
         },
         "views": 166866,
         "tier": "single"
@@ -2636,14 +2236,10 @@
         "values": [
           185
         ],
-        "aliases": [
-          "Mr Cricket",
-          "Mike Hussey"
-        ],
         "verified": {
           "wiki": "Michael Hussey",
           "date": "2026-11-28",
-          "key": "1pizfoe"
+          "key": "1d724md"
         },
         "views": 134575,
         "tier": "two"
@@ -2653,13 +2249,10 @@
         "values": [
           153
         ],
-        "aliases": [
-          "Mitch Johnson"
-        ],
         "verified": {
           "wiki": "Mitchell Johnson",
           "date": "2026-11-28",
-          "key": "1b9w6ky"
+          "key": "1lunjrw"
         },
         "views": 114545,
         "tier": "four"
@@ -2697,13 +2290,10 @@
         "values": [
           130
         ],
-        "aliases": [
-          "Mitch Starc"
-        ],
         "verified": {
           "wiki": "Mitchell Starc",
           "date": "2026-11-28",
-          "key": "1a8w1g2"
+          "key": "1p1e7m6"
         },
         "views": 645734,
         "tier": "two"
@@ -2713,14 +2303,10 @@
         "values": [
           149
         ],
-        "aliases": [
-          "Maxi",
-          "The Big Show"
-        ],
         "verified": {
           "wiki": "Glenn Maxwell",
           "date": "2026-11-28",
-          "key": "1dj5y3k"
+          "key": "1vyfset"
         },
         "views": 195957,
         "tier": "two"
@@ -2756,13 +2342,10 @@
         "values": [
           108
         ],
-        "aliases": [
-          "Sunny Gavaskar"
-        ],
         "verified": {
           "wiki": "Sunil Gavaskar",
           "date": "2026-11-28",
-          "key": "xn168l"
+          "key": "1cnbf6"
         },
         "views": 313549,
         "tier": "four"
@@ -2785,13 +2368,10 @@
         "values": [
           225
         ],
-        "aliases": [
-          "Kapil"
-        ],
         "verified": {
           "wiki": "Kapil Dev",
           "date": "2026-11-28",
-          "key": "1orakme"
+          "key": "ph1tv7"
         },
         "views": 358828,
         "tier": "single"
@@ -2814,14 +2394,10 @@
         "values": [
           146
         ],
-        "aliases": [
-          "Kris Srikkanth",
-          "Chika"
-        ],
         "verified": {
           "wiki": "Krishnamachari Srikkanth",
           "date": "2026-11-28",
-          "key": "19ksapp"
+          "key": "ppgy5z"
         },
         "views": 190338,
         "tier": "two"
@@ -2844,14 +2420,10 @@
         "values": [
           334
         ],
-        "aliases": [
-          "Azhar",
-          "Mohammed Azharuddin"
-        ],
         "verified": {
           "wiki": "Mohammad Azharuddin",
           "date": "2026-11-28",
-          "key": "21bqyd"
+          "key": "10tledz"
         },
         "views": 378722,
         "tier": "single"
@@ -2861,13 +2433,10 @@
         "values": [
           136
         ],
-        "aliases": [
-          "Navjot Sidhu"
-        ],
         "verified": {
           "wiki": "Navjot Singh Sidhu",
           "date": "2026-11-28",
-          "key": "1ikiclq"
+          "key": "1gqli9d"
         },
         "views": 331274,
         "tier": "two"
@@ -2892,13 +2461,12 @@
           463
         ],
         "aliases": [
-          "Sachin",
           "Little Master"
         ],
         "verified": {
           "wiki": "Sachin Tendulkar",
           "date": "2026-11-28",
-          "key": "1dyojnd"
+          "key": "s3p7hz"
         },
         "views": 1597040,
         "tier": "single"
@@ -2908,13 +2476,10 @@
         "values": [
           269
         ],
-        "aliases": [
-          "Jumbo"
-        ],
         "verified": {
           "wiki": "Anil Kumble",
           "date": "2026-11-28",
-          "key": "1hjsxhk"
+          "key": "keovub"
         },
         "views": 220942,
         "tier": "single"
@@ -2953,15 +2518,11 @@
         "values": [
           308
         ],
-        "aliases": [
-          "Saurav Ganguly",
-          "Dada"
-        ],
         "wiki": "Sourav Ganguly",
         "verified": {
           "wiki": "Sourav Ganguly",
           "date": "2026-11-28",
-          "key": "1lixu0d"
+          "key": "1t36qxw"
         },
         "views": 360343,
         "tier": "single"
@@ -2997,13 +2558,10 @@
         "values": [
           161
         ],
-        "aliases": [
-          "Venkatesh"
-        ],
         "verified": {
           "wiki": "Venkatesh Prasad",
           "date": "2026-11-28",
-          "key": "s9c32k"
+          "key": "r27hqt"
         },
         "views": 78365,
         "tier": "four"
@@ -3013,13 +2571,10 @@
         "values": [
           340
         ],
-        "aliases": [
-          "The Wall"
-        ],
         "verified": {
           "wiki": "Rahul Dravid",
           "date": "2026-11-28",
-          "key": "1twdur8"
+          "key": "d2r3qv"
         },
         "views": 357352,
         "tier": "single"
@@ -3042,14 +2597,10 @@
         "values": [
           234
         ],
-        "aliases": [
-          "Bhajji",
-          "Harbhajan"
-        ],
         "verified": {
           "wiki": "Harbhajan Singh",
           "date": "2026-11-28",
-          "key": "yqg62e"
+          "key": "1kcx4o1"
         },
         "views": 292516,
         "tier": "single"
@@ -3059,13 +2610,10 @@
         "values": [
           241
         ],
-        "aliases": [
-          "Viru"
-        ],
         "verified": {
           "wiki": "Virender Sehwag",
           "date": "2026-11-28",
-          "key": "n9svxz"
+          "key": "10g7yoj"
         },
         "views": 343710,
         "tier": "single"
@@ -3075,13 +2623,10 @@
         "values": [
           194
         ],
-        "aliases": [
-          "Zak"
-        ],
         "verified": {
           "wiki": "Zaheer Khan",
           "date": "2026-11-28",
-          "key": "g8mscy"
+          "key": "1xdfkc"
         },
         "views": 250095,
         "tier": "single"
@@ -3091,14 +2636,10 @@
         "values": [
           301
         ],
-        "aliases": [
-          "Yuvi",
-          "Yuvraj"
-        ],
         "verified": {
           "wiki": "Yuvraj Singh",
           "date": "2026-11-28",
-          "key": "aaa8rj"
+          "key": "be16a1"
         },
         "views": 481124,
         "tier": "single"
@@ -3134,13 +2675,10 @@
         "values": [
           147
         ],
-        "aliases": [
-          "Gauti"
-        ],
         "verified": {
           "wiki": "Gautam Gambhir",
           "date": "2026-11-28",
-          "key": "1ufcyly"
+          "key": "7pce72"
         },
         "views": 420153,
         "tier": "single"
@@ -3150,13 +2688,10 @@
         "values": [
           120
         ],
-        "aliases": [
-          "Irfan"
-        ],
         "verified": {
           "wiki": "Irfan Pathan",
           "date": "2026-11-28",
-          "key": "1oo79b"
+          "key": "kay68h"
         },
         "views": 226210,
         "tier": "four"
@@ -3166,15 +2701,10 @@
         "values": [
           350
         ],
-        "aliases": [
-          "Mahendra Singh Dhoni",
-          "MSD",
-          "Mahi"
-        ],
         "verified": {
           "wiki": "MS Dhoni",
           "date": "2026-11-28",
-          "key": "wqivf"
+          "key": "l067x5"
         },
         "views": 1256871,
         "tier": "single"
@@ -3197,13 +2727,10 @@
         "values": [
           295
         ],
-        "aliases": [
-          "Hitman"
-        ],
         "verified": {
           "wiki": "Rohit Sharma",
           "date": "2026-11-28",
-          "key": "3m6l6q"
+          "key": "1vq3plr"
         },
         "views": 1247259,
         "tier": "single"
@@ -3213,14 +2740,10 @@
         "values": [
           321
         ],
-        "aliases": [
-          "Virat",
-          "King Kohli"
-        ],
         "verified": {
           "wiki": "Virat Kohli",
           "date": "2026-11-28",
-          "key": "q5mdh4"
+          "key": "jx54cy"
         },
         "views": 3396194,
         "tier": "single"
@@ -3230,13 +2753,10 @@
         "values": [
           210
         ],
-        "aliases": [
-          "Jaddu"
-        ],
         "verified": {
           "wiki": "Ravindra Jadeja",
           "date": "2026-11-28",
-          "key": "kgmws9"
+          "key": "1ra7wu3"
         },
         "views": 552124,
         "tier": "single"
@@ -3246,13 +2766,10 @@
         "values": [
           116
         ],
-        "aliases": [
-          "R Ashwin"
-        ],
         "verified": {
           "wiki": "Ravichandran Ashwin",
           "date": "2026-11-28",
-          "key": "14zddda"
+          "key": "1jbygiu"
         },
         "views": 228075,
         "tier": "four"
@@ -3262,13 +2779,10 @@
         "values": [
           167
         ],
-        "aliases": [
-          "Gabbar"
-        ],
         "verified": {
           "wiki": "Shikhar Dhawan",
           "date": "2026-11-28",
-          "key": "uprzur"
+          "key": "g2gpxa"
         },
         "views": 332773,
         "tier": "single"
@@ -3278,13 +2792,10 @@
         "values": [
           121
         ],
-        "aliases": [
-          "Bhuvi"
-        ],
         "verified": {
           "wiki": "Bhuvneshwar Kumar",
           "date": "2026-11-28",
-          "key": "10fikh8"
+          "key": "1rem9e0"
         },
         "views": 408543,
         "tier": "two"
@@ -3310,13 +2821,10 @@
         "values": [
           120
         ],
-        "aliases": [
-          "Kuldeep"
-        ],
         "verified": {
           "wiki": "Kuldeep Yadav",
           "date": "2026-11-28",
-          "key": "1gtl9d6"
+          "key": "h9rzow"
         },
         "views": 254071,
         "tier": "two"

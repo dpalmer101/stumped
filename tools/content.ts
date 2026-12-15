@@ -6,10 +6,11 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { basename, join } from "node:path";
 import { assignDeliveries, bandFor, bandOf } from "../src/engine/delivery";
 import { appendDays, startedQuestionIds } from "../src/engine/locks";
-import { answerKeys, generatedForms, normalise, words } from "../src/engine/match";
+import { answerKeys, entity, generatedForms, normalise, words } from "../src/engine/match";
 import { computeTiers, rarityScores } from "../src/engine/rarity";
 import { type Rated, rate } from "../src/engine/rating";
 import { allocate, isBroader, REUSE_AFTER_DAYS } from "../src/engine/schedule";
+import { sharedFor, withShared } from "../src/engine/spellings";
 import { type Answer, BALLS_PER_INNINGS, type Question, type Schedule } from "../src/engine/types";
 import { validateContent, validateQuestion, verificationKey } from "../src/engine/validate";
 import {
@@ -20,7 +21,7 @@ import {
   queryProblems,
   wikipediaArticles,
 } from "./cricsheet";
-import { checkPushed, lock } from "./days";
+import { checkPushed, checkSpellings, lock, readShared } from "./days";
 import { draft } from "./draft";
 import { promptIssues } from "./prompts";
 import { API, getJson, parsePage, titleFromUrl } from "./wiki";
@@ -535,9 +536,11 @@ async function rank() {
       const pages: SourcePage[] = [];
       for (const url of q.sources) pages.push(await sourcePage(url));
       q.popularity = "mentions";
-      for (const a of q.answers) {
-        a.mentions = pages.reduce((sum, p) => sum + countMentions(p.text, answerKeys(a)), 0);
-      }
+      const full = withShared(q, readShared()).answers;
+      q.answers.forEach((a, i) => {
+        const keys = answerKeys(full[i] ?? a);
+        a.mentions = pages.reduce((sum, p) => sum + countMentions(p.text, keys), 0);
+      });
     } else {
       delete q.popularity;
       for (const a of q.answers) a.views = await monthlyViews(a.verified?.wiki ?? a.name);
@@ -575,7 +578,9 @@ function report() {
 
 /** Every form each answer accepts, so the author can spot missing short names and misspellings. */
 function spellings() {
-  for (const { q } of selected()) {
+  const shared = readShared();
+  for (const { q: written } of selected()) {
+    const q = withShared(written, shared);
     console.log(`\n${q.id}: ${q.prompt}`);
     const generated = generatedForms(q);
     for (const a of q.answers) {
@@ -585,6 +590,8 @@ function spellings() {
       console.log(
         `  ${a.name}: aliases [${(a.aliases ?? []).join(", ")}] misspellings [${(a.misspellings ?? []).join(", ")}] auto [${auto.join(", ")}]${flag}`,
       );
+      if (Object.hasOwn(shared, entity(a)) && !sharedFor(a, shared))
+        console.log(`    "${entity(a)}" is in spellings.json, but not under this name`);
     }
   }
 }
@@ -775,7 +782,10 @@ const run: Record<string, () => unknown> = {
   prompts,
   "cricsheet-fetch": fetchCricsheet,
   lock: () => lock(),
-  "check-pushed": () => checkPushed(process.argv[3] || undefined),
+  "check-pushed": async () => {
+    await checkPushed(process.argv[3] || undefined);
+    await checkSpellings(process.argv[3] || undefined);
+  },
 };
 const fn = command ? run[command] : undefined;
 if (!fn) {

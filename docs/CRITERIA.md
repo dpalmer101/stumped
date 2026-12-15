@@ -52,6 +52,7 @@ Items marked 🤖 must be enforced by an automated test.
 - [ ] Aliases match. Surnames match only when unique within the question and not shared by a decoy. 🤖
 - [ ] Short forms, acronyms and listed misspellings match; a generated form shared by two answers matches neither. 🤖
 - [ ] Well-known nicknames for players, teams and grounds are accepted as aliases when they point to a single answer in the question. 🤖
+- [ ] Spellings that fit any question are in `src/data/spellings.json`, not repeated on questions; a shared form that could mean two answers in a question matches neither. 🤖
 - [ ] Every answer's accepted forms are reviewed with `content:spellings` (aliases and misspellings added where people would type something else).
 - [ ] Typo tolerance per REQUIREMENTS §7; never matches two answers ambiguously, and never turns a different short word into a right answer ("silly mid-on" is not "silly mid-off"), nor another real name of the same type from the bank ("Mohammad Asif" is not "Mohammad Amir"). 🤖
 - [ ] No autocomplete or hints that leak answers.

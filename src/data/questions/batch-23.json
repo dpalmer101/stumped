@@ -55,9 +55,6 @@
       },
       {
         "name": "South Northumberland",
-        "aliases": [
-          "South Northumberland CC"
-        ],
         "wiki": "South Northumberland Cricket Club",
         "values": [
           3
@@ -65,7 +62,7 @@
         "verified": {
           "wiki": "South Northumberland Cricket Club",
           "date": "2026-12-07",
-          "key": "18eqkkt"
+          "key": "1gr6acx"
         },
         "mentions": 3,
         "tier": "single"
@@ -125,9 +122,6 @@
       },
       {
         "name": "Sandiacre Town",
-        "aliases": [
-          "Sandiacre"
-        ],
         "wiki": "Sandiacre Town Cricket Club",
         "values": [
           2
@@ -135,7 +129,7 @@
         "verified": {
           "wiki": "Sandiacre Town Cricket Club",
           "date": "2026-12-07",
-          "key": "1w4aykf"
+          "key": "1tsp9a1"
         },
         "mentions": 4,
         "tier": "single"
@@ -592,6 +586,7 @@
       "conditions": 1
     },
     "delivery": "Doosra",
+    "ownSpellings": true,
     "answers": [
       {
         "name": "Derbyshire Scorpions",
@@ -1422,10 +1417,6 @@
       },
       {
         "name": "Campbelltown-Camden",
-        "aliases": [
-          "Campbelltown",
-          "Camden"
-        ],
         "wiki": "Campbelltown-Camden District Cricket Club",
         "values": [
           0
@@ -1433,7 +1424,7 @@
         "verified": {
           "wiki": "Campbelltown-Camden District Cricket Club",
           "date": "2026-12-07",
-          "key": "1mktoaj"
+          "key": "1b08yo5"
         },
         "views": 722,
         "tier": "six"
@@ -1454,10 +1445,6 @@
       },
       {
         "name": "Fairfield-Liverpool",
-        "aliases": [
-          "Fairfield",
-          "Liverpool"
-        ],
         "wiki": "Fairfield-Liverpool Grade Cricket Club",
         "values": [
           2
@@ -1465,7 +1452,7 @@
         "verified": {
           "wiki": "Fairfield-Liverpool Grade Cricket Club",
           "date": "2026-12-07",
-          "key": "nj5hwy"
+          "key": "1piw6pu"
         },
         "views": 535,
         "tier": "six"
@@ -1500,9 +1487,6 @@
       },
       {
         "name": "Manly Warringah",
-        "aliases": [
-          "Manly"
-        ],
         "wiki": "Manly Warringah District Cricket Club",
         "values": [
           5
@@ -1510,7 +1494,7 @@
         "verified": {
           "wiki": "Manly Warringah District Cricket Club",
           "date": "2026-12-07",
-          "key": "1ekuhxc"
+          "key": "1e9ftzn"
         },
         "views": 1596,
         "tier": "two"
@@ -1647,9 +1631,6 @@
       },
       {
         "name": "Sydney University",
-        "aliases": [
-          "Sydney Uni"
-        ],
         "wiki": "Sydney University Cricket Club",
         "values": [
           9
@@ -1657,17 +1638,13 @@
         "verified": {
           "wiki": "Sydney University Cricket Club",
           "date": "2026-12-07",
-          "key": "1oy4ujj"
+          "key": "reaqp"
         },
         "views": 1069,
         "tier": "two"
       },
       {
         "name": "University of NSW",
-        "aliases": [
-          "UNSW",
-          "University of New South Wales"
-        ],
         "wiki": "University of NSW Cricket Club",
         "values": [
           2
@@ -1675,7 +1652,7 @@
         "verified": {
           "wiki": "University of NSW Cricket Club",
           "date": "2026-12-07",
-          "key": "1c92bb8"
+          "key": "8scovr"
         },
         "views": 751,
         "tier": "four"
@@ -1696,9 +1673,6 @@
       },
       {
         "name": "Camberwell",
-        "aliases": [
-          "Camberwell Magpies"
-        ],
         "wiki": "Camberwell Magpies Cricket Club",
         "values": [
           4
@@ -1706,7 +1680,7 @@
         "verified": {
           "wiki": "Camberwell Magpies Cricket Club",
           "date": "2026-12-07",
-          "key": "vk1ahp"
+          "key": "1uyhul5"
         },
         "views": 711,
         "tier": "four"
@@ -1727,10 +1701,6 @@
       },
       {
         "name": "Casey-South Melbourne",
-        "aliases": [
-          "South Melbourne",
-          "Casey"
-        ],
         "wiki": "Casey-South Melbourne Cricket Club",
         "values": [
           3
@@ -1738,7 +1708,7 @@
         "verified": {
           "wiki": "Casey-South Melbourne Cricket Club",
           "date": "2026-12-07",
-          "key": "sui97m"
+          "key": "17r3plt"
         },
         "views": 900,
         "tier": "four"
@@ -1773,9 +1743,6 @@
       },
       {
         "name": "Fitzroy Doncaster",
-        "aliases": [
-          "Fitzroy"
-        ],
         "wiki": "Fitzroy Doncaster Cricket Club",
         "values": [
           10
@@ -1783,7 +1750,7 @@
         "verified": {
           "wiki": "Fitzroy Doncaster Cricket Club",
           "date": "2026-12-07",
-          "key": "mqbt1c"
+          "key": "1qyr3td"
         },
         "views": 1305,
         "tier": "single"
@@ -1804,9 +1771,6 @@
       },
       {
         "name": "Frankston Peninsula",
-        "aliases": [
-          "Frankston"
-        ],
         "wiki": "Frankston Peninsula Cricket Club",
         "values": [
           0
@@ -1814,7 +1778,7 @@
         "verified": {
           "wiki": "Frankston Peninsula Cricket Club",
           "date": "2026-12-07",
-          "key": "12pwqmd"
+          "key": "1qqwuzf"
         },
         "views": 861,
         "tier": "six"
@@ -1853,9 +1817,6 @@
       },
       {
         "name": "Kingston Hawthorn",
-        "aliases": [
-          "Hawthorn"
-        ],
         "wiki": "Kingston Hawthorn Cricket Club",
         "values": [
           9
@@ -1863,7 +1824,7 @@
         "verified": {
           "wiki": "Kingston Hawthorn Cricket Club",
           "date": "2026-12-07",
-          "key": "el5idg"
+          "key": "1jq5k05"
         },
         "views": 805,
         "tier": "two"
@@ -1957,11 +1918,6 @@
       },
       {
         "name": "University",
-        "aliases": [
-          "Melbourne University",
-          "University of Melbourne",
-          "Melbourne Uni"
-        ],
         "wiki": "University of Melbourne Cricket Club",
         "values": [
           3
@@ -1969,7 +1925,7 @@
         "verified": {
           "wiki": "Melbourne University Cricket Club",
           "date": "2026-12-07",
-          "key": "1ocm1h1"
+          "key": "1nhs2pn"
         },
         "views": 297,
         "tier": "six"
@@ -2939,68 +2895,50 @@
       },
       {
         "name": "Los Angeles Knight Riders",
-        "aliases": [
-          "LA Knight Riders",
-          "Los Angeles"
-        ],
         "verified": {
           "wiki": "Los Angeles Knight Riders",
           "date": "2026-12-07",
-          "key": "1draryx"
+          "key": "6bab07"
         },
         "mentions": 28,
         "tier": "single"
       },
       {
         "name": "MI New York",
-        "aliases": [
-          "New York"
-        ],
         "verified": {
           "wiki": "MI New York",
           "date": "2026-12-07",
-          "key": "1yacvo2"
+          "key": "1w33b7l"
         },
         "mentions": 29,
         "tier": "single"
       },
       {
         "name": "San Francisco Unicorns",
-        "aliases": [
-          "San Francisco",
-          "Unicorns"
-        ],
         "verified": {
           "wiki": "San Francisco Unicorns",
           "date": "2026-12-07",
-          "key": "9c40ks"
+          "key": "1t6kdxb"
         },
         "mentions": 28,
         "tier": "single"
       },
       {
         "name": "Seattle Orcas",
-        "aliases": [
-          "Seattle",
-          "Orcas"
-        ],
         "verified": {
           "wiki": "Seattle Orcas",
           "date": "2026-12-07",
-          "key": "33roqi"
+          "key": "rp20ha"
         },
         "mentions": 25,
         "tier": "two"
       },
       {
         "name": "Texas Super Kings",
-        "aliases": [
-          "Texas"
-        ],
         "verified": {
           "wiki": "Texas Super Kings",
           "date": "2026-12-07",
-          "key": "1d5gi6f"
+          "key": "66n8vi"
         },
         "mentions": 15,
         "tier": "two"
@@ -3051,6 +2989,7 @@
       "conditions": 1
     },
     "delivery": "Bouncer",
+    "ownSpellings": true,
     "answers": [
       {
         "name": "New South Wales Blues",

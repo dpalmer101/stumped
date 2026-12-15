@@ -47,7 +47,7 @@ converted with `npm run content:import -- <file>`. A question:
   "rating": { "recency": 1, "breadth": 2, "conditions": 0 }, // see Difficulty rating below
   "delivery": "Googly", // see Deliveries below
   "answers": [
-    { "name": "Michael Vaughan", "aliases": ["Mike Vaughan"], "values": [51] },
+    { "name": "Michael Vaughan", "values": [51] },
     { "name": "Mark Butcher", "wiki": "Mark Butcher", "values": [1] }
   ]
 }
@@ -266,7 +266,33 @@ The matcher handles some of this automatically:
 
 A generated form is accepted only if no other answer in the question produces the same form.
 
-Add the rest to each answer by hand:
+Add the rest by hand, once for the whole bank, in `src/data/spellings.json`. It's keyed by the
+answer's Wikipedia article (`verified.wiki`), so "Punter" counts in every question Ricky Ponting
+answers, including ones written later:
+
+```json
+"Ricky Ponting": { "aliases": ["Punter", "Ricky Thomas Ponting"], "misspellings": ["Rikki Ponting"] }
+```
+
+The article's title counts as a name too, unless it has a bracketed part ("The Oval (Llandudno)"). If a question calls the answer something else
+("Delhi Daredevils", article "Delhi Capitals"), that name must be in the entry's `aliases`.
+Otherwise the entry isn't used, as the answer may only have been found on that article (a team
+verified on its league's page).
+
+A shared form is left out of a question where it could mean another answer or a decoy written on
+the question ("AB" with
+both Border and de Villiers, "Marsh" with both brothers). Don't share a name that means something
+better known elsewhere ("Wanderers" for the Old Wanderers), or a place with several answers. A person's
+surname is never shared: player questions accept it when it's safe, and `other` questions (coaches,
+umpires) list it on the answer. Nor is a nickname for only the men's or women's side on an article
+about the country ("Black Caps" goes under "New Zealand national cricket team").
+
+Put `aliases` and `misspellings` on the answer in the question file only when they suit that
+question alone: "Wales" for England, a place name given to one of two teams there, or an answer with
+no article of its own. These always count, even where the shared file would leave them out. A
+question that asks for a name itself ("a former name of…") sets `"ownSpellings": true`, which keeps
+the shared ones out, so "Mumbai" isn't taken for "Bombay". The bank tests fail if a question repeats something the shared file already gives it, or if no answer uses
+an entry (after Wikipedia renames an article, say).
 
 - `aliases`: other correct names that should score the same as the full name:
   - **Nicknames** that fans use as a stand-in: players ("Freddie" Flintoff, "Punter", "Warney",
@@ -286,8 +312,9 @@ Add the rest to each answer by hand:
   to refuse rather than take as a typo (see Matching).
 
 Run `npm run content:spellings -- <id>` to see every accepted form per answer. Answers marked
-"name only" need a look. Aliases and misspellings may not collide with another answer; the bank
-tests check this.
+"name only" need a look. An answer whose article
+has a shared entry under another name is pointed out. Aliases and misspellings may not collide with
+another answer; the bank tests check this.
 
 ## 2. Verify (Wikipedia)
 
@@ -402,8 +429,11 @@ it, and finished days are someone's scorecard.
   the live site's locks), so a changed delivery on a started day isn't caught automatically.
 - **Still allowed:** new aliases and misspellings (more ways to get a right answer), and format
   changes such as file layout or ids. Don't remove an alias or misspelling from a started day:
-  that turns a right answer wrong (not checked automatically).
-- **Decoys aren't locked:** a new name in the bank can add a decoy to a started day (day 17 on),
+  that turns a right answer wrong. `content:check-pushed` (CI) reads every started day from the live
+  site and fails if a name, spelling, surname or short form it accepts would stop counting or
+  score another answer. If a new decoy causes it, add the form to that question's answer. This covers
+  `src/data/spellings.json` too, which changes every day its answers are on.
+- **Decoys aren't locked:** a new name or alias in the bank can add a decoy to a started day (day 17 on),
   which can refuse a typo that counted before. If a new question's answers sit close to a started
   day's answers, check `public/days/<n>.json` after `npm run days` and add misspellings for
   typos the new decoys would refuse.

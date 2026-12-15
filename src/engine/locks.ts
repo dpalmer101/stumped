@@ -1,5 +1,5 @@
 import { hash } from "./hash";
-import { decoyFinder } from "./match";
+import { createMatcher, decoyFinder, generatedForms } from "./match";
 import { dayIndex } from "./puzzle";
 import type { PlayableQuestion, Question, Schedule, Segment } from "./types";
 
@@ -185,6 +185,25 @@ export function lockProblems(
     }
   }
   return [...new Set(problems)];
+}
+
+/** Spellings a live day accepts that its new version wouldn't, or would give to another answer. */
+export function lostSpellings(live: PlayableQuestion[], now: PlayableQuestion[]): string[] {
+  return live.flatMap((was) => {
+    // A question changed on purpose (a relock) is the lock check's business.
+    const q = now.find((n) => n.prompt === was.prompt);
+    if (!q) return [];
+    const match = createMatcher(q);
+    const generated = generatedForms(was);
+    return was.answers.flatMap((a) =>
+      [
+        ...[a.name, ...(a.aliases ?? []), ...(a.misspellings ?? [])],
+        ...[...generated].filter(([, owner]) => owner === a).map(([form]) => form),
+      ]
+        .filter((form) => match(form)?.name !== a.name)
+        .map((form) => `"${form}" no longer counts as ${a.name} (${q.id})`),
+    );
+  });
 }
 
 /**

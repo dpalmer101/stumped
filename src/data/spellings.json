@@ -349,6 +349,9 @@
   "Aamer Sohail": {
     "aliases": ["Amir Sohail", "Aamir Sohail"]
   },
+  "Aamir Jamal": {
+    "aliases": ["Aamer Jamal"]
+  },
   "Aaqib Javed": {
     "aliases": ["Aaqib", "aqib javed"]
   },
@@ -701,6 +704,9 @@
   "Asha Sobhana": {
     "aliases": ["Sobhana Asha"]
   },
+  "Ashantha de Mel": {
+    "aliases": ["de Mel"]
+  },
   "Ashleigh Gardner": {
     "aliases": ["Ash Gardner"]
   },
@@ -982,6 +988,9 @@
   "Berri Oval": {
     "aliases": ["Berri"]
   },
+  "Bert Strudwick": {
+    "aliases": ["Herbert Strudwick"]
+  },
   "Bert Sutcliffe Oval": {
     "aliases": ["Lincoln", "Bert Sutcliffe", "Lincoln Green", "Bert Sutcliffe Oval & Lincoln Green"]
   },
@@ -1011,6 +1020,9 @@
   },
   "Billy Griffith": {
     "aliases": ["S. C. Griffith", "Stewart Griffith"]
+  },
+  "Billy Ibadulla": {
+    "aliases": ["Khalid Ibadulla"]
   },
   "Billy Murdoch": {
     "aliases": ["William Murdoch"]
@@ -1433,6 +1445,9 @@
   "Centurion Park": {
     "aliases": ["Centurion", "SuperSport Park"]
   },
+  "Chamani Seneviratne": {
+    "aliases": ["Chamani Seneviratna"]
+  },
   "Chamari Athapaththu": {
     "aliases": [
       "Chamari Atapattu",
@@ -1477,6 +1492,9 @@
   },
   "Charlie Dean": {
     "aliases": ["Charlotte Dean"]
+  },
+  "Charlize van der Westhuizen": {
+    "aliases": ["van der Westhuizen"]
   },
   "Charlotte Edwards": {
     "aliases": ["Lottie Edwards"]
@@ -1601,6 +1619,9 @@
   "Clitheroe Cricket Club": {
     "aliases": ["Clitheroe"]
   },
+  "Clive van Ryneveld": {
+    "aliases": ["van Ryneveld"]
+  },
   "Clontarf Cricket Club": {
     "aliases": ["Clontarf"]
   },
@@ -1627,6 +1648,9 @@
   },
   "Colin Ingleby-Mackenzie": {
     "aliases": ["Ingleby-Mackenzie"]
+  },
+  "Colin de Grandhomme": {
+    "aliases": ["de Grandhomme"]
   },
   "College Ground, Cheltenham": {
     "aliases": ["Cheltenham", "Cheltenham College", "College Ground"]
@@ -1851,7 +1875,8 @@
     "aliases": ["Dandenong", "Waverley"]
   },
   "Dane van Niekerk": {
-    "misspellings": ["Dane van Nierkerk", "Dane van Nikerk"]
+    "misspellings": ["Dane van Nierkerk", "Dane van Nikerk"],
+    "aliases": ["van Niekerk"]
   },
   "Dani Gibson": {
     "aliases": ["Danielle Gibson"]
@@ -2039,6 +2064,9 @@
   "Desmond Haynes": {
     "aliases": ["Des Haynes"]
   },
+  "Devdutt Padikkal": {
+    "misspellings": ["Devdutt Paddikal"]
+  },
   "Devon County Cricket Club": {
     "aliases": ["Devon"]
   },
@@ -2061,7 +2089,7 @@
     "aliases": ["Dhaka Premier League", "DPL"]
   },
   "Dhananjaya de Silva": {
-    "aliases": ["DDS"]
+    "aliases": ["DDS", "de Silva"]
   },
   "Dhanmondi Sports Club cricket team": {
     "aliases": ["Dhanmondi Sports Club", "Sheikh Jamal Dhanmondi Club", "Sheikh Jamal", "Dhanmondi"]
@@ -2145,6 +2173,9 @@
   },
   "Dudley Park, Rangiora": {
     "aliases": ["Dudley Park", "Rangiora"]
+  },
+  "Duleepsinhji": {
+    "aliases": ["K. S. Duleepsinhji"]
   },
   "Durban's Super Giants": {
     "aliases": ["Durban Super Giants", "DSG", "Durban"]
@@ -2280,6 +2311,9 @@
   "Ernest Tyldesley": {
     "aliases": ["Ernie Tyldesley"]
   },
+  "Eshani Kaushalya": {
+    "aliases": ["Eshani Lokusuriyage"]
+  },
   "Essendon Cricket Club": {
     "aliases": ["Essendon"]
   },
@@ -2331,6 +2365,9 @@
   },
   "Falkland Islands national cricket team": {
     "aliases": ["Falkland Islands", "Falklands"]
+  },
+  "Fanie de Villiers": {
+    "aliases": ["de Villiers"]
   },
   "Fargana Hoque": {
     "aliases": ["Fargana Hoque Pinky"],
@@ -2652,6 +2689,9 @@
   },
   "Gus Atkinson": {
     "aliases": ["Augustus Atkinson", "Angus Atkinson"]
+  },
+  "Guy de Alwis": {
+    "aliases": ["de Alwis"]
   },
   "Guyana": {
     "aliases": [
@@ -3142,7 +3182,10 @@
     "aliases": ["Jack Ferris"]
   },
   "J. T. Hearne": {
-    "aliases": ["Jack Hearne", "john thomas hearne"]
+    "aliases": ["Jack Hearne", "john thomas hearne", "Jack T. Hearne"]
+  },
+  "J. W. Hearne": {
+    "aliases": ["Jack W. Hearne"]
   },
   "JB Marks Oval": {
     "aliases": ["Potchefstroom", "Senwes Park", "Sedgars Park", "North West Cricket Stadium"]
@@ -3205,6 +3248,9 @@
   "Jan Brittin": {
     "aliases": ["Janette Brittin"]
   },
+  "Janet Tedstone": {
+    "aliases": ["Janet Aspinall"]
+  },
   "Japan national cricket team": {
     "aliases": ["Japan"]
   },
@@ -3258,6 +3304,9 @@
   },
   "Jersey women's cricket team": {
     "aliases": ["Jersey"]
+  },
+  "Jess Duffin": {
+    "aliases": ["Jess Cameron"]
   },
   "Jess Kerr": {
     "aliases": ["Jessica Kerr"]
@@ -3335,7 +3384,7 @@
     "aliases": ["Joshua Little"]
   },
   "Joshua Da Silva": {
-    "aliases": ["Josh Da Silva"]
+    "aliases": ["Josh Da Silva", "Da Silva"]
   },
   "Junction Oval": {
     "aliases": ["St Kilda Cricket Ground", "Junction", "St Kilda", "CitiPower Centre"]
@@ -3628,6 +3677,9 @@
   "Laudium Oval": {
     "aliases": ["Laudium"]
   },
+  "Laura MacLeod": {
+    "aliases": ["Laura Newton"]
+  },
   "Laura Wolvaardt": {
     "misspellings": ["Laura Woolvardt", "Laura Wolvardt"]
   },
@@ -3675,6 +3727,9 @@
   },
   "Leinster Lightning": {
     "aliases": ["Leinster"]
+  },
+  "Len Baichan": {
+    "aliases": ["Leonard Baichan"]
   },
   "Len Hutton": {
     "aliases": ["Sir Len Hutton", "Leonard Hutton"]
@@ -4037,6 +4092,9 @@
   "Matt Henry (cricketer)": {
     "aliases": ["Matthew Henry"]
   },
+  "Matt Horne": {
+    "aliases": ["Matthew Horne"]
+  },
   "Matt Parkinson (cricketer)": {
     "aliases": ["Matthew Parkinson"]
   },
@@ -4200,7 +4258,8 @@
     "aliases": ["Midlands"]
   },
   "Mignon du Preez": {
-    "misspellings": ["Mignon de Preez"]
+    "misspellings": ["Mignon de Preez"],
+    "aliases": ["du Preez"]
   },
   "Mike Brearley": {
     "aliases": ["Michael Brearley", "John Michael Brearley"]
@@ -4486,6 +4545,9 @@
   "NKP Salve Challenger Trophy": {
     "aliases": ["Challenger Trophy", "Challenger Series", "Salve Challenger Trophy"]
   },
+  "Nadine de Klerk": {
+    "aliases": ["de Klerk"]
+  },
   "Nagaland cricket team": {
     "aliases": ["Nagaland"]
   },
@@ -4618,6 +4680,9 @@
     "aliases": ["Natthakan Chantam"],
     "misspellings": ["Nattakan Chantam"]
   },
+  "Naved-ul-Hasan": {
+    "aliases": ["Rana Naved-ul-Hasan"]
+  },
   "Naveen-ul-Haq": {
     "aliases": ["Naveen"]
   },
@@ -4745,7 +4810,7 @@
     "aliases": ["Nike"]
   },
   "Nilakshi de Silva": {
-    "aliases": ["Nilakshika Silva", "Nilakshi Silva"]
+    "aliases": ["Nilakshika Silva", "Nilakshi Silva", "de Silva"]
   },
   "Niranjan Shah Stadium": {
     "aliases": ["Saurashtra Cricket Association Stadium", "Rajkot", "Khandheri"]
@@ -5002,6 +5067,9 @@
   "Otago cricket team": {
     "aliases": ["Otago Volts", "Otago", "Volts"]
   },
+  "Ottniel Baartman": {
+    "misspellings": ["Ottneil Baartman"]
+  },
   "Outswinger": {
     "aliases": ["outswing", "away swinger", "outducker"]
   },
@@ -5160,6 +5228,9 @@
   "Peter Younghusband": {
     "misspellings": ["Pete Younghusband"]
   },
+  "Peter van der Merwe (cricketer)": {
+    "aliases": ["van der Merwe"]
+  },
   "Phil Edmonds": {
     "aliases": ["philippe edmonds"]
   },
@@ -5265,6 +5336,9 @@
   },
   "Pukekura Park": {
     "aliases": ["New Plymouth", "Pukekura"]
+  },
+  "Punam Raut": {
+    "aliases": ["Poonam Raut"]
   },
   "Pune Warriors India": {
     "aliases": ["Pune Warriors", "Pune", "Sahara Pune Warriors"]
@@ -5411,7 +5485,7 @@
     "misspellings": ["Arshid Khan", "Rashad Khan"]
   },
   "Rassie van der Dussen": {
-    "aliases": ["Rassie"]
+    "aliases": ["Rassie", "van der Dussen"]
   },
   "Ravichandran Ashwin": {
     "aliases": ["R Ashwin", "Ravi Ashwin"],
@@ -5460,7 +5534,7 @@
     "aliases": ["IPCL Ground", "Vadodara", "Baroda", "IPCL Sports Complex Ground"]
   },
   "Renuka Singh (cricketer)": {
-    "aliases": ["Renuka Thakur", "Renuka Singh Thakur"]
+    "aliases": ["Renuka Singh Thakur", "Renuka Thakur"]
   },
   "Republic of Ireland": {
     "aliases": ["Ireland"]
@@ -5512,6 +5586,9 @@
   },
   "Riverway Stadium": {
     "aliases": ["Tony Ireland Stadium", "Townsville"]
+  },
+  "Rob Key": {
+    "aliases": ["Robert Key"]
   },
   "Rob Walter": {
     "misspellings": ["Walters"]
@@ -5695,6 +5772,9 @@
       "St Vincent",
       "Saint Vincent"
     ]
+  },
+  "Sajeewa de Silva": {
+    "aliases": ["de Silva"]
   },
   "Saleem Badar": {
     "misspellings": ["Saleem Bafar", "Saleem Jadar"]
@@ -6131,6 +6211,9 @@
   "Sol Budinger": {
     "aliases": ["Solomon Budinger"]
   },
+  "Somachandra de Silva": {
+    "aliases": ["de Silva"]
+  },
   "Somerset County Cricket Club": {
     "aliases": ["Somerset", "Somerset Sabres", "Sabres"]
   },
@@ -6406,6 +6489,9 @@
   "Steven Patterson": {
     "aliases": ["Steve Patterson"]
   },
+  "Stiaan van Zyl": {
+    "aliases": ["van Zyl"]
+  },
   "Stockport Cricket Club": {
     "aliases": ["Stockport"]
   },
@@ -6524,6 +6610,9 @@
   "Sutherland District Cricket Club": {
     "aliases": ["Sutherland"]
   },
+  "Suwini de Alwis": {
+    "aliases": ["de Alwis"]
+  },
   "Suzie Bates": {
     "misspellings": ["Suzy Bates"]
   },
@@ -6578,8 +6667,14 @@
   "Sydney University Cricket Club": {
     "aliases": ["Sydney University", "Sydney Uni"]
   },
+  "Syed Abid Ali": {
+    "aliases": ["Abid Ali"]
+  },
   "Syed Kirmani": {
     "misspellings": ["Sayed Kirmani"]
+  },
+  "Syed Mushtaq Ali": {
+    "aliases": ["Mushtaq Ali"]
   },
   "Syed Mushtaq Ali Trophy": {
     "aliases": ["Mushtaq Ali Trophy", "SMAT", "Mushtaq Ali", "Inter State T20 Championship"]
@@ -6710,6 +6805,9 @@
   "The Tote": {
     "aliases": ["totesport", "totesport League"]
   },
+  "Theunis de Bruyn": {
+    "aliases": ["de Bruyn"]
+  },
   "Three Ws Oval": {
     "aliases": ["3Ws Oval", "Three Ws", "3Ws"]
   },
@@ -6760,6 +6858,9 @@
   },
   "Tonbridge": {
     "aliases": ["Angel Ground"]
+  },
+  "Tony de Zorzi": {
+    "aliases": ["de Zorzi"]
   },
   "Top End T20 Series": {
     "aliases": ["Top End T20"]
@@ -7388,6 +7489,9 @@
   },
   "Yashasvi Jaiswal": {
     "misspellings": ["Yashasvi Jaiswall", "Yashasvi Jayswal", "Yashashvi Jaiswal"]
+  },
+  "Yashoda Mendis": {
+    "aliases": ["Yasoda Mendis"]
   },
   "Ynysangharad Park": {
     "aliases": ["Pontypridd", "Ynysangharad"]

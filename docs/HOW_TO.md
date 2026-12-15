@@ -52,7 +52,7 @@ Open http://localhost:5173/stumped/. Useful URL parameters (local only unless no
    Trim `content-drafts/<id>.json`, then write the prompt, `category`, `tags`, `sources`, the
    difficulty `rating` and any `metrics`. Move it into a file in `src/data/questions/`.
    Follow the rules in [CONTENT.md, Write](CONTENT.md#1-write): a closed set of 20–60 answers
-   (16 will do for county questions, 14 for a squad with `"squad": true`, and easy ones can go to about 110), bounded in time, all on
+   (16 will do for county questions, 14 for a squad with `"squad": true`, and easy ones can go to about 110, a country's career milestones higher), bounded in time, all on
    Wikipedia.
    For a stats question (players reaching a figure in a competition or year), use Cricsheet
    instead: write a `cricsheet` query and run `npm run content:cricsheet -- <id>`

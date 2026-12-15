@@ -352,3 +352,4 @@ the anonymous counts in §1.
 - 2026-12-14: Country and team questions from Cricsheet include Afghanistan, or a team that only qualifies through a match against it, where it really qualifies. Cricsheet has no Afghanistan matches, so those answers are added by hand with their figure and a source.
 - 2026-12-15: The **Free Hit** (§3b): a bonus number question on Sundays, scored by closeness (5/10/20/40/80% for 12/6/4/2/1) and kept out of the innings total. Its flight can last about 5 s, longer than other animations, so a tap, Enter, Space or Escape skips it.
 - 2026-12-15: The Free Hit bank starts with 52 questions, a year of Sundays, all career figures of retired players, read from their Wikipedia infoboxes.
+- 2026-12-15: Questions on career milestones for a country ("10 Test matches for England") can have as many answers as there are players who qualify, over 300 for some. They cover men and women unless the prompt says otherwise.

@@ -1,0 +1,8305 @@
+[
+  {
+    "id": "sl-t20i-250-runs-before-dec-2026",
+    "prompt": "Name a player who scored 250 runs in T20 Internationals for Sri Lanka before December 2026",
+    "category": "Sri Lanka T20I runs",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "women",
+      "t20",
+      "international",
+      "sri-lanka"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_Twenty20_International_cricketers",
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_women_Twenty20_International_cricketers"
+    ],
+    "metrics": [
+      {
+        "label": "Runs",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Inswinger",
+    "answers": [
+      {
+        "name": "Ama Kanchana",
+        "values": [
+          274
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Ama Kanchana",
+          "date": "2026-12-15",
+          "key": "1dfohg9"
+        },
+        "views": 677
+      },
+      {
+        "name": "Angelo Mathews",
+        "values": [
+          1416
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Angelo Mathews",
+          "date": "2026-12-15",
+          "key": "ye397y"
+        },
+        "views": 47939
+      },
+      {
+        "name": "Anushka Sanjeewani",
+        "values": [
+          764
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Anushka Sanjeewani",
+          "date": "2026-12-15",
+          "key": "1tlwjvb"
+        },
+        "views": 2235
+      },
+      {
+        "name": "Avishka Fernando",
+        "values": [
+          376
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Avishka Fernando",
+          "date": "2026-12-15",
+          "key": "14tb6uw"
+        },
+        "views": 12714,
+        "aliases": [
+          "Fernando"
+        ]
+      },
+      {
+        "name": "Bhanuka Rajapaksa",
+        "values": [
+          744
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Bhanuka Rajapaksa",
+          "date": "2026-12-15",
+          "key": "1acjtv3"
+        },
+        "views": 12708
+      },
+      {
+        "name": "Chamara Kapugedera",
+        "values": [
+          703
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Chamara Kapugedera",
+          "date": "2026-12-15",
+          "key": "w9g181"
+        },
+        "views": 6386
+      },
+      {
+        "name": "Chamari Athapaththu",
+        "values": [
+          4311
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Chamari Athapaththu",
+          "date": "2026-12-15",
+          "key": "116ju26"
+        },
+        "views": 64429
+      },
+      {
+        "name": "Chamika Karunaratne",
+        "values": [
+          308
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Chamika Karunaratne",
+          "date": "2026-12-15",
+          "key": "3l0wit"
+        },
+        "views": 12668
+      },
+      {
+        "name": "Charith Asalanka",
+        "values": [
+          1462
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Charith Asalanka",
+          "date": "2026-12-15",
+          "key": "1kztsr0"
+        },
+        "views": 27035
+      },
+      {
+        "name": "Danushka Gunathilaka",
+        "values": [
+          741
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Danushka Gunathilaka",
+          "date": "2026-12-15",
+          "key": "1l8k29t"
+        },
+        "views": 11658
+      },
+      {
+        "name": "Dasun Shanaka",
+        "values": [
+          2046
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Dasun Shanaka",
+          "date": "2026-12-15",
+          "key": "1x0t5mr"
+        },
+        "views": 90336
+      },
+      {
+        "name": "Deepika Rasangika",
+        "values": [
+          314
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Deepika Rasangika",
+          "date": "2026-12-15",
+          "key": "1aiyq6z"
+        },
+        "views": 1572
+      },
+      {
+        "name": "Dhananjaya de Silva",
+        "values": [
+          890
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Dhananjaya de Silva",
+          "date": "2026-12-15",
+          "key": "eclou8"
+        },
+        "views": 44263
+      },
+      {
+        "name": "Dilani Manodara",
+        "values": [
+          752
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Dilani Manodara",
+          "date": "2026-12-15",
+          "key": "fpn0h3"
+        },
+        "views": 356
+      },
+      {
+        "name": "Dinesh Chandimal",
+        "values": [
+          1066
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Dinesh Chandimal",
+          "date": "2026-12-15",
+          "key": "1s10ojh"
+        },
+        "views": 52899
+      },
+      {
+        "name": "Eshani Kaushalya",
+        "values": [
+          780
+        ],
+        "tier": "four",
+        "wiki": "Eshani Kaushalya",
+        "verified": {
+          "wiki": "Eshani Kaushalya",
+          "date": "2026-12-15",
+          "key": "1vwh7js"
+        },
+        "views": 519
+      },
+      {
+        "name": "Harshitha Samarawickrama",
+        "values": [
+          2042
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Harshitha Samarawickrama",
+          "date": "2026-12-15",
+          "key": "12ihe5b"
+        },
+        "views": 8462
+      },
+      {
+        "name": "Hasini Perera",
+        "values": [
+          1234
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Hasini Perera",
+          "date": "2026-12-15",
+          "key": "xkyxpi"
+        },
+        "views": 4895
+      },
+      {
+        "name": "Imesha Dulani",
+        "values": [
+          674
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Imesha Dulani",
+          "date": "2026-12-15",
+          "key": "oadral"
+        },
+        "views": 8082
+      },
+      {
+        "name": "Inoka Galagedara",
+        "values": [
+          309
+        ],
+        "tier": "ootg",
+        "verified": {
+          "wiki": "Inoka Galagedara",
+          "date": "2026-12-15",
+          "key": "mah42i"
+        },
+        "views": 192
+      },
+      {
+        "name": "Isuru Udana",
+        "values": [
+          256
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Isuru Udana",
+          "date": "2026-12-15",
+          "key": "p01myk"
+        },
+        "views": 6848
+      },
+      {
+        "name": "Kamil Mishara",
+        "values": [
+          584
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Kamil Mishara",
+          "date": "2026-12-15",
+          "key": "18mqq34"
+        },
+        "views": 31567
+      },
+      {
+        "name": "Kamindu Mendis",
+        "values": [
+          810
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kamindu Mendis",
+          "date": "2026-12-15",
+          "key": "1a11qva"
+        },
+        "views": 76919
+      },
+      {
+        "name": "Kavisha Dilhari",
+        "values": [
+          889
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Kavisha Dilhari",
+          "date": "2026-12-15",
+          "key": "1jzjv6p"
+        },
+        "views": 4394
+      },
+      {
+        "name": "Kumar Sangakkara",
+        "values": [
+          1382
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kumar Sangakkara",
+          "date": "2026-12-15",
+          "key": "cajw5p"
+        },
+        "views": 238897
+      },
+      {
+        "name": "Kusal Mendis",
+        "values": [
+          2791
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kusal Mendis",
+          "date": "2026-12-15",
+          "key": "14vkkyn"
+        },
+        "views": 80323
+      },
+      {
+        "name": "Kusal Perera",
+        "values": [
+          2312
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kusal Perera",
+          "date": "2026-12-15",
+          "key": "196aqgg"
+        },
+        "views": 26852
+      },
+      {
+        "name": "Lahiru Thirimanne",
+        "values": [
+          291
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Lahiru Thirimanne",
+          "date": "2026-12-15",
+          "key": "kjbqqj"
+        },
+        "views": 9262
+      },
+      {
+        "name": "Mahela Jayawardene",
+        "values": [
+          1493
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Mahela Jayawardene",
+          "date": "2026-12-15",
+          "key": "xewyl4"
+        },
+        "views": 110336
+      },
+      {
+        "name": "Milinda Siriwardana",
+        "values": [
+          275
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Milinda Siriwardana",
+          "date": "2026-12-15",
+          "key": "1cdkrfq"
+        },
+        "views": 1469
+      },
+      {
+        "name": "Nilakshi de Silva",
+        "values": [
+          1508
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Nilakshi de Silva",
+          "date": "2026-12-15",
+          "key": "zqmhrw"
+        },
+        "views": 6044
+      },
+      {
+        "name": "Niroshan Dickwella",
+        "values": [
+          480
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Niroshan Dickwella",
+          "date": "2026-12-15",
+          "key": "scyzkx"
+        },
+        "views": 28198
+      },
+      {
+        "name": "Oshadi Ranasinghe",
+        "values": [
+          404
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Oshadi Ranasinghe",
+          "date": "2026-12-15",
+          "key": "1nxy281"
+        },
+        "views": 598
+      },
+      {
+        "name": "Pathum Nissanka",
+        "values": [
+          2648
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Pathum Nissanka",
+          "date": "2026-12-15",
+          "key": "1vbn7wo"
+        },
+        "views": 132566
+      },
+      {
+        "name": "Pavan Rathnayake",
+        "values": [
+          271
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Pavan Rathnayake",
+          "date": "2026-12-15",
+          "key": "xinsyh"
+        },
+        "views": 54750
+      },
+      {
+        "name": "Prasadani Weerakkody",
+        "values": [
+          303
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Prasadani Weerakkody",
+          "date": "2026-12-15",
+          "key": "n8gpjs"
+        },
+        "views": 394
+      },
+      {
+        "name": "Sadeera Samarawickrama",
+        "values": [
+          310
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Sadeera Samarawickrama",
+          "date": "2026-12-15",
+          "key": "12830eg"
+        },
+        "views": 6046
+      },
+      {
+        "name": "Sanath Jayasuriya",
+        "values": [
+          629
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Sanath Jayasuriya",
+          "date": "2026-12-15",
+          "key": "v49t78"
+        },
+        "views": 170095
+      },
+      {
+        "name": "Shashikala Siriwardene",
+        "values": [
+          1097
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Shashikala Siriwardene",
+          "date": "2026-12-15",
+          "key": "1ihtrxv"
+        },
+        "views": 2055
+      },
+      {
+        "name": "Thisara Perera",
+        "values": [
+          1047
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Thisara Perera",
+          "date": "2026-12-15",
+          "key": "1oawx0e"
+        },
+        "views": 21662
+      },
+      {
+        "name": "Tillakaratne Dilshan",
+        "values": [
+          1884
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Tillakaratne Dilshan",
+          "date": "2026-12-15",
+          "key": "1i6o9v2"
+        },
+        "views": 87103
+      },
+      {
+        "name": "Upul Tharanga",
+        "values": [
+          407
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Upul Tharanga",
+          "date": "2026-12-15",
+          "key": "qzer93"
+        },
+        "views": 22930
+      },
+      {
+        "name": "Vishmi Gunaratne",
+        "values": [
+          1216
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Vishmi Gunaratne",
+          "date": "2026-12-15",
+          "key": "7y23ny"
+        },
+        "views": 5806
+      },
+      {
+        "name": "Wanindu Hasaranga",
+        "values": [
+          831
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Wanindu Hasaranga",
+          "date": "2026-12-15",
+          "key": "1bu5yhx"
+        },
+        "views": 42478
+      },
+      {
+        "name": "Yashoda Mendis",
+        "values": [
+          627
+        ],
+        "tier": "six",
+        "wiki": "Yashoda Mendis",
+        "verified": {
+          "wiki": "Yashoda Mendis",
+          "date": "2026-12-15",
+          "key": "zl2bxc"
+        },
+        "views": 269
+      }
+    ],
+    "decoys": [
+      "Gamini Perera"
+    ]
+  },
+  {
+    "id": "sl-t20i-10-wickets-before-dec-2026",
+    "prompt": "Name a player who took 10 wickets in T20 Internationals for Sri Lanka before December 2026",
+    "category": "Sri Lanka T20I wickets",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "women",
+      "t20",
+      "international",
+      "sri-lanka"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_Twenty20_International_cricketers",
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_women_Twenty20_International_cricketers"
+    ],
+    "metrics": [
+      {
+        "label": "Wickets",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Inswinger",
+    "answers": [
+      {
+        "name": "Achini Kulasuriya",
+        "values": [
+          19
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Achini Kulasuriya",
+          "date": "2026-12-15",
+          "key": "ai9y8d"
+        },
+        "views": 545
+      },
+      {
+        "name": "Ajantha Mendis",
+        "values": [
+          66
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Ajantha Mendis",
+          "date": "2026-12-15",
+          "key": "6xlc5i"
+        },
+        "views": 50460
+      },
+      {
+        "name": "Akila Dananjaya",
+        "values": [
+          30
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Akila Dananjaya",
+          "date": "2026-12-15",
+          "key": "15q4i8c"
+        },
+        "views": 6940
+      },
+      {
+        "name": "Ama Kanchana",
+        "values": [
+          16
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Ama Kanchana",
+          "date": "2026-12-15",
+          "key": "1dfohg9"
+        },
+        "views": 677
+      },
+      {
+        "name": "Angelo Mathews",
+        "values": [
+          45
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Angelo Mathews",
+          "date": "2026-12-15",
+          "key": "ye397y"
+        },
+        "views": 47939
+      },
+      {
+        "name": "Binura Fernando",
+        "values": [
+          24
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Binura Fernando",
+          "date": "2026-12-15",
+          "key": "1qr36fn"
+        },
+        "views": 6972
+      },
+      {
+        "name": "Chamani Seneviratne",
+        "values": [
+          28
+        ],
+        "tier": "four",
+        "wiki": "Chamani Seneviratne",
+        "verified": {
+          "wiki": "Chamani Seneviratne",
+          "date": "2026-12-15",
+          "key": "k9us56"
+        },
+        "views": 631
+      },
+      {
+        "name": "Chamari Athapaththu",
+        "values": [
+          92
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Chamari Athapaththu",
+          "date": "2026-12-15",
+          "key": "116ju26"
+        },
+        "views": 64429
+      },
+      {
+        "name": "Chamika Karunaratne",
+        "values": [
+          24
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Chamika Karunaratne",
+          "date": "2026-12-15",
+          "key": "3l0wit"
+        },
+        "views": 12668
+      },
+      {
+        "name": "Chamudi Praboda",
+        "values": [
+          10
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "List of Sri Lanka women Twenty20 International cricketers",
+          "date": "2026-12-15",
+          "key": "1d7b4it"
+        },
+        "override": {
+          "tier": "six",
+          "reason": "No Wikipedia article, so the list page's views would stand in for the player's; a recent debutant few fans would name"
+        },
+        "views": 619
+      },
+      {
+        "name": "Chandima Gunaratne",
+        "values": [
+          11
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Chandima Gunaratne",
+          "date": "2026-12-15",
+          "key": "amlp03"
+        },
+        "views": 295
+      },
+      {
+        "name": "Dasun Shanaka",
+        "values": [
+          46
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Dasun Shanaka",
+          "date": "2026-12-15",
+          "key": "1x0t5mr"
+        },
+        "views": 90336
+      },
+      {
+        "name": "Dhananjaya de Silva",
+        "values": [
+          17
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Dhananjaya de Silva",
+          "date": "2026-12-15",
+          "key": "eclou8"
+        },
+        "views": 44263
+      },
+      {
+        "name": "Dilhara Fernando",
+        "values": [
+          18
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Dilhara Fernando",
+          "date": "2026-12-15",
+          "key": "1idacs1"
+        },
+        "views": 9463
+      },
+      {
+        "name": "Dilshan Madushanka",
+        "values": [
+          20
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Dilshan Madushanka",
+          "date": "2026-12-15",
+          "key": "140jjkp"
+        },
+        "views": 27297
+      },
+      {
+        "name": "Dunith Wellalage",
+        "values": [
+          20
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Dunith Wellalage",
+          "date": "2026-12-15",
+          "key": "m9iuid"
+        },
+        "views": 31435
+      },
+      {
+        "name": "Dushan Hemantha",
+        "values": [
+          11
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Dushan Hemantha",
+          "date": "2026-12-15",
+          "key": "5588bi"
+        },
+        "views": 13408
+      },
+      {
+        "name": "Dushmantha Chameera",
+        "values": [
+          99
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Dushmantha Chameera",
+          "date": "2026-12-15",
+          "key": "1t4jhqk"
+        },
+        "views": 23658
+      },
+      {
+        "name": "Eshan Malinga",
+        "values": [
+          16
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Eshan Malinga",
+          "date": "2026-12-15",
+          "key": "u96gf9"
+        },
+        "views": 202010
+      },
+      {
+        "name": "Eshani Kaushalya",
+        "values": [
+          36
+        ],
+        "tier": "four",
+        "wiki": "Eshani Kaushalya",
+        "verified": {
+          "wiki": "Eshani Kaushalya",
+          "date": "2026-12-15",
+          "key": "1vwh7js"
+        },
+        "views": 519
+      },
+      {
+        "name": "Inoka Ranaweera",
+        "values": [
+          97
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Inoka Ranaweera",
+          "date": "2026-12-15",
+          "key": "btcl6l"
+        },
+        "views": 2141
+      },
+      {
+        "name": "Inoshi Priyadharshani",
+        "values": [
+          40
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Inoshi Priyadharshani",
+          "date": "2026-12-15",
+          "key": "1hyst2q"
+        },
+        "views": 437
+      },
+      {
+        "name": "Isuru Udana",
+        "values": [
+          27
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Isuru Udana",
+          "date": "2026-12-15",
+          "key": "p01myk"
+        },
+        "views": 6848
+      },
+      {
+        "name": "Jeevan Mendis",
+        "values": [
+          12
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Jeevan Mendis",
+          "date": "2026-12-15",
+          "key": "124vwp8"
+        },
+        "views": 3624
+      },
+      {
+        "name": "Kasun Rajitha",
+        "values": [
+          17
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Kasun Rajitha",
+          "date": "2026-12-15",
+          "key": "e7amx6"
+        },
+        "views": 4358
+      },
+      {
+        "name": "Kavisha Dilhari",
+        "values": [
+          96
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kavisha Dilhari",
+          "date": "2026-12-15",
+          "key": "1jzjv6p"
+        },
+        "views": 4394
+      },
+      {
+        "name": "Kawya Kavindi",
+        "values": [
+          15
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Kawya Kavindi",
+          "date": "2026-12-15",
+          "key": "1fz77uu"
+        },
+        "views": 2006
+      },
+      {
+        "name": "Lahiru Kumara",
+        "values": [
+          33
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Lahiru Kumara",
+          "date": "2026-12-15",
+          "key": "wmpfkj"
+        },
+        "views": 14874
+      },
+      {
+        "name": "Lakshan Sandakan",
+        "values": [
+          23
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Lakshan Sandakan",
+          "date": "2026-12-15",
+          "key": "18qkera"
+        },
+        "views": 2905
+      },
+      {
+        "name": "Lasith Malinga",
+        "values": [
+          107
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Lasith Malinga",
+          "date": "2026-12-15",
+          "key": "15pxckl"
+        },
+        "views": 159720
+      },
+      {
+        "name": "Maduri Samuddika",
+        "values": [
+          17
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Maduri Samuddika",
+          "date": "2026-12-15",
+          "key": "11hviku"
+        },
+        "views": 210
+      },
+      {
+        "name": "Maheesh Theekshana",
+        "values": [
+          84
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Maheesh Theekshana",
+          "date": "2026-12-15",
+          "key": "1qpv62k"
+        },
+        "views": 26840
+      },
+      {
+        "name": "Malki Madara",
+        "values": [
+          13
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Malki Madara",
+          "date": "2026-12-15",
+          "key": "1su6aip"
+        },
+        "views": 1143
+      },
+      {
+        "name": "Matheesha Pathirana",
+        "values": [
+          38
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Matheesha Pathirana",
+          "date": "2026-12-15",
+          "key": "16vzhnb"
+        },
+        "views": 63557
+      },
+      {
+        "name": "Mithali Ayodhya",
+        "values": [
+          13
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "List of Sri Lanka women Twenty20 International cricketers",
+          "date": "2026-12-15",
+          "key": "10ojnh8"
+        },
+        "override": {
+          "tier": "six",
+          "reason": "No Wikipedia article, so the list page's views would stand in for the player's; a recent debutant few fans would name"
+        },
+        "views": 619
+      },
+      {
+        "name": "Muttiah Muralitharan",
+        "values": [
+          13
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Muttiah Muralitharan",
+          "date": "2026-12-15",
+          "key": "1hdqo5n"
+        },
+        "views": 241573
+      },
+      {
+        "name": "Nilakshi de Silva",
+        "values": [
+          17
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Nilakshi de Silva",
+          "date": "2026-12-15",
+          "key": "zqmhrw"
+        },
+        "views": 6044
+      },
+      {
+        "name": "Nimasha Meepage",
+        "values": [
+          15
+        ],
+        "tier": "six",
+        "wiki": "Nimasha Meepage",
+        "verified": {
+          "wiki": "List of Sri Lanka women Twenty20 International cricketers",
+          "date": "2026-12-15",
+          "key": "1wg0nyi"
+        },
+        "override": {
+          "tier": "six",
+          "reason": "No Wikipedia article, so the list page's views would stand in for the player's; a recent debutant few fans would name"
+        },
+        "views": 619
+      },
+      {
+        "name": "Nuwan Kulasekara",
+        "values": [
+          66
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Nuwan Kulasekara",
+          "date": "2026-12-15",
+          "key": "1cgviea"
+        },
+        "views": 21439
+      },
+      {
+        "name": "Nuwan Pradeep",
+        "values": [
+          15
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Nuwan Pradeep",
+          "date": "2026-12-15",
+          "key": "nq2vd5"
+        },
+        "views": 3358
+      },
+      {
+        "name": "Nuwan Thushara",
+        "values": [
+          36
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Nuwan Thushara",
+          "date": "2026-12-15",
+          "key": "1bq60yy"
+        },
+        "views": 12054
+      },
+      {
+        "name": "Oshadi Ranasinghe",
+        "values": [
+          58
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Oshadi Ranasinghe",
+          "date": "2026-12-15",
+          "key": "1nxy281"
+        },
+        "views": 598
+      },
+      {
+        "name": "Pramod Madushan",
+        "values": [
+          12
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Pramod Madushan",
+          "date": "2026-12-15",
+          "key": "bs831b"
+        },
+        "views": 4221
+      },
+      {
+        "name": "Rangana Herath",
+        "values": [
+          18
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Rangana Herath",
+          "date": "2026-12-15",
+          "key": "14mge0l"
+        },
+        "views": 33688
+      },
+      {
+        "name": "Sachithra Senanayake",
+        "values": [
+          25
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Sachithra Senanayake",
+          "date": "2026-12-15",
+          "key": "jzk2p0"
+        },
+        "views": 3697
+      },
+      {
+        "name": "Sanath Jayasuriya",
+        "values": [
+          19
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Sanath Jayasuriya",
+          "date": "2026-12-15",
+          "key": "v49t78"
+        },
+        "views": 170095
+      },
+      {
+        "name": "Sathya Sandeepani",
+        "values": [
+          17
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Sathya Sandeepani",
+          "date": "2026-12-15",
+          "key": "1fi71v3"
+        },
+        "views": 650
+      },
+      {
+        "name": "Seekkuge Prasanna",
+        "values": [
+          10
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Seekkuge Prasanna",
+          "date": "2026-12-15",
+          "key": "25mxnb"
+        },
+        "views": 2065
+      },
+      {
+        "name": "Shashikala Siriwardene",
+        "values": [
+          77
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Shashikala Siriwardene",
+          "date": "2026-12-15",
+          "key": "1ihtrxv"
+        },
+        "views": 2055
+      },
+      {
+        "name": "Sripali Weerakkody",
+        "values": [
+          31
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Sripali Weerakkody",
+          "date": "2026-12-15",
+          "key": "1o0yt2t"
+        },
+        "views": 601
+      },
+      {
+        "name": "Sugandika Kumari",
+        "values": [
+          92
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Sugandika Kumari",
+          "date": "2026-12-15",
+          "key": "1p1i0fn"
+        },
+        "views": 3355
+      },
+      {
+        "name": "Suwini de Alwis",
+        "values": [
+          10
+        ],
+        "tier": "ootg",
+        "verified": {
+          "wiki": "Suwini de Alwis",
+          "date": "2026-12-15",
+          "key": "a0wilx"
+        },
+        "views": 277
+      },
+      {
+        "name": "Thisara Perera",
+        "values": [
+          45
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Thisara Perera",
+          "date": "2026-12-15",
+          "key": "1oawx0e"
+        },
+        "views": 21662
+      },
+      {
+        "name": "Udeshika Prabodhani",
+        "values": [
+          84
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Udeshika Prabodhani",
+          "date": "2026-12-15",
+          "key": "jczp81"
+        },
+        "views": 1142
+      },
+      {
+        "name": "Wanindu Hasaranga",
+        "values": [
+          161
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Wanindu Hasaranga",
+          "date": "2026-12-15",
+          "key": "1bu5yhx"
+        },
+        "views": 42478
+      }
+    ],
+    "decoys": [
+      "Lahiru Udara"
+    ]
+  },
+  {
+    "id": "sl-t20i-20-matches-before-dec-2026",
+    "prompt": "Name a player who played 20 T20 Internationals for Sri Lanka before December 2026",
+    "category": "Sri Lanka T20I caps",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "women",
+      "t20",
+      "international",
+      "sri-lanka"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_Twenty20_International_cricketers",
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_women_Twenty20_International_cricketers"
+    ],
+    "metrics": [
+      {
+        "label": "Matches",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Outswinger",
+    "answers": [
+      {
+        "name": "Achini Kulasuriya",
+        "values": [
+          40
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Achini Kulasuriya",
+          "date": "2026-12-15",
+          "key": "ai9y8d"
+        },
+        "views": 545
+      },
+      {
+        "name": "Ajantha Mendis",
+        "values": [
+          39
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Ajantha Mendis",
+          "date": "2026-12-15",
+          "key": "6xlc5i"
+        },
+        "views": 50460
+      },
+      {
+        "name": "Akila Dananjaya",
+        "values": [
+          33
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Akila Dananjaya",
+          "date": "2026-12-15",
+          "key": "15q4i8c"
+        },
+        "views": 6940
+      },
+      {
+        "name": "Ama Kanchana",
+        "values": [
+          52
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Ama Kanchana",
+          "date": "2026-12-15",
+          "key": "1dfohg9"
+        },
+        "views": 677
+      },
+      {
+        "name": "Angelo Mathews",
+        "values": [
+          90
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Angelo Mathews",
+          "date": "2026-12-15",
+          "key": "ye397y"
+        },
+        "views": 47939
+      },
+      {
+        "name": "Anushka Sanjeewani",
+        "values": [
+          86
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Anushka Sanjeewani",
+          "date": "2026-12-15",
+          "key": "1tlwjvb"
+        },
+        "views": 2235
+      },
+      {
+        "name": "Avishka Fernando",
+        "values": [
+          39
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Avishka Fernando",
+          "date": "2026-12-15",
+          "key": "1nj6juv"
+        },
+        "views": 12714
+      },
+      {
+        "name": "Bhanuka Rajapaksa",
+        "values": [
+          45
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Bhanuka Rajapaksa",
+          "date": "2026-12-15",
+          "key": "1acjtv3"
+        },
+        "views": 12708
+      },
+      {
+        "name": "Binura Fernando",
+        "values": [
+          26
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Binura Fernando",
+          "date": "2026-12-15",
+          "key": "1qr36fn"
+        },
+        "views": 6972
+      },
+      {
+        "name": "Chamani Seneviratne",
+        "values": [
+          32
+        ],
+        "tier": "six",
+        "wiki": "Chamani Seneviratne",
+        "verified": {
+          "wiki": "Chamani Seneviratne",
+          "date": "2026-12-15",
+          "key": "k9us56"
+        },
+        "views": 631
+      },
+      {
+        "name": "Chamara Kapugedera",
+        "values": [
+          43
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Chamara Kapugedera",
+          "date": "2026-12-15",
+          "key": "w9g181"
+        },
+        "views": 6386
+      },
+      {
+        "name": "Chamari Athapaththu",
+        "values": [
+          173
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Chamari Athapaththu",
+          "date": "2026-12-15",
+          "key": "116ju26"
+        },
+        "views": 64429
+      },
+      {
+        "name": "Chamika Karunaratne",
+        "values": [
+          45
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Chamika Karunaratne",
+          "date": "2026-12-15",
+          "key": "3l0wit"
+        },
+        "views": 12668
+      },
+      {
+        "name": "Charith Asalanka",
+        "values": [
+          74
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Charith Asalanka",
+          "date": "2026-12-15",
+          "key": "1kztsr0"
+        },
+        "views": 27035
+      },
+      {
+        "name": "Danushka Gunathilaka",
+        "values": [
+          46
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Danushka Gunathilaka",
+          "date": "2026-12-15",
+          "key": "1l8k29t"
+        },
+        "views": 11658
+      },
+      {
+        "name": "Dasun Shanaka",
+        "values": [
+          132
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Dasun Shanaka",
+          "date": "2026-12-15",
+          "key": "1x0t5mr"
+        },
+        "views": 90336
+      },
+      {
+        "name": "Deepika Rasangika",
+        "values": [
+          32
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Deepika Rasangika",
+          "date": "2026-12-15",
+          "key": "1aiyq6z"
+        },
+        "views": 1572
+      },
+      {
+        "name": "Dhananjaya de Silva",
+        "values": [
+          48
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Dhananjaya de Silva",
+          "date": "2026-12-15",
+          "key": "eclou8"
+        },
+        "views": 44263
+      },
+      {
+        "name": "Dilani Manodara",
+        "values": [
+          62
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Dilani Manodara",
+          "date": "2026-12-15",
+          "key": "fpn0h3"
+        },
+        "views": 356
+      },
+      {
+        "name": "Dilshan Madushanka",
+        "values": [
+          22
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Dilshan Madushanka",
+          "date": "2026-12-15",
+          "key": "140jjkp"
+        },
+        "views": 27297
+      },
+      {
+        "name": "Dinesh Chandimal",
+        "values": [
+          69
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Dinesh Chandimal",
+          "date": "2026-12-15",
+          "key": "1s10ojh"
+        },
+        "views": 52899
+      },
+      {
+        "name": "Dushmantha Chameera",
+        "values": [
+          81
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Dushmantha Chameera",
+          "date": "2026-12-15",
+          "key": "1t4jhqk"
+        },
+        "views": 23658
+      },
+      {
+        "name": "Eshani Kaushalya",
+        "values": [
+          68
+        ],
+        "tier": "four",
+        "wiki": "Eshani Kaushalya",
+        "verified": {
+          "wiki": "Eshani Kaushalya",
+          "date": "2026-12-15",
+          "key": "1vwh7js"
+        },
+        "views": 519
+      },
+      {
+        "name": "Hansima Karunaratne",
+        "values": [
+          25
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Hansima Karunaratne",
+          "date": "2026-12-15",
+          "key": "16eaiyo"
+        },
+        "views": 1020
+      },
+      {
+        "name": "Harshitha Samarawickrama",
+        "values": [
+          107
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Harshitha Samarawickrama",
+          "date": "2026-12-15",
+          "key": "12ihe5b"
+        },
+        "views": 8462
+      },
+      {
+        "name": "Hasini Perera",
+        "values": [
+          112
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Hasini Perera",
+          "date": "2026-12-15",
+          "key": "xkyxpi"
+        },
+        "views": 4895
+      },
+      {
+        "name": "Imesha Dulani",
+        "values": [
+          35
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Imesha Dulani",
+          "date": "2026-12-15",
+          "key": "oadral"
+        },
+        "views": 8082
+      },
+      {
+        "name": "Inoka Galagedara",
+        "values": [
+          23
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Inoka Galagedara",
+          "date": "2026-12-15",
+          "key": "mah42i"
+        },
+        "views": 192
+      },
+      {
+        "name": "Inoka Ranaweera",
+        "values": [
+          91
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Inoka Ranaweera",
+          "date": "2026-12-15",
+          "key": "btcl6l"
+        },
+        "views": 2141
+      },
+      {
+        "name": "Inoshi Priyadharshani",
+        "values": [
+          40
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Inoshi Priyadharshani",
+          "date": "2026-12-15",
+          "key": "1hyst2q"
+        },
+        "views": 437
+      },
+      {
+        "name": "Isuru Udana",
+        "values": [
+          35
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Isuru Udana",
+          "date": "2026-12-15",
+          "key": "p01myk"
+        },
+        "views": 6848
+      },
+      {
+        "name": "Jeevan Mendis",
+        "values": [
+          22
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Jeevan Mendis",
+          "date": "2026-12-15",
+          "key": "124vwp8"
+        },
+        "views": 3624
+      },
+      {
+        "name": "Kamil Mishara",
+        "values": [
+          28
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Kamil Mishara",
+          "date": "2026-12-15",
+          "key": "18mqq34"
+        },
+        "views": 31567
+      },
+      {
+        "name": "Kamindu Mendis",
+        "values": [
+          50
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kamindu Mendis",
+          "date": "2026-12-15",
+          "key": "1a11qva"
+        },
+        "views": 76919
+      },
+      {
+        "name": "Kaushini Nuthyangana",
+        "values": [
+          34
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Kaushini Nuthyangana",
+          "date": "2026-12-15",
+          "key": "mi3bwr"
+        },
+        "views": 2080
+      },
+      {
+        "name": "Kavisha Dilhari",
+        "values": [
+          104
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Kavisha Dilhari",
+          "date": "2026-12-15",
+          "key": "1jzjv6p"
+        },
+        "views": 4394
+      },
+      {
+        "name": "Kawya Kavindi",
+        "values": [
+          22
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Kawya Kavindi",
+          "date": "2026-12-15",
+          "key": "1fz77uu"
+        },
+        "views": 2006
+      },
+      {
+        "name": "Kumar Sangakkara",
+        "values": [
+          56
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kumar Sangakkara",
+          "date": "2026-12-15",
+          "key": "cajw5p"
+        },
+        "views": 238897
+      },
+      {
+        "name": "Kusal Mendis",
+        "values": [
+          112
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kusal Mendis",
+          "date": "2026-12-15",
+          "key": "14vkkyn"
+        },
+        "views": 80323
+      },
+      {
+        "name": "Kusal Perera",
+        "values": [
+          93
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kusal Perera",
+          "date": "2026-12-15",
+          "key": "196aqgg"
+        },
+        "views": 26852
+      },
+      {
+        "name": "Lahiru Kumara",
+        "values": [
+          26
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Lahiru Kumara",
+          "date": "2026-12-15",
+          "key": "wmpfkj"
+        },
+        "views": 14874
+      },
+      {
+        "name": "Lahiru Thirimanne",
+        "values": [
+          26
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Lahiru Thirimanne",
+          "date": "2026-12-15",
+          "key": "kjbqqj"
+        },
+        "views": 9262
+      },
+      {
+        "name": "Lakshan Sandakan",
+        "values": [
+          20
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Lakshan Sandakan",
+          "date": "2026-12-15",
+          "key": "18qkera"
+        },
+        "views": 2905
+      },
+      {
+        "name": "Lasith Malinga",
+        "values": [
+          84
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Lasith Malinga",
+          "date": "2026-12-15",
+          "key": "15pxckl"
+        },
+        "views": 159720
+      },
+      {
+        "name": "Maheesh Theekshana",
+        "values": [
+          84
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Maheesh Theekshana",
+          "date": "2026-12-15",
+          "key": "1qpv62k"
+        },
+        "views": 26840
+      },
+      {
+        "name": "Mahela Jayawardene",
+        "values": [
+          55
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Mahela Jayawardene",
+          "date": "2026-12-15",
+          "key": "xewyl4"
+        },
+        "views": 110336
+      },
+      {
+        "name": "Matheesha Pathirana",
+        "values": [
+          25
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Matheesha Pathirana",
+          "date": "2026-12-15",
+          "key": "16vzhnb"
+        },
+        "views": 63557
+      },
+      {
+        "name": "Milinda Siriwardana",
+        "values": [
+          22
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Milinda Siriwardana",
+          "date": "2026-12-15",
+          "key": "1cdkrfq"
+        },
+        "views": 1469
+      },
+      {
+        "name": "Nilakshi de Silva",
+        "values": [
+          133
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Nilakshi de Silva",
+          "date": "2026-12-15",
+          "key": "zqmhrw"
+        },
+        "views": 6044
+      },
+      {
+        "name": "Nipuni Hansika",
+        "values": [
+          20
+        ],
+        "tier": "ootg",
+        "verified": {
+          "wiki": "Nipuni Hansika",
+          "date": "2026-12-15",
+          "key": "p9x81j"
+        },
+        "views": 241
+      },
+      {
+        "name": "Niroshan Dickwella",
+        "values": [
+          28
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Niroshan Dickwella",
+          "date": "2026-12-15",
+          "key": "scyzkx"
+        },
+        "views": 28198
+      },
+      {
+        "name": "Nuwan Kulasekara",
+        "values": [
+          58
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Nuwan Kulasekara",
+          "date": "2026-12-15",
+          "key": "1cgviea"
+        },
+        "views": 21439
+      },
+      {
+        "name": "Nuwan Thushara",
+        "values": [
+          32
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Nuwan Thushara",
+          "date": "2026-12-15",
+          "key": "1bq60yy"
+        },
+        "views": 12054
+      },
+      {
+        "name": "Oshadi Ranasinghe",
+        "values": [
+          66
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Oshadi Ranasinghe",
+          "date": "2026-12-15",
+          "key": "1nxy281"
+        },
+        "views": 598
+      },
+      {
+        "name": "Pathum Nissanka",
+        "values": [
+          91
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Pathum Nissanka",
+          "date": "2026-12-15",
+          "key": "1vbn7wo"
+        },
+        "views": 132566
+      },
+      {
+        "name": "Prasadani Weerakkody",
+        "values": [
+          27
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Prasadani Weerakkody",
+          "date": "2026-12-15",
+          "key": "n8gpjs"
+        },
+        "views": 394
+      },
+      {
+        "name": "Rebeca Vandort",
+        "values": [
+          22
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Rebeca Vandort",
+          "date": "2026-12-15",
+          "key": "bnuxep"
+        },
+        "views": 400
+      },
+      {
+        "name": "Sachithra Senanayake",
+        "values": [
+          24
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Sachithra Senanayake",
+          "date": "2026-12-15",
+          "key": "jzk2p0"
+        },
+        "views": 3697
+      },
+      {
+        "name": "Sanath Jayasuriya",
+        "values": [
+          31
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Sanath Jayasuriya",
+          "date": "2026-12-15",
+          "key": "v49t78"
+        },
+        "views": 170095
+      },
+      {
+        "name": "Sandamali Dolawatte",
+        "values": [
+          24
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Sandamali Dolawatte",
+          "date": "2026-12-15",
+          "key": "188bwcm"
+        },
+        "views": 246
+      },
+      {
+        "name": "Seekkuge Prasanna",
+        "values": [
+          20
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Seekkuge Prasanna",
+          "date": "2026-12-15",
+          "key": "25mxnb"
+        },
+        "views": 2065
+      },
+      {
+        "name": "Shashikala Siriwardene",
+        "values": [
+          81
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Shashikala Siriwardene",
+          "date": "2026-12-15",
+          "key": "1ihtrxv"
+        },
+        "views": 2055
+      },
+      {
+        "name": "Sripali Weerakkody",
+        "values": [
+          58
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Sripali Weerakkody",
+          "date": "2026-12-15",
+          "key": "1o0yt2t"
+        },
+        "views": 601
+      },
+      {
+        "name": "Sugandika Kumari",
+        "values": [
+          117
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Sugandika Kumari",
+          "date": "2026-12-15",
+          "key": "1p1i0fn"
+        },
+        "views": 3355
+      },
+      {
+        "name": "Thisara Perera",
+        "values": [
+          80
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Thisara Perera",
+          "date": "2026-12-15",
+          "key": "1oawx0e"
+        },
+        "views": 21662
+      },
+      {
+        "name": "Tillakaratne Dilshan",
+        "values": [
+          80
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Tillakaratne Dilshan",
+          "date": "2026-12-15",
+          "key": "1i6o9v2"
+        },
+        "views": 87103
+      },
+      {
+        "name": "Udeshika Prabodhani",
+        "values": [
+          106
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Udeshika Prabodhani",
+          "date": "2026-12-15",
+          "key": "jczp81"
+        },
+        "views": 1142
+      },
+      {
+        "name": "Upul Tharanga",
+        "values": [
+          26
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Upul Tharanga",
+          "date": "2026-12-15",
+          "key": "qzer93"
+        },
+        "views": 22930
+      },
+      {
+        "name": "Vishmi Gunaratne",
+        "values": [
+          69
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Vishmi Gunaratne",
+          "date": "2026-12-15",
+          "key": "7y23ny"
+        },
+        "views": 5806
+      },
+      {
+        "name": "Wanindu Hasaranga",
+        "values": [
+          98
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Wanindu Hasaranga",
+          "date": "2026-12-15",
+          "key": "1bu5yhx"
+        },
+        "views": 42478
+      },
+      {
+        "name": "Yashoda Mendis",
+        "values": [
+          56
+        ],
+        "tier": "four",
+        "wiki": "Yashoda Mendis",
+        "verified": {
+          "wiki": "Yashoda Mendis",
+          "date": "2026-12-15",
+          "key": "zl2bxc"
+        },
+        "views": 269
+      }
+    ],
+    "decoys": [
+      "Gamini Perera",
+      "Lahiru Udara"
+    ]
+  },
+  {
+    "id": "sl-odi-1000-runs-before-dec-2026",
+    "prompt": "Name a player who scored 1,000 runs in One Day Internationals for Sri Lanka before December 2026",
+    "category": "Sri Lanka ODI runs",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "women",
+      "odi",
+      "international",
+      "sri-lanka"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_ODI_cricketers",
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_women_ODI_cricketers"
+    ],
+    "metrics": [
+      {
+        "label": "Runs",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Reverse swing",
+    "answers": [
+      {
+        "name": "Angelo Mathews",
+        "values": [
+          5916
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Angelo Mathews",
+          "date": "2026-12-15",
+          "key": "ew85h6"
+        },
+        "views": 47939
+      },
+      {
+        "name": "Aravinda de Silva",
+        "values": [
+          9284
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Aravinda de Silva",
+          "date": "2026-12-15",
+          "key": "z372wl"
+        },
+        "views": 71019
+      },
+      {
+        "name": "Arjuna Ranatunga",
+        "values": [
+          7456
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Arjuna Ranatunga",
+          "date": "2026-12-15",
+          "key": "1rbgoq3"
+        },
+        "views": 81987
+      },
+      {
+        "name": "Asanka Gurusinha",
+        "values": [
+          3902
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Asanka Gurusinha",
+          "date": "2026-12-15",
+          "key": "13r9ww6"
+        },
+        "views": 12496
+      },
+      {
+        "name": "Avishka Fernando",
+        "values": [
+          1609
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Avishka Fernando",
+          "date": "2026-12-15",
+          "key": "s4p3xz"
+        },
+        "views": 12714
+      },
+      {
+        "name": "Avishka Gunawardene",
+        "values": [
+          1708
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Avishka Gunawardene",
+          "date": "2026-12-15",
+          "key": "xf7rnp"
+        },
+        "views": 4089
+      },
+      {
+        "name": "Brendon Kuruppu",
+        "values": [
+          1022
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Brendon Kuruppu",
+          "date": "2026-12-15",
+          "key": "mqtt9b"
+        },
+        "views": 3196
+      },
+      {
+        "name": "Chamara Kapugedera",
+        "values": [
+          1624
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Chamara Kapugedera",
+          "date": "2026-12-15",
+          "key": "ogpor5"
+        },
+        "views": 6386
+      },
+      {
+        "name": "Chamara Silva",
+        "values": [
+          1587
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Chamara Silva",
+          "date": "2026-12-15",
+          "key": "qx1k1z"
+        },
+        "views": 4544
+      },
+      {
+        "name": "Chamari Athapaththu",
+        "values": [
+          4253
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Chamari Athapaththu",
+          "date": "2026-12-15",
+          "key": "144zzne"
+        },
+        "views": 64429
+      },
+      {
+        "name": "Chamari Polgampola",
+        "values": [
+          1083
+        ],
+        "tier": "ootg",
+        "verified": {
+          "wiki": "Chamari Polgampola",
+          "date": "2026-12-15",
+          "key": "jo2qsw"
+        },
+        "views": 341
+      },
+      {
+        "name": "Chaminda Vaas",
+        "values": [
+          2018
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Chaminda Vaas",
+          "date": "2026-12-15",
+          "key": "1oeludd"
+        },
+        "views": 78478
+      },
+      {
+        "name": "Charith Asalanka",
+        "values": [
+          2734
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Charith Asalanka",
+          "date": "2026-12-15",
+          "key": "4q0pzs"
+        },
+        "views": 27035
+      },
+      {
+        "name": "Danushka Gunathilaka",
+        "values": [
+          1601
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Danushka Gunathilaka",
+          "date": "2026-12-15",
+          "key": "1psymzl"
+        },
+        "views": 11658
+      },
+      {
+        "name": "Dasun Shanaka",
+        "values": [
+          1299
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Dasun Shanaka",
+          "date": "2026-12-15",
+          "key": "1n906mr"
+        },
+        "views": 90336
+      },
+      {
+        "name": "Dhananjaya de Silva",
+        "values": [
+          1924
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Dhananjaya de Silva",
+          "date": "2026-12-15",
+          "key": "149jdek"
+        },
+        "views": 44263
+      },
+      {
+        "name": "Dilani Manodara",
+        "values": [
+          1363
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Dilani Manodara",
+          "date": "2026-12-15",
+          "key": "9oiqtz"
+        },
+        "views": 356
+      },
+      {
+        "name": "Dimuth Karunaratne",
+        "values": [
+          1316
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Dimuth Karunaratne",
+          "date": "2026-12-15",
+          "key": "1rqs7uk"
+        },
+        "views": 17798
+      },
+      {
+        "name": "Dinesh Chandimal",
+        "values": [
+          3854
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Dinesh Chandimal",
+          "date": "2026-12-15",
+          "key": "1bn8sq5"
+        },
+        "views": 52899
+      },
+      {
+        "name": "Duleep Mendis",
+        "values": [
+          1527
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Duleep Mendis",
+          "date": "2026-12-15",
+          "key": "1cr5wos"
+        },
+        "views": 11588
+      },
+      {
+        "name": "Eshani Kaushalya",
+        "values": [
+          1219
+        ],
+        "tier": "six",
+        "wiki": "Eshani Kaushalya",
+        "verified": {
+          "wiki": "Eshani Kaushalya",
+          "date": "2026-12-15",
+          "key": "1jlt34k"
+        },
+        "views": 519
+      },
+      {
+        "name": "Farveez Maharoof",
+        "values": [
+          1113
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Farveez Maharoof",
+          "date": "2026-12-15",
+          "key": "q383b5"
+        },
+        "views": 14077
+      },
+      {
+        "name": "Harshitha Samarawickrama",
+        "values": [
+          1620
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Harshitha Samarawickrama",
+          "date": "2026-12-15",
+          "key": "sqrnfz"
+        },
+        "views": 8462
+      },
+      {
+        "name": "Hashan Tillakaratne",
+        "values": [
+          3789
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Hashan Tillakaratne",
+          "date": "2026-12-15",
+          "key": "4mirba"
+        },
+        "views": 15080
+      },
+      {
+        "name": "Hasini Perera",
+        "values": [
+          1350
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Hasini Perera",
+          "date": "2026-12-15",
+          "key": "obg75e"
+        },
+        "views": 4895
+      },
+      {
+        "name": "Hiruka Fernando",
+        "values": [
+          1015
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Hiruka Fernando",
+          "date": "2026-12-15",
+          "key": "17ebq3m"
+        },
+        "views": 375
+      },
+      {
+        "name": "Janith Liyanage",
+        "values": [
+          1193
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Janith Liyanage",
+          "date": "2026-12-15",
+          "key": "1l5w1nv"
+        },
+        "views": 18568
+      },
+      {
+        "name": "Kumar Dharmasena",
+        "values": [
+          1222
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Kumar Dharmasena",
+          "date": "2026-12-15",
+          "key": "14t4hgv"
+        },
+        "views": 52407
+      },
+      {
+        "name": "Kumar Sangakkara",
+        "values": [
+          13975
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kumar Sangakkara",
+          "date": "2026-12-15",
+          "key": "1ocdl8d"
+        },
+        "views": 238897
+      },
+      {
+        "name": "Kusal Mendis",
+        "values": [
+          5160
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kusal Mendis",
+          "date": "2026-12-15",
+          "key": "1dj6wtr"
+        },
+        "views": 80323
+      },
+      {
+        "name": "Kusal Perera",
+        "values": [
+          3237
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Kusal Perera",
+          "date": "2026-12-15",
+          "key": "1cgxjkc"
+        },
+        "views": 26852
+      },
+      {
+        "name": "Lahiru Thirimanne",
+        "values": [
+          3194
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Lahiru Thirimanne",
+          "date": "2026-12-15",
+          "key": "1slr497"
+        },
+        "views": 9262
+      },
+      {
+        "name": "Mahela Jayawardene",
+        "values": [
+          12381
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Mahela Jayawardene",
+          "date": "2026-12-15",
+          "key": "dulsc4"
+        },
+        "views": 110336
+      },
+      {
+        "name": "Marvan Atapattu",
+        "values": [
+          8529
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Marvan Atapattu",
+          "date": "2026-12-15",
+          "key": "1yrpxme"
+        },
+        "views": 48334
+      },
+      {
+        "name": "Nilakshi de Silva",
+        "values": [
+          1224
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Nilakshi de Silva",
+          "date": "2026-12-15",
+          "key": "1izgibs"
+        },
+        "views": 6044
+      },
+      {
+        "name": "Niroshan Dickwella",
+        "values": [
+          1604
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Niroshan Dickwella",
+          "date": "2026-12-15",
+          "key": "11hrc75"
+        },
+        "views": 28198
+      },
+      {
+        "name": "Nuwan Kulasekara",
+        "values": [
+          1327
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Nuwan Kulasekara",
+          "date": "2026-12-15",
+          "key": "tjmm7y"
+        },
+        "views": 21439
+      },
+      {
+        "name": "Pathum Nissanka",
+        "values": [
+          2990
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Pathum Nissanka",
+          "date": "2026-12-15",
+          "key": "38uajo"
+        },
+        "views": 132566
+      },
+      {
+        "name": "Romesh Kaluwitharana",
+        "values": [
+          3711
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Romesh Kaluwitharana",
+          "date": "2026-12-15",
+          "key": "66qnxr"
+        },
+        "views": 23546
+      },
+      {
+        "name": "Roshan Mahanama",
+        "values": [
+          5162
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Roshan Mahanama",
+          "date": "2026-12-15",
+          "key": "oaaqno"
+        },
+        "views": 19512
+      },
+      {
+        "name": "Roy Dias",
+        "values": [
+          1573
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Roy Dias",
+          "date": "2026-12-15",
+          "key": "nuooba"
+        },
+        "views": 7036
+      },
+      {
+        "name": "Russel Arnold",
+        "values": [
+          3950
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Russel Arnold",
+          "date": "2026-12-15",
+          "key": "188vtpl"
+        },
+        "views": 20664
+      },
+      {
+        "name": "Sadeera Samarawickrama",
+        "values": [
+          1456
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Sadeera Samarawickrama",
+          "date": "2026-12-15",
+          "key": "1852uas"
+        },
+        "views": 6046
+      },
+      {
+        "name": "Sanath Jayasuriya",
+        "values": [
+          13364
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Sanath Jayasuriya",
+          "date": "2026-12-15",
+          "key": "1acylk0"
+        },
+        "views": 170095
+      },
+      {
+        "name": "Shashikala Siriwardene",
+        "values": [
+          2029
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Shashikala Siriwardene",
+          "date": "2026-12-15",
+          "key": "yncabn"
+        },
+        "views": 2055
+      },
+      {
+        "name": "Thisara Perera",
+        "values": [
+          2338
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Thisara Perera",
+          "date": "2026-12-15",
+          "key": "ok9cx6"
+        },
+        "views": 21662
+      },
+      {
+        "name": "Tillakaratne Dilshan",
+        "values": [
+          10290
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Tillakaratne Dilshan",
+          "date": "2026-12-15",
+          "key": "18m1bui"
+        },
+        "views": 87103
+      },
+      {
+        "name": "Upul Chandana",
+        "values": [
+          1627
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Upul Chandana",
+          "date": "2026-12-15",
+          "key": "xsowzh"
+        },
+        "views": 9444
+      },
+      {
+        "name": "Upul Tharanga",
+        "values": [
+          6941
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Upul Tharanga",
+          "date": "2026-12-15",
+          "key": "14cp5t3"
+        },
+        "views": 22930
+      },
+      {
+        "name": "Wanindu Hasaranga",
+        "values": [
+          1142
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Wanindu Hasaranga",
+          "date": "2026-12-15",
+          "key": "1ex75qt"
+        },
+        "views": 42478
+      }
+    ],
+    "decoys": [
+      "Gamini Perera"
+    ]
+  },
+  {
+    "id": "sl-odi-25-wickets-before-dec-2026",
+    "prompt": "Name a player who took 25 wickets in One Day Internationals for Sri Lanka before December 2026",
+    "category": "Sri Lanka ODI wickets",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "women",
+      "odi",
+      "international",
+      "sri-lanka"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_ODI_cricketers",
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_women_ODI_cricketers"
+    ],
+    "metrics": [
+      {
+        "label": "Wickets",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Bouncer",
+    "answers": [
+      {
+        "name": "Ajantha Mendis",
+        "values": [
+          152
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Ajantha Mendis",
+          "date": "2026-12-15",
+          "key": "1fuaimq"
+        },
+        "views": 50460
+      },
+      {
+        "name": "Akila Dananjaya",
+        "values": [
+          59
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Akila Dananjaya",
+          "date": "2026-12-15",
+          "key": "q2x8go"
+        },
+        "views": 6940
+      },
+      {
+        "name": "Ama Kanchana",
+        "values": [
+          26
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Ama Kanchana",
+          "date": "2026-12-15",
+          "key": "1nru54p"
+        },
+        "views": 677
+      },
+      {
+        "name": "Angelo Mathews",
+        "values": [
+          126
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Angelo Mathews",
+          "date": "2026-12-15",
+          "key": "ew85h6"
+        },
+        "views": 47939
+      },
+      {
+        "name": "Aravinda de Silva",
+        "values": [
+          106
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Aravinda de Silva",
+          "date": "2026-12-15",
+          "key": "z372wl"
+        },
+        "views": 71019
+      },
+      {
+        "name": "Arjuna Ranatunga",
+        "values": [
+          79
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Arjuna Ranatunga",
+          "date": "2026-12-15",
+          "key": "1rbgoq3"
+        },
+        "views": 81987
+      },
+      {
+        "name": "Asanka Gurusinha",
+        "values": [
+          26
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Asanka Gurusinha",
+          "date": "2026-12-15",
+          "key": "13r9ww6"
+        },
+        "views": 12496
+      },
+      {
+        "name": "Ashantha de Mel",
+        "values": [
+          59
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Ashantha de Mel",
+          "date": "2026-12-15",
+          "key": "1qrn3wk"
+        },
+        "views": 2835
+      },
+      {
+        "name": "Asitha Fernando",
+        "values": [
+          51
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Asitha Fernando",
+          "date": "2026-12-15",
+          "key": "8gtpry"
+        },
+        "views": 22208
+      },
+      {
+        "name": "Chamani Seneviratne",
+        "values": [
+          72
+        ],
+        "tier": "four",
+        "wiki": "Chamani Seneviratne",
+        "verified": {
+          "wiki": "Chamani Seneviratne",
+          "date": "2026-12-15",
+          "key": "156tlna"
+        },
+        "views": 631
+      },
+      {
+        "name": "Chamari Athapaththu",
+        "values": [
+          61
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Chamari Athapaththu",
+          "date": "2026-12-15",
+          "key": "144zzne"
+        },
+        "views": 64429
+      },
+      {
+        "name": "Chamari Polgampola",
+        "values": [
+          34
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Chamari Polgampola",
+          "date": "2026-12-15",
+          "key": "jo2qsw"
+        },
+        "views": 341
+      },
+      {
+        "name": "Chaminda Vaas",
+        "values": [
+          399
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Chaminda Vaas",
+          "date": "2026-12-15",
+          "key": "1oeludd"
+        },
+        "views": 78478
+      },
+      {
+        "name": "Champaka Ramanayake",
+        "values": [
+          68
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Champaka Ramanayake",
+          "date": "2026-12-15",
+          "key": "174jsyh"
+        },
+        "views": 2558
+      },
+      {
+        "name": "Dasun Shanaka",
+        "values": [
+          27
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Dasun Shanaka",
+          "date": "2026-12-15",
+          "key": "1n906mr"
+        },
+        "views": 90336
+      },
+      {
+        "name": "Dhammika Prasad",
+        "values": [
+          32
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Dhammika Prasad",
+          "date": "2026-12-15",
+          "key": "1phzev8"
+        },
+        "views": 7069
+      },
+      {
+        "name": "Dhananjaya de Silva",
+        "values": [
+          48
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Dhananjaya de Silva",
+          "date": "2026-12-15",
+          "key": "149jdek"
+        },
+        "views": 44263
+      },
+      {
+        "name": "Dilhara Fernando",
+        "values": [
+          183
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Dilhara Fernando",
+          "date": "2026-12-15",
+          "key": "m4dztd"
+        },
+        "views": 9463
+      },
+      {
+        "name": "Dilshan Madushanka",
+        "values": [
+          63
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Dilshan Madushanka",
+          "date": "2026-12-15",
+          "key": "73r3eh"
+        },
+        "views": 27297
+      },
+      {
+        "name": "Don Anurasiri",
+        "values": [
+          32
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Don Anurasiri",
+          "date": "2026-12-15",
+          "key": "hq1kbc"
+        },
+        "views": 1535
+      },
+      {
+        "name": "Dunith Wellalage",
+        "values": [
+          45
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Dunith Wellalage",
+          "date": "2026-12-15",
+          "key": "11bqcyt"
+        },
+        "views": 31435
+      },
+      {
+        "name": "Dushmantha Chameera",
+        "values": [
+          63
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Dushmantha Chameera",
+          "date": "2026-12-15",
+          "key": "157jec8"
+        },
+        "views": 23658
+      },
+      {
+        "name": "Eshani Kaushalya",
+        "values": [
+          49
+        ],
+        "tier": "six",
+        "wiki": "Eshani Kaushalya",
+        "verified": {
+          "wiki": "Eshani Kaushalya",
+          "date": "2026-12-15",
+          "key": "1jlt34k"
+        },
+        "views": 519
+      },
+      {
+        "name": "Farveez Maharoof",
+        "values": [
+          135
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Farveez Maharoof",
+          "date": "2026-12-15",
+          "key": "q383b5"
+        },
+        "views": 14077
+      },
+      {
+        "name": "Graeme Labrooy",
+        "values": [
+          45
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Graeme Labrooy",
+          "date": "2026-12-15",
+          "key": "l34die"
+        },
+        "views": 7245
+      },
+      {
+        "name": "Inoka Ranaweera",
+        "values": [
+          101
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Inoka Ranaweera",
+          "date": "2026-12-15",
+          "key": "1eqbg4t"
+        },
+        "views": 2141
+      },
+      {
+        "name": "Jeevan Mendis",
+        "values": [
+          28
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Jeevan Mendis",
+          "date": "2026-12-15",
+          "key": "aaq61k"
+        },
+        "views": 3624
+      },
+      {
+        "name": "Jeffrey Vandersay",
+        "values": [
+          48
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Jeffrey Vandersay",
+          "date": "2026-12-15",
+          "key": "7ggxmz"
+        },
+        "views": 6207
+      },
+      {
+        "name": "Kapila Wijegunawardene",
+        "values": [
+          25
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Kapila Wijegunawardene",
+          "date": "2026-12-15",
+          "key": "awva7"
+        },
+        "views": 1689
+      },
+      {
+        "name": "Kasun Rajitha",
+        "values": [
+          43
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Kasun Rajitha",
+          "date": "2026-12-15",
+          "key": "e3s97q"
+        },
+        "views": 4358
+      },
+      {
+        "name": "Kaushal Lokuarachchi",
+        "values": [
+          31
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Kaushal Lokuarachchi",
+          "date": "2026-12-15",
+          "key": "ev9znw"
+        },
+        "views": 1869
+      },
+      {
+        "name": "Kavisha Dilhari",
+        "values": [
+          43
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Kavisha Dilhari",
+          "date": "2026-12-15",
+          "key": "52c3gh"
+        },
+        "views": 4394
+      },
+      {
+        "name": "Kumar Dharmasena",
+        "values": [
+          138
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kumar Dharmasena",
+          "date": "2026-12-15",
+          "key": "14t4hgv"
+        },
+        "views": 52407
+      },
+      {
+        "name": "Lahiru Kumara",
+        "values": [
+          42
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Lahiru Kumara",
+          "date": "2026-12-15",
+          "key": "5n2943"
+        },
+        "views": 14874
+      },
+      {
+        "name": "Lakshan Sandakan",
+        "values": [
+          27
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Lakshan Sandakan",
+          "date": "2026-12-15",
+          "key": "851poi"
+        },
+        "views": 2905
+      },
+      {
+        "name": "Lasith Malinga",
+        "values": [
+          338
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Lasith Malinga",
+          "date": "2026-12-15",
+          "key": "1f98zx1"
+        },
+        "views": 159720
+      },
+      {
+        "name": "Maheesh Theekshana",
+        "values": [
+          81
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Maheesh Theekshana",
+          "date": "2026-12-15",
+          "key": "ajki4o"
+        },
+        "views": 26840
+      },
+      {
+        "name": "Malinga Bandara",
+        "values": [
+          36
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Malinga Bandara",
+          "date": "2026-12-15",
+          "key": "b3v6fd"
+        },
+        "views": 3029
+      },
+      {
+        "name": "Muttiah Muralitharan",
+        "values": [
+          523
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Muttiah Muralitharan",
+          "date": "2026-12-15",
+          "key": "1ilpgfv"
+        },
+        "views": 241573
+      },
+      {
+        "name": "Nuwan Kulasekara",
+        "values": [
+          199
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Nuwan Kulasekara",
+          "date": "2026-12-15",
+          "key": "tjmm7y"
+        },
+        "views": 21439
+      },
+      {
+        "name": "Nuwan Pradeep",
+        "values": [
+          63
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Nuwan Pradeep",
+          "date": "2026-12-15",
+          "key": "xxx3mx"
+        },
+        "views": 3358
+      },
+      {
+        "name": "Nuwan Zoysa",
+        "values": [
+          108
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Nuwan Zoysa",
+          "date": "2026-12-15",
+          "key": "ggfrs4"
+        },
+        "views": 7187
+      },
+      {
+        "name": "Oshadi Ranasinghe",
+        "values": [
+          40
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Oshadi Ranasinghe",
+          "date": "2026-12-15",
+          "key": "1277lsx"
+        },
+        "views": 598
+      },
+      {
+        "name": "Prabath Nissanka",
+        "values": [
+          27
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Prabath Nissanka",
+          "date": "2026-12-15",
+          "key": "4b9h1b"
+        },
+        "views": 1920
+      },
+      {
+        "name": "Pramodya Wickramasinghe",
+        "values": [
+          109
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Pramodya Wickramasinghe",
+          "date": "2026-12-15",
+          "key": "1dmynjd"
+        },
+        "views": 5715
+      },
+      {
+        "name": "Pulasthi Gunaratne",
+        "values": [
+          27
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Pulasthi Gunaratne",
+          "date": "2026-12-15",
+          "key": "4qm5y2"
+        },
+        "views": 799
+      },
+      {
+        "name": "Rangana Herath",
+        "values": [
+          74
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Rangana Herath",
+          "date": "2026-12-15",
+          "key": "1r6j4md"
+        },
+        "views": 33688
+      },
+      {
+        "name": "Ravi Ratnayeke",
+        "values": [
+          85
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Ravi Ratnayeke",
+          "date": "2026-12-15",
+          "key": "1cbiw4j"
+        },
+        "views": 3867
+      },
+      {
+        "name": "Rose Fernando",
+        "values": [
+          43
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Rose Fernando",
+          "date": "2026-12-15",
+          "key": "1s1htd"
+        },
+        "views": 879
+      },
+      {
+        "name": "Rumesh Ratnayake",
+        "values": [
+          76
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Rumesh Ratnayake",
+          "date": "2026-12-15",
+          "key": "xh03d3"
+        },
+        "views": 8431
+      },
+      {
+        "name": "Russel Arnold",
+        "values": [
+          40
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Russel Arnold",
+          "date": "2026-12-15",
+          "key": "188vtpl"
+        },
+        "views": 20664
+      },
+      {
+        "name": "Ruwan Kalpage",
+        "values": [
+          73
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Ruwan Kalpage",
+          "date": "2026-12-15",
+          "key": "169wcqd"
+        },
+        "views": 1754
+      },
+      {
+        "name": "Sachithra Senanayake",
+        "values": [
+          53
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Sachithra Senanayake",
+          "date": "2026-12-15",
+          "key": "8qdt80"
+        },
+        "views": 3697
+      },
+      {
+        "name": "Sajeewa de Silva",
+        "values": [
+          52
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Sajeewa de Silva",
+          "date": "2026-12-15",
+          "key": "31sk4d"
+        },
+        "views": 1245
+      },
+      {
+        "name": "Sanath Jayasuriya",
+        "values": [
+          320
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Sanath Jayasuriya",
+          "date": "2026-12-15",
+          "key": "1acylk0"
+        },
+        "views": 170095
+      },
+      {
+        "name": "Sandamali Dolawatte",
+        "values": [
+          25
+        ],
+        "tier": "ootg",
+        "verified": {
+          "wiki": "Sandamali Dolawatte",
+          "date": "2026-12-15",
+          "key": "148syvm"
+        },
+        "views": 246
+      },
+      {
+        "name": "Seekkuge Prasanna",
+        "values": [
+          32
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Seekkuge Prasanna",
+          "date": "2026-12-15",
+          "key": "6xrhfr"
+        },
+        "views": 2065
+      },
+      {
+        "name": "Shashikala Siriwardene",
+        "values": [
+          124
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Shashikala Siriwardene",
+          "date": "2026-12-15",
+          "key": "yncabn"
+        },
+        "views": 2055
+      },
+      {
+        "name": "Somachandra de Silva",
+        "values": [
+          32
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Somachandra de Silva",
+          "date": "2026-12-15",
+          "key": "owekn2"
+        },
+        "views": 19008
+      },
+      {
+        "name": "Sripali Weerakkody",
+        "values": [
+          58
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Sripali Weerakkody",
+          "date": "2026-12-15",
+          "key": "dsjwmd"
+        },
+        "views": 601
+      },
+      {
+        "name": "Sugandika Kumari",
+        "values": [
+          45
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Sugandika Kumari",
+          "date": "2026-12-15",
+          "key": "4stu83"
+        },
+        "views": 3355
+      },
+      {
+        "name": "Suraj Randiv",
+        "values": [
+          36
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Suraj Randiv",
+          "date": "2026-12-15",
+          "key": "12bldts"
+        },
+        "views": 12108
+      },
+      {
+        "name": "Suranga Lakmal",
+        "values": [
+          109
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Suranga Lakmal",
+          "date": "2026-12-15",
+          "key": "iy1b3y"
+        },
+        "views": 9640
+      },
+      {
+        "name": "Suthershini Sivanantham",
+        "values": [
+          35
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Suthershini Sivanantham",
+          "date": "2026-12-15",
+          "key": "l3tbsl"
+        },
+        "views": 615
+      },
+      {
+        "name": "Suwini de Alwis",
+        "values": [
+          58
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Suwini de Alwis",
+          "date": "2026-12-15",
+          "key": "gezrz9"
+        },
+        "views": 277
+      },
+      {
+        "name": "Thilan Thushara",
+        "values": [
+          50
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Thilan Thushara",
+          "date": "2026-12-15",
+          "key": "1qi2e8n"
+        },
+        "views": 2995
+      },
+      {
+        "name": "Thisara Perera",
+        "values": [
+          175
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Thisara Perera",
+          "date": "2026-12-15",
+          "key": "ok9cx6"
+        },
+        "views": 21662
+      },
+      {
+        "name": "Tillakaratne Dilshan",
+        "values": [
+          106
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Tillakaratne Dilshan",
+          "date": "2026-12-15",
+          "key": "18m1bui"
+        },
+        "views": 87103
+      },
+      {
+        "name": "Udeshika Prabodhani",
+        "values": [
+          41
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Udeshika Prabodhani",
+          "date": "2026-12-15",
+          "key": "7ylfbl"
+        },
+        "views": 1142
+      },
+      {
+        "name": "Upul Chandana",
+        "values": [
+          151
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Upul Chandana",
+          "date": "2026-12-15",
+          "key": "xsowzh"
+        },
+        "views": 9444
+      },
+      {
+        "name": "Vinothen John",
+        "values": [
+          34
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Vinothen John",
+          "date": "2026-12-15",
+          "key": "wv3o1"
+        },
+        "views": 2492
+      },
+      {
+        "name": "Wanindu Hasaranga",
+        "values": [
+          112
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Wanindu Hasaranga",
+          "date": "2026-12-15",
+          "key": "1ex75qt"
+        },
+        "views": 42478
+      }
+    ],
+    "decoys": [
+      "Lahiru Udara",
+      "Pathum Nissanka",
+      "Sujeewa de Silva"
+    ]
+  },
+  {
+    "id": "sl-odi-50-matches-before-dec-2026",
+    "prompt": "Name a player who played 50 One Day Internationals for Sri Lanka before December 2026",
+    "category": "Sri Lanka ODI caps",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "women",
+      "odi",
+      "international",
+      "sri-lanka"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_ODI_cricketers",
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_women_ODI_cricketers"
+    ],
+    "metrics": [
+      {
+        "label": "Matches",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Googly",
+    "answers": [
+      {
+        "name": "Ajantha Mendis",
+        "values": [
+          87
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Ajantha Mendis",
+          "date": "2026-12-15",
+          "key": "1fuaimq"
+        },
+        "views": 50460
+      },
+      {
+        "name": "Angelo Mathews",
+        "values": [
+          226
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Angelo Mathews",
+          "date": "2026-12-15",
+          "key": "ew85h6"
+        },
+        "views": 47939
+      },
+      {
+        "name": "Anushka Sanjeewani",
+        "values": [
+          54
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Anushka Sanjeewani",
+          "date": "2026-12-15",
+          "key": "quh8ef"
+        },
+        "views": 2235
+      },
+      {
+        "name": "Aravinda de Silva",
+        "values": [
+          308
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Aravinda de Silva",
+          "date": "2026-12-15",
+          "key": "z372wl"
+        },
+        "views": 71019
+      },
+      {
+        "name": "Arjuna Ranatunga",
+        "values": [
+          269
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Arjuna Ranatunga",
+          "date": "2026-12-15",
+          "key": "1rbgoq3"
+        },
+        "views": 81987
+      },
+      {
+        "name": "Asanka Gurusinha",
+        "values": [
+          147
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Asanka Gurusinha",
+          "date": "2026-12-15",
+          "key": "13r9ww6"
+        },
+        "views": 12496
+      },
+      {
+        "name": "Ashantha de Mel",
+        "values": [
+          57
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Ashantha de Mel",
+          "date": "2026-12-15",
+          "key": "1qrn3wk"
+        },
+        "views": 2835
+      },
+      {
+        "name": "Avishka Fernando",
+        "values": [
+          53
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Avishka Fernando",
+          "date": "2026-12-15",
+          "key": "s4p3xz"
+        },
+        "views": 12714
+      },
+      {
+        "name": "Avishka Gunawardene",
+        "values": [
+          61
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Avishka Gunawardene",
+          "date": "2026-12-15",
+          "key": "xf7rnp"
+        },
+        "views": 4089
+      },
+      {
+        "name": "Brendon Kuruppu",
+        "values": [
+          54
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Brendon Kuruppu",
+          "date": "2026-12-15",
+          "key": "mqtt9b"
+        },
+        "views": 3196
+      },
+      {
+        "name": "Chamani Seneviratne",
+        "values": [
+          80
+        ],
+        "tier": "four",
+        "wiki": "Chamani Seneviratne",
+        "verified": {
+          "wiki": "Chamani Seneviratne",
+          "date": "2026-12-15",
+          "key": "156tlna"
+        },
+        "views": 631
+      },
+      {
+        "name": "Chamara Kapugedera",
+        "values": [
+          102
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Chamara Kapugedera",
+          "date": "2026-12-15",
+          "key": "ogpor5"
+        },
+        "views": 6386
+      },
+      {
+        "name": "Chamara Silva",
+        "values": [
+          75
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Chamara Silva",
+          "date": "2026-12-15",
+          "key": "qx1k1z"
+        },
+        "views": 4544
+      },
+      {
+        "name": "Chamari Athapaththu",
+        "values": [
+          129
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Chamari Athapaththu",
+          "date": "2026-12-15",
+          "key": "144zzne"
+        },
+        "views": 64429
+      },
+      {
+        "name": "Chamari Polgampola",
+        "values": [
+          75
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Chamari Polgampola",
+          "date": "2026-12-15",
+          "key": "jo2qsw"
+        },
+        "views": 341
+      },
+      {
+        "name": "Chaminda Vaas",
+        "values": [
+          321
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Chaminda Vaas",
+          "date": "2026-12-15",
+          "key": "1oeludd"
+        },
+        "views": 78478
+      },
+      {
+        "name": "Champaka Ramanayake",
+        "values": [
+          62
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Champaka Ramanayake",
+          "date": "2026-12-15",
+          "key": "174jsyh"
+        },
+        "views": 2558
+      },
+      {
+        "name": "Charith Asalanka",
+        "values": [
+          83
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Charith Asalanka",
+          "date": "2026-12-15",
+          "key": "4q0pzs"
+        },
+        "views": 27035
+      },
+      {
+        "name": "Dasun Shanaka",
+        "values": [
+          70
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Dasun Shanaka",
+          "date": "2026-12-15",
+          "key": "1n906mr"
+        },
+        "views": 90336
+      },
+      {
+        "name": "Dhananjaya de Silva",
+        "values": [
+          93
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Dhananjaya de Silva",
+          "date": "2026-12-15",
+          "key": "149jdek"
+        },
+        "views": 44263
+      },
+      {
+        "name": "Dilani Manodara",
+        "values": [
+          97
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Dilani Manodara",
+          "date": "2026-12-15",
+          "key": "9oiqtz"
+        },
+        "views": 356
+      },
+      {
+        "name": "Dilhara Fernando",
+        "values": [
+          146
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Dilhara Fernando",
+          "date": "2026-12-15",
+          "key": "m4dztd"
+        },
+        "views": 9463
+      },
+      {
+        "name": "Dimuth Karunaratne",
+        "values": [
+          50
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Dimuth Karunaratne",
+          "date": "2026-12-15",
+          "key": "1rqs7uk"
+        },
+        "views": 17798
+      },
+      {
+        "name": "Dinesh Chandimal",
+        "values": [
+          157
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Dinesh Chandimal",
+          "date": "2026-12-15",
+          "key": "1bn8sq5"
+        },
+        "views": 52899
+      },
+      {
+        "name": "Duleep Mendis",
+        "values": [
+          79
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Duleep Mendis",
+          "date": "2026-12-15",
+          "key": "1cr5wos"
+        },
+        "views": 11588
+      },
+      {
+        "name": "Dushmantha Chameera",
+        "values": [
+          57
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Dushmantha Chameera",
+          "date": "2026-12-15",
+          "key": "157jec8"
+        },
+        "views": 23658
+      },
+      {
+        "name": "Eshani Kaushalya",
+        "values": [
+          89
+        ],
+        "tier": "four",
+        "wiki": "Eshani Kaushalya",
+        "verified": {
+          "wiki": "Eshani Kaushalya",
+          "date": "2026-12-15",
+          "key": "1jlt34k"
+        },
+        "views": 519
+      },
+      {
+        "name": "Farveez Maharoof",
+        "values": [
+          109
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Farveez Maharoof",
+          "date": "2026-12-15",
+          "key": "q383b5"
+        },
+        "views": 14077
+      },
+      {
+        "name": "Harshitha Samarawickrama",
+        "values": [
+          56
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Harshitha Samarawickrama",
+          "date": "2026-12-15",
+          "key": "sqrnfz"
+        },
+        "views": 8462
+      },
+      {
+        "name": "Hashan Tillakaratne",
+        "values": [
+          200
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Hashan Tillakaratne",
+          "date": "2026-12-15",
+          "key": "4mirba"
+        },
+        "views": 15080
+      },
+      {
+        "name": "Hasini Perera",
+        "values": [
+          69
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Hasini Perera",
+          "date": "2026-12-15",
+          "key": "obg75e"
+        },
+        "views": 4895
+      },
+      {
+        "name": "Hiruka Fernando",
+        "values": [
+          60
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Hiruka Fernando",
+          "date": "2026-12-15",
+          "key": "17ebq3m"
+        },
+        "views": 375
+      },
+      {
+        "name": "Inoka Ranaweera",
+        "values": [
+          95
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Inoka Ranaweera",
+          "date": "2026-12-15",
+          "key": "1eqbg4t"
+        },
+        "views": 2141
+      },
+      {
+        "name": "Jeevan Mendis",
+        "values": [
+          58
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Jeevan Mendis",
+          "date": "2026-12-15",
+          "key": "aaq61k"
+        },
+        "views": 3624
+      },
+      {
+        "name": "Kavisha Dilhari",
+        "values": [
+          50
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Kavisha Dilhari",
+          "date": "2026-12-15",
+          "key": "52c3gh"
+        },
+        "views": 4394
+      },
+      {
+        "name": "Kumar Dharmasena",
+        "values": [
+          141
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kumar Dharmasena",
+          "date": "2026-12-15",
+          "key": "14t4hgv"
+        },
+        "views": 52407
+      },
+      {
+        "name": "Kumar Sangakkara",
+        "values": [
+          397
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kumar Sangakkara",
+          "date": "2026-12-15",
+          "key": "1ocdl8d"
+        },
+        "views": 238897
+      },
+      {
+        "name": "Kusal Mendis",
+        "values": [
+          163
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kusal Mendis",
+          "date": "2026-12-15",
+          "key": "1dj6wtr"
+        },
+        "views": 80323
+      },
+      {
+        "name": "Kusal Perera",
+        "values": [
+          116
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Kusal Perera",
+          "date": "2026-12-15",
+          "key": "1cgxjkc"
+        },
+        "views": 26852
+      },
+      {
+        "name": "Lahiru Thirimanne",
+        "values": [
+          127
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Lahiru Thirimanne",
+          "date": "2026-12-15",
+          "key": "1slr497"
+        },
+        "views": 9262
+      },
+      {
+        "name": "Lasith Malinga",
+        "values": [
+          226
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Lasith Malinga",
+          "date": "2026-12-15",
+          "key": "1f98zx1"
+        },
+        "views": 159720
+      },
+      {
+        "name": "Maheesh Theekshana",
+        "values": [
+          61
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Maheesh Theekshana",
+          "date": "2026-12-15",
+          "key": "ajki4o"
+        },
+        "views": 26840
+      },
+      {
+        "name": "Mahela Jayawardene",
+        "values": [
+          443
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Mahela Jayawardene",
+          "date": "2026-12-15",
+          "key": "dulsc4"
+        },
+        "views": 110336
+      },
+      {
+        "name": "Marvan Atapattu",
+        "values": [
+          268
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Marvan Atapattu",
+          "date": "2026-12-15",
+          "key": "1yrpxme"
+        },
+        "views": 48334
+      },
+      {
+        "name": "Muttiah Muralitharan",
+        "values": [
+          343
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Muttiah Muralitharan",
+          "date": "2026-12-15",
+          "key": "1ilpgfv"
+        },
+        "views": 241573
+      },
+      {
+        "name": "Nilakshi de Silva",
+        "values": [
+          63
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Nilakshi de Silva",
+          "date": "2026-12-15",
+          "key": "1izgibs"
+        },
+        "views": 6044
+      },
+      {
+        "name": "Niroshan Dickwella",
+        "values": [
+          55
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Niroshan Dickwella",
+          "date": "2026-12-15",
+          "key": "11hrc75"
+        },
+        "views": 28198
+      },
+      {
+        "name": "Nuwan Kulasekara",
+        "values": [
+          184
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Nuwan Kulasekara",
+          "date": "2026-12-15",
+          "key": "tjmm7y"
+        },
+        "views": 21439
+      },
+      {
+        "name": "Nuwan Zoysa",
+        "values": [
+          95
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Nuwan Zoysa",
+          "date": "2026-12-15",
+          "key": "ggfrs4"
+        },
+        "views": 7187
+      },
+      {
+        "name": "Pathum Nissanka",
+        "values": [
+          77
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Pathum Nissanka",
+          "date": "2026-12-15",
+          "key": "38uajo"
+        },
+        "views": 132566
+      },
+      {
+        "name": "Pramodya Wickramasinghe",
+        "values": [
+          134
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Pramodya Wickramasinghe",
+          "date": "2026-12-15",
+          "key": "1dmynjd"
+        },
+        "views": 5715
+      },
+      {
+        "name": "Prasadani Weerakkody",
+        "values": [
+          57
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Prasadani Weerakkody",
+          "date": "2026-12-15",
+          "key": "1xwfras"
+        },
+        "views": 394
+      },
+      {
+        "name": "Rangana Herath",
+        "values": [
+          71
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Rangana Herath",
+          "date": "2026-12-15",
+          "key": "1r6j4md"
+        },
+        "views": 33688
+      },
+      {
+        "name": "Ranjan Madugalle",
+        "values": [
+          63
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Ranjan Madugalle",
+          "date": "2026-12-15",
+          "key": "1wvmbe1"
+        },
+        "views": 10409
+      },
+      {
+        "name": "Ravi Ratnayeke",
+        "values": [
+          78
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Ravi Ratnayeke",
+          "date": "2026-12-15",
+          "key": "1cbiw4j"
+        },
+        "views": 3867
+      },
+      {
+        "name": "Romesh Kaluwitharana",
+        "values": [
+          189
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Romesh Kaluwitharana",
+          "date": "2026-12-15",
+          "key": "66qnxr"
+        },
+        "views": 23546
+      },
+      {
+        "name": "Roshan Mahanama",
+        "values": [
+          213
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Roshan Mahanama",
+          "date": "2026-12-15",
+          "key": "oaaqno"
+        },
+        "views": 19512
+      },
+      {
+        "name": "Roy Dias",
+        "values": [
+          58
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Roy Dias",
+          "date": "2026-12-15",
+          "key": "nuooba"
+        },
+        "views": 7036
+      },
+      {
+        "name": "Rumesh Ratnayake",
+        "values": [
+          70
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Rumesh Ratnayake",
+          "date": "2026-12-15",
+          "key": "xh03d3"
+        },
+        "views": 8431
+      },
+      {
+        "name": "Russel Arnold",
+        "values": [
+          180
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Russel Arnold",
+          "date": "2026-12-15",
+          "key": "188vtpl"
+        },
+        "views": 20664
+      },
+      {
+        "name": "Ruwan Kalpage",
+        "values": [
+          86
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Ruwan Kalpage",
+          "date": "2026-12-15",
+          "key": "169wcqd"
+        },
+        "views": 1754
+      },
+      {
+        "name": "Sadeera Samarawickrama",
+        "values": [
+          55
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Sadeera Samarawickrama",
+          "date": "2026-12-15",
+          "key": "1852uas"
+        },
+        "views": 6046
+      },
+      {
+        "name": "Sanath Jayasuriya",
+        "values": [
+          441
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Sanath Jayasuriya",
+          "date": "2026-12-15",
+          "key": "1acylk0"
+        },
+        "views": 170095
+      },
+      {
+        "name": "Sandamali Dolawatte",
+        "values": [
+          53
+        ],
+        "tier": "ootg",
+        "verified": {
+          "wiki": "Sandamali Dolawatte",
+          "date": "2026-12-15",
+          "key": "148syvm"
+        },
+        "views": 246
+      },
+      {
+        "name": "Shashikala Siriwardene",
+        "values": [
+          118
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Shashikala Siriwardene",
+          "date": "2026-12-15",
+          "key": "yncabn"
+        },
+        "views": 2055
+      },
+      {
+        "name": "Sripali Weerakkody",
+        "values": [
+          89
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Sripali Weerakkody",
+          "date": "2026-12-15",
+          "key": "dsjwmd"
+        },
+        "views": 601
+      },
+      {
+        "name": "Sugandika Kumari",
+        "values": [
+          51
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Sugandika Kumari",
+          "date": "2026-12-15",
+          "key": "4stu83"
+        },
+        "views": 3355
+      },
+      {
+        "name": "Suranga Lakmal",
+        "values": [
+          86
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Suranga Lakmal",
+          "date": "2026-12-15",
+          "key": "iy1b3y"
+        },
+        "views": 9640
+      },
+      {
+        "name": "Thilan Samaraweera",
+        "values": [
+          53
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Thilan Samaraweera",
+          "date": "2026-12-15",
+          "key": "1aca1sa"
+        },
+        "views": 9344
+      },
+      {
+        "name": "Thisara Perera",
+        "values": [
+          166
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Thisara Perera",
+          "date": "2026-12-15",
+          "key": "ok9cx6"
+        },
+        "views": 21662
+      },
+      {
+        "name": "Tillakaratne Dilshan",
+        "values": [
+          330
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Tillakaratne Dilshan",
+          "date": "2026-12-15",
+          "key": "18m1bui"
+        },
+        "views": 87103
+      },
+      {
+        "name": "Udeshika Prabodhani",
+        "values": [
+          73
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Udeshika Prabodhani",
+          "date": "2026-12-15",
+          "key": "7ylfbl"
+        },
+        "views": 1142
+      },
+      {
+        "name": "Upul Chandana",
+        "values": [
+          147
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Upul Chandana",
+          "date": "2026-12-15",
+          "key": "xsowzh"
+        },
+        "views": 9444
+      },
+      {
+        "name": "Upul Tharanga",
+        "values": [
+          234
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Upul Tharanga",
+          "date": "2026-12-15",
+          "key": "14cp5t3"
+        },
+        "views": 22930
+      },
+      {
+        "name": "Wanindu Hasaranga",
+        "values": [
+          70
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Wanindu Hasaranga",
+          "date": "2026-12-15",
+          "key": "1ex75qt"
+        },
+        "views": 42478
+      }
+    ],
+    "decoys": [
+      "Gamini Perera"
+    ]
+  },
+  {
+    "id": "sl-test-500-runs-before-dec-2026",
+    "prompt": "Name a player who scored 500 runs in Test matches for Sri Lanka before December 2026",
+    "category": "Sri Lanka Test runs",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "women",
+      "test",
+      "international",
+      "sri-lanka"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_Test_cricketers",
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_women_Test_cricketers"
+    ],
+    "metrics": [
+      {
+        "label": "Runs",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Yorker",
+    "answers": [
+      {
+        "name": "Angelo Mathews",
+        "values": [
+          8214
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Angelo Mathews",
+          "date": "2026-12-15",
+          "key": "ezixc6"
+        },
+        "views": 47939
+      },
+      {
+        "name": "Aravinda de Silva",
+        "values": [
+          6361
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Aravinda de Silva",
+          "date": "2026-12-15",
+          "key": "78mjhx"
+        },
+        "views": 71019
+      },
+      {
+        "name": "Arjuna Ranatunga",
+        "values": [
+          5105
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Arjuna Ranatunga",
+          "date": "2026-12-15",
+          "key": "kq7ieb"
+        },
+        "views": 81987
+      },
+      {
+        "name": "Asanka Gurusinha",
+        "values": [
+          2452
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Asanka Gurusinha",
+          "date": "2026-12-15",
+          "key": "gxyxtu"
+        },
+        "views": 12496
+      },
+      {
+        "name": "Chamara Silva",
+        "values": [
+          537
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Chamara Silva",
+          "date": "2026-12-15",
+          "key": "1gucpnj"
+        },
+        "views": 4544
+      },
+      {
+        "name": "Chaminda Vaas",
+        "values": [
+          3089
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Chaminda Vaas",
+          "date": "2026-12-15",
+          "key": "11jz7i9"
+        },
+        "views": 78478
+      },
+      {
+        "name": "Chandika Hathurusingha",
+        "values": [
+          1274
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Chandika Hathurusingha",
+          "date": "2026-12-15",
+          "key": "xm6e63"
+        },
+        "views": 7294
+      },
+      {
+        "name": "Dhananjaya de Silva",
+        "values": [
+          4636
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Dhananjaya de Silva",
+          "date": "2026-12-15",
+          "key": "a45e34"
+        },
+        "views": 44263
+      },
+      {
+        "name": "Dilruwan Perera",
+        "values": [
+          1303
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Dilruwan Perera",
+          "date": "2026-12-15",
+          "key": "1axad0u"
+        },
+        "views": 2968
+      },
+      {
+        "name": "Dimuth Karunaratne",
+        "values": [
+          7222
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Dimuth Karunaratne",
+          "date": "2026-12-15",
+          "key": "1aknru8"
+        },
+        "views": 17798
+      },
+      {
+        "name": "Dinesh Chandimal",
+        "values": [
+          6542
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Dinesh Chandimal",
+          "date": "2026-12-15",
+          "key": "phigh9"
+        },
+        "views": 52899
+      },
+      {
+        "name": "Duleep Mendis",
+        "values": [
+          1329
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Duleep Mendis",
+          "date": "2026-12-15",
+          "key": "1xehay8"
+        },
+        "views": 11588
+      },
+      {
+        "name": "Farveez Maharoof",
+        "values": [
+          556
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Farveez Maharoof",
+          "date": "2026-12-15",
+          "key": "rd5z7l"
+        },
+        "views": 14077
+      },
+      {
+        "name": "Hashan Tillakaratne",
+        "values": [
+          4545
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Hashan Tillakaratne",
+          "date": "2026-12-15",
+          "key": "o7p03m"
+        },
+        "views": 15080
+      },
+      {
+        "name": "Kamindu Mendis",
+        "values": [
+          1638
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Kamindu Mendis",
+          "date": "2026-12-15",
+          "key": "1kfgmxq"
+        },
+        "views": 76919
+      },
+      {
+        "name": "Kaushal Silva",
+        "values": [
+          2099
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Kaushal Silva",
+          "date": "2026-12-15",
+          "key": "1dlqzp7"
+        },
+        "views": 3009
+      },
+      {
+        "name": "Kumar Dharmasena",
+        "values": [
+          868
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Kumar Dharmasena",
+          "date": "2026-12-15",
+          "key": "1fmcobr"
+        },
+        "views": 52407
+      },
+      {
+        "name": "Kumar Sangakkara",
+        "values": [
+          12400
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kumar Sangakkara",
+          "date": "2026-12-15",
+          "key": "ou7ipp"
+        },
+        "views": 238897
+      },
+      {
+        "name": "Kusal Mendis",
+        "values": [
+          5040
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kusal Mendis",
+          "date": "2026-12-15",
+          "key": "1lffdyf"
+        },
+        "views": 80323
+      },
+      {
+        "name": "Kusal Perera",
+        "values": [
+          1177
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Kusal Perera",
+          "date": "2026-12-15",
+          "key": "1x1ise8"
+        },
+        "views": 26852
+      },
+      {
+        "name": "Lahiru Thirimanne",
+        "values": [
+          2088
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Lahiru Thirimanne",
+          "date": "2026-12-15",
+          "key": "98d5oj"
+        },
+        "views": 9262
+      },
+      {
+        "name": "Mahela Jayawardene",
+        "values": [
+          11814
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Mahela Jayawardene",
+          "date": "2026-12-15",
+          "key": "1iot6js"
+        },
+        "views": 110336
+      },
+      {
+        "name": "Malinda Warnapura",
+        "values": [
+          821
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Malinda Warnapura",
+          "date": "2026-12-15",
+          "key": "15n7pqc"
+        },
+        "views": 1578
+      },
+      {
+        "name": "Marvan Atapattu",
+        "values": [
+          5502
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Marvan Atapattu",
+          "date": "2026-12-15",
+          "key": "dg1egi"
+        },
+        "views": 48334
+      },
+      {
+        "name": "Michael Vandort",
+        "values": [
+          1144
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Michael Vandort",
+          "date": "2026-12-15",
+          "key": "8ymqm4"
+        },
+        "views": 3865
+      },
+      {
+        "name": "Muttiah Muralitharan",
+        "values": [
+          1259
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Muttiah Muralitharan",
+          "date": "2026-12-15",
+          "key": "krtc37"
+        },
+        "views": 241573
+      },
+      {
+        "name": "Niroshan Dickwella",
+        "values": [
+          2853
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Niroshan Dickwella",
+          "date": "2026-12-15",
+          "key": "kejha9"
+        },
+        "views": 28198
+      },
+      {
+        "name": "Nishan Madushka",
+        "values": [
+          571
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Nishan Madushka",
+          "date": "2026-12-15",
+          "key": "1d9ygsu"
+        },
+        "views": 12598
+      },
+      {
+        "name": "Oshada Fernando",
+        "values": [
+          1104
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Oshada Fernando",
+          "date": "2026-12-15",
+          "key": "1v5w5x2"
+        },
+        "views": 2391
+      },
+      {
+        "name": "Pathum Nissanka",
+        "values": [
+          1310
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Pathum Nissanka",
+          "date": "2026-12-15",
+          "key": "1u89qw"
+        },
+        "views": 132566
+      },
+      {
+        "name": "Pramodya Wickramasinghe",
+        "values": [
+          555
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Pramodya Wickramasinghe",
+          "date": "2026-12-15",
+          "key": "10csnzd"
+        },
+        "views": 5715
+      },
+      {
+        "name": "Prasanna Jayawardene",
+        "values": [
+          2124
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Prasanna Jayawardene",
+          "date": "2026-12-15",
+          "key": "cdpd66"
+        },
+        "views": 5343
+      },
+      {
+        "name": "Rangana Herath",
+        "values": [
+          1699
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Rangana Herath",
+          "date": "2026-12-15",
+          "key": "19kitid"
+        },
+        "views": 33688
+      },
+      {
+        "name": "Ranjan Madugalle",
+        "values": [
+          1029
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Ranjan Madugalle",
+          "date": "2026-12-15",
+          "key": "uy3mx"
+        },
+        "views": 10409
+      },
+      {
+        "name": "Ravi Ratnayeke",
+        "values": [
+          807
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Ravi Ratnayeke",
+          "date": "2026-12-15",
+          "key": "mewevv"
+        },
+        "views": 3867
+      },
+      {
+        "name": "Romesh Kaluwitharana",
+        "values": [
+          1933
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Romesh Kaluwitharana",
+          "date": "2026-12-15",
+          "key": "t6sfaf"
+        },
+        "views": 23546
+      },
+      {
+        "name": "Roshan Mahanama",
+        "values": [
+          2576
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Roshan Mahanama",
+          "date": "2026-12-15",
+          "key": "1rdmsyw"
+        },
+        "views": 19512
+      },
+      {
+        "name": "Roshen Silva",
+        "values": [
+          702
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Roshen Silva",
+          "date": "2026-12-15",
+          "key": "btzerh"
+        },
+        "views": 1423
+      },
+      {
+        "name": "Roy Dias",
+        "values": [
+          1285
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Roy Dias",
+          "date": "2026-12-15",
+          "key": "15hjm36"
+        },
+        "views": 7036
+      },
+      {
+        "name": "Russel Arnold",
+        "values": [
+          1821
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Russel Arnold",
+          "date": "2026-12-15",
+          "key": "4slwbt"
+        },
+        "views": 20664
+      },
+      {
+        "name": "Sanath Jayasuriya",
+        "values": [
+          6973
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Sanath Jayasuriya",
+          "date": "2026-12-15",
+          "key": "g7cb84"
+        },
+        "views": 170095
+      },
+      {
+        "name": "Sanjeeva Ranatunga",
+        "values": [
+          531
+        ],
+        "tier": "ootg",
+        "verified": {
+          "wiki": "Sanjeeva Ranatunga",
+          "date": "2026-12-15",
+          "key": "47v1fj"
+        },
+        "views": 3097
+      },
+      {
+        "name": "Sidath Wettimuny",
+        "values": [
+          1221
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Sidath Wettimuny",
+          "date": "2026-12-15",
+          "key": "1m6y18o"
+        },
+        "views": 5696
+      },
+      {
+        "name": "Sonal Dinusha",
+        "values": [
+          701
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Sonal Dinusha",
+          "date": "2026-12-15",
+          "key": "odhb42"
+        },
+        "views": 89052
+      },
+      {
+        "name": "Suranga Lakmal",
+        "values": [
+          934
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Suranga Lakmal",
+          "date": "2026-12-15",
+          "key": "rfc5ei"
+        },
+        "views": 9640
+      },
+      {
+        "name": "Tharanga Paranavitana",
+        "values": [
+          1792
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Tharanga Paranavitana",
+          "date": "2026-12-15",
+          "key": "6thtqf"
+        },
+        "views": 2006
+      },
+      {
+        "name": "Thilan Samaraweera",
+        "values": [
+          5462
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Thilan Samaraweera",
+          "date": "2026-12-15",
+          "key": "1raw85y"
+        },
+        "views": 9344
+      },
+      {
+        "name": "Tillakaratne Dilshan",
+        "values": [
+          5492
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Tillakaratne Dilshan",
+          "date": "2026-12-15",
+          "key": "1ed6shy"
+        },
+        "views": 87103
+      },
+      {
+        "name": "Upul Chandana",
+        "values": [
+          616
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Upul Chandana",
+          "date": "2026-12-15",
+          "key": "1c9imkd"
+        },
+        "views": 9444
+      },
+      {
+        "name": "Upul Tharanga",
+        "values": [
+          1754
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Upul Tharanga",
+          "date": "2026-12-15",
+          "key": "rguwxr"
+        },
+        "views": 22930
+      }
+    ]
+  },
+  {
+    "id": "sl-test-25-wickets-before-dec-2026",
+    "prompt": "Name a player who took 25 wickets in Test matches for Sri Lanka before December 2026",
+    "category": "Sri Lanka Test wickets",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "women",
+      "test",
+      "international",
+      "sri-lanka"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_Test_cricketers",
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_women_Test_cricketers"
+    ],
+    "metrics": [
+      {
+        "label": "Wickets",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Yorker",
+    "answers": [
+      {
+        "name": "Ajantha Mendis",
+        "values": [
+          70
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Ajantha Mendis",
+          "date": "2026-12-15",
+          "key": "1al4xwe"
+        },
+        "views": 50460
+      },
+      {
+        "name": "Akila Dananjaya",
+        "values": [
+          33
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Akila Dananjaya",
+          "date": "2026-12-15",
+          "key": "14ug64s"
+        },
+        "views": 6940
+      },
+      {
+        "name": "Angelo Mathews",
+        "values": [
+          33
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Angelo Mathews",
+          "date": "2026-12-15",
+          "key": "ezixc6"
+        },
+        "views": 47939
+      },
+      {
+        "name": "Aravinda de Silva",
+        "values": [
+          29
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Aravinda de Silva",
+          "date": "2026-12-15",
+          "key": "78mjhx"
+        },
+        "views": 71019
+      },
+      {
+        "name": "Ashantha de Mel",
+        "values": [
+          59
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Ashantha de Mel",
+          "date": "2026-12-15",
+          "key": "9clm2g"
+        },
+        "views": 2835
+      },
+      {
+        "name": "Asitha Fernando",
+        "values": [
+          106
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Asitha Fernando",
+          "date": "2026-12-15",
+          "key": "ndg7mi"
+        },
+        "views": 22208
+      },
+      {
+        "name": "Chaminda Vaas",
+        "values": [
+          355
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Chaminda Vaas",
+          "date": "2026-12-15",
+          "key": "11jz7i9"
+        },
+        "views": 78478
+      },
+      {
+        "name": "Champaka Ramanayake",
+        "values": [
+          44
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Champaka Ramanayake",
+          "date": "2026-12-15",
+          "key": "1g2p3tl"
+        },
+        "views": 2558
+      },
+      {
+        "name": "Chanaka Welegedara",
+        "values": [
+          55
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Chanaka Welegedara",
+          "date": "2026-12-15",
+          "key": "1cbmhuv"
+        },
+        "views": 1925
+      },
+      {
+        "name": "Dhammika Prasad",
+        "values": [
+          75
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Dhammika Prasad",
+          "date": "2026-12-15",
+          "key": "ibembc"
+        },
+        "views": 7069
+      },
+      {
+        "name": "Dhananjaya de Silva",
+        "values": [
+          44
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Dhananjaya de Silva",
+          "date": "2026-12-15",
+          "key": "a45e34"
+        },
+        "views": 44263
+      },
+      {
+        "name": "Dilhara Fernando",
+        "values": [
+          100
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Dilhara Fernando",
+          "date": "2026-12-15",
+          "key": "1yt2gep"
+        },
+        "views": 9463
+      },
+      {
+        "name": "Dilruwan Perera",
+        "values": [
+          161
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Dilruwan Perera",
+          "date": "2026-12-15",
+          "key": "1axad0u"
+        },
+        "views": 2968
+      },
+      {
+        "name": "Don Anurasiri",
+        "values": [
+          41
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Don Anurasiri",
+          "date": "2026-12-15",
+          "key": "1sakpos"
+        },
+        "views": 1535
+      },
+      {
+        "name": "Dushmantha Chameera",
+        "values": [
+          32
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Dushmantha Chameera",
+          "date": "2026-12-15",
+          "key": "1lxiqto"
+        },
+        "views": 23658
+      },
+      {
+        "name": "Farveez Maharoof",
+        "values": [
+          25
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Farveez Maharoof",
+          "date": "2026-12-15",
+          "key": "rd5z7l"
+        },
+        "views": 14077
+      },
+      {
+        "name": "Graeme Labrooy",
+        "values": [
+          27
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Graeme Labrooy",
+          "date": "2026-12-15",
+          "key": "qwlale"
+        },
+        "views": 7245
+      },
+      {
+        "name": "Jayananda Warnaweera",
+        "values": [
+          32
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Jayananda Warnaweera",
+          "date": "2026-12-15",
+          "key": "190x8el"
+        },
+        "views": 906
+      },
+      {
+        "name": "Kasun Rajitha",
+        "values": [
+          55
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Kasun Rajitha",
+          "date": "2026-12-15",
+          "key": "fugjs2"
+        },
+        "views": 4358
+      },
+      {
+        "name": "Kumar Dharmasena",
+        "values": [
+          69
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kumar Dharmasena",
+          "date": "2026-12-15",
+          "key": "1fmcobr"
+        },
+        "views": 52407
+      },
+      {
+        "name": "Lahiru Kumara",
+        "values": [
+          116
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Lahiru Kumara",
+          "date": "2026-12-15",
+          "key": "11ltvbv"
+        },
+        "views": 14874
+      },
+      {
+        "name": "Lakshan Sandakan",
+        "values": [
+          37
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Lakshan Sandakan",
+          "date": "2026-12-15",
+          "key": "igufri"
+        },
+        "views": 2905
+      },
+      {
+        "name": "Lasith Embuldeniya",
+        "values": [
+          71
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Lasith Embuldeniya",
+          "date": "2026-12-15",
+          "key": "15h3ms9"
+        },
+        "views": 3903
+      },
+      {
+        "name": "Lasith Malinga",
+        "values": [
+          101
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Lasith Malinga",
+          "date": "2026-12-15",
+          "key": "13kutg5"
+        },
+        "views": 159720
+      },
+      {
+        "name": "Milan Rathnayake",
+        "values": [
+          25
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Milan Rathnayake",
+          "date": "2026-12-15",
+          "key": "1xdo6ly"
+        },
+        "views": 12529
+      },
+      {
+        "name": "Muttiah Muralitharan",
+        "values": [
+          795
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Muttiah Muralitharan",
+          "date": "2026-12-15",
+          "key": "krtc37"
+        },
+        "views": 241573
+      },
+      {
+        "name": "Nuwan Kulasekara",
+        "values": [
+          48
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Nuwan Kulasekara",
+          "date": "2026-12-15",
+          "key": "l9hk9m"
+        },
+        "views": 21439
+      },
+      {
+        "name": "Nuwan Pradeep",
+        "values": [
+          70
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Nuwan Pradeep",
+          "date": "2026-12-15",
+          "key": "8vn4a1"
+        },
+        "views": 3358
+      },
+      {
+        "name": "Nuwan Zoysa",
+        "values": [
+          64
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Nuwan Zoysa",
+          "date": "2026-12-15",
+          "key": "ufb8ig"
+        },
+        "views": 7187
+      },
+      {
+        "name": "Prabath Jayasuriya",
+        "values": [
+          127
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Prabath Jayasuriya",
+          "date": "2026-12-15",
+          "key": "1kzeuk7"
+        },
+        "views": 69465
+      },
+      {
+        "name": "Pramodya Wickramasinghe",
+        "values": [
+          85
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Pramodya Wickramasinghe",
+          "date": "2026-12-15",
+          "key": "10csnzd"
+        },
+        "views": 5715
+      },
+      {
+        "name": "Praveen Jayawickrama",
+        "values": [
+          25
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Praveen Jayawickrama",
+          "date": "2026-12-15",
+          "key": "lf5x30"
+        },
+        "views": 2896
+      },
+      {
+        "name": "Ramesh Mendis",
+        "values": [
+          71
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Ramesh Mendis",
+          "date": "2026-12-15",
+          "key": "191cs6j"
+        },
+        "views": 5407
+      },
+      {
+        "name": "Rangana Herath",
+        "values": [
+          433
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Rangana Herath",
+          "date": "2026-12-15",
+          "key": "19kitid"
+        },
+        "views": 33688
+      },
+      {
+        "name": "Ravi Ratnayeke",
+        "values": [
+          56
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Ravi Ratnayeke",
+          "date": "2026-12-15",
+          "key": "mewevv"
+        },
+        "views": 3867
+      },
+      {
+        "name": "Ravindra Pushpakumara",
+        "values": [
+          58
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Ravindra Pushpakumara",
+          "date": "2026-12-15",
+          "key": "11uhyk6"
+        },
+        "views": 3657
+      },
+      {
+        "name": "Rumesh Ratnayake",
+        "values": [
+          73
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Rumesh Ratnayake",
+          "date": "2026-12-15",
+          "key": "lj331b"
+        },
+        "views": 8431
+      },
+      {
+        "name": "Sanath Jayasuriya",
+        "values": [
+          98
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Sanath Jayasuriya",
+          "date": "2026-12-15",
+          "key": "g7cb84"
+        },
+        "views": 170095
+      },
+      {
+        "name": "Shaminda Eranga",
+        "values": [
+          57
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Shaminda Eranga",
+          "date": "2026-12-15",
+          "key": "o2rsgk"
+        },
+        "views": 1941
+      },
+      {
+        "name": "Somachandra de Silva",
+        "values": [
+          37
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Somachandra de Silva",
+          "date": "2026-12-15",
+          "key": "z6v9p6"
+        },
+        "views": 19008
+      },
+      {
+        "name": "Suraj Randiv",
+        "values": [
+          43
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Suraj Randiv",
+          "date": "2026-12-15",
+          "key": "ed36us"
+        },
+        "views": 12108
+      },
+      {
+        "name": "Suranga Lakmal",
+        "values": [
+          171
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Suranga Lakmal",
+          "date": "2026-12-15",
+          "key": "rfc5ei"
+        },
+        "views": 9640
+      },
+      {
+        "name": "Tharindu Kaushal",
+        "values": [
+          25
+        ],
+        "tier": "ootg",
+        "verified": {
+          "wiki": "Tharindu Kaushal",
+          "date": "2026-12-15",
+          "key": "190ao79"
+        },
+        "views": 1703
+      },
+      {
+        "name": "Thilan Thushara",
+        "values": [
+          28
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Thilan Thushara",
+          "date": "2026-12-15",
+          "key": "1t8uoz3"
+        },
+        "views": 2995
+      },
+      {
+        "name": "Tillakaratne Dilshan",
+        "values": [
+          39
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Tillakaratne Dilshan",
+          "date": "2026-12-15",
+          "key": "1ed6shy"
+        },
+        "views": 87103
+      },
+      {
+        "name": "Upul Chandana",
+        "values": [
+          37
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Upul Chandana",
+          "date": "2026-12-15",
+          "key": "1c9imkd"
+        },
+        "views": 9444
+      },
+      {
+        "name": "Vinothen John",
+        "values": [
+          28
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Vinothen John",
+          "date": "2026-12-15",
+          "key": "1usttu9"
+        },
+        "views": 2492
+      },
+      {
+        "name": "Vishwa Fernando",
+        "values": [
+          81
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Vishwa Fernando",
+          "date": "2026-12-15",
+          "key": "sku8gi"
+        },
+        "views": 4318
+      }
+    ],
+    "decoys": [
+      "Lahiru Udara"
+    ]
+  },
+  {
+    "id": "sl-test-10-matches-before-dec-2026",
+    "prompt": "Name a player who played 10 Test matches for Sri Lanka before December 2026",
+    "category": "Sri Lanka Test caps",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "women",
+      "test",
+      "international",
+      "sri-lanka"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_Test_cricketers",
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_women_Test_cricketers"
+    ],
+    "metrics": [
+      {
+        "label": "Matches",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Doosra",
+    "answers": [
+      {
+        "name": "Ajantha Mendis",
+        "values": [
+          19
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Ajantha Mendis",
+          "date": "2026-12-15",
+          "key": "1al4xwe"
+        },
+        "views": 50460
+      },
+      {
+        "name": "Angelo Mathews",
+        "values": [
+          119
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Angelo Mathews",
+          "date": "2026-12-15",
+          "key": "ezixc6"
+        },
+        "views": 47939
+      },
+      {
+        "name": "Aravinda de Silva",
+        "values": [
+          93
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Aravinda de Silva",
+          "date": "2026-12-15",
+          "key": "78mjhx"
+        },
+        "views": 71019
+      },
+      {
+        "name": "Arjuna Ranatunga",
+        "values": [
+          93
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Arjuna Ranatunga",
+          "date": "2026-12-15",
+          "key": "kq7ieb"
+        },
+        "views": 81987
+      },
+      {
+        "name": "Asanka Gurusinha",
+        "values": [
+          41
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Asanka Gurusinha",
+          "date": "2026-12-15",
+          "key": "gxyxtu"
+        },
+        "views": 12496
+      },
+      {
+        "name": "Ashantha de Mel",
+        "values": [
+          17
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Ashantha de Mel",
+          "date": "2026-12-15",
+          "key": "9clm2g"
+        },
+        "views": 2835
+      },
+      {
+        "name": "Asitha Fernando",
+        "values": [
+          30
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Asitha Fernando",
+          "date": "2026-12-15",
+          "key": "ndg7mi"
+        },
+        "views": 22208
+      },
+      {
+        "name": "Asoka de Silva",
+        "wiki": "Asoka de Silva (cricketer)",
+        "values": [
+          10
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Asoka de Silva (cricketer)",
+          "date": "2026-12-15",
+          "key": "1l7v6db"
+        },
+        "views": 4425
+      },
+      {
+        "name": "Chamara Silva",
+        "values": [
+          11
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Chamara Silva",
+          "date": "2026-12-15",
+          "key": "1gucpnj"
+        },
+        "views": 4544
+      },
+      {
+        "name": "Chaminda Vaas",
+        "values": [
+          111
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Chaminda Vaas",
+          "date": "2026-12-15",
+          "key": "11jz7i9"
+        },
+        "views": 78478
+      },
+      {
+        "name": "Champaka Ramanayake",
+        "values": [
+          18
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Champaka Ramanayake",
+          "date": "2026-12-15",
+          "key": "1g2p3tl"
+        },
+        "views": 2558
+      },
+      {
+        "name": "Chanaka Welegedara",
+        "values": [
+          21
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Chanaka Welegedara",
+          "date": "2026-12-15",
+          "key": "1cbmhuv"
+        },
+        "views": 1925
+      },
+      {
+        "name": "Chandika Hathurusingha",
+        "values": [
+          26
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Chandika Hathurusingha",
+          "date": "2026-12-15",
+          "key": "xm6e63"
+        },
+        "views": 7294
+      },
+      {
+        "name": "Dhammika Prasad",
+        "values": [
+          25
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Dhammika Prasad",
+          "date": "2026-12-15",
+          "key": "ibembc"
+        },
+        "views": 7069
+      },
+      {
+        "name": "Dhananjaya de Silva",
+        "values": [
+          70
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Dhananjaya de Silva",
+          "date": "2026-12-15",
+          "key": "a45e34"
+        },
+        "views": 44263
+      },
+      {
+        "name": "Dilhara Fernando",
+        "values": [
+          40
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Dilhara Fernando",
+          "date": "2026-12-15",
+          "key": "1yt2gep"
+        },
+        "views": 9463
+      },
+      {
+        "name": "Dilruwan Perera",
+        "values": [
+          43
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Dilruwan Perera",
+          "date": "2026-12-15",
+          "key": "1axad0u"
+        },
+        "views": 2968
+      },
+      {
+        "name": "Dimuth Karunaratne",
+        "values": [
+          100
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Dimuth Karunaratne",
+          "date": "2026-12-15",
+          "key": "1aknru8"
+        },
+        "views": 17798
+      },
+      {
+        "name": "Dinesh Chandimal",
+        "values": [
+          95
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Dinesh Chandimal",
+          "date": "2026-12-15",
+          "key": "phigh9"
+        },
+        "views": 52899
+      },
+      {
+        "name": "Don Anurasiri",
+        "values": [
+          18
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Don Anurasiri",
+          "date": "2026-12-15",
+          "key": "1sakpos"
+        },
+        "views": 1535
+      },
+      {
+        "name": "Duleep Mendis",
+        "values": [
+          24
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Duleep Mendis",
+          "date": "2026-12-15",
+          "key": "1xehay8"
+        },
+        "views": 11588
+      },
+      {
+        "name": "Dushmantha Chameera",
+        "values": [
+          12
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Dushmantha Chameera",
+          "date": "2026-12-15",
+          "key": "1lxiqto"
+        },
+        "views": 23658
+      },
+      {
+        "name": "Farveez Maharoof",
+        "values": [
+          22
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Farveez Maharoof",
+          "date": "2026-12-15",
+          "key": "rd5z7l"
+        },
+        "views": 14077
+      },
+      {
+        "name": "Guy de Alwis",
+        "values": [
+          11
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Guy de Alwis",
+          "date": "2026-12-15",
+          "key": "7lsqdv"
+        },
+        "views": 6864
+      },
+      {
+        "name": "Hashan Tillakaratne",
+        "values": [
+          83
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Hashan Tillakaratne",
+          "date": "2026-12-15",
+          "key": "o7p03m"
+        },
+        "views": 15080
+      },
+      {
+        "name": "Jayananda Warnaweera",
+        "values": [
+          10
+        ],
+        "tier": "ootg",
+        "verified": {
+          "wiki": "Jayananda Warnaweera",
+          "date": "2026-12-15",
+          "key": "190x8el"
+        },
+        "views": 906
+      },
+      {
+        "name": "Jehan Mubarak",
+        "values": [
+          13
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Jehan Mubarak",
+          "date": "2026-12-15",
+          "key": "p82qkc"
+        },
+        "views": 7030
+      },
+      {
+        "name": "Kamindu Mendis",
+        "values": [
+          20
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Kamindu Mendis",
+          "date": "2026-12-15",
+          "key": "1kfgmxq"
+        },
+        "views": 76919
+      },
+      {
+        "name": "Kasun Rajitha",
+        "values": [
+          18
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Kasun Rajitha",
+          "date": "2026-12-15",
+          "key": "fugjs2"
+        },
+        "views": 4358
+      },
+      {
+        "name": "Kaushal Silva",
+        "values": [
+          39
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Kaushal Silva",
+          "date": "2026-12-15",
+          "key": "1dlqzp7"
+        },
+        "views": 3009
+      },
+      {
+        "name": "Kithuruwan Vithanage",
+        "values": [
+          10
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Kithuruwan Vithanage",
+          "date": "2026-12-15",
+          "key": "1lkmpvy"
+        },
+        "views": 1088
+      },
+      {
+        "name": "Kumar Dharmasena",
+        "values": [
+          31
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kumar Dharmasena",
+          "date": "2026-12-15",
+          "key": "1fmcobr"
+        },
+        "views": 52407
+      },
+      {
+        "name": "Kumar Sangakkara",
+        "values": [
+          134
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kumar Sangakkara",
+          "date": "2026-12-15",
+          "key": "ou7ipp"
+        },
+        "views": 238897
+      },
+      {
+        "name": "Kusal Mendis",
+        "values": [
+          77
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kusal Mendis",
+          "date": "2026-12-15",
+          "key": "1lffdyf"
+        },
+        "views": 80323
+      },
+      {
+        "name": "Kusal Perera",
+        "values": [
+          22
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Kusal Perera",
+          "date": "2026-12-15",
+          "key": "1x1ise8"
+        },
+        "views": 26852
+      },
+      {
+        "name": "Lahiru Kumara",
+        "values": [
+          39
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Lahiru Kumara",
+          "date": "2026-12-15",
+          "key": "11ltvbv"
+        },
+        "views": 14874
+      },
+      {
+        "name": "Lahiru Thirimanne",
+        "values": [
+          44
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Lahiru Thirimanne",
+          "date": "2026-12-15",
+          "key": "98d5oj"
+        },
+        "views": 9262
+      },
+      {
+        "name": "Lakshan Sandakan",
+        "values": [
+          11
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Lakshan Sandakan",
+          "date": "2026-12-15",
+          "key": "igufri"
+        },
+        "views": 2905
+      },
+      {
+        "name": "Lasith Embuldeniya",
+        "values": [
+          17
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Lasith Embuldeniya",
+          "date": "2026-12-15",
+          "key": "15h3ms9"
+        },
+        "views": 3903
+      },
+      {
+        "name": "Lasith Malinga",
+        "values": [
+          30
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Lasith Malinga",
+          "date": "2026-12-15",
+          "key": "13kutg5"
+        },
+        "views": 159720
+      },
+      {
+        "name": "Mahela Jayawardene",
+        "values": [
+          149
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Mahela Jayawardene",
+          "date": "2026-12-15",
+          "key": "1iot6js"
+        },
+        "views": 110336
+      },
+      {
+        "name": "Malinda Warnapura",
+        "values": [
+          14
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Malinda Warnapura",
+          "date": "2026-12-15",
+          "key": "15n7pqc"
+        },
+        "views": 1578
+      },
+      {
+        "name": "Marvan Atapattu",
+        "values": [
+          90
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Marvan Atapattu",
+          "date": "2026-12-15",
+          "key": "dg1egi"
+        },
+        "views": 48334
+      },
+      {
+        "name": "Michael Vandort",
+        "values": [
+          20
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Michael Vandort",
+          "date": "2026-12-15",
+          "key": "8ymqm4"
+        },
+        "views": 3865
+      },
+      {
+        "name": "Muttiah Muralitharan",
+        "values": [
+          132
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Muttiah Muralitharan",
+          "date": "2026-12-15",
+          "key": "krtc37"
+        },
+        "views": 241573
+      },
+      {
+        "name": "Niroshan Dickwella",
+        "values": [
+          56
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Niroshan Dickwella",
+          "date": "2026-12-15",
+          "key": "kejha9"
+        },
+        "views": 28198
+      },
+      {
+        "name": "Nishan Madushka",
+        "values": [
+          12
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Nishan Madushka",
+          "date": "2026-12-15",
+          "key": "1d9ygsu"
+        },
+        "views": 12598
+      },
+      {
+        "name": "Nuwan Kulasekara",
+        "values": [
+          21
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Nuwan Kulasekara",
+          "date": "2026-12-15",
+          "key": "l9hk9m"
+        },
+        "views": 21439
+      },
+      {
+        "name": "Nuwan Pradeep",
+        "values": [
+          28
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Nuwan Pradeep",
+          "date": "2026-12-15",
+          "key": "8vn4a1"
+        },
+        "views": 3358
+      },
+      {
+        "name": "Nuwan Zoysa",
+        "values": [
+          30
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Nuwan Zoysa",
+          "date": "2026-12-15",
+          "key": "ufb8ig"
+        },
+        "views": 7187
+      },
+      {
+        "name": "Oshada Fernando",
+        "values": [
+          22
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Oshada Fernando",
+          "date": "2026-12-15",
+          "key": "1v5w5x2"
+        },
+        "views": 2391
+      },
+      {
+        "name": "Pathum Nissanka",
+        "values": [
+          19
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Pathum Nissanka",
+          "date": "2026-12-15",
+          "key": "1u89qw"
+        },
+        "views": 132566
+      },
+      {
+        "name": "Prabath Jayasuriya",
+        "values": [
+          25
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Prabath Jayasuriya",
+          "date": "2026-12-15",
+          "key": "1kzeuk7"
+        },
+        "views": 69465
+      },
+      {
+        "name": "Pramodya Wickramasinghe",
+        "values": [
+          40
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Pramodya Wickramasinghe",
+          "date": "2026-12-15",
+          "key": "10csnzd"
+        },
+        "views": 5715
+      },
+      {
+        "name": "Prasanna Jayawardene",
+        "values": [
+          58
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Prasanna Jayawardene",
+          "date": "2026-12-15",
+          "key": "cdpd66"
+        },
+        "views": 5343
+      },
+      {
+        "name": "Pubudu Dassanayake",
+        "values": [
+          11
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Pubudu Dassanayake",
+          "date": "2026-12-15",
+          "key": "j22uct"
+        },
+        "views": 19585
+      },
+      {
+        "name": "Ramesh Mendis",
+        "values": [
+          16
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Ramesh Mendis",
+          "date": "2026-12-15",
+          "key": "191cs6j"
+        },
+        "views": 5407
+      },
+      {
+        "name": "Rangana Herath",
+        "values": [
+          93
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Rangana Herath",
+          "date": "2026-12-15",
+          "key": "19kitid"
+        },
+        "views": 33688
+      },
+      {
+        "name": "Ranjan Madugalle",
+        "values": [
+          21
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Ranjan Madugalle",
+          "date": "2026-12-15",
+          "key": "uy3mx"
+        },
+        "views": 10409
+      },
+      {
+        "name": "Ravi Ratnayeke",
+        "values": [
+          22
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Ravi Ratnayeke",
+          "date": "2026-12-15",
+          "key": "mewevv"
+        },
+        "views": 3867
+      },
+      {
+        "name": "Ravindra Pushpakumara",
+        "values": [
+          23
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Ravindra Pushpakumara",
+          "date": "2026-12-15",
+          "key": "11uhyk6"
+        },
+        "views": 3657
+      },
+      {
+        "name": "Romesh Kaluwitharana",
+        "values": [
+          49
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Romesh Kaluwitharana",
+          "date": "2026-12-15",
+          "key": "t6sfaf"
+        },
+        "views": 23546
+      },
+      {
+        "name": "Roshan Mahanama",
+        "values": [
+          52
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Roshan Mahanama",
+          "date": "2026-12-15",
+          "key": "1rdmsyw"
+        },
+        "views": 19512
+      },
+      {
+        "name": "Roshen Silva",
+        "values": [
+          12
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Roshen Silva",
+          "date": "2026-12-15",
+          "key": "btzerh"
+        },
+        "views": 1423
+      },
+      {
+        "name": "Roy Dias",
+        "values": [
+          20
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Roy Dias",
+          "date": "2026-12-15",
+          "key": "15hjm36"
+        },
+        "views": 7036
+      },
+      {
+        "name": "Rumesh Ratnayake",
+        "values": [
+          23
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Rumesh Ratnayake",
+          "date": "2026-12-15",
+          "key": "lj331b"
+        },
+        "views": 8431
+      },
+      {
+        "name": "Russel Arnold",
+        "values": [
+          44
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Russel Arnold",
+          "date": "2026-12-15",
+          "key": "4slwbt"
+        },
+        "views": 20664
+      },
+      {
+        "name": "Ruwan Kalpage",
+        "values": [
+          11
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Ruwan Kalpage",
+          "date": "2026-12-15",
+          "key": "1vpjwhh"
+        },
+        "views": 1754
+      },
+      {
+        "name": "Sanath Jayasuriya",
+        "values": [
+          110
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Sanath Jayasuriya",
+          "date": "2026-12-15",
+          "key": "g7cb84"
+        },
+        "views": 170095
+      },
+      {
+        "name": "Shaminda Eranga",
+        "values": [
+          19
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Shaminda Eranga",
+          "date": "2026-12-15",
+          "key": "o2rsgk"
+        },
+        "views": 1941
+      },
+      {
+        "name": "Sidath Wettimuny",
+        "values": [
+          23
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Sidath Wettimuny",
+          "date": "2026-12-15",
+          "key": "1m6y18o"
+        },
+        "views": 5696
+      },
+      {
+        "name": "Somachandra de Silva",
+        "values": [
+          12
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Somachandra de Silva",
+          "date": "2026-12-15",
+          "key": "z6v9p6"
+        },
+        "views": 19008
+      },
+      {
+        "name": "Suraj Randiv",
+        "values": [
+          12
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Suraj Randiv",
+          "date": "2026-12-15",
+          "key": "ed36us"
+        },
+        "views": 12108
+      },
+      {
+        "name": "Suranga Lakmal",
+        "values": [
+          70
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Suranga Lakmal",
+          "date": "2026-12-15",
+          "key": "rfc5ei"
+        },
+        "views": 9640
+      },
+      {
+        "name": "Tharanga Paranavitana",
+        "values": [
+          32
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Tharanga Paranavitana",
+          "date": "2026-12-15",
+          "key": "6thtqf"
+        },
+        "views": 2006
+      },
+      {
+        "name": "Thilan Samaraweera",
+        "values": [
+          81
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Thilan Samaraweera",
+          "date": "2026-12-15",
+          "key": "1raw85y"
+        },
+        "views": 9344
+      },
+      {
+        "name": "Thilan Thushara",
+        "values": [
+          10
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Thilan Thushara",
+          "date": "2026-12-15",
+          "key": "1t8uoz3"
+        },
+        "views": 2995
+      },
+      {
+        "name": "Tillakaratne Dilshan",
+        "values": [
+          87
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Tillakaratne Dilshan",
+          "date": "2026-12-15",
+          "key": "1ed6shy"
+        },
+        "views": 87103
+      },
+      {
+        "name": "Upul Chandana",
+        "values": [
+          16
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Upul Chandana",
+          "date": "2026-12-15",
+          "key": "1c9imkd"
+        },
+        "views": 9444
+      },
+      {
+        "name": "Upul Tharanga",
+        "values": [
+          31
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Upul Tharanga",
+          "date": "2026-12-15",
+          "key": "rguwxr"
+        },
+        "views": 22930
+      },
+      {
+        "name": "Vishwa Fernando",
+        "values": [
+          28
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Vishwa Fernando",
+          "date": "2026-12-15",
+          "key": "sku8gi"
+        },
+        "views": 4318
+      }
+    ],
+    "decoys": [
+      "Lahiru Udara"
+    ]
+  },
+  {
+    "id": "sl-over-100-matches-before-dec-2026",
+    "prompt": "Name a player who played over 100 matches for Sri Lanka in all formats combined before December 2026",
+    "category": "Sri Lanka 100+ matches",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "women",
+      "international",
+      "sri-lanka"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_Test_cricketers",
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_women_Test_cricketers",
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_ODI_cricketers",
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_women_ODI_cricketers",
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_Twenty20_International_cricketers",
+      "https://en.wikipedia.org/wiki/List_of_Sri_Lanka_women_Twenty20_International_cricketers"
+    ],
+    "metrics": [
+      {
+        "label": "Matches",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 2,
+      "conditions": 1
+    },
+    "delivery": "Bouncer",
+    "answers": [
+      {
+        "name": "Ajantha Mendis",
+        "values": [
+          145
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Ajantha Mendis",
+          "date": "2026-12-15",
+          "key": "1k3y9s6"
+        },
+        "views": 50460
+      },
+      {
+        "name": "Angelo Mathews",
+        "values": [
+          435
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Angelo Mathews",
+          "date": "2026-12-15",
+          "key": "1l8dvzi"
+        },
+        "views": 47939
+      },
+      {
+        "name": "Anushka Sanjeewani",
+        "values": [
+          140
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Anushka Sanjeewani",
+          "date": "2026-12-15",
+          "key": "1azcf3f"
+        },
+        "views": 2235
+      },
+      {
+        "name": "Aravinda de Silva",
+        "values": [
+          401
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Aravinda de Silva",
+          "date": "2026-12-15",
+          "key": "8a1ejt"
+        },
+        "views": 71019
+      },
+      {
+        "name": "Arjuna Ranatunga",
+        "values": [
+          362
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Arjuna Ranatunga",
+          "date": "2026-12-15",
+          "key": "17tl867"
+        },
+        "views": 81987
+      },
+      {
+        "name": "Asanka Gurusinha",
+        "values": [
+          188
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Asanka Gurusinha",
+          "date": "2026-12-15",
+          "key": "o12rmy"
+        },
+        "views": 12496
+      },
+      {
+        "name": "Chamani Seneviratne",
+        "values": [
+          113
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Chamani Seneviratne",
+          "date": "2026-12-15",
+          "key": "a6rxqs"
+        },
+        "views": 631
+      },
+      {
+        "name": "Chamara Kapugedera",
+        "values": [
+          153
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Chamara Kapugedera",
+          "date": "2026-12-15",
+          "key": "1ptmxet"
+        },
+        "views": 6386
+      },
+      {
+        "name": "Chamara Silva",
+        "values": [
+          102
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Chamara Silva",
+          "date": "2026-12-15",
+          "key": "vw5cvf"
+        },
+        "views": 4544
+      },
+      {
+        "name": "Chamari Athapaththu",
+        "values": [
+          302
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Chamari Athapaththu",
+          "date": "2026-12-15",
+          "key": "1tfrfzi"
+        },
+        "views": 64429
+      },
+      {
+        "name": "Chaminda Vaas",
+        "values": [
+          438
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Chaminda Vaas",
+          "date": "2026-12-15",
+          "key": "1x249jp"
+        },
+        "views": 78478
+      },
+      {
+        "name": "Charith Asalanka",
+        "values": [
+          160
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Charith Asalanka",
+          "date": "2026-12-15",
+          "key": "28sjho"
+        },
+        "views": 27035
+      },
+      {
+        "name": "Danushka Gunathilaka",
+        "values": [
+          101
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Danushka Gunathilaka",
+          "date": "2026-12-15",
+          "key": "1f2w1px"
+        },
+        "views": 11658
+      },
+      {
+        "name": "Dasun Shanaka",
+        "values": [
+          208
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Dasun Shanaka",
+          "date": "2026-12-15",
+          "key": "178onqf"
+        },
+        "views": 90336
+      },
+      {
+        "name": "Dhananjaya de Silva",
+        "values": [
+          211
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Dhananjaya de Silva",
+          "date": "2026-12-15",
+          "key": "m79ub4"
+        },
+        "views": 44263
+      },
+      {
+        "name": "Dilani Manodara",
+        "values": [
+          159
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Dilani Manodara",
+          "date": "2026-12-15",
+          "key": "186j16j"
+        },
+        "views": 356
+      },
+      {
+        "name": "Dilhara Fernando",
+        "values": [
+          204
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Dilhara Fernando",
+          "date": "2026-12-15",
+          "key": "1q5pzfp"
+        },
+        "views": 9463
+      },
+      {
+        "name": "Dimuth Karunaratne",
+        "values": [
+          150
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Dimuth Karunaratne",
+          "date": "2026-12-15",
+          "key": "e6o0k0"
+        },
+        "views": 17798
+      },
+      {
+        "name": "Dinesh Chandimal",
+        "values": [
+          321
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Dinesh Chandimal",
+          "date": "2026-12-15",
+          "key": "oubtz5"
+        },
+        "views": 52899
+      },
+      {
+        "name": "Duleep Mendis",
+        "values": [
+          103
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Duleep Mendis",
+          "date": "2026-12-15",
+          "key": "y52cpc"
+        },
+        "views": 11588
+      },
+      {
+        "name": "Dushmantha Chameera",
+        "values": [
+          150
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Dushmantha Chameera",
+          "date": "2026-12-15",
+          "key": "12hsj8s"
+        },
+        "views": 23658
+      },
+      {
+        "name": "Eshani Kaushalya",
+        "values": [
+          157
+        ],
+        "tier": "six",
+        "wiki": "Eshani Kaushalya",
+        "verified": {
+          "wiki": "Eshani Kaushalya",
+          "date": "2026-12-15",
+          "key": "cl0e08"
+        },
+        "views": 519
+      },
+      {
+        "name": "Farveez Maharoof",
+        "values": [
+          139
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Farveez Maharoof",
+          "date": "2026-12-15",
+          "key": "11uy0b9"
+        },
+        "views": 14077
+      },
+      {
+        "name": "Harshitha Samarawickrama",
+        "values": [
+          163
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Harshitha Samarawickrama",
+          "date": "2026-12-15",
+          "key": "p6zdlf"
+        },
+        "views": 8462
+      },
+      {
+        "name": "Hashan Tillakaratne",
+        "values": [
+          283
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Hashan Tillakaratne",
+          "date": "2026-12-15",
+          "key": "11n5uga"
+        },
+        "views": 15080
+      },
+      {
+        "name": "Hasini Perera",
+        "values": [
+          181
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Hasini Perera",
+          "date": "2026-12-15",
+          "key": "1utgzxi"
+        },
+        "views": 4895
+      },
+      {
+        "name": "Inoka Ranaweera",
+        "values": [
+          186
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Inoka Ranaweera",
+          "date": "2026-12-15",
+          "key": "khhpj5"
+        },
+        "views": 2141
+      },
+      {
+        "name": "Kamindu Mendis",
+        "values": [
+          106
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Kamindu Mendis",
+          "date": "2026-12-15",
+          "key": "32d6yu"
+        },
+        "views": 76919
+      },
+      {
+        "name": "Kavisha Dilhari",
+        "values": [
+          154
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Kavisha Dilhari",
+          "date": "2026-12-15",
+          "key": "xspeqd"
+        },
+        "views": 4394
+      },
+      {
+        "name": "Kumar Dharmasena",
+        "values": [
+          172
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Kumar Dharmasena",
+          "date": "2026-12-15",
+          "key": "spukyb"
+        },
+        "views": 52407
+      },
+      {
+        "name": "Kumar Sangakkara",
+        "values": [
+          587
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kumar Sangakkara",
+          "date": "2026-12-15",
+          "key": "1ivav2p"
+        },
+        "views": 238897
+      },
+      {
+        "name": "Kusal Mendis",
+        "values": [
+          352
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Kusal Mendis",
+          "date": "2026-12-15",
+          "key": "6jk7v7"
+        },
+        "views": 80323
+      },
+      {
+        "name": "Kusal Perera",
+        "values": [
+          231
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Kusal Perera",
+          "date": "2026-12-15",
+          "key": "1xwsalc"
+        },
+        "views": 26852
+      },
+      {
+        "name": "Lahiru Thirimanne",
+        "values": [
+          197
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Lahiru Thirimanne",
+          "date": "2026-12-15",
+          "key": "txxb5r"
+        },
+        "views": 9262
+      },
+      {
+        "name": "Lasith Malinga",
+        "values": [
+          340
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Lasith Malinga",
+          "date": "2026-12-15",
+          "key": "z1gojt"
+        },
+        "views": 159720
+      },
+      {
+        "name": "Maheesh Theekshana",
+        "values": [
+          147
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Maheesh Theekshana",
+          "date": "2026-12-15",
+          "key": "1bd4llo"
+        },
+        "views": 26840
+      },
+      {
+        "name": "Mahela Jayawardene",
+        "values": [
+          647
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Mahela Jayawardene",
+          "date": "2026-12-15",
+          "key": "15fya6g"
+        },
+        "views": 110336
+      },
+      {
+        "name": "Marvan Atapattu",
+        "values": [
+          360
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Marvan Atapattu",
+          "date": "2026-12-15",
+          "key": "1d5y6qi"
+        },
+        "views": 48334
+      },
+      {
+        "name": "Muttiah Muralitharan",
+        "values": [
+          487
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Muttiah Muralitharan",
+          "date": "2026-12-15",
+          "key": "1g1m9rj"
+        },
+        "views": 241573
+      },
+      {
+        "name": "Nilakshi de Silva",
+        "values": [
+          196
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Nilakshi de Silva",
+          "date": "2026-12-15",
+          "key": "guxhzw"
+        },
+        "views": 6044
+      },
+      {
+        "name": "Niroshan Dickwella",
+        "values": [
+          139
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Niroshan Dickwella",
+          "date": "2026-12-15",
+          "key": "17162mt"
+        },
+        "views": 28198
+      },
+      {
+        "name": "Nuwan Kulasekara",
+        "values": [
+          263
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Nuwan Kulasekara",
+          "date": "2026-12-15",
+          "key": "ofql9e"
+        },
+        "views": 21439
+      },
+      {
+        "name": "Nuwan Zoysa",
+        "values": [
+          125
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Nuwan Zoysa",
+          "date": "2026-12-15",
+          "key": "rgnbp4"
+        },
+        "views": 7187
+      },
+      {
+        "name": "Oshadi Ranasinghe",
+        "values": [
+          107
+        ],
+        "tier": "ootg",
+        "verified": {
+          "wiki": "Oshadi Ranasinghe",
+          "date": "2026-12-15",
+          "key": "tjculx"
+        },
+        "views": 598
+      },
+      {
+        "name": "Pathum Nissanka",
+        "values": [
+          187
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Pathum Nissanka",
+          "date": "2026-12-15",
+          "key": "10osrco"
+        },
+        "views": 132566
+      },
+      {
+        "name": "Pramodya Wickramasinghe",
+        "values": [
+          174
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Pramodya Wickramasinghe",
+          "date": "2026-12-15",
+          "key": "jomo59"
+        },
+        "views": 5715
+      },
+      {
+        "name": "Rangana Herath",
+        "values": [
+          181
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Rangana Herath",
+          "date": "2026-12-15",
+          "key": "1riibix"
+        },
+        "views": 33688
+      },
+      {
+        "name": "Romesh Kaluwitharana",
+        "values": [
+          238
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Romesh Kaluwitharana",
+          "date": "2026-12-15",
+          "key": "105n3kj"
+        },
+        "views": 23546
+      },
+      {
+        "name": "Roshan Mahanama",
+        "values": [
+          265
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Roshan Mahanama",
+          "date": "2026-12-15",
+          "key": "uzpeiw"
+        },
+        "views": 19512
+      },
+      {
+        "name": "Russel Arnold",
+        "values": [
+          225
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Russel Arnold",
+          "date": "2026-12-15",
+          "key": "3gwfgd"
+        },
+        "views": 20664
+      },
+      {
+        "name": "Sanath Jayasuriya",
+        "values": [
+          582
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Sanath Jayasuriya",
+          "date": "2026-12-15",
+          "key": "49327o"
+        },
+        "views": 170095
+      },
+      {
+        "name": "Shashikala Siriwardene",
+        "values": [
+          199
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Shashikala Siriwardene",
+          "date": "2026-12-15",
+          "key": "tsc4ev"
+        },
+        "views": 2055
+      },
+      {
+        "name": "Sripali Weerakkody",
+        "values": [
+          147
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Sripali Weerakkody",
+          "date": "2026-12-15",
+          "key": "1352xsp"
+        },
+        "views": 601
+      },
+      {
+        "name": "Sugandika Kumari",
+        "values": [
+          168
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Sugandika Kumari",
+          "date": "2026-12-15",
+          "key": "1eox653"
+        },
+        "views": 3355
+      },
+      {
+        "name": "Suranga Lakmal",
+        "values": [
+          167
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Suranga Lakmal",
+          "date": "2026-12-15",
+          "key": "cipaqq"
+        },
+        "views": 9640
+      },
+      {
+        "name": "Thilan Samaraweera",
+        "values": [
+          134
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Thilan Samaraweera",
+          "date": "2026-12-15",
+          "key": "1yz4eta"
+        },
+        "views": 9344
+      },
+      {
+        "name": "Thisara Perera",
+        "values": [
+          252
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Thisara Perera",
+          "date": "2026-12-15",
+          "key": "cdeq72"
+        },
+        "views": 21662
+      },
+      {
+        "name": "Tillakaratne Dilshan",
+        "values": [
+          497
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Tillakaratne Dilshan",
+          "date": "2026-12-15",
+          "key": "1js4pf2"
+        },
+        "views": 87103
+      },
+      {
+        "name": "Udeshika Prabodhani",
+        "values": [
+          179
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Udeshika Prabodhani",
+          "date": "2026-12-15",
+          "key": "7re3fp"
+        },
+        "views": 1142
+      },
+      {
+        "name": "Upul Chandana",
+        "values": [
+          163
+        ],
+        "tier": "four",
+        "verified": {
+          "wiki": "Upul Chandana",
+          "date": "2026-12-15",
+          "key": "1e9c4k1"
+        },
+        "views": 9444
+      },
+      {
+        "name": "Upul Tharanga",
+        "values": [
+          291
+        ],
+        "tier": "single",
+        "verified": {
+          "wiki": "Upul Tharanga",
+          "date": "2026-12-15",
+          "key": "1i75j2j"
+        },
+        "views": 22930
+      },
+      {
+        "name": "Vishmi Gunaratne",
+        "values": [
+          106
+        ],
+        "tier": "six",
+        "verified": {
+          "wiki": "Vishmi Gunaratne",
+          "date": "2026-12-15",
+          "key": "1cmcpqm"
+        },
+        "views": 5806
+      },
+      {
+        "name": "Wanindu Hasaranga",
+        "values": [
+          172
+        ],
+        "tier": "two",
+        "verified": {
+          "wiki": "Wanindu Hasaranga",
+          "date": "2026-12-15",
+          "key": "1s8socp"
+        },
+        "views": 42478
+      }
+    ],
+    "decoys": [
+      "Gamini Perera"
+    ]
+  }
+]

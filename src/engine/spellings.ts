@@ -114,8 +114,9 @@ export function withShared<T extends Question>(question: T, shared: SharedSpelli
   const match = createMatcher(question);
   // A wrong spelling that's already close to another answer is more likely a slip for that one.
   const usableSlip = (form: string, answer: Answer) => {
+    if (!usable(form, answer)) return false;
     const taken = match(form);
-    return (!taken || taken === answer) && usable(form, answer);
+    return !taken || taken === answer;
   };
 
   return {

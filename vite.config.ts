@@ -31,6 +31,8 @@ export default defineConfig(({ mode }) => ({
   },
   preview: { host: true },
   test: {
+    // Some tests read the whole question bank, which is several times slower in CI.
+    testTimeout: 30_000,
     include: ["tests/unit/**/*.test.ts"],
   },
 }));

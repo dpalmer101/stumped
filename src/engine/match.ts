@@ -105,6 +105,22 @@ function acronym(name: string, answerType: Question["answerType"]): string | nul
   return key.length >= 3 || answerType === "team" ? key : null;
 }
 
+export const surnameOf = (name: string): string | null => {
+  const parts = words(name);
+  return parts.length > 1 ? (parts.at(-1) ?? null) : null;
+};
+
+/** Short form, acronym and (players only) surname, whether or not the question can accept them. */
+export const derivedForms = (answer: Answer, type: Question["answerType"]): string[] => [
+  ...new Set(
+    [
+      shortForm(answer.name),
+      acronym(answer.name, type),
+      type === "player" ? surnameOf(answer.name) : null,
+    ].filter((f): f is string => !!f),
+  ),
+];
+
 /**
  * Extra forms worked out from the name: short form without generic words, acronym and, for
  * players, surname. Each is accepted only if no other answer in the question produces it too,
@@ -115,23 +131,15 @@ export function generatedForms(question: Matchable): Map<string, Answer> {
   const decoySurnames = new Set(
     (question.decoys ?? [])
       .filter((d) => !exact.has(normalise(d)))
-      .map(words)
-      .flatMap((p) => (p.length > 1 ? [p[p.length - 1]] : [])),
+      .flatMap((d) => surnameOf(d) ?? []),
   );
   const counts = new Map<string, number>();
   const owner = new Map<string, Answer>();
   for (const answer of question.answers) {
-    const parts = words(answer.name);
-    const forms = new Set(
-      [
-        shortForm(answer.name),
-        acronym(answer.name, question.answerType),
-        question.answerType === "player" &&
-        parts.length > 1 &&
-        !decoySurnames.has(parts[parts.length - 1] ?? "")
-          ? parts[parts.length - 1]
-          : null,
-      ].filter((f): f is string => !!f && !answerKeys(answer).includes(f)),
+    const own = answerKeys(answer);
+    const surname = question.answerType === "player" ? surnameOf(answer.name) : null;
+    const forms = derivedForms(answer, question.answerType).filter(
+      (f) => !own.includes(f) && !(f === surname && decoySurnames.has(f)),
     );
     for (const f of forms) {
       counts.set(f, (counts.get(f) ?? 0) + 1);
@@ -213,7 +221,8 @@ export function createMatcher(question: Matchable): Matcher {
   };
 }
 
-const entity = (a: Answer) => a.verified?.wiki ?? a.wiki ?? a.name;
+/** The Wikipedia article an answer is about, or was found on. */
+export const entity = (a: Answer) => a.verified?.wiki ?? a.wiki ?? a.name;
 // Coaches, umpires and commentators ("other") are people, so they and players decoy each other.
 const decoyKind = (type: Question["answerType"]) => (type === "other" ? "player" : type);
 

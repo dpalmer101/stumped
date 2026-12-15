@@ -51,7 +51,8 @@ Open http://localhost:5173/stumped/. Useful URL parameters (local only unless no
 3. **Simplify** each prompt to one idea, under 20 words, with no bracketed caveats or long "or"
    lists: `npm run content:prompts -- <id>` must list nothing
    ([CONTENT.md, Simplify](CONTENT.md#simplify)).
-4. **Spellings.** Add aliases, nicknames and common misspellings, then check every accepted form:
+4. **Spellings.** Add aliases, nicknames and common misspellings to `src/data/spellings.json`
+   (shared by every question; see [CONTENT.md](CONTENT.md)), then check every accepted form:
    `npm run content:spellings -- <id>`.
 5. **Verify** every answer against Wikipedia: `npm run content:verify -- <id>`. Fix failures and
    re-run; finish with `--fresh`. Never mark an answer verified by hand.

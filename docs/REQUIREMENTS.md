@@ -107,6 +107,9 @@ Run out, Hit wicket.
 - Case-, accent- and punctuation-insensitive; ignores leading "the", treats `&` as `and`,
   collapses whitespace.
 - Each answer has a display name and optional aliases (e.g. "MCG", "Melbourne Cricket Ground").
+  Aliases and misspellings are shared: one added for a player, team or ground counts in every
+  question they answer, unless it could mean another answer there or the question asks for a
+  name itself (a former team name).
 - **Players**: surname alone is accepted if it is unique among that question's answers and no
   decoy (below) shares it; otherwise the player needs a fuller name (e.g. "M Waugh" vs "S Waugh",
   or "Tom Curran" when Sam Curran is a decoy).

@@ -26,6 +26,8 @@
       "conditions": 1
     },
     "delivery": "Yorker",
+    "popularity": "mentions",
+    "ownSpellings": true,
     "answers": [
       {
         "name": "Asia Cup",
@@ -452,8 +454,7 @@
         "mentions": 1,
         "tier": "six"
       }
-    ],
-    "popularity": "mentions"
+    ]
   },
   {
     "id": "mcc-icc-presidents-1980-2026",
@@ -526,7 +527,6 @@
       {
         "name": "Anthony Tuke",
         "aliases": [
-          "Sir Anthony Tuke",
           "Tuke"
         ],
         "wiki": "Anthony Tuke (1920–2001)",
@@ -536,7 +536,7 @@
         "verified": {
           "wiki": "Anthony Tuke (1920–2001)",
           "date": "2026-12-07",
-          "key": "1qesqjk"
+          "key": "4ubais"
         },
         "mentions": 3,
         "tier": "six"
@@ -544,7 +544,6 @@
       {
         "name": "Alex Dibbs",
         "aliases": [
-          "Alexander Dibbs",
           "Dibbs"
         ],
         "wiki": "Alex Dibbs",
@@ -554,7 +553,7 @@
         "verified": {
           "wiki": "Alex Dibbs",
           "date": "2026-12-07",
-          "key": "1pnu0bk"
+          "key": "kda9e"
         },
         "mentions": 2,
         "tier": "six"
@@ -562,7 +561,6 @@
       {
         "name": "George Mann",
         "aliases": [
-          "Francis George Mann",
           "Mann"
         ],
         "wiki": "George Mann (cricketer)",
@@ -572,7 +570,7 @@
         "verified": {
           "wiki": "George Mann (cricketer)",
           "date": "2026-12-07",
-          "key": "olnaxq"
+          "key": "yi9gj3"
         },
         "mentions": 4,
         "tier": "four"
@@ -599,8 +597,6 @@
       {
         "name": "Colin Cowdrey",
         "aliases": [
-          "Michael Colin Cowdrey",
-          "Lord Cowdrey",
           "Cowdrey"
         ],
         "wiki": "Colin Cowdrey",
@@ -610,7 +606,7 @@
         "verified": {
           "wiki": "Colin Cowdrey",
           "date": "2026-12-07",
-          "key": "1m6tp9q"
+          "key": "68c5lv"
         },
         "mentions": 11,
         "tier": "two"
@@ -636,7 +632,6 @@
       {
         "name": "Edwin Bramall",
         "aliases": [
-          "Lord Bramall",
           "Bramall"
         ],
         "wiki": "Edwin Bramall",
@@ -646,7 +641,7 @@
         "verified": {
           "wiki": "Edwin Bramall",
           "date": "2026-12-07",
-          "key": "70oaat"
+          "key": "q8vfh9"
         },
         "mentions": 3,
         "tier": "six"
@@ -672,8 +667,6 @@
       {
         "name": "Hugh Griffiths",
         "aliases": [
-          "Lord Griffiths",
-          "Hugh Griffiths, Baron Griffiths",
           "Griffiths"
         ],
         "wiki": "Hugh Griffiths, Baron Griffiths",
@@ -683,7 +676,7 @@
         "verified": {
           "wiki": "Hugh Griffiths, Baron Griffiths",
           "date": "2026-12-07",
-          "key": "4r603h"
+          "key": "1hqbwky"
         },
         "mentions": 4,
         "tier": "four"
@@ -744,9 +737,6 @@
       },
       {
         "name": "Colin Ingleby-Mackenzie",
-        "aliases": [
-          "Ingleby-Mackenzie"
-        ],
         "wiki": "Colin Ingleby-Mackenzie",
         "values": [
           1996
@@ -754,7 +744,7 @@
         "verified": {
           "wiki": "Colin Ingleby-Mackenzie",
           "date": "2026-12-07",
-          "key": "uyhyys"
+          "key": "1fosnn2"
         },
         "mentions": 3,
         "tier": "four"
@@ -781,8 +771,6 @@
       {
         "name": "Robert Alexander",
         "aliases": [
-          "Lord Alexander of Weedon",
-          "Robert Alexander, Baron Alexander of Weedon",
           "Alexander"
         ],
         "wiki": "Robert Alexander, Baron Alexander of Weedon",
@@ -792,7 +780,7 @@
         "verified": {
           "wiki": "Robert Alexander, Baron Alexander of Weedon",
           "date": "2026-12-07",
-          "key": "15019o8"
+          "key": "1j3dcr9"
         },
         "mentions": 12,
         "tier": "single"
@@ -860,7 +848,6 @@
       {
         "name": "Tom Graveney",
         "aliases": [
-          "Thomas William Graveney",
           "Graveney"
         ],
         "wiki": "Tom Graveney",
@@ -870,7 +857,7 @@
         "verified": {
           "wiki": "Tom Graveney",
           "date": "2026-12-07",
-          "key": "zubecn"
+          "key": "1de6lun"
         },
         "mentions": 5,
         "tier": "two"
@@ -915,8 +902,6 @@
       {
         "name": "Mike Brearley",
         "aliases": [
-          "Michael Brearley",
-          "John Michael Brearley",
           "Brearley"
         ],
         "wiki": "Mike Brearley",
@@ -926,7 +911,7 @@
         "verified": {
           "wiki": "Mike Brearley",
           "date": "2026-12-07",
-          "key": "106i72n"
+          "key": "1lsr3bi"
         },
         "mentions": 3,
         "tier": "four"
@@ -934,8 +919,6 @@
       {
         "name": "Derek Underwood",
         "aliases": [
-          "Derek Leslie Underwood",
-          "Deadly Derek",
           "Underwood"
         ],
         "wiki": "Derek Underwood",
@@ -945,7 +928,7 @@
         "verified": {
           "wiki": "Derek Underwood",
           "date": "2026-12-07",
-          "key": "ddxc1h"
+          "key": "81jjxr"
         },
         "mentions": 4,
         "tier": "two"
@@ -989,8 +972,6 @@
       {
         "name": "Phillip Hodson",
         "aliases": [
-          "Phil Hodson",
-          "Richard Phillip Hodson",
           "Hodson"
         ],
         "wiki": "Phillip Hodson (cricketer)",
@@ -1000,7 +981,7 @@
         "verified": {
           "wiki": "Phillip Hodson (cricketer)",
           "date": "2026-12-07",
-          "key": "owug2y"
+          "key": "qpjxhu"
         },
         "mentions": 3,
         "tier": "four"
@@ -1031,9 +1012,6 @@
       {
         "name": "Mike Gatting",
         "aliases": [
-          "Michael William Gatting",
-          "Michael Gatting",
-          "Gatt",
           "Gatting"
         ],
         "wiki": "Mike Gatting",
@@ -1043,7 +1021,7 @@
         "verified": {
           "wiki": "Mike Gatting",
           "date": "2026-12-07",
-          "key": "1s9qw57"
+          "key": "1kqgy3y"
         },
         "mentions": 6,
         "tier": "single"
@@ -1051,7 +1029,6 @@
       {
         "name": "Roger Knight",
         "aliases": [
-          "Roger David Verdon Knight",
           "Knight"
         ],
         "wiki": "Roger Knight",
@@ -1061,7 +1038,7 @@
         "verified": {
           "wiki": "Roger Knight",
           "date": "2026-12-07",
-          "key": "94b1vn"
+          "key": "10gs295"
         },
         "mentions": 9,
         "tier": "single"
@@ -1069,7 +1046,6 @@
       {
         "name": "Matthew Fleming",
         "aliases": [
-          "Matthew Valentine Fleming",
           "Fleming"
         ],
         "wiki": "Matthew Fleming",
@@ -1079,7 +1055,7 @@
         "verified": {
           "wiki": "Matthew Fleming",
           "date": "2026-12-07",
-          "key": "pylu8y"
+          "key": "1ok4u3u"
         },
         "mentions": 4,
         "tier": "single"
@@ -1087,8 +1063,6 @@
       {
         "name": "Ian MacLaurin",
         "aliases": [
-          "Lord MacLaurin",
-          "Ian MacLaurin, Baron MacLaurin of Knebworth",
           "MacLaurin"
         ],
         "wiki": "Ian MacLaurin, Baron MacLaurin of Knebworth",
@@ -1098,7 +1072,7 @@
         "verified": {
           "wiki": "Ian MacLaurin, Baron MacLaurin of Knebworth",
           "date": "2026-12-07",
-          "key": "1dcagiv"
+          "key": "yk6rlx"
         },
         "mentions": 4,
         "tier": "single"
@@ -1128,9 +1102,7 @@
       {
         "name": "Kumar Sangakkara",
         "aliases": [
-          "Sangakkara",
-          "Kumar Chokshanada Sangakkara",
-          "Sanga"
+          "Sangakkara"
         ],
         "wiki": "Kumar Sangakkara",
         "values": [
@@ -1139,7 +1111,7 @@
         "verified": {
           "wiki": "Kumar Sangakkara",
           "date": "2026-12-07",
-          "key": "1cgd68p"
+          "key": "y4xe8y"
         },
         "mentions": 14,
         "tier": "single"
@@ -1201,8 +1173,6 @@
       {
         "name": "Mervyn King",
         "aliases": [
-          "Lord King of Lothbury",
-          "Mervyn King, Baron King of Lothbury",
           "King"
         ],
         "wiki": "Mervyn King, Baron King of Lothbury",
@@ -1212,7 +1182,7 @@
         "verified": {
           "wiki": "Mervyn King, Baron King of Lothbury",
           "date": "2026-12-07",
-          "key": "1n68fr1"
+          "key": "4jz734"
         },
         "mentions": 21,
         "tier": "single"
@@ -1220,8 +1190,6 @@
       {
         "name": "Ed Smith",
         "aliases": [
-          "Edward Smith",
-          "Edward Thomas Smith",
           "Smith"
         ],
         "wiki": "Ed Smith (cricketer)",
@@ -1231,7 +1199,7 @@
         "verified": {
           "wiki": "Ed Smith (cricketer)",
           "date": "2026-12-07",
-          "key": "sou76a"
+          "key": "xvul8i"
         },
         "mentions": 7,
         "tier": "single"
@@ -1239,7 +1207,6 @@
       {
         "name": "Clyde Walcott",
         "aliases": [
-          "Sir Clyde Walcott",
           "Walcott"
         ],
         "wiki": "Clyde Walcott",
@@ -1249,7 +1216,7 @@
         "verified": {
           "wiki": "Clyde Walcott",
           "date": "2026-12-07",
-          "key": "e3us53"
+          "key": "1n2lqpg"
         },
         "mentions": 4,
         "tier": "four"
@@ -1410,7 +1377,6 @@
       {
         "name": "Zaheer Abbas",
         "aliases": [
-          "Zaheer",
           "Abbas"
         ],
         "wiki": "Zaheer Abbas",
@@ -1420,7 +1386,7 @@
         "verified": {
           "wiki": "Zaheer Abbas",
           "date": "2026-12-07",
-          "key": "moh6dy"
+          "key": "ukw8ih"
         },
         "mentions": 6,
         "tier": "single"
@@ -1428,7 +1394,6 @@
       {
         "name": "N. Srinivasan",
         "aliases": [
-          "Narayanaswami Srinivasan",
           "Srinivasan"
         ],
         "wiki": "N. Srinivasan",
@@ -1438,7 +1403,7 @@
         "verified": {
           "wiki": "N. Srinivasan",
           "date": "2026-12-07",
-          "key": "sr15sw"
+          "key": "1ntiowe"
         },
         "mentions": 8,
         "tier": "single"
@@ -1477,7 +1442,6 @@
       {
         "name": "Jay Shah",
         "aliases": [
-          "Jay Amit Shah",
           "Shah"
         ],
         "wiki": "Jay Shah",
@@ -1487,7 +1451,7 @@
         "verified": {
           "wiki": "Jay Shah",
           "date": "2026-12-07",
-          "key": "m27n9j"
+          "key": "1k22x1m"
         },
         "mentions": 10,
         "tier": "single"
@@ -1591,46 +1555,33 @@
       },
       {
         "name": "ACC Men's Challenger Cup",
-        "aliases": [
-          "Men's Challenger Cup",
-          "Challenger Cup",
-          "ACC Challenger Cup"
-        ],
         "wiki": "ACC Men's Challenger Cup",
         "verified": {
           "wiki": "ACC Men's Challenger Cup",
           "date": "2026-12-07",
-          "key": "z9b3t5"
+          "key": "kfnaxj"
         },
         "views": 7386,
         "tier": "four"
       },
       {
         "name": "ACC Twenty20 Cup",
-        "aliases": [
-          "ACC T20 Cup"
-        ],
         "wiki": "ACC Twenty20 Cup",
         "verified": {
           "wiki": "ACC Twenty20 Cup",
           "date": "2026-12-07",
-          "key": "5nm5rw"
+          "key": "cvtzdj"
         },
         "views": 1974,
         "tier": "four"
       },
       {
         "name": "Asia Cup Rising Stars",
-        "aliases": [
-          "Emerging Teams Asia Cup",
-          "ACC Emerging Teams Asia Cup",
-          "Emerging Asia Cup"
-        ],
         "wiki": "Asia Cup Rising Stars",
         "verified": {
           "wiki": "Asia Cup Rising Stars",
           "date": "2026-12-07",
-          "key": "1e8rha4"
+          "key": "uiokjt"
         },
         "views": 124906,
         "tier": "single"
@@ -1648,14 +1599,11 @@
       },
       {
         "name": "ACC Fast Track Countries Tournament",
-        "aliases": [
-          "Fast Track Countries Tournament"
-        ],
         "wiki": "ACC Fast Track Countries Tournament",
         "verified": {
           "wiki": "ACC Fast Track Countries Tournament",
           "date": "2026-12-07",
-          "key": "fl0bi7"
+          "key": "1pgi4j9"
         },
         "views": 488,
         "tier": "ootg"
@@ -1729,14 +1677,11 @@
       },
       {
         "name": "ICC Americas Championship",
-        "aliases": [
-          "Americas Championship"
-        ],
         "wiki": "ICC Americas Championship",
         "verified": {
           "wiki": "ICC Americas Championship",
           "date": "2026-12-07",
-          "key": "1oo1rav"
+          "key": "1e946ih"
         },
         "views": 1594,
         "tier": "four"
@@ -1767,28 +1712,21 @@
       },
       {
         "name": "South American Cricket Championship",
-        "aliases": [
-          "South American Championship"
-        ],
         "wiki": "South American Cricket Championship",
         "verified": {
           "wiki": "South American Cricket Championship",
           "date": "2026-12-07",
-          "key": "fnxr2r"
+          "key": "lm101"
         },
         "views": 8309,
         "tier": "two"
       },
       {
         "name": "ICC EAP Cricket Trophy",
-        "aliases": [
-          "EAP Cricket Trophy",
-          "East Asia-Pacific Cricket Trophy"
-        ],
         "verified": {
           "wiki": "ICC EAP Cricket Trophy",
           "date": "2026-12-07",
-          "key": "1r02wvh"
+          "key": "1z0hroc"
         },
         "views": 1012,
         "tier": "six"
@@ -1831,32 +1769,22 @@
       },
       {
         "name": "Olympic Games",
-        "aliases": [
-          "Olympics",
-          "Summer Olympics",
-          "1900 Olympics",
-          "Paris Olympics"
-        ],
         "wiki": "Cricket at the Summer Olympics",
         "verified": {
           "wiki": "Cricket at the Summer Olympics",
           "date": "2026-12-07",
-          "key": "15sfyrr"
+          "key": "oxfnbr"
         },
         "views": 49520,
         "tier": "single"
       },
       {
         "name": "Commonwealth Games",
-        "aliases": [
-          "Commonwealth Games 1998",
-          "Kuala Lumpur Commonwealth Games"
-        ],
         "wiki": "Cricket at the Commonwealth Games",
         "verified": {
           "wiki": "Cricket at the Commonwealth Games",
           "date": "2026-12-07",
-          "key": "n198h4"
+          "key": "10kkcwm"
         },
         "views": 19118,
         "tier": "two"
@@ -1885,28 +1813,22 @@
       },
       {
         "name": "Pacific Games",
-        "aliases": [
-          "South Pacific Games"
-        ],
         "wiki": "Cricket at the Pacific Games",
         "verified": {
           "wiki": "Cricket at the Pacific Games",
           "date": "2026-12-07",
-          "key": "8y9rtr"
+          "key": "q78m1q"
         },
         "views": 1364,
         "tier": "six"
       },
       {
         "name": "African Games",
-        "aliases": [
-          "All-Africa Games"
-        ],
         "wiki": "Cricket at the African Games",
         "verified": {
           "wiki": "Cricket at the African Games",
           "date": "2026-12-07",
-          "key": "r6zawz"
+          "key": "4di19y"
         },
         "views": 2122,
         "tier": "four"
@@ -1968,14 +1890,11 @@
       },
       {
         "name": "European Cricket League",
-        "aliases": [
-          "ECL"
-        ],
         "wiki": "European Cricket League",
         "verified": {
           "wiki": "European Cricket League",
           "date": "2026-12-07",
-          "key": "3vjzf9"
+          "key": "1nxnpoh"
         },
         "mentions": 70,
         "tier": "single"
@@ -2029,13 +1948,10 @@
       },
       {
         "name": "Canada Super60",
-        "aliases": [
-          "Super60"
-        ],
         "verified": {
           "wiki": "Canada Super60",
           "date": "2026-12-07",
-          "key": "qj4xke"
+          "key": "1wmjoj7"
         },
         "mentions": 14,
         "tier": "two"
@@ -2075,13 +1991,10 @@
       },
       {
         "name": "Zim Afro T10",
-        "aliases": [
-          "Zim Afro T10 League"
-        ],
         "verified": {
           "wiki": "Zim Afro T10",
           "date": "2026-12-07",
-          "key": "9jomfv"
+          "key": "hwwgrx"
         },
         "mentions": 2,
         "tier": "four"
@@ -2172,28 +2085,21 @@
       },
       {
         "name": "Indian Street Premier League",
-        "aliases": [
-          "ISPL"
-        ],
         "verified": {
           "wiki": "Indian Street Premier League",
           "date": "2026-12-07",
-          "key": "1kfukcn"
+          "key": "kyjirb"
         },
         "mentions": 53,
         "tier": "single"
       },
       {
         "name": "Hong Kong Sixes",
-        "aliases": [
-          "Hong Kong Cricket Sixes",
-          "HK Sixes"
-        ],
         "wiki": "Hong Kong Sixes",
         "verified": {
           "wiki": "Hong Kong Sixes",
           "date": "2026-12-07",
-          "key": "6r6g8i"
+          "key": "y70hdl"
         },
         "mentions": 14,
         "tier": "two"
@@ -2312,13 +2218,10 @@
       },
       {
         "name": "Cricket All-Stars",
-        "aliases": [
-          "All-Stars"
-        ],
         "verified": {
           "wiki": "Cricket All-Stars",
           "date": "2026-12-07",
-          "key": "bnqlgz"
+          "key": "10428ha"
         },
         "views": 6984,
         "tier": "four"
@@ -2346,13 +2249,10 @@
       },
       {
         "name": "European T20 Premier League",
-        "aliases": [
-          "ETPL"
-        ],
         "verified": {
           "wiki": "European T20 Premier League",
           "date": "2026-12-07",
-          "key": "1482ol3"
+          "key": "zygla6"
         },
         "views": 218544,
         "tier": "single"
@@ -2409,26 +2309,20 @@
       },
       {
         "name": "Dutch Twenty20 Cup",
-        "aliases": [
-          "Dutch T20 Cup"
-        ],
         "verified": {
           "wiki": "Dutch Twenty20 Cup",
           "date": "2026-12-07",
-          "key": "hc1vxr"
+          "key": "1spy4x3"
         },
         "views": 2630,
         "tier": "six"
       },
       {
         "name": "T20 Scottish Cup",
-        "aliases": [
-          "Scottish Cup"
-        ],
         "verified": {
           "wiki": "T20 Scottish Cup",
           "date": "2026-12-07",
-          "key": "o0vxs"
+          "key": "1evb2gx"
         },
         "views": 631,
         "tier": "ootg"
@@ -2470,40 +2364,30 @@
       },
       {
         "name": "Zimbabwe Domestic Twenty20",
-        "aliases": [
-          "Domestic Twenty20 Competition",
-          "Zimbabwe T20"
-        ],
         "verified": {
           "wiki": "Zimbabwe Domestic Twenty20",
           "date": "2026-12-07",
-          "key": "1o44hef"
+          "key": "f17968"
         },
         "views": 3158,
         "tier": "four"
       },
       {
         "name": "Caribbean Twenty20",
-        "aliases": [
-          "Caribbean T20"
-        ],
         "verified": {
           "wiki": "Caribbean Twenty20",
           "date": "2026-12-07",
-          "key": "qa9m4f"
+          "key": "1s5x480"
         },
         "views": 3255,
         "tier": "four"
       },
       {
         "name": "Caribbean Premier League",
-        "aliases": [
-          "CPL"
-        ],
         "verified": {
           "wiki": "Caribbean Premier League",
           "date": "2026-12-07",
-          "key": "7dln2x"
+          "key": "1p267le"
         },
         "views": 167283,
         "tier": "single"
@@ -2536,14 +2420,13 @@
         "name": "Under-19 Cricket World Cup",
         "aliases": [
           "Under-19 World Cup",
-          "U19 World Cup",
-          "Under-19 Men's Cricket World Cup"
+          "U19 World Cup"
         ],
         "wiki": "Under-19 Men's Cricket World Cup",
         "verified": {
           "wiki": "Under-19 Men's Cricket World Cup",
           "date": "2026-12-07",
-          "key": "5kc6dr"
+          "key": "18efhl7"
         },
         "mentions": 2,
         "tier": "two"
@@ -2645,15 +2528,11 @@
       },
       {
         "name": "Women's Under-19 Asia Cup",
-        "aliases": [
-          "Under-19 Women's T20 Asia Cup",
-          "U19 Women's Asia Cup"
-        ],
         "wiki": "Under-19 Women's T20 Asia Cup",
         "verified": {
           "wiki": "Under-19 Women's T20 Asia Cup",
           "date": "2026-12-07",
-          "key": "yiixx"
+          "key": "jc0xs7"
         },
         "mentions": 3,
         "tier": "single"
@@ -2781,16 +2660,11 @@
       },
       {
         "name": "ACC Emerging Teams Asia Cup",
-        "aliases": [
-          "Emerging Teams Asia Cup",
-          "Asia Cup Rising Stars",
-          "Emerging Asia Cup"
-        ],
         "wiki": "Asia Cup Rising Stars",
         "verified": {
           "wiki": "Asia Cup Rising Stars",
           "date": "2026-12-07",
-          "key": "ttogbo"
+          "key": "324t1r"
         },
         "mentions": 7,
         "tier": "single"
@@ -2832,6 +2706,8 @@
       "President's Trophy",
       "Quaid-e-Azam Trophy"
     ],
+    "popularity": "mentions",
+    "ownSpellings": true,
     "answers": [
       {
         "name": "PTV Trophy",
@@ -3193,8 +3069,7 @@
         "mentions": 24,
         "tier": "single"
       }
-    ],
-    "popularity": "mentions"
+    ]
   },
   {
     "id": "bcci-presidents-pcb-chairmen-1980-2026",
@@ -3228,7 +3103,6 @@
       {
         "name": "S. K. Wankhede",
         "aliases": [
-          "Sheshrao Wankhede",
           "Wankhede"
         ],
         "wiki": "S. K. Wankhede",
@@ -3238,7 +3112,7 @@
         "verified": {
           "wiki": "S. K. Wankhede",
           "date": "2026-12-07",
-          "key": "w0chcb"
+          "key": "1hsyk23"
         },
         "views": 34377,
         "tier": "four"
@@ -3313,7 +3187,6 @@
       {
         "name": "I. S. Bindra",
         "aliases": [
-          "Inderjit Singh Bindra",
           "Bindra"
         ],
         "wiki": "I. S. Bindra",
@@ -3323,7 +3196,7 @@
         "verified": {
           "wiki": "Inderjit Singh Bindra",
           "date": "2026-12-07",
-          "key": "17i5ipq"
+          "key": "19gjctc"
         },
         "views": 22400,
         "tier": "four"
@@ -3433,7 +3306,6 @@
       {
         "name": "N. Srinivasan",
         "aliases": [
-          "Narayanaswami Srinivasan",
           "Srinivasan"
         ],
         "wiki": "N. Srinivasan",
@@ -3443,7 +3315,7 @@
         "verified": {
           "wiki": "N. Srinivasan",
           "date": "2026-12-07",
-          "key": "ck42oq"
+          "key": "yu6gbo"
         },
         "views": 113604,
         "tier": "single"
@@ -3468,8 +3340,7 @@
       {
         "name": "Sunil Gavaskar",
         "aliases": [
-          "Gavaskar",
-          "Sunny Gavaskar"
+          "Gavaskar"
         ],
         "wiki": "Sunil Gavaskar",
         "values": [
@@ -3478,7 +3349,7 @@
         "verified": {
           "wiki": "Sunil Gavaskar",
           "date": "2026-12-07",
-          "key": "1piznxd"
+          "key": "i2w1jy"
         },
         "views": 323996,
         "tier": "single"
@@ -3523,7 +3394,6 @@
       {
         "name": "Sourav Ganguly",
         "aliases": [
-          "Dada",
           "Ganguly"
         ],
         "wiki": "Sourav Ganguly",
@@ -3533,7 +3403,7 @@
         "verified": {
           "wiki": "Sourav Ganguly",
           "date": "2026-12-07",
-          "key": "1gvqeht"
+          "key": "1x8pn5p"
         },
         "views": 351744,
         "tier": "single"
@@ -3592,9 +3462,6 @@
       },
       {
         "name": "Ghulam Safdar Butt",
-        "aliases": [
-          "Safdar Butt"
-        ],
         "wiki": "Safdar Butt",
         "values": [
           1984
@@ -3602,7 +3469,7 @@
         "verified": {
           "wiki": "Safdar Butt",
           "date": "2026-12-07",
-          "key": "8jcs4q"
+          "key": "clmc36"
         },
         "views": 613,
         "tier": "ootg"
@@ -3658,7 +3525,6 @@
       {
         "name": "Zulfiqar Bokhari",
         "aliases": [
-          "Syed Zulfiqar Bokhari",
           "Bokhari"
         ],
         "wiki": "Syed Zulfiqar Bokhari",
@@ -3668,7 +3534,7 @@
         "verified": {
           "wiki": "Syed Zulfiqar Bokhari",
           "date": "2026-12-07",
-          "key": "aw7lxk"
+          "key": "6su0br"
         },
         "views": 4224,
         "tier": "six"
@@ -3746,9 +3612,6 @@
       },
       {
         "name": "Shaharyar Khan",
-        "aliases": [
-          "Shahryar Khan"
-        ],
         "wiki": "Shaharyar Khan",
         "values": [
           2003
@@ -3756,7 +3619,7 @@
         "verified": {
           "wiki": "Shahryar Khan",
           "date": "2026-12-07",
-          "key": "9bnrgy"
+          "key": "l2hbhm"
         },
         "views": 27955,
         "tier": "two"
@@ -3777,9 +3640,6 @@
       },
       {
         "name": "Ijaz Butt",
-        "aliases": [
-          "Ejaz Butt"
-        ],
         "wiki": "Ijaz Butt",
         "values": [
           2008
@@ -3787,7 +3647,7 @@
         "verified": {
           "wiki": "Ijaz Butt",
           "date": "2026-12-07",
-          "key": "1ymob41"
+          "key": "1qrigeg"
         },
         "views": 4323,
         "tier": "four"
@@ -3843,8 +3703,6 @@
       {
         "name": "Ramiz Raja",
         "aliases": [
-          "Rameez Raja",
-          "Ramiz",
           "Raja"
         ],
         "wiki": "Ramiz Raja",
@@ -3854,7 +3712,7 @@
         "verified": {
           "wiki": "Ramiz Raja",
           "date": "2026-12-07",
-          "key": "1i4nfhh"
+          "key": "bw1xfa"
         },
         "views": 48424,
         "tier": "single"
@@ -3862,7 +3720,6 @@
       {
         "name": "Mohsin Naqvi",
         "aliases": [
-          "Mohsin Raza Naqvi",
           "Naqvi"
         ],
         "wiki": "Mohsin Naqvi",
@@ -3872,7 +3729,7 @@
         "verified": {
           "wiki": "Mohsin Naqvi",
           "date": "2026-12-07",
-          "key": "1b795n8"
+          "key": "fdbotx"
         },
         "views": 278394,
         "tier": "single"
@@ -3905,14 +3762,13 @@
       {
         "name": "Ian Ward",
         "aliases": [
-          "Wardy",
           "Ward"
         ],
         "wiki": "Ian Ward (cricketer)",
         "verified": {
           "wiki": "Ian Ward (cricketer)",
           "date": "2026-12-07",
-          "key": "r0wj4t"
+          "key": "1tizgk"
         },
         "views": 28761,
         "tier": "two"
@@ -3934,14 +3790,13 @@
       {
         "name": "Mark Butcher",
         "aliases": [
-          "Butch",
           "Butcher"
         ],
         "wiki": "Mark Butcher",
         "verified": {
           "wiki": "Mark Butcher",
           "date": "2026-12-07",
-          "key": "1xk8ajk"
+          "key": "d9ml0k"
         },
         "views": 60032,
         "tier": "two"
@@ -3949,16 +3804,13 @@
       {
         "name": "Andrew Flintoff",
         "aliases": [
-          "Freddie Flintoff",
-          "Freddie",
-          "Flintoff",
-          "Fred"
+          "Flintoff"
         ],
         "wiki": "Andrew Flintoff",
         "verified": {
           "wiki": "Andrew Flintoff",
           "date": "2026-12-07",
-          "key": "jqodeq"
+          "key": "z1lg6h"
         },
         "views": 367056,
         "tier": "single"
@@ -3994,14 +3846,13 @@
       {
         "name": "Mel Jones",
         "aliases": [
-          "Melanie Jones",
           "Jones"
         ],
         "wiki": "Mel Jones",
         "verified": {
           "wiki": "Mel Jones",
           "date": "2026-12-07",
-          "key": "mg0buy"
+          "key": "j2kkwe"
         },
         "views": 24743,
         "tier": "two"
@@ -4009,15 +3860,13 @@
       {
         "name": "Michael Atherton",
         "aliases": [
-          "Mike Atherton",
-          "Athers",
           "Atherton"
         ],
         "wiki": "Michael Atherton",
         "verified": {
           "wiki": "Michael Atherton",
           "date": "2026-12-07",
-          "key": "1qg98e"
+          "key": "1nzi9fg"
         },
         "views": 98955,
         "tier": "two"
@@ -4025,30 +3874,24 @@
       {
         "name": "Nasser Hussain",
         "aliases": [
-          "Nasser",
-          "Nass",
           "Hussain"
         ],
         "wiki": "Nasser Hussain",
         "verified": {
           "wiki": "Nasser Hussain",
           "date": "2026-12-07",
-          "key": "brcvz3"
+          "key": "luh4ca"
         },
         "views": 200708,
         "tier": "single"
       },
       {
         "name": "Ebony Rainford-Brent",
-        "aliases": [
-          "Ebony",
-          "Rainford-Brent"
-        ],
         "wiki": "Ebony Rainford-Brent",
         "verified": {
           "wiki": "Ebony Rainford-Brent",
           "date": "2026-12-07",
-          "key": "10dbtqb"
+          "key": "fb670n"
         },
         "views": 24704,
         "tier": "four"
@@ -4073,15 +3916,13 @@
       {
         "name": "Charles Dagnall",
         "aliases": [
-          "Charlie Dagnall",
-          "Daggers",
           "Dagnall"
         ],
         "wiki": "Charles Dagnall",
         "verified": {
           "wiki": "Charles Dagnall",
           "date": "2026-12-07",
-          "key": "54euow"
+          "key": "1bojiyc"
         },
         "views": 16222,
         "tier": "six"
@@ -4103,15 +3944,13 @@
       {
         "name": "Kevin Pietersen",
         "aliases": [
-          "KP",
-          "Kev Pietersen",
           "Pietersen"
         ],
         "wiki": "Kevin Pietersen",
         "verified": {
           "wiki": "Kevin Pietersen",
           "date": "2026-12-07",
-          "key": "w0cnu"
+          "key": "c0v8mw"
         },
         "views": 263732,
         "tier": "single"
@@ -4119,14 +3958,13 @@
       {
         "name": "Stuart Broad",
         "aliases": [
-          "Broady",
           "Broad"
         ],
         "wiki": "Stuart Broad",
         "verified": {
           "wiki": "Stuart Broad",
           "date": "2026-12-07",
-          "key": "jdl63a"
+          "key": "qxprgr"
         },
         "views": 248970,
         "tier": "single"
@@ -4134,14 +3972,13 @@
       {
         "name": "Kumar Sangakkara",
         "aliases": [
-          "Sanga",
           "Sangakkara"
         ],
         "wiki": "Kumar Sangakkara",
         "verified": {
           "wiki": "Kumar Sangakkara",
           "date": "2026-12-07",
-          "key": "1vqsn1r"
+          "key": "1bb9dq9"
         },
         "views": 234968,
         "tier": "single"
@@ -4194,15 +4031,13 @@
       {
         "name": "Dominic Cork",
         "aliases": [
-          "Dom Cork",
-          "Corky",
           "Cork"
         ],
         "wiki": "Dominic Cork",
         "verified": {
           "wiki": "Dominic Cork",
           "date": "2026-12-07",
-          "key": "1u35jjn"
+          "key": "crnebg"
         },
         "views": 21731,
         "tier": "four"
@@ -4210,14 +4045,13 @@
       {
         "name": "Charlotte Edwards",
         "aliases": [
-          "Lottie Edwards",
           "Edwards"
         ],
         "wiki": "Charlotte Edwards",
         "verified": {
           "wiki": "Charlotte Edwards",
           "date": "2026-12-07",
-          "key": "57js9g"
+          "key": "o1ne4d"
         },
         "views": 36312,
         "tier": "two"
@@ -4634,11 +4468,7 @@
           "key": "16bd1vo"
         },
         "views": 365,
-        "tier": "two",
-        "misspellings": [
-          "Mohammad Aklam",
-          "Mohammad Asram"
-        ]
+        "tier": "two"
       },
       {
         "name": "Mohammad Nazir",
@@ -4853,18 +4683,10 @@
           "key": "b23jbl"
         },
         "views": 354,
-        "tier": "four",
-        "misspellings": [
-          "Saleem Bafar",
-          "Saleem Jadar"
-        ]
+        "tier": "four"
       },
       {
         "name": "Sharfuddoula",
-        "aliases": [
-          "Sharfuddoula Ibne Shahid",
-          "Sharfuddoula Saikat"
-        ],
         "wiki": "Sharfuddoula",
         "values": [
           24
@@ -4872,7 +4694,7 @@
         "verified": {
           "wiki": "Sharfuddoula",
           "date": "2026-12-07",
-          "key": "p5znjl"
+          "key": "1r43zyh"
         },
         "views": 16892,
         "tier": "single"

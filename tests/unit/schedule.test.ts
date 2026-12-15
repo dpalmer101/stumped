@@ -32,16 +32,24 @@ describe("dayProblems", () => {
     expect(dayProblems(varied)).toEqual([]);
   });
 
+  it("allows three player questions a day", () => {
+    const day = varied.map((x, i) => ({
+      ...x,
+      answerType: i < 3 ? ("player" as const) : x.answerType,
+    }));
+    expect(dayProblems(day)).toEqual([]);
+  });
+
   it("flags repeated categories, answer types and formats", () => {
     const day = varied.map((x, i) => ({
       ...x,
       category: i < 2 ? "same" : x.category,
-      answerType: i < 3 ? ("player" as const) : x.answerType,
+      answerType: i < 4 ? ("player" as const) : x.answerType,
       tags: i < 4 ? (["men", "test"] as Tag[]) : x.tags,
     }));
     const problems = dayProblems(day).join("\n");
     expect(problems).toMatch(/share a category/);
-    expect(problems).toMatch(/3 questions with player answers/);
+    expect(problems).toMatch(/4 questions with player answers/);
     expect(problems).toMatch(/4 test questions/);
   });
 

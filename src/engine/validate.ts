@@ -13,6 +13,8 @@ import {
 import {
   type Answer,
   BALLS_PER_INNINGS,
+  CRICSHEET_STATS,
+  CRICSHEET_TEAM_STATS,
   MIN_ANSWERS,
   MIN_COUNTY_ANSWERS,
   type Question,
@@ -35,6 +37,32 @@ export function validateQuestion(q: Question): string[] {
   if (!q.sources?.length) at("needs at least one Wikipedia source");
   for (const url of q.sources ?? []) {
     if (!WIKI_URL.test(url)) at(`source is not an English Wikipedia article: ${url}`);
+  }
+  if (q.cricsheet) {
+    const c = q.cricsheet;
+    if (!c.matchTypes?.length) at("cricsheet needs matchTypes");
+    const byTeam = c.by === "team";
+    const stats: readonly string[] = byTeam ? CRICSHEET_TEAM_STATS : CRICSHEET_STATS;
+    if (!stats.includes(c.stat))
+      at(`cricsheet stat ${c.stat} isn't one for ${byTeam ? "teams" : "players"}`);
+    if (!ISO_DATE.test(c.to ?? "") || (c.from && !ISO_DATE.test(c.from)))
+      at("cricsheet needs a `to` date (and any `from`) as YYYY-MM-DD");
+    if (typeof c.min !== "number") at("cricsheet needs a numeric `min`");
+    // Without it, team articles can't be told apart ("Sussex cricket team" is the 18th-century side).
+    if (byTeam && !c.teamType) at("cricsheet by team needs teamType");
+    if (byTeam ? !["country", "team", "county"].includes(q.answerType) : q.answerType !== "player")
+      at(`cricsheet by ${byTeam ? "team" : "player"} doesn't suit answerType ${q.answerType}`);
+    for (const a of q.answers ?? []) {
+      if (a.missingFromCricsheet !== undefined) {
+        // Player questions accept Cricsheet's figures as they are (docs/CONTENT.md).
+        if (!byTeam) at(`"${a.name}": missingFromCricsheet is only for team questions`);
+        else if (a.cricsheet)
+          at(`"${a.name}" has a Cricsheet id, so can't be missingFromCricsheet`);
+        else if (!a.missingFromCricsheet.trim())
+          at(`"${a.name}" missingFromCricsheet needs a reason`);
+      } else if (!a.cricsheet)
+        at(`"${a.name}" needs its Cricsheet id (run npm run content:cricsheet)`);
+    }
   }
   if (!q.tags?.length) at("needs tags");
   for (const tag of q.tags ?? [])
@@ -153,5 +181,10 @@ export function validateContent(q: Question): string[] {
 
 /** Ties a verification to what was checked: changing the answer or sources invalidates it. */
 export function verificationKey(q: Question, a: Answer): string {
-  return hash(JSON.stringify([a.name, a.aliases ?? [], a.wiki ?? null, q.sources])).toString(36);
+  const checked: unknown[] = [a.name, a.aliases ?? [], a.wiki ?? null, q.sources];
+  // Added only when present, so questions without a query keep their keys.
+  if (q.cricsheet) checked.push(q.cricsheet, a.cricsheet ?? null);
+  // A hand-set figure is part of what was checked.
+  if (a.missingFromCricsheet) checked.push(a.missingFromCricsheet, a.values ?? null);
+  return hash(JSON.stringify(checked)).toString(36);
 }

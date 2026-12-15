@@ -12,8 +12,17 @@ import { type Rated, rate } from "../src/engine/rating";
 import { allocate, isBroader, REUSE_AFTER_DAYS } from "../src/engine/schedule";
 import { type Answer, BALLS_PER_INNINGS, type Question, type Schedule } from "../src/engine/types";
 import { validateContent, validateQuestion, verificationKey } from "../src/engine/validate";
+import {
+  fetchCricsheet,
+  nameFromTitle,
+  person,
+  queryAnswers,
+  queryProblems,
+  wikipediaArticles,
+} from "./cricsheet";
 import { checkPushed, lock } from "./days";
 import { draft } from "./draft";
+import { promptIssues } from "./prompts";
 import { API, getJson, parsePage, titleFromUrl } from "./wiki";
 
 const DATA = "src/data";
@@ -210,6 +219,11 @@ async function verify() {
       console.log(`✓ ${q.id} (already verified; --recheck to check again)`);
       continue;
     }
+    if (q.cricsheet) {
+      failures += await verifyCricsheet(q);
+      writeJson(pf.file, pf.questions);
+      continue;
+    }
     const pages: SourcePage[] = [];
     const badSources: string[] = [];
     for (const url of q.sources) {
@@ -245,16 +259,17 @@ async function verify() {
         articles.set(wiki, [...(articles.get(wiki) ?? []), a.name]);
       };
       // The article must be one a source actually links to, so a same-named article on
-      // something else (the landform "Gully") can't stand in for the right one.
+      // something else (the landform "Gully") can't stand in for the right one. Sources often
+      // link through a redirect, so the title as written counts as well as its target.
       const linked = candidates(a)
-        .map((t) => resolved.get(t))
+        .map((t) => ({ t, r: resolved.get(t) }))
         .find(
-          (r) =>
+          ({ t, r }) =>
             r &&
             !r.missing &&
             !r.disambiguation &&
-            pages.some((p) => p.links.has(normalise(r.title))),
-        );
+            pages.some((p) => p.links.has(normalise(r.title)) || p.links.has(normalise(t))),
+        )?.r;
       if (linked) {
         stamp(linked.title);
         continue;
@@ -288,6 +303,206 @@ async function verify() {
   }
   console.log(failures ? `\n${failures} answers need attention.` : "\nAll answers verified.");
   if (failures) process.exitCode = 1;
+}
+
+/** Lists prompts to simplify: long, bracketed caveats, several "or"s, long lists. */
+function prompts() {
+  let n = 0;
+  for (const { q } of selected()) {
+    const issues = promptIssues(q.prompt);
+    if (!issues.length) continue;
+    n++;
+    console.log(`${q.id}: ${issues.join(", ")}\n    ${q.prompt}`);
+  }
+  console.log(
+    n ? `\n${n} prompt(s) to simplify (docs/CONTENT.md, Simplify).` : "All prompts are simple.",
+  );
+}
+
+/** Of these article titles, those in a category with "cricket" in its name. */
+async function cricketTitles(titles: string[]): Promise<Set<string>> {
+  const out = new Set<string>();
+  for (let i = 0; i < titles.length; i += 10) {
+    let cont: Record<string, string> = {};
+    do {
+      const params = new URLSearchParams({
+        action: "query",
+        titles: titles.slice(i, i + 10).join("|"),
+        prop: "categories",
+        cllimit: "max",
+        format: "json",
+        formatversion: "2",
+        ...cont,
+      });
+      const data = await getJson<{
+        continue?: Record<string, string>;
+        query: { pages: { title: string; categories?: { title: string }[] }[] };
+      }>(`${API}?${params}`);
+      for (const p of data.query.pages)
+        if (p.categories?.some((c) => /cricket/i.test(c.title))) out.add(p.title);
+      cont = data.continue ?? {};
+    } while (Object.keys(cont).length);
+  }
+  return out;
+}
+
+/** Likely article titles for a Cricsheet team name, best first. */
+// Cricsheet names that differ from the start of their Wikipedia titles.
+const WIKI_TEAM_NAMES: Record<string, string> = { "United States of America": "United States" };
+
+function teamTitles(cricsheetName: string, q: NonNullable<Question["cricsheet"]>): string[] {
+  const name = WIKI_TEAM_NAMES[cricsheetName] ?? cricsheetName;
+  const women = q.gender === "female";
+  const national = women
+    ? [`${name} women's national cricket team`, `${name} women's cricket team`]
+    : [`${name} national cricket team`, `${name} cricket team`];
+  // Never fall back to the bare name for a women's side: it's usually the men's club.
+  const club = women
+    ? [
+        `${name} (WPL)`,
+        `${name} (WBBL)`,
+        `${name} (women)`,
+        `${name} Women`,
+        `${name} women's cricket team`,
+      ]
+    : [
+        `${name} County Cricket Club`,
+        `${name} (cricket team)`,
+        `${name} (cricket)`,
+        `${name} cricket team`,
+        name,
+      ];
+  if (q.teamType === "international") return national;
+  return q.teamType === "club" ? club : [...national, ...club];
+}
+
+/** The Wikipedia article for each team name: the first likely title that is a cricket article. */
+async function teamArticles(
+  names: string[],
+  q: NonNullable<Question["cricsheet"]>,
+): Promise<Map<string, string>> {
+  const tries = names.map((n) => [n, teamTitles(n, q)] as const);
+  const resolved = await resolveTitles([...new Set(tries.flatMap(([, t]) => t))]);
+  const real = (t: string) => {
+    const r = resolved.get(t);
+    return r && !r.missing && !r.disambiguation ? r.title : undefined;
+  };
+  const cricket = await cricketTitles([
+    ...new Set(tries.flatMap(([, t]) => t.map(real)).filter((t): t is string => !!t)),
+  ]);
+  const out = new Map<string, string>();
+  for (const [n, titles] of tries) {
+    const hit = titles.map(real).find((t) => t && cricket.has(t));
+    if (hit) out.set(n, hit);
+  }
+  return out;
+}
+
+/**
+ * A Cricsheet question's answers must be exactly the players its query finds, each with a
+ * Wikipedia article to rank by. Returns the number of problems.
+ */
+async function verifyCricsheet(q: Question): Promise<number> {
+  const query = q.cricsheet as NonNullable<Question["cricsheet"]>;
+  const problems = queryProblems(query);
+  const result = queryAnswers(query);
+  const listed = new Set(q.answers.map((a) => (a.missingFromCricsheet ? a.name : a.cricsheet)));
+  for (const id of result.keys()) {
+    if (!listed.has(id))
+      problems.push(
+        `${person(id)?.name ?? id} qualifies but isn't an answer (run npm run content:cricsheet -- ${q.id})`,
+      );
+  }
+  const title = (a: Answer) => a.wiki ?? a.name;
+  const resolved = await resolveTitles([...new Set(q.answers.map(title))]);
+  // A team's name alone can be a place's article ("Surrey"), so it must be about cricket.
+  const cricket =
+    query.by === "team"
+      ? await cricketTitles([...resolved.values()].filter((r) => !r.missing).map((r) => r.title))
+      : undefined;
+  // A hand-added answer must still meet the query, by its own figure.
+  const qualifyProblem = (a: Answer) => {
+    if (!a.missingFromCricsheet)
+      return a.cricsheet && result.has(a.cricsheet)
+        ? null
+        : "doesn't qualify in the Cricsheet data";
+    if (result.has(a.name)) return "is now in the Cricsheet data: drop missingFromCricsheet";
+    if (q.metrics?.length === 1 && !((a.values?.[0] ?? Number.NaN) >= query.min))
+      return `has a hand-set figure under ${query.min}`;
+    return null;
+  };
+  const queryOk = !problems.length;
+  for (const a of q.answers) {
+    const r = resolved.get(title(a));
+    const unqualified = qualifyProblem(a);
+    if (unqualified) {
+      problems.push(`"${a.name}" ${unqualified}`);
+    } else if (!r || r.missing || r.disambiguation || (cricket && !cricket.has(r.title))) {
+      problems.push(
+        `"${a.name}" has no Wikipedia cricket article to rank by: set "wiki" or drop it`,
+      );
+    } else if (queryOk) {
+      a.verified = { wiki: r.title, date: today, key: verificationKey(q, a) };
+      continue;
+    }
+    delete a.verified;
+  }
+  if (!queryOk) for (const a of q.answers) delete a.verified;
+  console.log(
+    `${problems.length ? "✗" : "✓"} ${q.id} (${q.answers.filter((a) => a.verified).length}/${q.answers.length} verified against Cricsheet)`,
+  );
+  for (const p of problems) console.log(`    - ${p}`);
+  return problems.length;
+}
+
+/** Fills a Cricsheet question's answers from its query, keeping the answers already there. */
+async function cricsheetAnswers() {
+  for (const { pf, q } of selected()) {
+    if (!q.cricsheet) continue;
+    for (const p of queryProblems(q.cricsheet)) console.log(`  ! ${q.id}: ${p}`);
+    const result = queryAnswers(q.cricsheet);
+    const kept = q.answers.filter(
+      (a) => a.missingFromCricsheet || (a.cricsheet && result.has(a.cricsheet)),
+    );
+    for (const a of q.answers.filter((x) => !kept.includes(x)))
+      console.log(`  - ${q.id}: dropped "${a.name}" (doesn't qualify)`);
+    const have = new Set(kept.map((a) => (a.missingFromCricsheet ? a.name : a.cricsheet)));
+    const fresh = [...result.keys()].filter((id) => !have.has(id));
+    const byTeam = q.cricsheet.by === "team";
+    const articles = byTeam
+      ? await teamArticles(fresh, q.cricsheet)
+      : await wikipediaArticles(fresh);
+    const added: Answer[] = [];
+    for (const id of fresh) {
+      const article = articles.get(id);
+      if (!article) {
+        console.log(
+          `  ! ${q.id}: no Wikipedia article found for ${person(id)?.name ?? id} (${id}): add the answer by hand with "wiki", or change the question`,
+        );
+        continue;
+      }
+      // A team keeps its Cricsheet name ("Australia", not "Australia national cricket team").
+      const name = byTeam ? id : nameFromTitle(article);
+      added.push({ name, ...(name === article ? {} : { wiki: article }), cricsheet: id } as Answer);
+    }
+    const sameArticle = new Map<string, string[]>();
+    for (const a of [...kept, ...added]) {
+      const w = a.wiki ?? a.name;
+      sameArticle.set(w, [...(sameArticle.get(w) ?? []), a.cricsheet ?? a.name]);
+    }
+    for (const [w, ids] of sameArticle)
+      if (ids.length > 1)
+        console.log(`  ! ${q.id}: ${ids.join(", ")} are all ${w}: map old names with "renamed"`);
+    q.answers = [...kept, ...added];
+    // Only a single metric can be the query's stat; others are filled by hand.
+    if (q.metrics?.length === 1) {
+      for (const a of q.answers)
+        if (!a.missingFromCricsheet) a.values = [result.get(a.cricsheet ?? "") ?? 0];
+    } else if (q.metrics?.length)
+      console.log(`  ! ${q.id}: several metrics, so values left as they are`);
+    console.log(`✓ ${q.id}: ${q.answers.length} answers (${added.length} new)`);
+    writeJson(pf.file, pf.questions);
+  }
 }
 
 /** True when at least a third of the answers verify against the same article. */
@@ -447,7 +662,7 @@ function gaps() {
     "other",
   ];
   console.log(`Unused questions: ${unused.length}. New days they can fill: ${fits}.\n`);
-  console.log("Unused by answer type (a day takes at most 2 players and 1 of each other type):");
+  console.log("Unused by answer type (a day takes at most 3 players and 1 of each other type):");
   for (const t of types) {
     const n = unused.filter((q) => q.answerType === t).length;
     console.log(`  ${t.padEnd(10)} ${String(n).padStart(3)}${n === 0 ? "  <- none waiting" : ""}`);
@@ -556,13 +771,16 @@ const run: Record<string, () => unknown> = {
   gaps,
   difficulty: difficultyReport,
   deliveries,
+  cricsheet: cricsheetAnswers,
+  prompts,
+  "cricsheet-fetch": fetchCricsheet,
   lock: () => lock(),
   "check-pushed": () => checkPushed(process.argv[3] || undefined),
 };
 const fn = command ? run[command] : undefined;
 if (!fn) {
   console.log(
-    "Usage: tsx tools/content.ts <draft ID URL…|gaps|import FILE|verify [ids]|rank [ids]|report [ids]|difficulty|deliveries|spellings [ids]|schedule [--days=N]|lock|check-pushed [url]>",
+    "Usage: tsx tools/content.ts <draft ID URL…|gaps|import FILE|cricsheet-fetch|cricsheet [ids]|prompts [ids]|verify [ids]|rank [ids]|report [ids]|difficulty|deliveries|spellings [ids]|schedule [--days=N]|lock|check-pushed [url]>",
   );
   process.exitCode = 1;
 } else {

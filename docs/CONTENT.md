@@ -26,6 +26,12 @@ question should have at least a few answers that fan would know. A question abou
 cricket still fits if its answers are guessable from geography (cities, states, countries,
 counties), with place names accepted (see Spellings).
 
+**Mix:** about two-thirds of each batch of new questions is international cricket (men's or
+women's: Tests, ODIs, T20Is, World Cups, records). Domestic and franchise questions are welcome but
+make up the other third, with no more than a few from any one league (the IPL included). For
+international stats, use Wikipedia's records lists where one fits the question, and Cricsheet for
+the rest.
+
 Questions live in `src/data/questions/*.json` as a flat pool. Older day-grouped files can be
 converted with `npm run content:import -- <file>`. A question:
 
@@ -144,6 +150,98 @@ Rules for the question:
 - **Real names are allowed in answers only.** Prompts, categories and the rest of the game stay
   free of brand names (see CRITERIA.md, Content and licensing).
 
+### Cricsheet questions (stats)
+
+For "players who reached a figure" questions (15+ wickets in IPL 2025, 100+ IPL sixes, a Test
+average of 35+ in 2025), the answers can come from [Cricsheet](https://cricsheet.org)'s
+ball-by-ball data instead of a Wikipedia list. Cricsheet data is under the
+[Open Data Commons Attribution License](https://cricsheet.org/licensing/): Cricsheet must be
+credited in the game: How to play links to it.
+
+1. `npm run content:cricsheet-fetch` downloads every match and the people register into
+   `.cache/cricsheet` and indexes them (a few minutes; re-run to pick up new matches).
+2. Write the question with a `cricsheet` query instead of an answer list:
+
+   ```json
+   "cricsheet": {
+     "matchTypes": ["T20"], "gender": "male", "competitions": ["Indian Premier League"],
+     "from": "2025-01-01", "to": "2025-12-31", "stat": "wickets", "min": 15
+   }
+   ```
+
+   For country, team or county answers, set `"by": "team"` (answerType `country`, `team` or
+   `county`): the answers are the sides, and `stat` is one of `matches`, `wins`, `sixes`,
+   `highestTotal` (best innings total) or `biggestWinRuns` (best win by runs; innings wins don't
+   count). `wins` counts outright wins only: a tie settled by a super over or bowl-out is a tie, as
+   in the record tables. Set `teamType`. `opponents` limits
+   to matches against those sides ("countries that beat England in a Test"). A side renamed over
+   the years needs `renamed` (`{ "Delhi Daredevils": "Delhi Capitals" }`); the fill command says
+   when two names lead to one article. A team's answer keeps its Cricsheet name, and its article
+   must be in a cricket category, so "Surrey" the county never stands in for the cricket club.
+
+   For players, `stat` is one of `runs`, `wickets`, `average` (runs per dismissal; set `minInnings`),
+   `hundreds`, `fiveWicketHauls`, `matches`, `sixes` or `playerOfMatch`. Filters: `matchTypes`
+   (Cricsheet's Test, ODI, T20, IT20, ODM, MDM), `gender`, `teamType`, `competitions` (Cricsheet
+   event names, exactly; a competition renamed for a sponsor needs every name, e.g. "NatWest T20
+   Blast", "Vitality Blast", "Vitality Blast Men"), `teams` (the player's side) and the
+   `from`/`to` match dates; `to` must be at least a week before the data was fetched, as Cricsheet
+   adds matches a few days late. Verify fails on a name no match has. Use a threshold, never "top N": ties at a cut-off break a closed set.
+   `sources` still lists a Wikipedia page about the competition.
+3. `npm run content:cricsheet -- <id>` fills `answers` from the query: each answer gets its
+   Cricsheet id and a name from its Wikipedia article (found through Wikidata), and `values` when
+   the question has a metric. Re-running keeps answers already there (aliases and all) and drops
+   any that no longer qualify. A player with no article found, or with several (two Cricinfo ids
+   linked to different articles), is reported: add them by hand with
+   their `cricsheet` id and `wiki`, or change the question.
+4. Spellings, verify and rank as usual. Verify re-runs the query and fails unless the answers are
+   exactly the players it finds, each with a Wikipedia article.
+
+Limits:
+
+- **Afghanistan.** Cricsheet leaves out every match involving Afghanistan (and the Afghanistan
+  Premier League). For player questions we accept that: the answers are the figures in
+  Cricsheet's data, without those matches. A country or team question must not mark a right
+  answer wrong, so check whether Afghanistan, or a team that played it, qualifies. Add each
+  one by hand with `missingFromCricsheet` (its figure and a source) and its `values`; the fill
+  keeps it. Drop the question if you can't confirm the figure.
+- **Coverage.** Men's Tests and ODIs are complete from 2007 (2004–06 miss whole series), T20Is
+  and the big leagues throughout, except the first five Big Bash seasons (start from 2016–17).
+  Women's internationals from about 2019 (the 2017 ODI World Cup and the 2018 T20 World Cup are
+  complete; earlier World Cups and bilaterals are patchy), and women's associate T20Is are
+  patchy throughout: check country questions against Wikipedia's records. Don't bound a query
+  earlier. A query can't run past 7 days before the data snapshot, so a span still being
+  played says where it stops ("to November 2026").
+- **Missing competitions.** Cricsheet has no Global T20 Canada. A franchise question must check
+  its season pages on Wikipedia (and the 2018 Afghanistan Premier League's) and add teams by hand
+  with `missingFromCricsheet`. The County Championship is near complete only from 2021: 2014–19
+  misses about 10 to 17 matches a season, so don't count hauls or hundreds across those years.
+- **Wikipedia's lists can be stale.** "List of X Test cricketers" pages update rows at different
+  times and leave new players blank. Check the totals against Cricsheet, which is a floor for
+  anyone who debuted from 2007: a higher Cricsheet figure means the page is behind. Verify can't
+  catch this, as it only checks that the page links the player.
+- **Associates.** Open T20I lists fill up with associate players; limit `teams` for a fair
+  question.
+
+### Simplify
+
+Players read the prompt against a 20-second clock, so a long prompt full of caveats confuses more
+than it protects. After drafting, cut each prompt down to one idea:
+
+- **One subject, one condition, one period.** "Name a bowler who took 40 or more County
+  Championship wickets in 2025." Aim for 15 words or fewer; 20 is the limit.
+- **No bracketed caveats or "except" clauses.** If an edge case needs a caveat, accept it as an
+  answer instead (a generous closed set beats a fussy prompt), or narrow the question so the edge
+  case can't arise.
+- **No long "or" lists.** Name one competition, or the family ("a men's T20 franchise league");
+  never list five. Put the detail in `category` or `sources`, not the prompt.
+- **Change the question rather than patch it.** If it only works with three qualifiers, pick a
+  simpler scope (one season, one format, one country) and let the answer list do the work.
+- A bracketed period, "(1988–2026)", is fine.
+
+`npm run content:prompts -- <ids|batch>` lists prompts that are long, bracketed, full of "or"s or
+lists, or that carry "except"-style caveats. Every new question passes it; if one truly can't, say
+why in the batch report.
+
 ### Spellings
 
 Players type fast under a 15–25 second clock, so each answer needs the forms people really type.
@@ -193,7 +291,8 @@ tests check this.
 
 ## 2. Verify (Wikipedia)
 
-`npm run content:verify` checks each answer and records the result on it:
+`npm run content:verify` checks each answer and records the result on it (Cricsheet questions are
+checked against their query instead: see [Cricsheet questions](#cricsheet-questions-stats)):
 
 1. **The answer is on Wikipedia.** The tool looks up `wiki` if set, otherwise the answer's name,
    then `<name> (cricketer)` for players. Redirects are followed. A concept with no article of
@@ -275,7 +374,7 @@ Variety matters most within a day, then within a week. After a week, similar que
   counts towards each. Days 1–4 were played before this rule and keep their clashes.
 - **One women's cricket question:** at most one question tagged `women` without `men`. Questions
   open to men's and women's answers don't count. Days 1–3 were played before this rule.
-- **Different answer types:** at most one question per `answerType`, except players (up to two).
+- **Different answer types:** at most one question per `answerType`, except players (up to three).
 - **Not too much general knowledge:** at most 2 questions tagged `general` (laws, kit, shots,
   positions).
 - **Mixed formats:** at most 3 questions share a format tag (`test`, `odi`, `t20`).

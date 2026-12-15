@@ -31,7 +31,8 @@ Open http://localhost:5173/stumped/. Useful URL parameters (local only unless no
 
 ## Add more questions
 
-1. **Pick a theme.** `npm run content:gaps` shows which answer types the pool is short of, and
+1. **Pick a theme.** Keep each batch about two-thirds international, with only a few questions from
+   any one league ([CONTENT.md, Write](CONTENT.md#1-write)). `npm run content:gaps` shows which answer types the pool is short of, and
    [THEMES.md](THEMES.md) has checked ideas with their source pages.
 2. **Draft it** from a Wikipedia list page:
 
@@ -44,16 +45,22 @@ Open http://localhost:5173/stumped/. Useful URL parameters (local only unless no
    Follow the rules in [CONTENT.md, Write](CONTENT.md#1-write): a closed set of 20–60 answers
    (16 will do for county questions, and easy ones can go to about 110), bounded in time, all on
    Wikipedia.
-3. **Spellings.** Add aliases, nicknames and common misspellings, then check every accepted form:
+   For a stats question (players reaching a figure in a competition or year), use Cricsheet
+   instead: write a `cricsheet` query and run `npm run content:cricsheet -- <id>`
+   ([CONTENT.md, Cricsheet questions](CONTENT.md#cricsheet-questions-stats)).
+3. **Simplify** each prompt to one idea, under 20 words, with no bracketed caveats or long "or"
+   lists: `npm run content:prompts -- <id>` must list nothing
+   ([CONTENT.md, Simplify](CONTENT.md#simplify)).
+4. **Spellings.** Add aliases, nicknames and common misspellings, then check every accepted form:
    `npm run content:spellings -- <id>`.
-4. **Verify** every answer against Wikipedia: `npm run content:verify -- <id>`. Fix failures and
+5. **Verify** every answer against Wikipedia: `npm run content:verify -- <id>`. Fix failures and
    re-run; finish with `--fresh`. Never mark an answer verified by hand.
-5. **Rank** to set the tiers: `npm run content:rank -- <id>`, then review with
+6. **Rank** to set the tiers: `npm run content:rank -- <id>`, then review with
    `npm run content:report -- <id>`.
-6. **Delivery:** `npm run content:deliveries` gives it one from its difficulty band.
-7. **Schedule** new days if needed: `npm run content:schedule -- --days=N`. This also locks them.
-8. **Check:** `npm test` runs the bank rules. Delete the theme's row from THEMES.md.
-9. **Refresh the dashboard** ([CONTENT.md, Dashboard](CONTENT.md#dashboard)).
+7. **Delivery:** `npm run content:deliveries` gives it one from its difficulty band.
+8. **Schedule** new days if needed: `npm run content:schedule -- --days=N`. This also locks them.
+9. **Check:** `npm test` runs the bank rules. Delete the theme's row from THEMES.md.
+10. **Refresh the dashboard** ([CONTENT.md, Dashboard](CONTENT.md#dashboard)).
 
 ## Re-balance questions
 

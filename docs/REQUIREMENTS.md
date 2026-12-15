@@ -303,3 +303,9 @@ the anonymous counts in §1.
 - 2026-12-08: The home screen scenes come after 30 seconds instead of a minute, and every 30 seconds after.
 - 2026-12-08: In winter (December to February) a screen left alone for a minute freezes over until the player taps to smash the ice (§9). No What's new item: it finds the player.
 - 2026-12-14: On the answers screen, swiping left or right (touch or trackpad) and the arrow keys move between balls, as the ‹ › buttons do; on the first and last ball the button that leads nowhere is hidden, not greyed out (§6).
+- 2026-12-14: Stats questions (players reaching a figure in a competition or period) can take their answers from Cricsheet ball-by-ball data, checked by re-running the question's query; answers still need a Wikipedia article. Cricsheet must be credited in the game before such a question is scheduled.
+- 2026-12-14: New question batches lean international: about two-thirds international, the rest domestic and franchise with only a few from any one league.
+- 2026-12-15: A day may have up to three player questions (was two): most new questions are about players, and there aren't enough of other answer types to pair with them.
+- 2026-12-14: Question prompts are kept simple: one idea, at most 20 words, no caveats in brackets or long "or" lists. Edge cases are accepted as answers or designed out, not spelled out in the prompt.
+- 2026-12-14: How to play includes "Questions are checked against Wikipedia and Cricsheet", both linked, which credits Cricsheet as its data licence requires.
+- 2026-12-14: Country and team questions from Cricsheet include Afghanistan, or a team that only qualifies through a match against it, where it really qualifies. Cricsheet has no Afghanistan matches, so those answers are added by hand with their figure and a source.

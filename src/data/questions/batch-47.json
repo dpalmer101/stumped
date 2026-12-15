@@ -1,0 +1,4856 @@
+[
+  {
+    "id": "mens-t20i-8-wins-2025",
+    "prompt": "Name a country that won eight or more men's T20 Internationals in 2025",
+    "category": "T20I winners of 2025",
+    "answerType": "country",
+    "tags": [
+      "men",
+      "t20",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Twenty20_International"
+    ],
+    "cricsheet": {
+      "by": "team",
+      "matchTypes": [
+        "T20"
+      ],
+      "gender": "male",
+      "teamType": "international",
+      "from": "2025-01-01",
+      "to": "2025-12-31",
+      "stat": "wins",
+      "min": 8
+    },
+    "metrics": [
+      {
+        "label": "Men's T20I wins in 2025",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 0,
+      "conditions": 1
+    },
+    "delivery": "Fast ball",
+    "answers": [
+      {
+        "name": "England",
+        "wiki": "England cricket team",
+        "cricsheet": "England",
+        "values": [
+          8
+        ],
+        "aliases": [
+          "England and Wales",
+          "Wales"
+        ],
+        "verified": {
+          "wiki": "England cricket team",
+          "date": "2026-12-14",
+          "key": "v6o5nj"
+        },
+        "views": 373943,
+        "tier": "two"
+      },
+      {
+        "name": "India",
+        "wiki": "India national cricket team",
+        "cricsheet": "India",
+        "values": [
+          15
+        ],
+        "aliases": [
+          "Men in Blue"
+        ],
+        "verified": {
+          "wiki": "India national cricket team",
+          "date": "2026-12-14",
+          "key": "1lu0equ"
+        },
+        "views": 1151335,
+        "tier": "single"
+      },
+      {
+        "name": "Sri Lanka",
+        "wiki": "Sri Lanka national cricket team",
+        "cricsheet": "Sri Lanka",
+        "values": [
+          8
+        ],
+        "aliases": [
+          "Lions",
+          "SL"
+        ],
+        "verified": {
+          "wiki": "Sri Lanka national cricket team",
+          "date": "2026-12-14",
+          "key": "e4wbf5"
+        },
+        "views": 346991,
+        "tier": "four"
+      },
+      {
+        "name": "New Zealand",
+        "wiki": "New Zealand national cricket team",
+        "cricsheet": "New Zealand",
+        "values": [
+          12
+        ],
+        "aliases": [
+          "Black Caps",
+          "Kiwis",
+          "NZ"
+        ],
+        "verified": {
+          "wiki": "New Zealand national cricket team",
+          "date": "2026-12-14",
+          "key": "13ftb4o"
+        },
+        "views": 320734,
+        "tier": "single"
+      },
+      {
+        "name": "Pakistan",
+        "wiki": "Pakistan national cricket team",
+        "cricsheet": "Pakistan",
+        "values": [
+          19
+        ],
+        "verified": {
+          "wiki": "Pakistan national cricket team",
+          "date": "2026-12-14",
+          "key": "18tpfpj"
+        },
+        "views": 353262,
+        "tier": "single",
+        "aliases": [
+          "Men in Green",
+          "Green Shirts"
+        ]
+      },
+      {
+        "name": "Zimbabwe",
+        "wiki": "Zimbabwe national cricket team",
+        "cricsheet": "Zimbabwe",
+        "values": [
+          10
+        ],
+        "aliases": [
+          "Chevrons"
+        ],
+        "verified": {
+          "wiki": "Zimbabwe national cricket team",
+          "date": "2026-12-14",
+          "key": "1a4vkup"
+        },
+        "views": 187827,
+        "tier": "two"
+      },
+      {
+        "name": "Hungary",
+        "wiki": "Hungary national cricket team",
+        "cricsheet": "Hungary",
+        "values": [
+          9
+        ],
+        "verified": {
+          "wiki": "Hungary national cricket team",
+          "date": "2026-12-14",
+          "key": "1wpp058"
+        },
+        "views": 4020,
+        "tier": "six"
+      },
+      {
+        "name": "Austria",
+        "wiki": "Austria national cricket team",
+        "cricsheet": "Austria",
+        "values": [
+          27
+        ],
+        "verified": {
+          "wiki": "Austria national cricket team",
+          "date": "2026-12-14",
+          "key": "77c2ij"
+        },
+        "views": 7275,
+        "tier": "two"
+      },
+      {
+        "name": "Bahrain",
+        "wiki": "Bahrain national cricket team",
+        "cricsheet": "Bahrain",
+        "values": [
+          32
+        ],
+        "verified": {
+          "wiki": "Bahrain national cricket team",
+          "date": "2026-12-14",
+          "key": "tecyfx"
+        },
+        "views": 7302,
+        "tier": "two"
+      },
+      {
+        "name": "Indonesia",
+        "wiki": "Indonesia national cricket team",
+        "cricsheet": "Indonesia",
+        "values": [
+          24
+        ],
+        "verified": {
+          "wiki": "Indonesia national cricket team",
+          "date": "2026-12-14",
+          "key": "1r2t1vs"
+        },
+        "views": 10011,
+        "tier": "two"
+      },
+      {
+        "name": "Australia",
+        "wiki": "Australia national cricket team",
+        "cricsheet": "Australia",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "Australia national cricket team",
+          "date": "2026-12-14",
+          "key": "1j4e8tc"
+        },
+        "views": 369943,
+        "tier": "single"
+      },
+      {
+        "name": "United States",
+        "wiki": "United States national cricket team",
+        "cricsheet": "United States of America",
+        "values": [
+          8
+        ],
+        "aliases": [
+          "America",
+          "US",
+          "USA",
+          "United States of America"
+        ],
+        "verified": {
+          "wiki": "United States national cricket team",
+          "date": "2026-12-14",
+          "key": "1i5q2o9"
+        },
+        "views": 180102,
+        "tier": "four"
+      },
+      {
+        "name": "Malaysia",
+        "wiki": "Malaysia national cricket team",
+        "cricsheet": "Malaysia",
+        "values": [
+          17
+        ],
+        "verified": {
+          "wiki": "Malaysia national cricket team",
+          "date": "2026-12-14",
+          "key": "iyc0sf"
+        },
+        "views": 15445,
+        "tier": "two"
+      },
+      {
+        "name": "Hong Kong",
+        "wiki": "Hong Kong national cricket team",
+        "cricsheet": "Hong Kong",
+        "values": [
+          9
+        ],
+        "aliases": [
+          "Hong Kong, China"
+        ],
+        "verified": {
+          "wiki": "Hong Kong national cricket team",
+          "date": "2026-12-14",
+          "key": "17snksd"
+        },
+        "views": 21239,
+        "tier": "four"
+      },
+      {
+        "name": "Canada",
+        "wiki": "Canada national cricket team",
+        "cricsheet": "Canada",
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "Canada national cricket team",
+          "date": "2026-12-14",
+          "key": "1i6hcde"
+        },
+        "views": 52643,
+        "tier": "two"
+      },
+      {
+        "name": "Namibia",
+        "wiki": "Namibia national cricket team",
+        "cricsheet": "Namibia",
+        "values": [
+          9
+        ],
+        "aliases": [
+          "Eagles"
+        ],
+        "verified": {
+          "wiki": "Namibia national cricket team",
+          "date": "2026-12-14",
+          "key": "y2xg5k"
+        },
+        "views": 80569,
+        "tier": "four"
+      },
+      {
+        "name": "Norway",
+        "wiki": "Norway national cricket team",
+        "cricsheet": "Norway",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "Norway national cricket team",
+          "date": "2026-12-14",
+          "key": "1x75xra"
+        },
+        "views": 6784,
+        "tier": "six"
+      },
+      {
+        "name": "Nepal",
+        "wiki": "Nepal national cricket team",
+        "cricsheet": "Nepal",
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "Nepal national cricket team",
+          "date": "2026-12-14",
+          "key": "1x4n45g"
+        },
+        "views": 100044,
+        "tier": "single"
+      },
+      {
+        "name": "Bangladesh",
+        "wiki": "Bangladesh national cricket team",
+        "cricsheet": "Bangladesh",
+        "values": [
+          11
+        ],
+        "aliases": [
+          "Tigers"
+        ],
+        "verified": {
+          "wiki": "Bangladesh national cricket team",
+          "date": "2026-12-14",
+          "key": "17imwxx"
+        },
+        "views": 179191,
+        "tier": "single"
+      },
+      {
+        "name": "United Arab Emirates",
+        "wiki": "United Arab Emirates national cricket team",
+        "cricsheet": "United Arab Emirates",
+        "values": [
+          10
+        ],
+        "aliases": [
+          "UAE"
+        ],
+        "verified": {
+          "wiki": "United Arab Emirates national cricket team",
+          "date": "2026-12-14",
+          "key": "1slkmy6"
+        },
+        "views": 50796,
+        "tier": "four"
+      },
+      {
+        "name": "Philippines",
+        "wiki": "Philippines national cricket team",
+        "cricsheet": "Philippines",
+        "values": [
+          9
+        ],
+        "verified": {
+          "wiki": "Philippines national cricket team",
+          "date": "2026-12-14",
+          "key": "4cltl3"
+        },
+        "views": 6847,
+        "tier": "six"
+      },
+      {
+        "name": "Uganda",
+        "wiki": "Uganda national cricket team",
+        "cricsheet": "Uganda",
+        "values": [
+          9
+        ],
+        "verified": {
+          "wiki": "Uganda national cricket team",
+          "date": "2026-12-14",
+          "key": "1ptcftk"
+        },
+        "views": 17243,
+        "tier": "six"
+      },
+      {
+        "name": "Nigeria",
+        "wiki": "Nigeria national cricket team",
+        "cricsheet": "Nigeria",
+        "values": [
+          11
+        ],
+        "verified": {
+          "wiki": "Nigeria national cricket team",
+          "date": "2026-12-14",
+          "key": "1fq0bdv"
+        },
+        "views": 11350,
+        "tier": "four"
+      },
+      {
+        "name": "Rwanda",
+        "wiki": "Rwanda national cricket team",
+        "cricsheet": "Rwanda",
+        "values": [
+          8
+        ],
+        "verified": {
+          "wiki": "Rwanda national cricket team",
+          "date": "2026-12-14",
+          "key": "p1ekdf"
+        },
+        "views": 6027,
+        "tier": "ootg"
+      },
+      {
+        "name": "Cyprus",
+        "wiki": "Cyprus national cricket team",
+        "cricsheet": "Cyprus",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "Cyprus national cricket team",
+          "date": "2026-12-14",
+          "key": "14fc4wm"
+        },
+        "views": 4171,
+        "tier": "six"
+      },
+      {
+        "name": "Afghanistan",
+        "wiki": "Afghanistan national cricket team",
+        "values": [
+          8
+        ],
+        "missingFromCricsheet": "Cricsheet has no Afghanistan matches. 8 T20I wins in 2025, counting v Qatar, Doha, 11 Nov 2025 (a T20I on ESPNcricinfo): https://stats.cricinfo.com/ci/engine/team/40.html?class=3;template=results;type=team;view=year",
+        "verified": {
+          "wiki": "Afghanistan national cricket team",
+          "date": "2026-12-14",
+          "key": "h6lf20"
+        },
+        "views": 166310,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "mens-t20i-80-sixes-2024",
+    "prompt": "Name a country that hit 80 or more sixes in men's T20 Internationals in 2024",
+    "category": "Six-hitting nations of 2024",
+    "answerType": "country",
+    "tags": [
+      "men",
+      "t20",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Twenty20_International"
+    ],
+    "cricsheet": {
+      "by": "team",
+      "matchTypes": [
+        "T20"
+      ],
+      "gender": "male",
+      "teamType": "international",
+      "from": "2024-01-01",
+      "to": "2024-12-31",
+      "stat": "sixes",
+      "min": 80
+    },
+    "metrics": [
+      {
+        "label": "Men's T20I sixes in 2024",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 0,
+      "conditions": 1
+    },
+    "delivery": "Fast ball",
+    "answers": [
+      {
+        "name": "Australia",
+        "wiki": "Australia national cricket team",
+        "cricsheet": "Australia",
+        "values": [
+          170
+        ],
+        "verified": {
+          "wiki": "Australia national cricket team",
+          "date": "2026-12-14",
+          "key": "149oz4t"
+        },
+        "views": 369943,
+        "tier": "single"
+      },
+      {
+        "name": "West Indies",
+        "wiki": "West Indies cricket team",
+        "cricsheet": "West Indies",
+        "values": [
+          231
+        ],
+        "aliases": [
+          "WI",
+          "Windies"
+        ],
+        "verified": {
+          "wiki": "West Indies cricket team",
+          "date": "2026-12-14",
+          "key": "1saf63d"
+        },
+        "views": 413355,
+        "tier": "single"
+      },
+      {
+        "name": "England",
+        "wiki": "England cricket team",
+        "cricsheet": "England",
+        "values": [
+          105
+        ],
+        "aliases": [
+          "England and Wales",
+          "Wales"
+        ],
+        "verified": {
+          "wiki": "England cricket team",
+          "date": "2026-12-14",
+          "key": "vnhdxq"
+        },
+        "views": 373943,
+        "tier": "single"
+      },
+      {
+        "name": "Pakistan",
+        "wiki": "Pakistan national cricket team",
+        "cricsheet": "Pakistan",
+        "values": [
+          152
+        ],
+        "verified": {
+          "wiki": "Pakistan national cricket team",
+          "date": "2026-12-14",
+          "key": "q24jns"
+        },
+        "views": 353262,
+        "tier": "single",
+        "aliases": [
+          "Men in Green",
+          "Green Shirts"
+        ]
+      },
+      {
+        "name": "New Zealand",
+        "wiki": "New Zealand national cricket team",
+        "cricsheet": "New Zealand",
+        "values": [
+          113
+        ],
+        "aliases": [
+          "Black Caps",
+          "Kiwis",
+          "NZ"
+        ],
+        "verified": {
+          "wiki": "New Zealand national cricket team",
+          "date": "2026-12-14",
+          "key": "r4l5cp"
+        },
+        "views": 320734,
+        "tier": "two"
+      },
+      {
+        "name": "Zimbabwe",
+        "wiki": "Zimbabwe national cricket team",
+        "cricsheet": "Zimbabwe",
+        "values": [
+          147
+        ],
+        "aliases": [
+          "Chevrons"
+        ],
+        "verified": {
+          "wiki": "Zimbabwe national cricket team",
+          "date": "2026-12-14",
+          "key": "1wztoei"
+        },
+        "views": 187827,
+        "tier": "two"
+      },
+      {
+        "name": "Sri Lanka",
+        "wiki": "Sri Lanka national cricket team",
+        "cricsheet": "Sri Lanka",
+        "values": [
+          88
+        ],
+        "aliases": [
+          "Lions",
+          "SL"
+        ],
+        "verified": {
+          "wiki": "Sri Lanka national cricket team",
+          "date": "2026-12-14",
+          "key": "lxze04"
+        },
+        "views": 346991,
+        "tier": "two"
+      },
+      {
+        "name": "United States",
+        "wiki": "United States national cricket team",
+        "cricsheet": "United States of America",
+        "values": [
+          147
+        ],
+        "aliases": [
+          "America",
+          "US",
+          "USA",
+          "United States of America"
+        ],
+        "verified": {
+          "wiki": "United States national cricket team",
+          "date": "2026-12-14",
+          "key": "tumudy"
+        },
+        "views": 180102,
+        "tier": "two"
+      },
+      {
+        "name": "Oman",
+        "wiki": "Oman national cricket team",
+        "cricsheet": "Oman",
+        "values": [
+          154
+        ],
+        "verified": {
+          "wiki": "Oman national cricket team",
+          "date": "2026-12-14",
+          "key": "9gugkw"
+        },
+        "views": 31148,
+        "tier": "two"
+      },
+      {
+        "name": "Namibia",
+        "wiki": "Namibia national cricket team",
+        "cricsheet": "Namibia",
+        "values": [
+          103
+        ],
+        "aliases": [
+          "Eagles"
+        ],
+        "verified": {
+          "wiki": "Namibia national cricket team",
+          "date": "2026-12-14",
+          "key": "a2pkt9"
+        },
+        "views": 80569,
+        "tier": "four"
+      },
+      {
+        "name": "South Africa",
+        "wiki": "South Africa national cricket team",
+        "cricsheet": "South Africa",
+        "values": [
+          178
+        ],
+        "aliases": [
+          "Proteas",
+          "SA"
+        ],
+        "verified": {
+          "wiki": "South Africa national cricket team",
+          "date": "2026-12-14",
+          "key": "1wh9peu"
+        },
+        "views": 279777,
+        "tier": "single"
+      },
+      {
+        "name": "Scotland",
+        "wiki": "Scotland national cricket team",
+        "cricsheet": "Scotland",
+        "values": [
+          80
+        ],
+        "aliases": [
+          "Saltires"
+        ],
+        "verified": {
+          "wiki": "Scotland national cricket team",
+          "date": "2026-12-14",
+          "key": "1r6onns"
+        },
+        "views": 56333,
+        "tier": "six"
+      },
+      {
+        "name": "Nepal",
+        "wiki": "Nepal national cricket team",
+        "cricsheet": "Nepal",
+        "values": [
+          158
+        ],
+        "verified": {
+          "wiki": "Nepal national cricket team",
+          "date": "2026-12-14",
+          "key": "129turd"
+        },
+        "views": 100044,
+        "tier": "single"
+      },
+      {
+        "name": "Netherlands",
+        "wiki": "Netherlands national cricket team",
+        "cricsheet": "Netherlands",
+        "values": [
+          100
+        ],
+        "aliases": [
+          "Holland"
+        ],
+        "verified": {
+          "wiki": "Netherlands national cricket team",
+          "date": "2026-12-14",
+          "key": "1731b0n"
+        },
+        "views": 68411,
+        "tier": "four"
+      },
+      {
+        "name": "India",
+        "wiki": "India national cricket team",
+        "cricsheet": "India",
+        "values": [
+          202
+        ],
+        "aliases": [
+          "Men in Blue"
+        ],
+        "verified": {
+          "wiki": "India national cricket team",
+          "date": "2026-12-14",
+          "key": "1prnvdv"
+        },
+        "views": 1151335,
+        "tier": "single"
+      },
+      {
+        "name": "Uganda",
+        "wiki": "Uganda national cricket team",
+        "cricsheet": "Uganda",
+        "values": [
+          103
+        ],
+        "verified": {
+          "wiki": "Uganda national cricket team",
+          "date": "2026-12-14",
+          "key": "1bryzoz"
+        },
+        "views": 17243,
+        "tier": "four"
+      },
+      {
+        "name": "Bangladesh",
+        "wiki": "Bangladesh national cricket team",
+        "cricsheet": "Bangladesh",
+        "values": [
+          121
+        ],
+        "aliases": [
+          "Tigers"
+        ],
+        "verified": {
+          "wiki": "Bangladesh national cricket team",
+          "date": "2026-12-14",
+          "key": "1qf84ya"
+        },
+        "views": 179191,
+        "tier": "two"
+      },
+      {
+        "name": "Japan",
+        "wiki": "Japan national cricket team",
+        "cricsheet": "Japan",
+        "values": [
+          115
+        ],
+        "verified": {
+          "wiki": "Japan national cricket team",
+          "date": "2026-12-14",
+          "key": "1dfy4kz"
+        },
+        "views": 51042,
+        "tier": "four"
+      },
+      {
+        "name": "Saudi Arabia",
+        "wiki": "Saudi Arabia national cricket team",
+        "cricsheet": "Saudi Arabia",
+        "values": [
+          150
+        ],
+        "aliases": [
+          "Saudi"
+        ],
+        "verified": {
+          "wiki": "Saudi Arabia national cricket team",
+          "date": "2026-12-14",
+          "key": "1sdfuhz"
+        },
+        "views": 13763,
+        "tier": "four"
+      },
+      {
+        "name": "Hong Kong",
+        "wiki": "Hong Kong national cricket team",
+        "cricsheet": "Hong Kong",
+        "values": [
+          172
+        ],
+        "aliases": [
+          "Hong Kong, China"
+        ],
+        "verified": {
+          "wiki": "Hong Kong national cricket team",
+          "date": "2026-12-14",
+          "key": "19g5vbc"
+        },
+        "views": 21239,
+        "tier": "two"
+      },
+      {
+        "name": "United Arab Emirates",
+        "wiki": "United Arab Emirates national cricket team",
+        "cricsheet": "United Arab Emirates",
+        "values": [
+          175
+        ],
+        "aliases": [
+          "UAE"
+        ],
+        "verified": {
+          "wiki": "United Arab Emirates national cricket team",
+          "date": "2026-12-14",
+          "key": "dccy7t"
+        },
+        "views": 50796,
+        "tier": "two"
+      },
+      {
+        "name": "Qatar",
+        "wiki": "Qatar national cricket team",
+        "cricsheet": "Qatar",
+        "values": [
+          102
+        ],
+        "verified": {
+          "wiki": "Qatar national cricket team",
+          "date": "2026-12-14",
+          "key": "188m11s"
+        },
+        "views": 7462,
+        "tier": "six"
+      },
+      {
+        "name": "Kuwait",
+        "wiki": "Kuwait national cricket team",
+        "cricsheet": "Kuwait",
+        "values": [
+          156
+        ],
+        "verified": {
+          "wiki": "Kuwait national cricket team",
+          "date": "2026-12-14",
+          "key": "gtq1te"
+        },
+        "views": 8025,
+        "tier": "four"
+      },
+      {
+        "name": "Bahrain",
+        "wiki": "Bahrain national cricket team",
+        "cricsheet": "Bahrain",
+        "values": [
+          127
+        ],
+        "verified": {
+          "wiki": "Bahrain national cricket team",
+          "date": "2026-12-14",
+          "key": "pluxrw"
+        },
+        "views": 7302,
+        "tier": "six"
+      },
+      {
+        "name": "Malaysia",
+        "wiki": "Malaysia national cricket team",
+        "cricsheet": "Malaysia",
+        "values": [
+          80
+        ],
+        "verified": {
+          "wiki": "Malaysia national cricket team",
+          "date": "2026-12-14",
+          "key": "1rcxqcw"
+        },
+        "views": 15445,
+        "tier": "ootg"
+      },
+      {
+        "name": "Nigeria",
+        "wiki": "Nigeria national cricket team",
+        "cricsheet": "Nigeria",
+        "values": [
+          86
+        ],
+        "verified": {
+          "wiki": "Nigeria national cricket team",
+          "date": "2026-12-14",
+          "key": "dede4q"
+        },
+        "views": 11350,
+        "tier": "six"
+      },
+      {
+        "name": "Jersey",
+        "wiki": "Jersey cricket team",
+        "cricsheet": "Jersey",
+        "values": [
+          82
+        ],
+        "verified": {
+          "wiki": "Jersey cricket team",
+          "date": "2026-12-14",
+          "key": "nkgonh"
+        },
+        "views": 33742,
+        "tier": "six"
+      },
+      {
+        "name": "Afghanistan",
+        "wiki": "Afghanistan national cricket team",
+        "values": [
+          101
+        ],
+        "missingFromCricsheet": "Cricsheet has no Afghanistan matches. 101 T20I sixes in 2024: https://stats.cricinfo.com/ci/engine/team/40.html?class=3;spanmin1=01+Jan+2024;spanmax1=31+Dec+2024;spanval1=span;template=results;type=batting",
+        "verified": {
+          "wiki": "Afghanistan national cricket team",
+          "date": "2026-12-14",
+          "key": "jx7td0"
+        },
+        "views": 166310,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "mens-t20i-240-total-before-dec-2026",
+    "prompt": "Name a country that made 240 or more in a men's T20 International innings before December 2026",
+    "category": "T20I totals of 240",
+    "answerType": "country",
+    "tags": [
+      "men",
+      "t20",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Twenty20_International"
+    ],
+    "cricsheet": {
+      "by": "team",
+      "matchTypes": [
+        "T20"
+      ],
+      "gender": "male",
+      "teamType": "international",
+      "to": "2026-11-30",
+      "stat": "highestTotal",
+      "min": 240
+    },
+    "metrics": [
+      {
+        "label": "Highest men's T20I total",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 0,
+      "conditions": 1
+    },
+    "delivery": "Fast ball",
+    "answers": [
+      {
+        "name": "Australia",
+        "wiki": "Australia national cricket team",
+        "cricsheet": "Australia",
+        "values": [
+          263
+        ],
+        "verified": {
+          "wiki": "Australia national cricket team",
+          "date": "2026-12-14",
+          "key": "1n8s4mp"
+        },
+        "views": 369943,
+        "tier": "single"
+      },
+      {
+        "name": "Sri Lanka",
+        "wiki": "Sri Lanka national cricket team",
+        "cricsheet": "Sri Lanka",
+        "values": [
+          260
+        ],
+        "aliases": [
+          "Lions",
+          "SL"
+        ],
+        "verified": {
+          "wiki": "Sri Lanka national cricket team",
+          "date": "2026-12-14",
+          "key": "18tdzsg"
+        },
+        "views": 346991,
+        "tier": "single"
+      },
+      {
+        "name": "Hong Kong",
+        "wiki": "Hong Kong national cricket team",
+        "cricsheet": "Hong Kong",
+        "values": [
+          287
+        ],
+        "aliases": [
+          "Hong Kong, China"
+        ],
+        "verified": {
+          "wiki": "Hong Kong national cricket team",
+          "date": "2026-12-14",
+          "key": "14i9t04"
+        },
+        "views": 21239,
+        "tier": "two"
+      },
+      {
+        "name": "Zimbabwe",
+        "wiki": "Zimbabwe national cricket team",
+        "cricsheet": "Zimbabwe",
+        "values": [
+          344
+        ],
+        "aliases": [
+          "Chevrons"
+        ],
+        "verified": {
+          "wiki": "Zimbabwe national cricket team",
+          "date": "2026-12-14",
+          "key": "rg69ba"
+        },
+        "views": 187827,
+        "tier": "single"
+      },
+      {
+        "name": "India",
+        "wiki": "India national cricket team",
+        "cricsheet": "India",
+        "values": [
+          297
+        ],
+        "aliases": [
+          "Men in Blue"
+        ],
+        "verified": {
+          "wiki": "India national cricket team",
+          "date": "2026-12-14",
+          "key": "19b4pk3"
+        },
+        "views": 1151335,
+        "tier": "single"
+      },
+      {
+        "name": "New Zealand",
+        "wiki": "New Zealand national cricket team",
+        "cricsheet": "New Zealand",
+        "values": [
+          259
+        ],
+        "aliases": [
+          "Black Caps",
+          "Kiwis",
+          "NZ"
+        ],
+        "verified": {
+          "wiki": "New Zealand national cricket team",
+          "date": "2026-12-14",
+          "key": "mtxsi9"
+        },
+        "views": 320734,
+        "tier": "single"
+      },
+      {
+        "name": "South Africa",
+        "wiki": "South Africa national cricket team",
+        "cricsheet": "South Africa",
+        "values": [
+          259
+        ],
+        "aliases": [
+          "Proteas",
+          "SA"
+        ],
+        "verified": {
+          "wiki": "South Africa national cricket team",
+          "date": "2026-12-14",
+          "key": "132arh6"
+        },
+        "views": 279777,
+        "tier": "single"
+      },
+      {
+        "name": "England",
+        "wiki": "England cricket team",
+        "cricsheet": "England",
+        "values": [
+          304
+        ],
+        "aliases": [
+          "England and Wales",
+          "Wales"
+        ],
+        "verified": {
+          "wiki": "England cricket team",
+          "date": "2026-12-14",
+          "key": "156ud6"
+        },
+        "views": 373943,
+        "tier": "single"
+      },
+      {
+        "name": "West Indies",
+        "wiki": "West Indies cricket team",
+        "cricsheet": "West Indies",
+        "values": [
+          258
+        ],
+        "aliases": [
+          "WI",
+          "Windies"
+        ],
+        "verified": {
+          "wiki": "West Indies cricket team",
+          "date": "2026-12-14",
+          "key": "f424fd"
+        },
+        "views": 413355,
+        "tier": "single"
+      },
+      {
+        "name": "Scotland",
+        "wiki": "Scotland national cricket team",
+        "cricsheet": "Scotland",
+        "values": [
+          252
+        ],
+        "aliases": [
+          "Saltires"
+        ],
+        "verified": {
+          "wiki": "Scotland national cricket team",
+          "date": "2026-12-14",
+          "key": "7vfjy8"
+        },
+        "views": 56333,
+        "tier": "two"
+      },
+      {
+        "name": "Netherlands",
+        "wiki": "Netherlands national cricket team",
+        "cricsheet": "Netherlands",
+        "values": [
+          247
+        ],
+        "aliases": [
+          "Holland"
+        ],
+        "verified": {
+          "wiki": "Netherlands national cricket team",
+          "date": "2026-12-14",
+          "key": "o0c8yj"
+        },
+        "views": 68411,
+        "tier": "two"
+      },
+      {
+        "name": "United Arab Emirates",
+        "wiki": "United Arab Emirates national cricket team",
+        "cricsheet": "United Arab Emirates",
+        "values": [
+          245
+        ],
+        "aliases": [
+          "UAE"
+        ],
+        "verified": {
+          "wiki": "United Arab Emirates national cricket team",
+          "date": "2026-12-14",
+          "key": "1db41m1"
+        },
+        "views": 50796,
+        "tier": "four"
+      },
+      {
+        "name": "Nepal",
+        "wiki": "Nepal national cricket team",
+        "cricsheet": "Nepal",
+        "values": [
+          314
+        ],
+        "verified": {
+          "wiki": "Nepal national cricket team",
+          "date": "2026-12-14",
+          "key": "123a2m5"
+        },
+        "views": 100044,
+        "tier": "single"
+      },
+      {
+        "name": "Philippines",
+        "wiki": "Philippines national cricket team",
+        "cricsheet": "Philippines",
+        "values": [
+          246
+        ],
+        "verified": {
+          "wiki": "Philippines national cricket team",
+          "date": "2026-12-14",
+          "key": "1yl1mwq"
+        },
+        "views": 6847,
+        "tier": "six"
+      },
+      {
+        "name": "Germany",
+        "wiki": "Germany national cricket team",
+        "cricsheet": "Germany",
+        "values": [
+          308
+        ],
+        "verified": {
+          "wiki": "Germany national cricket team",
+          "date": "2026-12-14",
+          "key": "6jdfks"
+        },
+        "views": 22513,
+        "tier": "two"
+      },
+      {
+        "name": "Italy",
+        "wiki": "Italy national cricket team",
+        "cricsheet": "Italy",
+        "values": [
+          244
+        ],
+        "verified": {
+          "wiki": "Italy national cricket team",
+          "date": "2026-12-14",
+          "key": "190uwg2"
+        },
+        "views": 164183,
+        "tier": "four"
+      },
+      {
+        "name": "Namibia",
+        "wiki": "Namibia national cricket team",
+        "cricsheet": "Namibia",
+        "values": [
+          241
+        ],
+        "aliases": [
+          "Eagles"
+        ],
+        "verified": {
+          "wiki": "Namibia national cricket team",
+          "date": "2026-12-14",
+          "key": "hxkfrx"
+        },
+        "views": 80569,
+        "tier": "four"
+      },
+      {
+        "name": "Uganda",
+        "wiki": "Uganda national cricket team",
+        "cricsheet": "Uganda",
+        "values": [
+          250
+        ],
+        "verified": {
+          "wiki": "Uganda national cricket team",
+          "date": "2026-12-14",
+          "key": "suz56f"
+        },
+        "views": 17243,
+        "tier": "four"
+      },
+      {
+        "name": "Botswana",
+        "wiki": "Botswana national cricket team",
+        "cricsheet": "Botswana",
+        "values": [
+          255
+        ],
+        "verified": {
+          "wiki": "Botswana national cricket team",
+          "date": "2026-12-14",
+          "key": "hthk38"
+        },
+        "views": 5332,
+        "tier": "six"
+      },
+      {
+        "name": "Kenya",
+        "wiki": "Kenya national cricket team",
+        "cricsheet": "Kenya",
+        "values": [
+          247
+        ],
+        "verified": {
+          "wiki": "Kenya national cricket team",
+          "date": "2026-12-14",
+          "key": "nb5qrr"
+        },
+        "views": 45064,
+        "tier": "four"
+      },
+      {
+        "name": "Nigeria",
+        "wiki": "Nigeria national cricket team",
+        "cricsheet": "Nigeria",
+        "values": [
+          271
+        ],
+        "verified": {
+          "wiki": "Nigeria national cricket team",
+          "date": "2026-12-14",
+          "key": "4s8d0m"
+        },
+        "views": 11350,
+        "tier": "two"
+      },
+      {
+        "name": "Denmark",
+        "wiki": "Denmark national cricket team",
+        "cricsheet": "Denmark",
+        "values": [
+          256
+        ],
+        "verified": {
+          "wiki": "Denmark national cricket team",
+          "date": "2026-12-14",
+          "key": "lt2r6l"
+        },
+        "views": 11175,
+        "tier": "four"
+      },
+      {
+        "name": "Jersey",
+        "wiki": "Jersey cricket team",
+        "cricsheet": "Jersey",
+        "values": [
+          280
+        ],
+        "verified": {
+          "wiki": "Jersey cricket team",
+          "date": "2026-12-14",
+          "key": "sw2ozd"
+        },
+        "views": 33742,
+        "tier": "two"
+      },
+      {
+        "name": "Singapore",
+        "wiki": "Singapore national cricket team",
+        "cricsheet": "Singapore",
+        "values": [
+          258
+        ],
+        "verified": {
+          "wiki": "Singapore national cricket team",
+          "date": "2026-12-14",
+          "key": "1k14bq5"
+        },
+        "views": 13405,
+        "tier": "four"
+      },
+      {
+        "name": "Canada",
+        "wiki": "Canada national cricket team",
+        "cricsheet": "Canada",
+        "values": [
+          245
+        ],
+        "verified": {
+          "wiki": "Canada national cricket team",
+          "date": "2026-12-14",
+          "key": "1f5elad"
+        },
+        "views": 52643,
+        "tier": "four"
+      },
+      {
+        "name": "Spain",
+        "wiki": "Spain national cricket team",
+        "cricsheet": "Spain",
+        "values": [
+          290
+        ],
+        "verified": {
+          "wiki": "Spain national cricket team",
+          "date": "2026-12-14",
+          "key": "w8973w"
+        },
+        "views": 16260,
+        "tier": "two"
+      },
+      {
+        "name": "Gibraltar",
+        "wiki": "Gibraltar national cricket team",
+        "cricsheet": "Gibraltar",
+        "values": [
+          243
+        ],
+        "verified": {
+          "wiki": "Gibraltar national cricket team",
+          "date": "2026-12-14",
+          "key": "1xvwgwf"
+        },
+        "views": 4760,
+        "tier": "six"
+      },
+      {
+        "name": "Czech Republic",
+        "wiki": "Czech Republic national cricket team",
+        "cricsheet": "Czech Republic",
+        "values": [
+          258
+        ],
+        "aliases": [
+          "Czechia"
+        ],
+        "verified": {
+          "wiki": "Czech Republic national cricket team",
+          "date": "2026-12-14",
+          "key": "wta44b"
+        },
+        "views": 4538,
+        "tier": "four"
+      },
+      {
+        "name": "Bulgaria",
+        "wiki": "Bulgaria national cricket team",
+        "cricsheet": "Bulgaria",
+        "values": [
+          246
+        ],
+        "verified": {
+          "wiki": "Bulgaria national cricket team",
+          "date": "2026-12-14",
+          "key": "p4a0mu"
+        },
+        "views": 3599,
+        "tier": "six"
+      },
+      {
+        "name": "Austria",
+        "wiki": "Austria national cricket team",
+        "cricsheet": "Austria",
+        "values": [
+          322
+        ],
+        "verified": {
+          "wiki": "Austria national cricket team",
+          "date": "2026-12-14",
+          "key": "dc5qjq"
+        },
+        "views": 7275,
+        "tier": "two"
+      },
+      {
+        "name": "Serbia",
+        "wiki": "Serbia national cricket team",
+        "cricsheet": "Serbia",
+        "values": [
+          242
+        ],
+        "verified": {
+          "wiki": "Serbia national cricket team",
+          "date": "2026-12-14",
+          "key": "1jah2dd"
+        },
+        "views": 4095,
+        "tier": "ootg"
+      },
+      {
+        "name": "Rwanda",
+        "wiki": "Rwanda national cricket team",
+        "cricsheet": "Rwanda",
+        "values": [
+          288
+        ],
+        "verified": {
+          "wiki": "Rwanda national cricket team",
+          "date": "2026-12-14",
+          "key": "my89kc"
+        },
+        "views": 6027,
+        "tier": "two"
+      },
+      {
+        "name": "Tanzania",
+        "wiki": "Tanzania national cricket team",
+        "cricsheet": "Tanzania",
+        "values": [
+          242
+        ],
+        "verified": {
+          "wiki": "Tanzania national cricket team",
+          "date": "2026-12-14",
+          "key": "dgevqh"
+        },
+        "views": 8555,
+        "tier": "six"
+      },
+      {
+        "name": "Japan",
+        "wiki": "Japan national cricket team",
+        "cricsheet": "Japan",
+        "values": [
+          258
+        ],
+        "verified": {
+          "wiki": "Japan national cricket team",
+          "date": "2026-12-14",
+          "key": "1v9kwh3"
+        },
+        "views": 51042,
+        "tier": "two"
+      },
+      {
+        "name": "Indonesia",
+        "wiki": "Indonesia national cricket team",
+        "cricsheet": "Indonesia",
+        "values": [
+          247
+        ],
+        "verified": {
+          "wiki": "Indonesia national cricket team",
+          "date": "2026-12-14",
+          "key": "1bufk3d"
+        },
+        "views": 10011,
+        "tier": "six"
+      },
+      {
+        "name": "Afghanistan",
+        "wiki": "Afghanistan national cricket team",
+        "values": [
+          278
+        ],
+        "missingFromCricsheet": "Cricsheet has no Afghanistan matches. 278/3 v Ireland, Dehradun, 23 Feb 2019: https://en.wikipedia.org/wiki/List_of_Afghanistan_Twenty20_International_cricket_records",
+        "verified": {
+          "wiki": "Afghanistan national cricket team",
+          "date": "2026-12-14",
+          "key": "1onqus"
+        },
+        "views": 166310,
+        "tier": "single"
+      }
+    ]
+  },
+  {
+    "id": "mens-t20i-200-total-2025",
+    "prompt": "Name a country that made 200 or more in a men's T20 International innings in 2025",
+    "category": "T20I 200-plus totals of 2025",
+    "answerType": "country",
+    "tags": [
+      "men",
+      "t20",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Twenty20_International"
+    ],
+    "cricsheet": {
+      "by": "team",
+      "matchTypes": [
+        "T20"
+      ],
+      "gender": "male",
+      "teamType": "international",
+      "from": "2025-01-01",
+      "to": "2025-12-31",
+      "stat": "highestTotal",
+      "min": 200
+    },
+    "metrics": [
+      {
+        "label": "Highest men's T20I total in 2025",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 0,
+      "conditions": 1
+    },
+    "delivery": "Fast ball",
+    "answers": [
+      {
+        "name": "England",
+        "wiki": "England cricket team",
+        "cricsheet": "England",
+        "values": [
+          304
+        ],
+        "aliases": [
+          "England and Wales",
+          "Wales"
+        ],
+        "verified": {
+          "wiki": "England cricket team",
+          "date": "2026-12-14",
+          "key": "1x6dxxy"
+        },
+        "views": 373943,
+        "tier": "single"
+      },
+      {
+        "name": "India",
+        "wiki": "India national cricket team",
+        "cricsheet": "India",
+        "values": [
+          247
+        ],
+        "aliases": [
+          "Men in Blue"
+        ],
+        "verified": {
+          "wiki": "India national cricket team",
+          "date": "2026-12-14",
+          "key": "2xenrf"
+        },
+        "views": 1151335,
+        "tier": "single"
+      },
+      {
+        "name": "Sri Lanka",
+        "wiki": "Sri Lanka national cricket team",
+        "cricsheet": "Sri Lanka",
+        "values": [
+          218
+        ],
+        "aliases": [
+          "Lions",
+          "SL"
+        ],
+        "verified": {
+          "wiki": "Sri Lanka national cricket team",
+          "date": "2026-12-14",
+          "key": "6u3gdo"
+        },
+        "views": 346991,
+        "tier": "single"
+      },
+      {
+        "name": "New Zealand",
+        "wiki": "New Zealand national cricket team",
+        "cricsheet": "New Zealand",
+        "values": [
+          220
+        ],
+        "aliases": [
+          "Black Caps",
+          "Kiwis",
+          "NZ"
+        ],
+        "verified": {
+          "wiki": "New Zealand national cricket team",
+          "date": "2026-12-14",
+          "key": "17xnax"
+        },
+        "views": 320734,
+        "tier": "single"
+      },
+      {
+        "name": "Pakistan",
+        "wiki": "Pakistan national cricket team",
+        "cricsheet": "Pakistan",
+        "values": [
+          207
+        ],
+        "verified": {
+          "wiki": "Pakistan national cricket team",
+          "date": "2026-12-14",
+          "key": "13yumdc"
+        },
+        "views": 353262,
+        "tier": "two",
+        "aliases": [
+          "Men in Green",
+          "Green Shirts"
+        ]
+      },
+      {
+        "name": "West Indies",
+        "wiki": "West Indies cricket team",
+        "cricsheet": "West Indies",
+        "values": [
+          256
+        ],
+        "aliases": [
+          "WI",
+          "Windies"
+        ],
+        "verified": {
+          "wiki": "West Indies cricket team",
+          "date": "2026-12-14",
+          "key": "1byzdvl"
+        },
+        "views": 413355,
+        "tier": "single"
+      },
+      {
+        "name": "South Africa",
+        "wiki": "South Africa national cricket team",
+        "cricsheet": "South Africa",
+        "values": [
+          218
+        ],
+        "aliases": [
+          "Proteas",
+          "SA"
+        ],
+        "verified": {
+          "wiki": "South Africa national cricket team",
+          "date": "2026-12-14",
+          "key": "kpobda"
+        },
+        "views": 279777,
+        "tier": "single"
+      },
+      {
+        "name": "Zimbabwe",
+        "wiki": "Zimbabwe national cricket team",
+        "cricsheet": "Zimbabwe",
+        "values": [
+          259
+        ],
+        "aliases": [
+          "Chevrons"
+        ],
+        "verified": {
+          "wiki": "Zimbabwe national cricket team",
+          "date": "2026-12-14",
+          "key": "1j1jiia"
+        },
+        "views": 187827,
+        "tier": "single"
+      },
+      {
+        "name": "Hungary",
+        "wiki": "Hungary national cricket team",
+        "cricsheet": "Hungary",
+        "values": [
+          222
+        ],
+        "verified": {
+          "wiki": "Hungary national cricket team",
+          "date": "2026-12-14",
+          "key": "prkiap"
+        },
+        "views": 4020,
+        "tier": "six"
+      },
+      {
+        "name": "Malta",
+        "wiki": "Malta national cricket team",
+        "cricsheet": "Malta",
+        "values": [
+          229
+        ],
+        "verified": {
+          "wiki": "Malta national cricket team",
+          "date": "2026-12-14",
+          "key": "1chcjrk"
+        },
+        "views": 4543,
+        "tier": "four"
+      },
+      {
+        "name": "Austria",
+        "wiki": "Austria national cricket team",
+        "cricsheet": "Austria",
+        "values": [
+          245
+        ],
+        "verified": {
+          "wiki": "Austria national cricket team",
+          "date": "2026-12-14",
+          "key": "c67lnu"
+        },
+        "views": 7275,
+        "tier": "two"
+      },
+      {
+        "name": "Bahrain",
+        "wiki": "Bahrain national cricket team",
+        "cricsheet": "Bahrain",
+        "values": [
+          231
+        ],
+        "verified": {
+          "wiki": "Bahrain national cricket team",
+          "date": "2026-12-14",
+          "key": "wcynys"
+        },
+        "views": 7302,
+        "tier": "two"
+      },
+      {
+        "name": "Australia",
+        "wiki": "Australia national cricket team",
+        "cricsheet": "Australia",
+        "values": [
+          215
+        ],
+        "verified": {
+          "wiki": "Australia national cricket team",
+          "date": "2026-12-14",
+          "key": "41fs6d"
+        },
+        "views": 369943,
+        "tier": "single"
+      },
+      {
+        "name": "United States",
+        "wiki": "United States national cricket team",
+        "cricsheet": "United States of America",
+        "values": [
+          217
+        ],
+        "aliases": [
+          "America",
+          "US",
+          "USA",
+          "United States of America"
+        ],
+        "verified": {
+          "wiki": "United States national cricket team",
+          "date": "2026-12-14",
+          "key": "he7yem"
+        },
+        "views": 180102,
+        "tier": "two"
+      },
+      {
+        "name": "Malaysia",
+        "wiki": "Malaysia national cricket team",
+        "cricsheet": "Malaysia",
+        "values": [
+          209
+        ],
+        "verified": {
+          "wiki": "Malaysia national cricket team",
+          "date": "2026-12-14",
+          "key": "1u2ce7s"
+        },
+        "views": 15445,
+        "tier": "four"
+      },
+      {
+        "name": "Hong Kong",
+        "wiki": "Hong Kong national cricket team",
+        "cricsheet": "Hong Kong",
+        "values": [
+          213
+        ],
+        "aliases": [
+          "Hong Kong, China"
+        ],
+        "verified": {
+          "wiki": "Hong Kong national cricket team",
+          "date": "2026-12-14",
+          "key": "16ygin4"
+        },
+        "views": 21239,
+        "tier": "four"
+      },
+      {
+        "name": "Canada",
+        "wiki": "Canada national cricket team",
+        "cricsheet": "Canada",
+        "values": [
+          236
+        ],
+        "verified": {
+          "wiki": "Canada national cricket team",
+          "date": "2026-12-14",
+          "key": "hap91l"
+        },
+        "views": 52643,
+        "tier": "single"
+      },
+      {
+        "name": "Namibia",
+        "wiki": "Namibia national cricket team",
+        "cricsheet": "Namibia",
+        "values": [
+          241
+        ],
+        "aliases": [
+          "Eagles"
+        ],
+        "verified": {
+          "wiki": "Namibia national cricket team",
+          "date": "2026-12-14",
+          "key": "kv0k39"
+        },
+        "views": 80569,
+        "tier": "single"
+      },
+      {
+        "name": "Nepal",
+        "wiki": "Nepal national cricket team",
+        "cricsheet": "Nepal",
+        "values": [
+          211
+        ],
+        "verified": {
+          "wiki": "Nepal national cricket team",
+          "date": "2026-12-14",
+          "key": "1rwkydt"
+        },
+        "views": 100044,
+        "tier": "four"
+      },
+      {
+        "name": "Estonia",
+        "wiki": "Estonia national cricket team",
+        "cricsheet": "Estonia",
+        "values": [
+          203
+        ],
+        "verified": {
+          "wiki": "Estonia national cricket team",
+          "date": "2026-12-14",
+          "key": "up9s7q"
+        },
+        "views": 5828,
+        "tier": "six"
+      },
+      {
+        "name": "Bangladesh",
+        "wiki": "Bangladesh national cricket team",
+        "cricsheet": "Bangladesh",
+        "values": [
+          205
+        ],
+        "aliases": [
+          "Tigers"
+        ],
+        "verified": {
+          "wiki": "Bangladesh national cricket team",
+          "date": "2026-12-14",
+          "key": "1ch3b8q"
+        },
+        "views": 179191,
+        "tier": "four"
+      },
+      {
+        "name": "Switzerland",
+        "wiki": "Switzerland national cricket team",
+        "cricsheet": "Switzerland",
+        "values": [
+          235
+        ],
+        "verified": {
+          "wiki": "Switzerland national cricket team",
+          "date": "2026-12-14",
+          "key": "pnh5xg"
+        },
+        "views": 4800,
+        "tier": "two"
+      },
+      {
+        "name": "United Arab Emirates",
+        "wiki": "United Arab Emirates national cricket team",
+        "cricsheet": "United Arab Emirates",
+        "values": [
+          225
+        ],
+        "aliases": [
+          "UAE"
+        ],
+        "verified": {
+          "wiki": "United Arab Emirates national cricket team",
+          "date": "2026-12-14",
+          "key": "1mkjin5"
+        },
+        "views": 50796,
+        "tier": "two"
+      },
+      {
+        "name": "Belgium",
+        "wiki": "Belgium national cricket team",
+        "cricsheet": "Belgium",
+        "values": [
+          215
+        ],
+        "verified": {
+          "wiki": "Belgium national cricket team",
+          "date": "2026-12-14",
+          "key": "g6smcw"
+        },
+        "views": 7390,
+        "tier": "four"
+      },
+      {
+        "name": "Slovenia",
+        "wiki": "Slovenia national cricket team",
+        "cricsheet": "Slovenia",
+        "values": [
+          202
+        ],
+        "verified": {
+          "wiki": "Slovenia national cricket team",
+          "date": "2026-12-14",
+          "key": "1tm5900"
+        },
+        "views": 2476,
+        "tier": "ootg"
+      },
+      {
+        "name": "Serbia",
+        "wiki": "Serbia national cricket team",
+        "cricsheet": "Serbia",
+        "values": [
+          226
+        ],
+        "verified": {
+          "wiki": "Serbia national cricket team",
+          "date": "2026-12-14",
+          "key": "yfhbbx"
+        },
+        "views": 4095,
+        "tier": "four"
+      },
+      {
+        "name": "Cambodia",
+        "wiki": "Cambodia national cricket team",
+        "cricsheet": "Cambodia",
+        "values": [
+          210
+        ],
+        "verified": {
+          "wiki": "Cambodia national cricket team",
+          "date": "2026-12-14",
+          "key": "4fy4b5"
+        },
+        "views": 3871,
+        "tier": "six"
+      },
+      {
+        "name": "Sweden",
+        "wiki": "Sweden national cricket team",
+        "cricsheet": "Sweden",
+        "values": [
+          204
+        ],
+        "verified": {
+          "wiki": "Sweden national cricket team",
+          "date": "2026-12-14",
+          "key": "iegb3v"
+        },
+        "views": 7290,
+        "tier": "six"
+      },
+      {
+        "name": "Philippines",
+        "wiki": "Philippines national cricket team",
+        "cricsheet": "Philippines",
+        "values": [
+          246
+        ],
+        "verified": {
+          "wiki": "Philippines national cricket team",
+          "date": "2026-12-14",
+          "key": "1o6idbq"
+        },
+        "views": 6847,
+        "tier": "two"
+      },
+      {
+        "name": "Bulgaria",
+        "wiki": "Bulgaria national cricket team",
+        "cricsheet": "Bulgaria",
+        "values": [
+          244
+        ],
+        "verified": {
+          "wiki": "Bulgaria national cricket team",
+          "date": "2026-12-14",
+          "key": "1wlg8oi"
+        },
+        "views": 3599,
+        "tier": "four"
+      },
+      {
+        "name": "Gibraltar",
+        "wiki": "Gibraltar national cricket team",
+        "cricsheet": "Gibraltar",
+        "values": [
+          243
+        ],
+        "verified": {
+          "wiki": "Gibraltar national cricket team",
+          "date": "2026-12-14",
+          "key": "a17o77"
+        },
+        "views": 4760,
+        "tier": "two"
+      },
+      {
+        "name": "Turkey",
+        "wiki": "Turkey national cricket team",
+        "cricsheet": "Turkey",
+        "values": [
+          237
+        ],
+        "aliases": [
+          "Türkiye"
+        ],
+        "verified": {
+          "wiki": "Turkey national cricket team",
+          "date": "2026-12-14",
+          "key": "1nd0fvf"
+        },
+        "views": 6526,
+        "tier": "two"
+      },
+      {
+        "name": "Tanzania",
+        "wiki": "Tanzania national cricket team",
+        "cricsheet": "Tanzania",
+        "values": [
+          215
+        ],
+        "verified": {
+          "wiki": "Tanzania national cricket team",
+          "date": "2026-12-14",
+          "key": "1it1ud1"
+        },
+        "views": 8555,
+        "tier": "four"
+      },
+      {
+        "name": "Germany",
+        "wiki": "Germany national cricket team",
+        "cricsheet": "Germany",
+        "values": [
+          219
+        ],
+        "verified": {
+          "wiki": "Germany national cricket team",
+          "date": "2026-12-14",
+          "key": "1h1mucg"
+        },
+        "views": 22513,
+        "tier": "two"
+      },
+      {
+        "name": "Cyprus",
+        "wiki": "Cyprus national cricket team",
+        "cricsheet": "Cyprus",
+        "values": [
+          213
+        ],
+        "verified": {
+          "wiki": "Cyprus national cricket team",
+          "date": "2026-12-14",
+          "key": "at7kxp"
+        },
+        "views": 4171,
+        "tier": "six"
+      },
+      {
+        "name": "Eswatini",
+        "wiki": "Eswatini national cricket team",
+        "cricsheet": "Eswatini",
+        "values": [
+          222
+        ],
+        "aliases": [
+          "Swaziland"
+        ],
+        "verified": {
+          "wiki": "Eswatini national cricket team",
+          "date": "2026-12-14",
+          "key": "8xwi62"
+        },
+        "views": 3296,
+        "tier": "six"
+      },
+      {
+        "name": "Mozambique",
+        "wiki": "Mozambique national cricket team",
+        "cricsheet": "Mozambique",
+        "values": [
+          222
+        ],
+        "verified": {
+          "wiki": "Mozambique national cricket team",
+          "date": "2026-12-14",
+          "key": "1n43ond"
+        },
+        "views": 3655,
+        "tier": "six"
+      },
+      {
+        "name": "Bhutan",
+        "wiki": "Bhutan national cricket team",
+        "cricsheet": "Bhutan",
+        "values": [
+          223
+        ],
+        "verified": {
+          "wiki": "Bhutan national cricket team",
+          "date": "2026-12-14",
+          "key": "nyunw3"
+        },
+        "views": 9362,
+        "tier": "two"
+      },
+      {
+        "name": "Spain",
+        "wiki": "Spain national cricket team",
+        "cricsheet": "Spain",
+        "values": [
+          290
+        ],
+        "verified": {
+          "wiki": "Spain national cricket team",
+          "date": "2026-12-14",
+          "key": "19oog3s"
+        },
+        "views": 16260,
+        "tier": "single"
+      },
+      {
+        "name": "Afghanistan",
+        "wiki": "Afghanistan national cricket team",
+        "values": [
+          210
+        ],
+        "missingFromCricsheet": "Cricsheet has no Afghanistan matches. 210/3 v Zimbabwe, Harare, 2 Nov 2025: https://stats.cricinfo.com/ci/engine/team/40.html?class=3;template=results;type=team;view=innings",
+        "verified": {
+          "wiki": "Afghanistan national cricket team",
+          "date": "2026-12-14",
+          "key": "1c15e6d"
+        },
+        "views": 166310,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "mens-t20i-50-wins-before-dec-2026",
+    "prompt": "Name a country that won 50 or more men's T20 Internationals before December 2026",
+    "category": "Fifty T20I wins",
+    "answerType": "country",
+    "tags": [
+      "men",
+      "t20",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Twenty20_International"
+    ],
+    "cricsheet": {
+      "by": "team",
+      "matchTypes": [
+        "T20"
+      ],
+      "gender": "male",
+      "teamType": "international",
+      "to": "2026-11-30",
+      "stat": "wins",
+      "min": 50
+    },
+    "metrics": [
+      {
+        "label": "Men's T20I wins",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 0,
+      "conditions": 1
+    },
+    "delivery": "Fast ball",
+    "answers": [
+      {
+        "name": "Australia",
+        "wiki": "Australia national cricket team",
+        "cricsheet": "Australia",
+        "values": [
+          127
+        ],
+        "verified": {
+          "wiki": "Australia national cricket team",
+          "date": "2026-12-14",
+          "key": "1au0gkd"
+        },
+        "views": 369943,
+        "tier": "single"
+      },
+      {
+        "name": "Sri Lanka",
+        "wiki": "Sri Lanka national cricket team",
+        "cricsheet": "Sri Lanka",
+        "values": [
+          97
+        ],
+        "aliases": [
+          "Lions",
+          "SL"
+        ],
+        "verified": {
+          "wiki": "Sri Lanka national cricket team",
+          "date": "2026-12-14",
+          "key": "10jg2ec"
+        },
+        "views": 346991,
+        "tier": "two"
+      },
+      {
+        "name": "Ireland",
+        "wiki": "Ireland cricket team",
+        "cricsheet": "Ireland",
+        "values": [
+          69
+        ],
+        "aliases": [
+          "Northern Ireland",
+          "Republic of Ireland"
+        ],
+        "verified": {
+          "wiki": "Ireland cricket team",
+          "date": "2026-12-14",
+          "key": "vw3do3"
+        },
+        "views": 89230,
+        "tier": "four"
+      },
+      {
+        "name": "Hong Kong",
+        "wiki": "Hong Kong national cricket team",
+        "cricsheet": "Hong Kong",
+        "values": [
+          63
+        ],
+        "aliases": [
+          "Hong Kong, China"
+        ],
+        "verified": {
+          "wiki": "Hong Kong national cricket team",
+          "date": "2026-12-14",
+          "key": "90v9ew"
+        },
+        "views": 21239,
+        "tier": "six"
+      },
+      {
+        "name": "Zimbabwe",
+        "wiki": "Zimbabwe national cricket team",
+        "cricsheet": "Zimbabwe",
+        "values": [
+          73
+        ],
+        "aliases": [
+          "Chevrons"
+        ],
+        "verified": {
+          "wiki": "Zimbabwe national cricket team",
+          "date": "2026-12-14",
+          "key": "1p02hqi"
+        },
+        "views": 187827,
+        "tier": "two"
+      },
+      {
+        "name": "India",
+        "wiki": "India national cricket team",
+        "cricsheet": "India",
+        "values": [
+          191
+        ],
+        "aliases": [
+          "Men in Blue"
+        ],
+        "verified": {
+          "wiki": "India national cricket team",
+          "date": "2026-12-14",
+          "key": "59b6fp"
+        },
+        "views": 1151335,
+        "tier": "single"
+      },
+      {
+        "name": "New Zealand",
+        "wiki": "New Zealand national cricket team",
+        "cricsheet": "New Zealand",
+        "values": [
+          135
+        ],
+        "aliases": [
+          "Black Caps",
+          "Kiwis",
+          "NZ"
+        ],
+        "verified": {
+          "wiki": "New Zealand national cricket team",
+          "date": "2026-12-14",
+          "key": "1iw027j"
+        },
+        "views": 320734,
+        "tier": "single"
+      },
+      {
+        "name": "Bangladesh",
+        "wiki": "Bangladesh national cricket team",
+        "cricsheet": "Bangladesh",
+        "values": [
+          77
+        ],
+        "aliases": [
+          "Tigers"
+        ],
+        "verified": {
+          "wiki": "Bangladesh national cricket team",
+          "date": "2026-12-14",
+          "key": "1j4mmc2"
+        },
+        "views": 179191,
+        "tier": "two"
+      },
+      {
+        "name": "South Africa",
+        "wiki": "South Africa national cricket team",
+        "cricsheet": "South Africa",
+        "values": [
+          126
+        ],
+        "aliases": [
+          "Proteas",
+          "SA"
+        ],
+        "verified": {
+          "wiki": "South Africa national cricket team",
+          "date": "2026-12-14",
+          "key": "1gdkup2"
+        },
+        "views": 279777,
+        "tier": "single"
+      },
+      {
+        "name": "England",
+        "wiki": "England cricket team",
+        "cricsheet": "England",
+        "values": [
+          128
+        ],
+        "aliases": [
+          "England and Wales",
+          "Wales"
+        ],
+        "verified": {
+          "wiki": "England cricket team",
+          "date": "2026-12-14",
+          "key": "1srxhpq"
+        },
+        "views": 373943,
+        "tier": "single"
+      },
+      {
+        "name": "West Indies",
+        "wiki": "West Indies cricket team",
+        "cricsheet": "West Indies",
+        "values": [
+          105
+        ],
+        "aliases": [
+          "WI",
+          "Windies"
+        ],
+        "verified": {
+          "wiki": "West Indies cricket team",
+          "date": "2026-12-14",
+          "key": "spqznb"
+        },
+        "views": 413355,
+        "tier": "single"
+      },
+      {
+        "name": "Pakistan",
+        "wiki": "Pakistan national cricket team",
+        "cricsheet": "Pakistan",
+        "values": [
+          168
+        ],
+        "verified": {
+          "wiki": "Pakistan national cricket team",
+          "date": "2026-12-14",
+          "key": "1fnc5go"
+        },
+        "views": 353262,
+        "tier": "single",
+        "aliases": [
+          "Men in Green",
+          "Green Shirts"
+        ]
+      },
+      {
+        "name": "Netherlands",
+        "wiki": "Netherlands national cricket team",
+        "cricsheet": "Netherlands",
+        "values": [
+          58
+        ],
+        "aliases": [
+          "Holland"
+        ],
+        "verified": {
+          "wiki": "Netherlands national cricket team",
+          "date": "2026-12-14",
+          "key": "1kj6k5j"
+        },
+        "views": 68411,
+        "tier": "four"
+      },
+      {
+        "name": "United Arab Emirates",
+        "wiki": "United Arab Emirates national cricket team",
+        "cricsheet": "United Arab Emirates",
+        "values": [
+          71
+        ],
+        "aliases": [
+          "UAE"
+        ],
+        "verified": {
+          "wiki": "United Arab Emirates national cricket team",
+          "date": "2026-12-14",
+          "key": "fi9ho7"
+        },
+        "views": 50796,
+        "tier": "four"
+      },
+      {
+        "name": "Nepal",
+        "wiki": "Nepal national cricket team",
+        "cricsheet": "Nepal",
+        "values": [
+          68
+        ],
+        "verified": {
+          "wiki": "Nepal national cricket team",
+          "date": "2026-12-14",
+          "key": "z384yh"
+        },
+        "views": 100044,
+        "tier": "two"
+      },
+      {
+        "name": "Namibia",
+        "wiki": "Namibia national cricket team",
+        "cricsheet": "Namibia",
+        "values": [
+          56
+        ],
+        "aliases": [
+          "Eagles"
+        ],
+        "verified": {
+          "wiki": "Namibia national cricket team",
+          "date": "2026-12-14",
+          "key": "1jfsvf7"
+        },
+        "views": 80569,
+        "tier": "four"
+      },
+      {
+        "name": "Uganda",
+        "wiki": "Uganda national cricket team",
+        "cricsheet": "Uganda",
+        "values": [
+          92
+        ],
+        "verified": {
+          "wiki": "Uganda national cricket team",
+          "date": "2026-12-14",
+          "key": "78ddxv"
+        },
+        "views": 17243,
+        "tier": "two"
+      },
+      {
+        "name": "Kenya",
+        "wiki": "Kenya national cricket team",
+        "cricsheet": "Kenya",
+        "values": [
+          63
+        ],
+        "verified": {
+          "wiki": "Kenya national cricket team",
+          "date": "2026-12-14",
+          "key": "1fx5esr"
+        },
+        "views": 45064,
+        "tier": "four"
+      },
+      {
+        "name": "Nigeria",
+        "wiki": "Nigeria national cricket team",
+        "cricsheet": "Nigeria",
+        "values": [
+          54
+        ],
+        "verified": {
+          "wiki": "Nigeria national cricket team",
+          "date": "2026-12-14",
+          "key": "1mwcnj6"
+        },
+        "views": 11350,
+        "tier": "six"
+      },
+      {
+        "name": "Malaysia",
+        "wiki": "Malaysia national cricket team",
+        "cricsheet": "Malaysia",
+        "values": [
+          71
+        ],
+        "verified": {
+          "wiki": "Malaysia national cricket team",
+          "date": "2026-12-14",
+          "key": "8ey1bk"
+        },
+        "views": 15445,
+        "tier": "four"
+      },
+      {
+        "name": "Bahrain",
+        "wiki": "Bahrain national cricket team",
+        "cricsheet": "Bahrain",
+        "values": [
+          73
+        ],
+        "verified": {
+          "wiki": "Bahrain national cricket team",
+          "date": "2026-12-14",
+          "key": "pmtd6c"
+        },
+        "views": 7302,
+        "tier": "six"
+      },
+      {
+        "name": "Austria",
+        "wiki": "Austria national cricket team",
+        "cricsheet": "Austria",
+        "values": [
+          55
+        ],
+        "verified": {
+          "wiki": "Austria national cricket team",
+          "date": "2026-12-14",
+          "key": "qaee6i"
+        },
+        "views": 7275,
+        "tier": "ootg"
+      },
+      {
+        "name": "Indonesia",
+        "wiki": "Indonesia national cricket team",
+        "cricsheet": "Indonesia",
+        "values": [
+          50
+        ],
+        "verified": {
+          "wiki": "Indonesia national cricket team",
+          "date": "2026-12-14",
+          "key": "ley985"
+        },
+        "views": 10011,
+        "tier": "six"
+      },
+      {
+        "name": "Afghanistan",
+        "wiki": "Afghanistan national cricket team",
+        "values": [
+          102
+        ],
+        "missingFromCricsheet": "Cricsheet has no Afghanistan matches. 102 T20I wins: https://stats.cricinfo.com/ci/engine/team/40.html?class=3;template=results;type=team;view=year",
+        "verified": {
+          "wiki": "Afghanistan national cricket team",
+          "date": "2026-12-14",
+          "key": "7rdqea"
+        },
+        "views": 166310,
+        "tier": "two"
+      }
+    ]
+  },
+  {
+    "id": "mens-odi-100-run-win-2008-2025",
+    "prompt": "Name a country that won a men's ODI by 100 or more runs between 2008 and 2025",
+    "category": "Hundred-run ODI wins",
+    "answerType": "country",
+    "tags": [
+      "men",
+      "odi",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/One_Day_International"
+    ],
+    "cricsheet": {
+      "by": "team",
+      "matchTypes": [
+        "ODI"
+      ],
+      "gender": "male",
+      "teamType": "international",
+      "from": "2008-01-01",
+      "to": "2025-12-31",
+      "stat": "biggestWinRuns",
+      "min": 100
+    },
+    "metrics": [
+      {
+        "label": "Biggest men's ODI win in runs (2008–2025)",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 0,
+      "conditions": 1
+    },
+    "delivery": "Fast ball",
+    "answers": [
+      {
+        "name": "Australia",
+        "wiki": "Australia national cricket team",
+        "cricsheet": "Australia",
+        "values": [
+          309
+        ],
+        "verified": {
+          "wiki": "Australia national cricket team",
+          "date": "2026-12-14",
+          "key": "ai1z3y"
+        },
+        "views": 369943,
+        "tier": "single"
+      },
+      {
+        "name": "Pakistan",
+        "wiki": "Pakistan national cricket team",
+        "cricsheet": "Pakistan",
+        "values": [
+          255
+        ],
+        "verified": {
+          "wiki": "Pakistan national cricket team",
+          "date": "2026-12-14",
+          "key": "uqd999"
+        },
+        "views": 353262,
+        "tier": "single",
+        "aliases": [
+          "Men in Green",
+          "Green Shirts"
+        ]
+      },
+      {
+        "name": "New Zealand",
+        "wiki": "New Zealand national cricket team",
+        "cricsheet": "New Zealand",
+        "values": [
+          204
+        ],
+        "aliases": [
+          "Black Caps",
+          "Kiwis",
+          "NZ"
+        ],
+        "verified": {
+          "wiki": "New Zealand national cricket team",
+          "date": "2026-12-14",
+          "key": "1vb0vb8"
+        },
+        "views": 320734,
+        "tier": "two"
+      },
+      {
+        "name": "Scotland",
+        "wiki": "Scotland national cricket team",
+        "cricsheet": "Scotland",
+        "values": [
+          170
+        ],
+        "aliases": [
+          "Saltires"
+        ],
+        "verified": {
+          "wiki": "Scotland national cricket team",
+          "date": "2026-12-14",
+          "key": "1ilrf8j"
+        },
+        "views": 56333,
+        "tier": "four"
+      },
+      {
+        "name": "Hong Kong",
+        "wiki": "Hong Kong national cricket team",
+        "cricsheet": "Hong Kong",
+        "values": [
+          106
+        ],
+        "aliases": [
+          "Hong Kong, China"
+        ],
+        "verified": {
+          "wiki": "Hong Kong national cricket team",
+          "date": "2026-12-14",
+          "key": "1pngatj"
+        },
+        "views": 21239,
+        "tier": "ootg"
+      },
+      {
+        "name": "Zimbabwe",
+        "wiki": "Zimbabwe national cricket team",
+        "cricsheet": "Zimbabwe",
+        "values": [
+          304
+        ],
+        "aliases": [
+          "Chevrons"
+        ],
+        "verified": {
+          "wiki": "Zimbabwe national cricket team",
+          "date": "2026-12-14",
+          "key": "vudndv"
+        },
+        "views": 187827,
+        "tier": "two"
+      },
+      {
+        "name": "India",
+        "wiki": "India national cricket team",
+        "cricsheet": "India",
+        "values": [
+          317
+        ],
+        "aliases": [
+          "Men in Blue"
+        ],
+        "verified": {
+          "wiki": "India national cricket team",
+          "date": "2026-12-14",
+          "key": "1wol0p6"
+        },
+        "views": 1151335,
+        "tier": "single"
+      },
+      {
+        "name": "Bangladesh",
+        "wiki": "Bangladesh national cricket team",
+        "cricsheet": "Bangladesh",
+        "values": [
+          183
+        ],
+        "aliases": [
+          "Tigers"
+        ],
+        "verified": {
+          "wiki": "Bangladesh national cricket team",
+          "date": "2026-12-14",
+          "key": "18imanj"
+        },
+        "views": 179191,
+        "tier": "four"
+      },
+      {
+        "name": "South Africa",
+        "wiki": "South Africa national cricket team",
+        "cricsheet": "South Africa",
+        "values": [
+          272
+        ],
+        "aliases": [
+          "Proteas",
+          "SA"
+        ],
+        "verified": {
+          "wiki": "South Africa national cricket team",
+          "date": "2026-12-14",
+          "key": "lj6v1v"
+        },
+        "views": 279777,
+        "tier": "two"
+      },
+      {
+        "name": "England",
+        "wiki": "England cricket team",
+        "cricsheet": "England",
+        "values": [
+          342
+        ],
+        "aliases": [
+          "England and Wales",
+          "Wales"
+        ],
+        "verified": {
+          "wiki": "England cricket team",
+          "date": "2026-12-14",
+          "key": "kxrcx5"
+        },
+        "views": 373943,
+        "tier": "single"
+      },
+      {
+        "name": "Sri Lanka",
+        "wiki": "Sri Lanka national cricket team",
+        "cricsheet": "Sri Lanka",
+        "values": [
+          234
+        ],
+        "aliases": [
+          "Lions",
+          "SL"
+        ],
+        "verified": {
+          "wiki": "Sri Lanka national cricket team",
+          "date": "2026-12-14",
+          "key": "1073gnz"
+        },
+        "views": 346991,
+        "tier": "two"
+      },
+      {
+        "name": "Papua New Guinea",
+        "wiki": "Papua New Guinea national cricket team",
+        "cricsheet": "Papua New Guinea",
+        "values": [
+          131
+        ],
+        "aliases": [
+          "Barramundis",
+          "PNG"
+        ],
+        "verified": {
+          "wiki": "Papua New Guinea national cricket team",
+          "date": "2026-12-14",
+          "key": "78fwtj"
+        },
+        "views": 17151,
+        "tier": "six"
+      },
+      {
+        "name": "West Indies",
+        "wiki": "West Indies cricket team",
+        "cricsheet": "West Indies",
+        "values": [
+          215
+        ],
+        "aliases": [
+          "WI",
+          "Windies"
+        ],
+        "verified": {
+          "wiki": "West Indies cricket team",
+          "date": "2026-12-14",
+          "key": "1afvr9s"
+        },
+        "views": 413355,
+        "tier": "single"
+      },
+      {
+        "name": "Ireland",
+        "wiki": "Ireland cricket team",
+        "cricsheet": "Ireland",
+        "values": [
+          226
+        ],
+        "aliases": [
+          "Northern Ireland",
+          "Republic of Ireland"
+        ],
+        "verified": {
+          "wiki": "Ireland cricket team",
+          "date": "2026-12-14",
+          "key": "iyh390"
+        },
+        "views": 89230,
+        "tier": "two"
+      },
+      {
+        "name": "United Arab Emirates",
+        "wiki": "United Arab Emirates national cricket team",
+        "cricsheet": "United Arab Emirates",
+        "values": [
+          103
+        ],
+        "aliases": [
+          "UAE"
+        ],
+        "verified": {
+          "wiki": "United Arab Emirates national cricket team",
+          "date": "2026-12-14",
+          "key": "14qyj16"
+        },
+        "views": 50796,
+        "tier": "six"
+      },
+      {
+        "name": "Nepal",
+        "wiki": "Nepal national cricket team",
+        "cricsheet": "Nepal",
+        "values": [
+          177
+        ],
+        "verified": {
+          "wiki": "Nepal national cricket team",
+          "date": "2026-12-14",
+          "key": "5i5fi"
+        },
+        "views": 100044,
+        "tier": "four"
+      },
+      {
+        "name": "United States",
+        "wiki": "United States national cricket team",
+        "cricsheet": "United States of America",
+        "values": [
+          243
+        ],
+        "aliases": [
+          "America",
+          "US",
+          "USA",
+          "United States of America"
+        ],
+        "verified": {
+          "wiki": "United States national cricket team",
+          "date": "2026-12-14",
+          "key": "c0ybp1"
+        },
+        "views": 180102,
+        "tier": "two"
+      },
+      {
+        "name": "Namibia",
+        "wiki": "Namibia national cricket team",
+        "cricsheet": "Namibia",
+        "values": [
+          167
+        ],
+        "aliases": [
+          "Eagles"
+        ],
+        "verified": {
+          "wiki": "Namibia national cricket team",
+          "date": "2026-12-14",
+          "key": "1kw8i4s"
+        },
+        "views": 80569,
+        "tier": "four"
+      },
+      {
+        "name": "Oman",
+        "wiki": "Oman national cricket team",
+        "cricsheet": "Oman",
+        "values": [
+          110
+        ],
+        "verified": {
+          "wiki": "Oman national cricket team",
+          "date": "2026-12-14",
+          "key": "10nzxk1"
+        },
+        "views": 31148,
+        "tier": "six"
+      },
+      {
+        "name": "Netherlands",
+        "wiki": "Netherlands national cricket team",
+        "cricsheet": "Netherlands",
+        "values": [
+          113
+        ],
+        "aliases": [
+          "Holland"
+        ],
+        "verified": {
+          "wiki": "Netherlands national cricket team",
+          "date": "2026-12-14",
+          "key": "1jj3ntc"
+        },
+        "views": 68411,
+        "tier": "six"
+      },
+      {
+        "name": "Canada",
+        "wiki": "Canada national cricket team",
+        "cricsheet": "Canada",
+        "values": [
+          148
+        ],
+        "verified": {
+          "wiki": "Canada national cricket team",
+          "date": "2026-12-14",
+          "key": "i6q2c4"
+        },
+        "views": 52643,
+        "tier": "four"
+      },
+      {
+        "name": "Afghanistan",
+        "wiki": "Afghanistan national cricket team",
+        "values": [
+          177
+        ],
+        "missingFromCricsheet": "Cricsheet has no Afghanistan matches. Beat South Africa by 177 runs, Sharjah, 20 Sep 2024: https://stats.cricinfo.com/ci/engine/team/40.html?class=2;template=results;type=team;view=innings",
+        "verified": {
+          "wiki": "Afghanistan national cricket team",
+          "date": "2026-12-14",
+          "key": "ndtjig"
+        },
+        "views": 166310,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "beat-hong-kong-mens-t20i-before-dec-2026",
+    "prompt": "Name a country that beat Hong Kong in a men's T20 International before December 2026",
+    "category": "Beat Hong Kong in a T20I",
+    "answerType": "country",
+    "tags": [
+      "men",
+      "t20",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Twenty20_International"
+    ],
+    "cricsheet": {
+      "by": "team",
+      "matchTypes": [
+        "T20"
+      ],
+      "gender": "male",
+      "teamType": "international",
+      "opponents": [
+        "Hong Kong"
+      ],
+      "to": "2026-11-30",
+      "stat": "wins",
+      "min": 1
+    },
+    "metrics": [
+      {
+        "label": "Men's T20I wins against Hong Kong",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Leg cutter",
+    "answers": [
+      {
+        "name": "Ireland",
+        "wiki": "Ireland cricket team",
+        "cricsheet": "Ireland",
+        "values": [
+          2
+        ],
+        "aliases": [
+          "Northern Ireland",
+          "Republic of Ireland"
+        ],
+        "verified": {
+          "wiki": "Ireland cricket team",
+          "date": "2026-12-14",
+          "key": "ie8cu6"
+        },
+        "views": 89230,
+        "tier": "two"
+      },
+      {
+        "name": "Scotland",
+        "wiki": "Scotland national cricket team",
+        "cricsheet": "Scotland",
+        "values": [
+          4
+        ],
+        "aliases": [
+          "Saltires"
+        ],
+        "verified": {
+          "wiki": "Scotland national cricket team",
+          "date": "2026-12-14",
+          "key": "1fojvch"
+        },
+        "views": 56333,
+        "tier": "single"
+      },
+      {
+        "name": "Oman",
+        "wiki": "Oman national cricket team",
+        "cricsheet": "Oman",
+        "values": [
+          7
+        ],
+        "verified": {
+          "wiki": "Oman national cricket team",
+          "date": "2026-12-14",
+          "key": "153im4d"
+        },
+        "views": 31148,
+        "tier": "single"
+      },
+      {
+        "name": "Netherlands",
+        "wiki": "Netherlands national cricket team",
+        "cricsheet": "Netherlands",
+        "values": [
+          2
+        ],
+        "aliases": [
+          "Holland"
+        ],
+        "verified": {
+          "wiki": "Netherlands national cricket team",
+          "date": "2026-12-14",
+          "key": "1rhsv9g"
+        },
+        "views": 68411,
+        "tier": "four"
+      },
+      {
+        "name": "Nepal",
+        "wiki": "Nepal national cricket team",
+        "cricsheet": "Nepal",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Nepal national cricket team",
+          "date": "2026-12-14",
+          "key": "13ypx3m"
+        },
+        "views": 100044,
+        "tier": "single"
+      },
+      {
+        "name": "United Arab Emirates",
+        "wiki": "United Arab Emirates national cricket team",
+        "cricsheet": "United Arab Emirates",
+        "values": [
+          4
+        ],
+        "aliases": [
+          "UAE"
+        ],
+        "verified": {
+          "wiki": "United Arab Emirates national cricket team",
+          "date": "2026-12-14",
+          "key": "13crolw"
+        },
+        "views": 50796,
+        "tier": "two"
+      },
+      {
+        "name": "Malaysia",
+        "wiki": "Malaysia national cricket team",
+        "cricsheet": "Malaysia",
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "Malaysia national cricket team",
+          "date": "2026-12-14",
+          "key": "1kc27qx"
+        },
+        "views": 15445,
+        "tier": "two"
+      },
+      {
+        "name": "Singapore",
+        "wiki": "Singapore national cricket team",
+        "cricsheet": "Singapore",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Singapore national cricket team",
+          "date": "2026-12-14",
+          "key": "18155ze"
+        },
+        "views": 13405,
+        "tier": "ootg"
+      },
+      {
+        "name": "Uganda",
+        "wiki": "Uganda national cricket team",
+        "cricsheet": "Uganda",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Uganda national cricket team",
+          "date": "2026-12-14",
+          "key": "6na8x2"
+        },
+        "views": 17243,
+        "tier": "four"
+      },
+      {
+        "name": "Papua New Guinea",
+        "wiki": "Papua New Guinea national cricket team",
+        "cricsheet": "Papua New Guinea",
+        "values": [
+          2
+        ],
+        "aliases": [
+          "Barramundis",
+          "PNG"
+        ],
+        "verified": {
+          "wiki": "Papua New Guinea national cricket team",
+          "date": "2026-12-14",
+          "key": "pabyz9"
+        },
+        "views": 17151,
+        "tier": "six"
+      },
+      {
+        "name": "India",
+        "wiki": "India national cricket team",
+        "cricsheet": "India",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "Men in Blue"
+        ],
+        "verified": {
+          "wiki": "India national cricket team",
+          "date": "2026-12-14",
+          "key": "1nufn3k"
+        },
+        "views": 1151335,
+        "tier": "two"
+      },
+      {
+        "name": "Pakistan",
+        "wiki": "Pakistan national cricket team",
+        "cricsheet": "Pakistan",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Pakistan national cricket team",
+          "date": "2026-12-14",
+          "key": "emonld"
+        },
+        "views": 353262,
+        "tier": "single",
+        "aliases": [
+          "Men in Green",
+          "Green Shirts"
+        ]
+      },
+      {
+        "name": "Kuwait",
+        "wiki": "Kuwait national cricket team",
+        "cricsheet": "Kuwait",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Kuwait national cricket team",
+          "date": "2026-12-14",
+          "key": "2n3o6n"
+        },
+        "views": 8025,
+        "tier": "four"
+      },
+      {
+        "name": "Bahrain",
+        "wiki": "Bahrain national cricket team",
+        "cricsheet": "Bahrain",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Bahrain national cricket team",
+          "date": "2026-12-14",
+          "key": "tuh7uj"
+        },
+        "views": 7302,
+        "tier": "six"
+      },
+      {
+        "name": "Qatar",
+        "wiki": "Qatar national cricket team",
+        "cricsheet": "Qatar",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Qatar national cricket team",
+          "date": "2026-12-14",
+          "key": "1m3u937"
+        },
+        "views": 7462,
+        "tier": "six"
+      },
+      {
+        "name": "Saudi Arabia",
+        "wiki": "Saudi Arabia national cricket team",
+        "cricsheet": "Saudi Arabia",
+        "values": [
+          2
+        ],
+        "aliases": [
+          "Saudi"
+        ],
+        "verified": {
+          "wiki": "Saudi Arabia national cricket team",
+          "date": "2026-12-14",
+          "key": "18v7q06"
+        },
+        "views": 13763,
+        "tier": "six"
+      },
+      {
+        "name": "Bangladesh",
+        "wiki": "Bangladesh national cricket team",
+        "cricsheet": "Bangladesh",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "Tigers"
+        ],
+        "verified": {
+          "wiki": "Bangladesh national cricket team",
+          "date": "2026-12-14",
+          "key": "xshkgr"
+        },
+        "views": 179191,
+        "tier": "four"
+      },
+      {
+        "name": "Sri Lanka",
+        "wiki": "Sri Lanka national cricket team",
+        "cricsheet": "Sri Lanka",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "Lions",
+          "SL"
+        ],
+        "verified": {
+          "wiki": "Sri Lanka national cricket team",
+          "date": "2026-12-14",
+          "key": "1realfv"
+        },
+        "views": 346991,
+        "tier": "two"
+      },
+      {
+        "name": "Zimbabwe",
+        "wiki": "Zimbabwe national cricket team",
+        "cricsheet": "Zimbabwe",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "Chevrons"
+        ],
+        "verified": {
+          "wiki": "Zimbabwe national cricket team",
+          "date": "2026-12-14",
+          "key": "m1ptgf"
+        },
+        "views": 187827,
+        "tier": "four"
+      },
+      {
+        "name": "Namibia",
+        "wiki": "Namibia national cricket team",
+        "cricsheet": "Namibia",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Namibia national cricket team",
+          "date": "2026-12-14",
+          "key": "16m832m"
+        },
+        "views": 80569,
+        "tier": "two",
+        "aliases": [
+          "Eagles"
+        ]
+      },
+      {
+        "name": "Afghanistan",
+        "wiki": "Afghanistan national cricket team",
+        "values": [
+          4
+        ],
+        "missingFromCricsheet": "Cricsheet has no Afghanistan matches. 4 T20I wins v Hong Kong, latest Abu Dhabi, 9 Sep 2025: https://en.wikipedia.org/wiki/List_of_Afghanistan_Twenty20_International_cricket_records",
+        "verified": {
+          "wiki": "Afghanistan national cricket team",
+          "date": "2026-12-14",
+          "key": "s4118v"
+        },
+        "views": 166310,
+        "tier": "single"
+      }
+    ]
+  },
+  {
+    "id": "beat-kenya-mens-t20i-before-dec-2026",
+    "prompt": "Name a country that beat Kenya in a men's T20 International before December 2026",
+    "category": "Beat Kenya in a T20I",
+    "answerType": "country",
+    "tags": [
+      "men",
+      "t20",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Twenty20_International"
+    ],
+    "cricsheet": {
+      "by": "team",
+      "matchTypes": [
+        "T20"
+      ],
+      "gender": "male",
+      "teamType": "international",
+      "opponents": [
+        "Kenya"
+      ],
+      "to": "2026-11-30",
+      "stat": "wins",
+      "min": 1
+    },
+    "metrics": [
+      {
+        "label": "Men's T20I wins against Kenya",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Off-break",
+    "answers": [
+      {
+        "name": "Uganda",
+        "wiki": "Uganda national cricket team",
+        "cricsheet": "Uganda",
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "Uganda national cricket team",
+          "date": "2026-12-14",
+          "key": "iw9ecv"
+        },
+        "views": 17243,
+        "tier": "two"
+      },
+      {
+        "name": "Netherlands",
+        "wiki": "Netherlands national cricket team",
+        "cricsheet": "Netherlands",
+        "values": [
+          2
+        ],
+        "aliases": [
+          "Holland"
+        ],
+        "verified": {
+          "wiki": "Netherlands national cricket team",
+          "date": "2026-12-14",
+          "key": "19qpkyb"
+        },
+        "views": 68411,
+        "tier": "two"
+      },
+      {
+        "name": "Scotland",
+        "wiki": "Scotland national cricket team",
+        "cricsheet": "Scotland",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "Saltires"
+        ],
+        "verified": {
+          "wiki": "Scotland national cricket team",
+          "date": "2026-12-14",
+          "key": "dqsac"
+        },
+        "views": 56333,
+        "tier": "four"
+      },
+      {
+        "name": "Namibia",
+        "wiki": "Namibia national cricket team",
+        "cricsheet": "Namibia",
+        "values": [
+          3
+        ],
+        "aliases": [
+          "Eagles"
+        ],
+        "verified": {
+          "wiki": "Namibia national cricket team",
+          "date": "2026-12-14",
+          "key": "1y3uc6p"
+        },
+        "views": 80569,
+        "tier": "single"
+      },
+      {
+        "name": "Papua New Guinea",
+        "wiki": "Papua New Guinea national cricket team",
+        "cricsheet": "Papua New Guinea",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "Barramundis",
+          "PNG"
+        ],
+        "verified": {
+          "wiki": "Papua New Guinea national cricket team",
+          "date": "2026-12-14",
+          "key": "19irwx4"
+        },
+        "views": 17151,
+        "tier": "six"
+      },
+      {
+        "name": "Nigeria",
+        "wiki": "Nigeria national cricket team",
+        "cricsheet": "Nigeria",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Nigeria national cricket team",
+          "date": "2026-12-14",
+          "key": "1aswsfy"
+        },
+        "views": 11350,
+        "tier": "four"
+      },
+      {
+        "name": "Tanzania",
+        "wiki": "Tanzania national cricket team",
+        "cricsheet": "Tanzania",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Tanzania national cricket team",
+          "date": "2026-12-14",
+          "key": "g3iwn5"
+        },
+        "views": 8555,
+        "tier": "four"
+      },
+      {
+        "name": "Nepal",
+        "wiki": "Nepal national cricket team",
+        "cricsheet": "Nepal",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Nepal national cricket team",
+          "date": "2026-12-14",
+          "key": "15hb5lh"
+        },
+        "views": 100044,
+        "tier": "single"
+      },
+      {
+        "name": "Malawi",
+        "wiki": "Malawi national cricket team",
+        "cricsheet": "Malawi",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Malawi national cricket team",
+          "date": "2026-12-14",
+          "key": "kty88y"
+        },
+        "views": 3603,
+        "tier": "ootg"
+      },
+      {
+        "name": "Botswana",
+        "wiki": "Botswana national cricket team",
+        "cricsheet": "Botswana",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Botswana national cricket team",
+          "date": "2026-12-14",
+          "key": "176jca4"
+        },
+        "views": 5332,
+        "tier": "six"
+      },
+      {
+        "name": "Zimbabwe",
+        "wiki": "Zimbabwe national cricket team",
+        "cricsheet": "Zimbabwe",
+        "values": [
+          4
+        ],
+        "aliases": [
+          "Chevrons"
+        ],
+        "verified": {
+          "wiki": "Zimbabwe national cricket team",
+          "date": "2026-12-14",
+          "key": "1refcj2"
+        },
+        "views": 187827,
+        "tier": "single"
+      },
+      {
+        "name": "United Arab Emirates",
+        "wiki": "United Arab Emirates national cricket team",
+        "cricsheet": "United Arab Emirates",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "UAE"
+        ],
+        "verified": {
+          "wiki": "United Arab Emirates national cricket team",
+          "date": "2026-12-14",
+          "key": "1nkvk31"
+        },
+        "views": 50796,
+        "tier": "four"
+      },
+      {
+        "name": "New Zealand",
+        "wiki": "New Zealand national cricket team",
+        "cricsheet": "New Zealand",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "Black Caps",
+          "Kiwis",
+          "NZ"
+        ],
+        "verified": {
+          "wiki": "New Zealand national cricket team",
+          "date": "2026-12-14",
+          "key": "rf9rx"
+        },
+        "views": 320734,
+        "tier": "two"
+      },
+      {
+        "name": "Sri Lanka",
+        "wiki": "Sri Lanka national cricket team",
+        "cricsheet": "Sri Lanka",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "Lions",
+          "SL"
+        ],
+        "verified": {
+          "wiki": "Sri Lanka national cricket team",
+          "date": "2026-12-14",
+          "key": "12281co"
+        },
+        "views": 346991,
+        "tier": "two"
+      },
+      {
+        "name": "Bangladesh",
+        "wiki": "Bangladesh national cricket team",
+        "cricsheet": "Bangladesh",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "Tigers"
+        ],
+        "verified": {
+          "wiki": "Bangladesh national cricket team",
+          "date": "2026-12-14",
+          "key": "17wxxx2"
+        },
+        "views": 179191,
+        "tier": "two"
+      },
+      {
+        "name": "Pakistan",
+        "wiki": "Pakistan national cricket team",
+        "cricsheet": "Pakistan",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Pakistan national cricket team",
+          "date": "2026-12-14",
+          "key": "8axe5g"
+        },
+        "views": 353262,
+        "tier": "two",
+        "aliases": [
+          "Men in Green",
+          "Green Shirts"
+        ]
+      },
+      {
+        "name": "Ireland",
+        "wiki": "Ireland cricket team",
+        "cricsheet": "Ireland",
+        "values": [
+          5
+        ],
+        "aliases": [
+          "Northern Ireland",
+          "Republic of Ireland"
+        ],
+        "verified": {
+          "wiki": "Ireland cricket team",
+          "date": "2026-12-14",
+          "key": "syo2g9"
+        },
+        "views": 89230,
+        "tier": "single"
+      },
+      {
+        "name": "Canada",
+        "wiki": "Canada national cricket team",
+        "cricsheet": "Canada",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Canada national cricket team",
+          "date": "2026-12-14",
+          "key": "1l2mbj1"
+        },
+        "views": 52643,
+        "tier": "four"
+      },
+      {
+        "name": "Rwanda",
+        "wiki": "Rwanda national cricket team",
+        "cricsheet": "Rwanda",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Rwanda national cricket team",
+          "date": "2026-12-14",
+          "key": "xsf84"
+        },
+        "views": 6027,
+        "tier": "six"
+      },
+      {
+        "name": "Bahrain",
+        "wiki": "Bahrain national cricket team",
+        "cricsheet": "Bahrain",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Bahrain national cricket team",
+          "date": "2026-12-14",
+          "key": "1rknpkw"
+        },
+        "views": 7302,
+        "tier": "six"
+      },
+      {
+        "name": "Afghanistan",
+        "wiki": "Afghanistan national cricket team",
+        "values": [
+          2
+        ],
+        "missingFromCricsheet": "Cricsheet has no Afghanistan matches. 2 T20I wins v Kenya: https://en.wikipedia.org/wiki/List_of_Afghanistan_Twenty20_International_cricket_records",
+        "verified": {
+          "wiki": "Afghanistan national cricket team",
+          "date": "2026-12-14",
+          "key": "10gtlx8"
+        },
+        "views": 166310,
+        "tier": "single"
+      }
+    ]
+  },
+  {
+    "id": "beat-oman-mens-t20i-before-dec-2026",
+    "prompt": "Name a country that beat Oman in a men's T20 International before December 2026",
+    "category": "Beat Oman in a T20I",
+    "answerType": "country",
+    "tags": [
+      "men",
+      "t20",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Twenty20_International"
+    ],
+    "cricsheet": {
+      "by": "team",
+      "matchTypes": [
+        "T20"
+      ],
+      "gender": "male",
+      "teamType": "international",
+      "opponents": [
+        "Oman"
+      ],
+      "to": "2026-11-30",
+      "stat": "wins",
+      "min": 1
+    },
+    "metrics": [
+      {
+        "label": "Men's T20I wins against Oman",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Fast ball",
+    "answers": [
+      {
+        "name": "Netherlands",
+        "wiki": "Netherlands national cricket team",
+        "cricsheet": "Netherlands",
+        "values": [
+          4
+        ],
+        "aliases": [
+          "Holland"
+        ],
+        "verified": {
+          "wiki": "Netherlands national cricket team",
+          "date": "2026-12-14",
+          "key": "1oyzg"
+        },
+        "views": 68411,
+        "tier": "two"
+      },
+      {
+        "name": "Hong Kong",
+        "wiki": "Hong Kong national cricket team",
+        "cricsheet": "Hong Kong",
+        "values": [
+          3
+        ],
+        "aliases": [
+          "Hong Kong, China"
+        ],
+        "verified": {
+          "wiki": "Hong Kong national cricket team",
+          "date": "2026-12-14",
+          "key": "84115n"
+        },
+        "views": 21239,
+        "tier": "four"
+      },
+      {
+        "name": "Scotland",
+        "wiki": "Scotland national cricket team",
+        "cricsheet": "Scotland",
+        "values": [
+          5
+        ],
+        "aliases": [
+          "Saltires"
+        ],
+        "verified": {
+          "wiki": "Scotland national cricket team",
+          "date": "2026-12-14",
+          "key": "1wjn36z"
+        },
+        "views": 56333,
+        "tier": "single"
+      },
+      {
+        "name": "Ireland",
+        "wiki": "Ireland cricket team",
+        "cricsheet": "Ireland",
+        "values": [
+          5
+        ],
+        "aliases": [
+          "Northern Ireland",
+          "Republic of Ireland"
+        ],
+        "verified": {
+          "wiki": "Ireland cricket team",
+          "date": "2026-12-14",
+          "key": "iw891o"
+        },
+        "views": 89230,
+        "tier": "single"
+      },
+      {
+        "name": "Nepal",
+        "wiki": "Nepal national cricket team",
+        "cricsheet": "Nepal",
+        "values": [
+          7
+        ],
+        "verified": {
+          "wiki": "Nepal national cricket team",
+          "date": "2026-12-14",
+          "key": "c57jnu"
+        },
+        "views": 100044,
+        "tier": "single"
+      },
+      {
+        "name": "United Arab Emirates",
+        "wiki": "United Arab Emirates national cricket team",
+        "cricsheet": "United Arab Emirates",
+        "values": [
+          5
+        ],
+        "aliases": [
+          "UAE"
+        ],
+        "verified": {
+          "wiki": "United Arab Emirates national cricket team",
+          "date": "2026-12-14",
+          "key": "1egeaoq"
+        },
+        "views": 50796,
+        "tier": "two"
+      },
+      {
+        "name": "Canada",
+        "wiki": "Canada national cricket team",
+        "cricsheet": "Canada",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Canada national cricket team",
+          "date": "2026-12-14",
+          "key": "epv70w"
+        },
+        "views": 52643,
+        "tier": "four"
+      },
+      {
+        "name": "Jersey",
+        "wiki": "Jersey cricket team",
+        "cricsheet": "Jersey",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Jersey cricket team",
+          "date": "2026-12-14",
+          "key": "13rnakc"
+        },
+        "views": 33742,
+        "tier": "six"
+      },
+      {
+        "name": "Namibia",
+        "wiki": "Namibia national cricket team",
+        "cricsheet": "Namibia",
+        "values": [
+          4
+        ],
+        "aliases": [
+          "Eagles"
+        ],
+        "verified": {
+          "wiki": "Namibia national cricket team",
+          "date": "2026-12-14",
+          "key": "1king98"
+        },
+        "views": 80569,
+        "tier": "two"
+      },
+      {
+        "name": "Papua New Guinea",
+        "wiki": "Papua New Guinea national cricket team",
+        "cricsheet": "Papua New Guinea",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "Barramundis",
+          "PNG"
+        ],
+        "verified": {
+          "wiki": "Papua New Guinea national cricket team",
+          "date": "2026-12-14",
+          "key": "1ojpwn"
+        },
+        "views": 17151,
+        "tier": "six"
+      },
+      {
+        "name": "Bangladesh",
+        "wiki": "Bangladesh national cricket team",
+        "cricsheet": "Bangladesh",
+        "values": [
+          2
+        ],
+        "aliases": [
+          "Tigers"
+        ],
+        "verified": {
+          "wiki": "Bangladesh national cricket team",
+          "date": "2026-12-14",
+          "key": "1x1tkb7"
+        },
+        "views": 179191,
+        "tier": "two"
+      },
+      {
+        "name": "Saudi Arabia",
+        "wiki": "Saudi Arabia national cricket team",
+        "cricsheet": "Saudi Arabia",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "Saudi"
+        ],
+        "verified": {
+          "wiki": "Saudi Arabia national cricket team",
+          "date": "2026-12-14",
+          "key": "917wdq"
+        },
+        "views": 13763,
+        "tier": "six"
+      },
+      {
+        "name": "Bahrain",
+        "wiki": "Bahrain national cricket team",
+        "cricsheet": "Bahrain",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Bahrain national cricket team",
+          "date": "2026-12-14",
+          "key": "josksz"
+        },
+        "views": 7302,
+        "tier": "four"
+      },
+      {
+        "name": "Kuwait",
+        "wiki": "Kuwait national cricket team",
+        "cricsheet": "Kuwait",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Kuwait national cricket team",
+          "date": "2026-12-14",
+          "key": "jr5b93"
+        },
+        "views": 8025,
+        "tier": "ootg"
+      },
+      {
+        "name": "Australia",
+        "wiki": "Australia national cricket team",
+        "cricsheet": "Australia",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Australia national cricket team",
+          "date": "2026-12-14",
+          "key": "6ofaii"
+        },
+        "views": 369943,
+        "tier": "single"
+      },
+      {
+        "name": "England",
+        "wiki": "England cricket team",
+        "cricsheet": "England",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "England and Wales",
+          "Wales"
+        ],
+        "verified": {
+          "wiki": "England cricket team",
+          "date": "2026-12-14",
+          "key": "1devcbh"
+        },
+        "views": 373943,
+        "tier": "two"
+      },
+      {
+        "name": "United States",
+        "wiki": "United States national cricket team",
+        "cricsheet": "United States of America",
+        "values": [
+          3
+        ],
+        "aliases": [
+          "America",
+          "US",
+          "USA",
+          "United States of America"
+        ],
+        "verified": {
+          "wiki": "United States national cricket team",
+          "date": "2026-12-14",
+          "key": "1108cb9"
+        },
+        "views": 180102,
+        "tier": "single"
+      },
+      {
+        "name": "Pakistan",
+        "wiki": "Pakistan national cricket team",
+        "cricsheet": "Pakistan",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Pakistan national cricket team",
+          "date": "2026-12-14",
+          "key": "1xb3eg9"
+        },
+        "views": 353262,
+        "tier": "four",
+        "aliases": [
+          "Men in Green",
+          "Green Shirts"
+        ]
+      },
+      {
+        "name": "India",
+        "wiki": "India national cricket team",
+        "cricsheet": "India",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "Men in Blue"
+        ],
+        "verified": {
+          "wiki": "India national cricket team",
+          "date": "2026-12-14",
+          "key": "j7sngq"
+        },
+        "views": 1151335,
+        "tier": "two"
+      },
+      {
+        "name": "Malaysia",
+        "wiki": "Malaysia national cricket team",
+        "cricsheet": "Malaysia",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Malaysia national cricket team",
+          "date": "2026-12-14",
+          "key": "15vuxz5"
+        },
+        "views": 15445,
+        "tier": "six"
+      },
+      {
+        "name": "Zimbabwe",
+        "wiki": "Zimbabwe national cricket team",
+        "cricsheet": "Zimbabwe",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Zimbabwe national cricket team",
+          "date": "2026-12-14",
+          "key": "d46bx3"
+        },
+        "views": 187827,
+        "tier": "four",
+        "aliases": [
+          "Chevrons"
+        ]
+      },
+      {
+        "name": "Sri Lanka",
+        "wiki": "Sri Lanka national cricket team",
+        "cricsheet": "Sri Lanka",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Sri Lanka national cricket team",
+          "date": "2026-12-14",
+          "key": "1jmxx6r"
+        },
+        "views": 346991,
+        "tier": "four",
+        "aliases": [
+          "Lions",
+          "SL"
+        ]
+      },
+      {
+        "name": "Afghanistan",
+        "wiki": "Afghanistan national cricket team",
+        "values": [
+          5
+        ],
+        "missingFromCricsheet": "Cricsheet has no Afghanistan matches. 5 T20I wins v Oman: https://en.wikipedia.org/wiki/List_of_Afghanistan_Twenty20_International_cricket_records",
+        "verified": {
+          "wiki": "Afghanistan national cricket team",
+          "date": "2026-12-14",
+          "key": "1rh7vh0"
+        },
+        "views": 166310,
+        "tier": "single"
+      }
+    ]
+  },
+  {
+    "id": "mens-t20-world-cup-150-total",
+    "prompt": "Name a country that made 150 or more in an innings at a men's T20 World Cup (2007–2026)",
+    "category": "Big T20 World Cup totals",
+    "answerType": "country",
+    "tags": [
+      "men",
+      "t20",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/ICC_Men%27s_T20_World_Cup"
+    ],
+    "cricsheet": {
+      "by": "team",
+      "matchTypes": [
+        "T20"
+      ],
+      "gender": "male",
+      "teamType": "international",
+      "competitions": [
+        "ICC World Twenty20",
+        "World T20",
+        "ICC Men's T20 World Cup"
+      ],
+      "from": "2007-01-01",
+      "to": "2026-03-31",
+      "stat": "highestTotal",
+      "min": 150
+    },
+    "metrics": [
+      {
+        "label": "Highest men's T20 World Cup total",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Fast ball",
+    "answers": [
+      {
+        "name": "Oman",
+        "wiki": "Oman national cricket team",
+        "cricsheet": "Oman",
+        "values": [
+          157
+        ],
+        "verified": {
+          "wiki": "Oman national cricket team",
+          "date": "2026-12-15",
+          "key": "tl0meq"
+        },
+        "views": 31148,
+        "tier": "six"
+      },
+      {
+        "name": "Scotland",
+        "wiki": "Scotland national cricket team",
+        "cricsheet": "Scotland",
+        "values": [
+          207
+        ],
+        "aliases": [
+          "Saltires"
+        ],
+        "verified": {
+          "wiki": "Scotland national cricket team",
+          "date": "2026-12-15",
+          "key": "15p1bqg"
+        },
+        "views": 56333,
+        "tier": "four"
+      },
+      {
+        "name": "Bangladesh",
+        "wiki": "Bangladesh national cricket team",
+        "cricsheet": "Bangladesh",
+        "values": [
+          181
+        ],
+        "aliases": [
+          "Tigers"
+        ],
+        "verified": {
+          "wiki": "Bangladesh national cricket team",
+          "date": "2026-12-15",
+          "key": "1oo2lyc"
+        },
+        "views": 179191,
+        "tier": "four"
+      },
+      {
+        "name": "Netherlands",
+        "wiki": "Netherlands national cricket team",
+        "cricsheet": "Netherlands",
+        "values": [
+          193
+        ],
+        "aliases": [
+          "Holland"
+        ],
+        "verified": {
+          "wiki": "Netherlands national cricket team",
+          "date": "2026-12-15",
+          "key": "1ldpv85"
+        },
+        "views": 68411,
+        "tier": "four"
+      },
+      {
+        "name": "Ireland",
+        "wiki": "Ireland cricket team",
+        "cricsheet": "Ireland",
+        "values": [
+          235
+        ],
+        "aliases": [
+          "Northern Ireland",
+          "Republic of Ireland"
+        ],
+        "verified": {
+          "wiki": "Ireland cricket team",
+          "date": "2026-12-15",
+          "key": "1qiivrx"
+        },
+        "views": 89230,
+        "tier": "two"
+      },
+      {
+        "name": "Namibia",
+        "wiki": "Namibia national cricket team",
+        "cricsheet": "Namibia",
+        "values": [
+          168
+        ],
+        "aliases": [
+          "Eagles"
+        ],
+        "verified": {
+          "wiki": "Namibia national cricket team",
+          "date": "2026-12-15",
+          "key": "1j26tv9"
+        },
+        "views": 80569,
+        "tier": "six"
+      },
+      {
+        "name": "Sri Lanka",
+        "wiki": "Sri Lanka national cricket team",
+        "cricsheet": "Sri Lanka",
+        "values": [
+          260
+        ],
+        "aliases": [
+          "Lions",
+          "SL"
+        ],
+        "verified": {
+          "wiki": "Sri Lanka national cricket team",
+          "date": "2026-12-15",
+          "key": "os7z1e"
+        },
+        "views": 346991,
+        "tier": "single"
+      },
+      {
+        "name": "South Africa",
+        "wiki": "South Africa national cricket team",
+        "cricsheet": "South Africa",
+        "values": [
+          229
+        ],
+        "aliases": [
+          "Proteas",
+          "SA"
+        ],
+        "verified": {
+          "wiki": "South Africa national cricket team",
+          "date": "2026-12-15",
+          "key": "19rkirg"
+        },
+        "views": 279777,
+        "tier": "two"
+      },
+      {
+        "name": "Australia",
+        "wiki": "Australia national cricket team",
+        "cricsheet": "Australia",
+        "values": [
+          201
+        ],
+        "verified": {
+          "wiki": "Australia national cricket team",
+          "date": "2026-12-15",
+          "key": "qn2j8j"
+        },
+        "views": 369943,
+        "tier": "two"
+      },
+      {
+        "name": "West Indies",
+        "wiki": "West Indies cricket team",
+        "cricsheet": "West Indies",
+        "values": [
+          254
+        ],
+        "aliases": [
+          "WI",
+          "Windies"
+        ],
+        "verified": {
+          "wiki": "West Indies cricket team",
+          "date": "2026-12-15",
+          "key": "c1s7o1"
+        },
+        "views": 413355,
+        "tier": "single"
+      },
+      {
+        "name": "England",
+        "wiki": "England cricket team",
+        "cricsheet": "England",
+        "values": [
+          246
+        ],
+        "aliases": [
+          "England and Wales",
+          "Wales"
+        ],
+        "verified": {
+          "wiki": "England cricket team",
+          "date": "2026-12-15",
+          "key": "188suk0"
+        },
+        "views": 373943,
+        "tier": "single"
+      },
+      {
+        "name": "India",
+        "wiki": "India national cricket team",
+        "cricsheet": "India",
+        "values": [
+          256
+        ],
+        "aliases": [
+          "Men in Blue"
+        ],
+        "verified": {
+          "wiki": "India national cricket team",
+          "date": "2026-12-15",
+          "key": "17syk6j"
+        },
+        "views": 1151335,
+        "tier": "single"
+      },
+      {
+        "name": "Pakistan",
+        "wiki": "Pakistan national cricket team",
+        "cricsheet": "Pakistan",
+        "values": [
+          212
+        ],
+        "verified": {
+          "wiki": "Pakistan national cricket team",
+          "date": "2026-12-15",
+          "key": "16qzacm"
+        },
+        "views": 353262,
+        "tier": "single",
+        "aliases": [
+          "Men in Green",
+          "Green Shirts"
+        ]
+      },
+      {
+        "name": "New Zealand",
+        "wiki": "New Zealand national cricket team",
+        "cricsheet": "New Zealand",
+        "values": [
+          200
+        ],
+        "aliases": [
+          "Black Caps",
+          "Kiwis",
+          "NZ"
+        ],
+        "verified": {
+          "wiki": "New Zealand national cricket team",
+          "date": "2026-12-15",
+          "key": "hbvtqx"
+        },
+        "views": 320734,
+        "tier": "two"
+      },
+      {
+        "name": "United Arab Emirates",
+        "wiki": "United Arab Emirates national cricket team",
+        "cricsheet": "United Arab Emirates",
+        "values": [
+          173
+        ],
+        "aliases": [
+          "UAE"
+        ],
+        "verified": {
+          "wiki": "United Arab Emirates national cricket team",
+          "date": "2026-12-15",
+          "key": "wjr1sh"
+        },
+        "views": 50796,
+        "tier": "six"
+      },
+      {
+        "name": "Zimbabwe",
+        "wiki": "Zimbabwe national cricket team",
+        "cricsheet": "Zimbabwe",
+        "values": [
+          184
+        ],
+        "aliases": [
+          "Chevrons"
+        ],
+        "verified": {
+          "wiki": "Zimbabwe national cricket team",
+          "date": "2026-12-15",
+          "key": "qc91cs"
+        },
+        "views": 187827,
+        "tier": "four"
+      },
+      {
+        "name": "Canada",
+        "wiki": "Canada national cricket team",
+        "cricsheet": "Canada",
+        "values": [
+          194
+        ],
+        "verified": {
+          "wiki": "Canada national cricket team",
+          "date": "2026-12-15",
+          "key": "1gbu3nf"
+        },
+        "views": 52643,
+        "tier": "six"
+      },
+      {
+        "name": "United States",
+        "wiki": "United States national cricket team",
+        "cricsheet": "United States of America",
+        "values": [
+          199
+        ],
+        "aliases": [
+          "America",
+          "US",
+          "USA",
+          "United States of America"
+        ],
+        "verified": {
+          "wiki": "United States national cricket team",
+          "date": "2026-12-15",
+          "key": "izqi3y"
+        },
+        "views": 180102,
+        "tier": "two"
+      },
+      {
+        "name": "Nepal",
+        "wiki": "Nepal national cricket team",
+        "cricsheet": "Nepal",
+        "values": [
+          180
+        ],
+        "verified": {
+          "wiki": "Nepal national cricket team",
+          "date": "2026-12-15",
+          "key": "bqa1lv"
+        },
+        "views": 100044,
+        "tier": "four"
+      },
+      {
+        "name": "Italy",
+        "wiki": "Italy national cricket team",
+        "cricsheet": "Italy",
+        "values": [
+          178
+        ],
+        "verified": {
+          "wiki": "Italy national cricket team",
+          "date": "2026-12-15",
+          "key": "5qbuck"
+        },
+        "views": 164183,
+        "tier": "four"
+      },
+      {
+        "name": "Afghanistan",
+        "wiki": "Afghanistan national cricket team",
+        "values": [
+          200
+        ],
+        "missingFromCricsheet": "Cricsheet has no Afghanistan matches. 200/4 v Canada, Chennai, 19 Feb 2026: https://en.wikipedia.org/wiki/2026_Men%27s_T20_World_Cup",
+        "verified": {
+          "wiki": "Afghanistan national cricket team",
+          "date": "2026-12-15",
+          "key": "1i5m0le"
+        },
+        "views": 166310,
+        "tier": "two"
+      },
+      {
+        "name": "Hong Kong",
+        "wiki": "Hong Kong national cricket team",
+        "values": [
+          153
+        ],
+        "missingFromCricsheet": "Cricsheet has no Afghanistan matches. 153/8 v Afghanistan, Chittagong, 18 March 2014: https://en.wikipedia.org/wiki/2014_ICC_World_Twenty20",
+        "verified": {
+          "wiki": "Hong Kong national cricket team",
+          "date": "2026-12-15",
+          "key": "1vv29q7"
+        },
+        "views": 21239,
+        "tier": "ootg"
+      }
+    ]
+  }
+]

@@ -82,6 +82,63 @@ export interface Answer {
   verified?: { wiki: string; date: string; key: string };
   /** Manual tier with a reason, when the computed one is clearly wrong. */
   override?: { tier: Tier; reason: string };
+  /** Cricsheet person identifier (or team name), for answers of a question with a `cricsheet` query. */
+  cricsheet?: string;
+  /**
+   * Why a right answer is missing from Cricsheet's data, with a source for its figure (Cricsheet
+   * has no Afghanistan matches). Kept by the fill, checked against Wikipedia like any answer.
+   */
+  missingFromCricsheet?: string;
+}
+
+export const CRICSHEET_STATS = [
+  "runs",
+  "wickets",
+  "average",
+  "hundreds",
+  "fiveWicketHauls",
+  "matches",
+  "sixes",
+  "playerOfMatch",
+] as const;
+/** Stats of a team or country; `highestTotal` and `biggestWinRuns` take the best match, not a sum. */
+export const CRICSHEET_TEAM_STATS = [
+  "matches",
+  "wins",
+  "sixes",
+  "highestTotal",
+  "biggestWinRuns",
+] as const;
+export type CricsheetStat =
+  | (typeof CRICSHEET_STATS)[number]
+  | (typeof CRICSHEET_TEAM_STATS)[number];
+
+/**
+ * Players (or, with `by: "team"`, teams) whose stat over the matching Cricsheet matches is at
+ * least `min` (see docs/CONTENT.md).
+ */
+export interface CricsheetQuery {
+  /** What the answers are: players (the default), or the sides, for country and team questions. */
+  by?: "player" | "team";
+  /** Cricsheet match types: Test, ODI, T20, IT20, ODM, MDM. */
+  matchTypes: string[];
+  gender: "male" | "female";
+  teamType?: "international" | "club";
+  /** Cricsheet event names, exactly as in the data (e.g. "Indian Premier League"). */
+  competitions?: string[];
+  /** Only matches where the player's (or team's) side is one of these. */
+  teams?: string[];
+  /** Only matches against one of these sides. */
+  opponents?: string[];
+  /** Old team names to count as the current one, e.g. { "Delhi Daredevils": "Delhi Capitals" }. */
+  renamed?: Record<string, string>;
+  /** First and last match start dates, inclusive (ISO). */
+  from?: string;
+  to: string;
+  stat: CricsheetStat;
+  min: number;
+  /** For `average`: innings needed to qualify. */
+  minInnings?: number;
 }
 
 /** What the game needs to play a question; the day files ship only this. */
@@ -99,8 +156,10 @@ export interface Question {
   category: string;
   answerType: AnswerType;
   tags: Tag[];
-  /** English Wikipedia pages that list the answers. */
+  /** English Wikipedia pages that list the answers (or describe the competition, with `cricsheet`). */
   sources: string[];
+  /** Answers come from Cricsheet ball-by-ball data instead of the source pages' lists. */
+  cricsheet?: CricsheetQuery;
   /** Wrong real names a typo of an answer could be, that aren't in the bank (see CONTENT.md). */
   decoys?: string[];
   /** Only when the prompt can't be bounded in time (ISO date). */

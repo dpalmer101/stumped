@@ -1,0 +1,3371 @@
+[
+  {
+    "id": "franchise-40-run-wins-2019",
+    "prompt": "Name a men's T20 franchise that won a league match by 40 or more runs in 2019",
+    "category": "Franchise thrashings of 2019",
+    "answerType": "team",
+    "tags": [
+      "men",
+      "t20",
+      "franchise"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Twenty20"
+    ],
+    "cricsheet": {
+      "by": "team",
+      "teamType": "club",
+      "matchTypes": [
+        "T20"
+      ],
+      "gender": "male",
+      "competitions": [
+        "Indian Premier League",
+        "Big Bash League",
+        "Pakistan Super League",
+        "Caribbean Premier League",
+        "SA20",
+        "International League T20",
+        "Major League Cricket",
+        "Bangladesh Premier League",
+        "Lanka Premier League",
+        "Mzansi Super League",
+        "Nepal Premier League",
+        "European T20 Premier League"
+      ],
+      "renamed": {
+        "Royal Challengers Bangalore": "Royal Challengers Bengaluru",
+        "Kings XI Punjab": "Punjab Kings",
+        "Delhi Daredevils": "Delhi Capitals",
+        "St Lucia Zouks": "St Lucia Kings",
+        "St Lucia Stars": "St Lucia Kings",
+        "Barbados Tridents": "Barbados Royals",
+        "Jaffna Stallions": "Jaffna Kings",
+        "Trinidad & Tobago Red Steel": "Trinbago Knight Riders",
+        "Rising Pune Supergiants": "Rising Pune Supergiant",
+        "Sharjah Warriors": "Sharjah Warriorz",
+        "Kathmandu Gurkhas": "Kathmandu Gorkhas",
+        "Jamaica Tallawahs": "Jamaica Kingsmen",
+        "Rangpur Rangers": "Rangpur Riders",
+        "Dhaka Dynamites": "Dhaka Capitals",
+        "Dhaka Platoon": "Dhaka Capitals",
+        "Sylhet Sixers": "Sylhet Titans",
+        "Sylhet Thunder": "Sylhet Titans",
+        "Cumilla Warriors": "Comilla Victorians"
+      },
+      "stat": "biggestWinRuns",
+      "min": 40,
+      "from": "2019-01-01",
+      "to": "2019-12-31"
+    },
+    "metrics": [
+      {
+        "label": "Biggest league win in 2019 (runs)",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 0,
+      "conditions": 1
+    },
+    "delivery": "Good length",
+    "answers": [
+      {
+        "name": "Brisbane Heat",
+        "cricsheet": "Brisbane Heat",
+        "values": [
+          101
+        ],
+        "verified": {
+          "wiki": "Brisbane Heat",
+          "date": "2026-12-15",
+          "key": "i1g2ze"
+        },
+        "views": 42908,
+        "tier": "single",
+        "aliases": [
+          "Brisbane",
+          "Heat"
+        ]
+      },
+      {
+        "name": "Sydney Sixers",
+        "cricsheet": "Sydney Sixers",
+        "values": [
+          79
+        ],
+        "verified": {
+          "wiki": "Sydney Sixers",
+          "date": "2026-12-15",
+          "key": "g90kbu"
+        },
+        "views": 74565,
+        "tier": "single",
+        "aliases": [
+          "Sixers"
+        ]
+      },
+      {
+        "name": "Melbourne Stars",
+        "cricsheet": "Melbourne Stars",
+        "values": [
+          94
+        ],
+        "verified": {
+          "wiki": "Melbourne Stars",
+          "date": "2026-12-15",
+          "key": "qgk2sp"
+        },
+        "views": 58848,
+        "tier": "single",
+        "aliases": [
+          "Stars"
+        ]
+      },
+      {
+        "name": "Melbourne Renegades",
+        "cricsheet": "Melbourne Renegades",
+        "values": [
+          78
+        ],
+        "verified": {
+          "wiki": "Melbourne Renegades",
+          "date": "2026-12-15",
+          "key": "pu8iye"
+        },
+        "views": 57232,
+        "tier": "two",
+        "aliases": [
+          "Renegades"
+        ]
+      },
+      {
+        "name": "Sydney Thunder",
+        "cricsheet": "Sydney Thunder",
+        "values": [
+          71
+        ],
+        "verified": {
+          "wiki": "Sydney Thunder",
+          "date": "2026-12-15",
+          "key": "1jz9h8"
+        },
+        "views": 51510,
+        "tier": "two",
+        "aliases": [
+          "Thunder"
+        ]
+      },
+      {
+        "name": "Adelaide Strikers",
+        "cricsheet": "Adelaide Strikers",
+        "values": [
+          41
+        ],
+        "verified": {
+          "wiki": "Adelaide Strikers",
+          "date": "2026-12-15",
+          "key": "1ftvooy"
+        },
+        "views": 45629,
+        "tier": "six",
+        "aliases": [
+          "Adelaide",
+          "Strikers"
+        ]
+      },
+      {
+        "name": "Hobart Hurricanes",
+        "cricsheet": "Hobart Hurricanes",
+        "values": [
+          59
+        ],
+        "verified": {
+          "wiki": "Hobart Hurricanes",
+          "date": "2026-12-15",
+          "key": "1ib3woa"
+        },
+        "views": 54077,
+        "tier": "four",
+        "aliases": [
+          "Hobart",
+          "Hurricanes"
+        ]
+      },
+      {
+        "name": "Islamabad United",
+        "cricsheet": "Islamabad United",
+        "values": [
+          49
+        ],
+        "verified": {
+          "wiki": "Islamabad United",
+          "date": "2026-12-15",
+          "key": "qnhh7e"
+        },
+        "views": 68223,
+        "tier": "two",
+        "aliases": [
+          "Islamabad"
+        ]
+      },
+      {
+        "name": "Peshawar Zalmi",
+        "cricsheet": "Peshawar Zalmi",
+        "values": [
+          61
+        ],
+        "verified": {
+          "wiki": "Peshawar Zalmi",
+          "date": "2026-12-15",
+          "key": "ppaoaq"
+        },
+        "views": 82426,
+        "tier": "single",
+        "aliases": [
+          "Peshawar",
+          "Zalmi"
+        ]
+      },
+      {
+        "name": "Quetta Gladiators",
+        "cricsheet": "Quetta Gladiators",
+        "values": [
+          43
+        ],
+        "verified": {
+          "wiki": "Quetta Gladiators",
+          "date": "2026-12-15",
+          "key": "1hsdoum"
+        },
+        "views": 59727,
+        "tier": "four",
+        "aliases": [
+          "Gladiators",
+          "Quetta"
+        ]
+      },
+      {
+        "name": "Rangpur Riders",
+        "cricsheet": "Rangpur Riders",
+        "values": [
+          72
+        ],
+        "verified": {
+          "wiki": "Rangpur Riders",
+          "date": "2026-12-15",
+          "key": "58ptmc"
+        },
+        "views": 43293,
+        "tier": "four",
+        "aliases": [
+          "Rangpur",
+          "Rangpur Rangers"
+        ]
+      },
+      {
+        "name": "Dhaka Capitals",
+        "cricsheet": "Dhaka Capitals",
+        "values": [
+          105
+        ],
+        "verified": {
+          "wiki": "Dhaka Capitals",
+          "date": "2026-12-15",
+          "key": "1l4zvvw"
+        },
+        "views": 28016,
+        "tier": "two",
+        "aliases": [
+          "Dhaka",
+          "Dhaka Dominators",
+          "Dhaka Dynamites",
+          "Dhaka Gladiators",
+          "Dhaka Platoon"
+        ]
+      },
+      {
+        "name": "Sylhet Titans",
+        "cricsheet": "Sylhet Titans",
+        "values": [
+          80
+        ],
+        "verified": {
+          "wiki": "Sylhet Titans",
+          "date": "2026-12-15",
+          "key": "1cl6s9j"
+        },
+        "views": 24417,
+        "tier": "four",
+        "aliases": [
+          "Sylhet Sixers",
+          "Sylhet Strikers",
+          "Sylhet Super Stars",
+          "Sylhet Thunder"
+        ]
+      },
+      {
+        "name": "Comilla Victorians",
+        "cricsheet": "Comilla Victorians",
+        "values": [
+          105
+        ],
+        "verified": {
+          "wiki": "Comilla Victorians",
+          "date": "2026-12-15",
+          "key": "712f3x"
+        },
+        "views": 17718,
+        "tier": "two",
+        "aliases": [
+          "Comilla",
+          "Cumilla",
+          "Cumilla Victorians",
+          "Cumilla Warriors",
+          "Victorians"
+        ]
+      },
+      {
+        "name": "Chennai Super Kings",
+        "cricsheet": "Chennai Super Kings",
+        "values": [
+          80
+        ],
+        "verified": {
+          "wiki": "Chennai Super Kings",
+          "date": "2026-12-15",
+          "key": "1fypfa6"
+        },
+        "views": 594818,
+        "tier": "single",
+        "aliases": [
+          "CSK",
+          "Chennai",
+          "Super Kings"
+        ]
+      },
+      {
+        "name": "Sunrisers Hyderabad",
+        "cricsheet": "Sunrisers Hyderabad",
+        "values": [
+          118
+        ],
+        "verified": {
+          "wiki": "Sunrisers Hyderabad",
+          "date": "2026-12-15",
+          "key": "8o5rsv"
+        },
+        "views": 407784,
+        "tier": "single",
+        "aliases": [
+          "Hyderabad",
+          "SRH",
+          "Sunrisers"
+        ]
+      },
+      {
+        "name": "Mumbai Indians",
+        "cricsheet": "Mumbai Indians",
+        "values": [
+          46
+        ],
+        "verified": {
+          "wiki": "Mumbai Indians",
+          "date": "2026-12-15",
+          "key": "ub8v7t"
+        },
+        "views": 405685,
+        "tier": "two",
+        "aliases": [
+          "MI",
+          "Mumbai"
+        ]
+      },
+      {
+        "name": "Trinbago Knight Riders",
+        "cricsheet": "Trinbago Knight Riders",
+        "values": [
+          41
+        ],
+        "verified": {
+          "wiki": "Trinbago Knight Riders",
+          "date": "2026-12-15",
+          "key": "13sqjp"
+        },
+        "views": 70599,
+        "tier": "four",
+        "aliases": [
+          "Knight Riders",
+          "Red Steel",
+          "TKR",
+          "Trinbago",
+          "Trinidad",
+          "Trinidad & Tobago Red Steel",
+          "Trinidad and Tobago"
+        ]
+      },
+      {
+        "name": "Guyana Amazon Warriors",
+        "cricsheet": "Guyana Amazon Warriors",
+        "values": [
+          81
+        ],
+        "verified": {
+          "wiki": "Guyana Amazon Warriors",
+          "date": "2026-12-15",
+          "key": "1fyhbvj"
+        },
+        "views": 51275,
+        "tier": "single",
+        "aliases": [
+          "Amazon Warriors",
+          "GAW",
+          "Guyana"
+        ]
+      },
+      {
+        "name": "Barbados Royals",
+        "wiki": "Barbados Tridents",
+        "cricsheet": "Barbados Royals",
+        "values": [
+          71
+        ],
+        "verified": {
+          "wiki": "Barbados Tridents",
+          "date": "2026-12-15",
+          "key": "1pk7wwl"
+        },
+        "views": 24671,
+        "tier": "six",
+        "aliases": [
+          "Barbados",
+          "Barbados Tridents",
+          "Royals"
+        ]
+      },
+      {
+        "name": "Cape Town Blitz",
+        "wiki": "Mzansi Super League",
+        "cricsheet": "Cape Town Blitz",
+        "values": [
+          57
+        ],
+        "verified": {
+          "wiki": "Mzansi Super League",
+          "date": "2026-12-15",
+          "key": "fqkkrq"
+        },
+        "views": 13628,
+        "tier": "six",
+        "aliases": [
+          "Blitz"
+        ]
+      },
+      {
+        "name": "Paarl Rocks",
+        "cricsheet": "Paarl Rocks",
+        "values": [
+          86
+        ],
+        "verified": {
+          "wiki": "Paarl Rocks",
+          "date": "2026-12-15",
+          "key": "wx7k0m"
+        },
+        "views": 4040,
+        "tier": "six",
+        "aliases": [
+          "Rocks"
+        ]
+      },
+      {
+        "name": "Khulna Tigers",
+        "cricsheet": "Khulna Tigers",
+        "values": [
+          52
+        ],
+        "verified": {
+          "wiki": "Khulna Tigers",
+          "date": "2026-12-15",
+          "key": "1xydskf"
+        },
+        "views": 8478,
+        "tier": "ootg",
+        "aliases": [
+          "Khulna",
+          "Khulna Titans"
+        ]
+      },
+      {
+        "name": "Vancouver Knights",
+        "wiki": "Global T20 Canada",
+        "values": [
+          77
+        ],
+        "missingFromCricsheet": "Cricsheet has no Global T20 Canada matches. Beat Brampton Wolves by 77 runs (DLS), 8 August 2019: https://en.wikipedia.org/wiki/2019_Global_T20_Canada",
+        "aliases": [
+          "Vancouver"
+        ],
+        "verified": {
+          "wiki": "Global T20 Canada",
+          "date": "2026-12-15",
+          "key": "13wtlwg"
+        },
+        "views": 37112,
+        "tier": "four"
+      }
+    ],
+    "decoys": [
+      "Khulna Titans",
+      "Paarl Royals",
+      "Durban Heat"
+    ]
+  },
+  {
+    "id": "franchise-50-run-wins-2026",
+    "prompt": "Name a men's T20 franchise that won a league match by 50 or more runs from January to November 2026",
+    "category": "Franchise thrashings of 2026",
+    "answerType": "team",
+    "tags": [
+      "men",
+      "t20",
+      "franchise"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Twenty20"
+    ],
+    "cricsheet": {
+      "by": "team",
+      "teamType": "club",
+      "matchTypes": [
+        "T20"
+      ],
+      "gender": "male",
+      "competitions": [
+        "Indian Premier League",
+        "Big Bash League",
+        "Pakistan Super League",
+        "Caribbean Premier League",
+        "SA20",
+        "International League T20",
+        "Major League Cricket",
+        "Bangladesh Premier League",
+        "Lanka Premier League",
+        "Mzansi Super League",
+        "Nepal Premier League",
+        "European T20 Premier League"
+      ],
+      "renamed": {
+        "Royal Challengers Bangalore": "Royal Challengers Bengaluru",
+        "Kings XI Punjab": "Punjab Kings",
+        "Delhi Daredevils": "Delhi Capitals",
+        "St Lucia Zouks": "St Lucia Kings",
+        "St Lucia Stars": "St Lucia Kings",
+        "Barbados Tridents": "Barbados Royals",
+        "Jaffna Stallions": "Jaffna Kings",
+        "Trinidad & Tobago Red Steel": "Trinbago Knight Riders",
+        "Rising Pune Supergiants": "Rising Pune Supergiant",
+        "Sharjah Warriors": "Sharjah Warriorz",
+        "Kathmandu Gurkhas": "Kathmandu Gorkhas",
+        "Jamaica Tallawahs": "Jamaica Kingsmen"
+      },
+      "stat": "biggestWinRuns",
+      "min": 50,
+      "from": "2026-01-01",
+      "to": "2026-11-30"
+    },
+    "metrics": [
+      {
+        "label": "Biggest league win in 2026 (runs)",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 0,
+      "conditions": 1
+    },
+    "delivery": "Fast ball",
+    "answers": [
+      {
+        "name": "Sydney Sixers",
+        "cricsheet": "Sydney Sixers",
+        "values": [
+          57
+        ],
+        "verified": {
+          "wiki": "Sydney Sixers",
+          "date": "2026-12-15",
+          "key": "6jsfo2"
+        },
+        "views": 74565,
+        "tier": "four",
+        "aliases": [
+          "Sixers",
+          "Sydney"
+        ]
+      },
+      {
+        "name": "Perth Scorchers",
+        "cricsheet": "Perth Scorchers",
+        "values": [
+          50
+        ],
+        "verified": {
+          "wiki": "Perth Scorchers",
+          "date": "2026-12-15",
+          "key": "1l1kygr"
+        },
+        "views": 80359,
+        "tier": "four",
+        "aliases": [
+          "Perth",
+          "Scorchers"
+        ]
+      },
+      {
+        "name": "Durban's Super Giants",
+        "cricsheet": "Durban's Super Giants",
+        "values": [
+          58
+        ],
+        "verified": {
+          "wiki": "Durban's Super Giants",
+          "date": "2026-12-15",
+          "key": "1sdmxr5"
+        },
+        "views": 62147,
+        "tier": "four",
+        "aliases": [
+          "DSG",
+          "Durban",
+          "Durban Super Giants"
+        ]
+      },
+      {
+        "name": "Pretoria Capitals",
+        "cricsheet": "Pretoria Capitals",
+        "values": [
+          53
+        ],
+        "verified": {
+          "wiki": "Pretoria Capitals",
+          "date": "2026-12-15",
+          "key": "1c5vpiw"
+        },
+        "views": 43376,
+        "tier": "six",
+        "aliases": [
+          "Pretoria"
+        ]
+      },
+      {
+        "name": "Sunrisers Eastern Cape",
+        "cricsheet": "Sunrisers Eastern Cape",
+        "values": [
+          61
+        ],
+        "verified": {
+          "wiki": "Sunrisers Eastern Cape",
+          "date": "2026-12-15",
+          "key": "1kuqsgw"
+        },
+        "views": 97650,
+        "tier": "two",
+        "aliases": [
+          "Eastern Cape",
+          "Gqeberha",
+          "Port Elizabeth",
+          "SEC"
+        ]
+      },
+      {
+        "name": "Abu Dhabi Knight Riders",
+        "cricsheet": "Abu Dhabi Knight Riders",
+        "values": [
+          55
+        ],
+        "verified": {
+          "wiki": "Abu Dhabi Knight Riders",
+          "date": "2026-12-15",
+          "key": "t1lvn0"
+        },
+        "views": 47171,
+        "tier": "six",
+        "aliases": [
+          "ADKR",
+          "Abu Dhabi"
+        ]
+      },
+      {
+        "name": "MI Emirates",
+        "cricsheet": "MI Emirates",
+        "values": [
+          52
+        ],
+        "verified": {
+          "wiki": "MI Emirates",
+          "date": "2026-12-15",
+          "key": "1yrwhpt"
+        },
+        "views": 58225,
+        "tier": "six",
+        "aliases": [
+          "Emirates",
+          "Mumbai Indians Emirates"
+        ]
+      },
+      {
+        "name": "Rajshahi Warriors",
+        "cricsheet": "Rajshahi Warriors",
+        "values": [
+          63
+        ],
+        "verified": {
+          "wiki": "Rajshahi Warriors",
+          "date": "2026-12-15",
+          "key": "hy2vi0"
+        },
+        "views": 32978,
+        "tier": "four",
+        "aliases": [
+          "Rajshahi Kings",
+          "Rajshahi Royals"
+        ]
+      },
+      {
+        "name": "Lahore Qalandars",
+        "cricsheet": "Lahore Qalandars",
+        "values": [
+          69
+        ],
+        "verified": {
+          "wiki": "Lahore Qalandars",
+          "date": "2026-12-15",
+          "key": "9nhlmo"
+        },
+        "views": 79189,
+        "tier": "two",
+        "aliases": [
+          "Lahore",
+          "Qalandars"
+        ]
+      },
+      {
+        "name": "Hyderabad Kingsmen",
+        "cricsheet": "Hyderabad Kingsmen",
+        "values": [
+          108
+        ],
+        "verified": {
+          "wiki": "Hyderabad Kingsmen",
+          "date": "2026-12-15",
+          "key": "1457ey"
+        },
+        "views": 81791,
+        "tier": "single"
+      },
+      {
+        "name": "Quetta Gladiators",
+        "cricsheet": "Quetta Gladiators",
+        "values": [
+          61
+        ],
+        "verified": {
+          "wiki": "Quetta Gladiators",
+          "date": "2026-12-15",
+          "key": "168f2qg"
+        },
+        "views": 59727,
+        "tier": "four",
+        "aliases": [
+          "Gladiators",
+          "Quetta"
+        ]
+      },
+      {
+        "name": "Peshawar Zalmi",
+        "cricsheet": "Peshawar Zalmi",
+        "values": [
+          159
+        ],
+        "verified": {
+          "wiki": "Peshawar Zalmi",
+          "date": "2026-12-15",
+          "key": "ggv82o"
+        },
+        "views": 82426,
+        "tier": "single",
+        "aliases": [
+          "Peshawar",
+          "Zalmi"
+        ]
+      },
+      {
+        "name": "Sunrisers Hyderabad",
+        "cricsheet": "Sunrisers Hyderabad",
+        "values": [
+          65
+        ],
+        "verified": {
+          "wiki": "Sunrisers Hyderabad",
+          "date": "2026-12-15",
+          "key": "e2hfb5"
+        },
+        "views": 407784,
+        "tier": "single",
+        "aliases": [
+          "SRH"
+        ]
+      },
+      {
+        "name": "Royal Challengers Bengaluru",
+        "cricsheet": "Royal Challengers Bengaluru",
+        "values": [
+          92
+        ],
+        "verified": {
+          "wiki": "Royal Challengers Bengaluru",
+          "date": "2026-12-15",
+          "key": "1lc8x8i"
+        },
+        "views": 851629,
+        "tier": "single",
+        "aliases": [
+          "Bangalore",
+          "Bengaluru",
+          "RCB",
+          "Royal Challengers",
+          "Royal Challengers Bangalore"
+        ]
+      },
+      {
+        "name": "Mumbai Indians",
+        "cricsheet": "Mumbai Indians",
+        "values": [
+          99
+        ],
+        "verified": {
+          "wiki": "Mumbai Indians",
+          "date": "2026-12-15",
+          "key": "x1xhjg"
+        },
+        "views": 405685,
+        "tier": "single"
+      },
+      {
+        "name": "Chennai Super Kings",
+        "cricsheet": "Chennai Super Kings",
+        "values": [
+          103
+        ],
+        "verified": {
+          "wiki": "Chennai Super Kings",
+          "date": "2026-12-15",
+          "key": "15f7wc"
+        },
+        "views": 594818,
+        "tier": "single",
+        "aliases": [
+          "CSK",
+          "Chennai",
+          "Super Kings"
+        ]
+      },
+      {
+        "name": "Gujarat Titans",
+        "cricsheet": "Gujarat Titans",
+        "values": [
+          89
+        ],
+        "verified": {
+          "wiki": "Gujarat Titans",
+          "date": "2026-12-15",
+          "key": "1mxw2ri"
+        },
+        "views": 381654,
+        "tier": "single",
+        "aliases": [
+          "Ahmedabad",
+          "Gujarat",
+          "Titans"
+        ]
+      },
+      {
+        "name": "Punjab Kings",
+        "cricsheet": "Punjab Kings",
+        "values": [
+          54
+        ],
+        "verified": {
+          "wiki": "Punjab Kings",
+          "date": "2026-12-15",
+          "key": "ho8hrg"
+        },
+        "views": 323928,
+        "tier": "four",
+        "aliases": [
+          "Kings XI",
+          "Kings XI Punjab",
+          "Mohali",
+          "Punjab"
+        ]
+      },
+      {
+        "name": "Seattle Orcas",
+        "cricsheet": "Seattle Orcas",
+        "values": [
+          88
+        ],
+        "verified": {
+          "wiki": "Seattle Orcas",
+          "date": "2026-12-15",
+          "key": "13q9ggk"
+        },
+        "views": 49724,
+        "tier": "two",
+        "aliases": [
+          "Orcas",
+          "Seattle"
+        ]
+      },
+      {
+        "name": "Los Angeles Knight Riders",
+        "cricsheet": "Los Angeles Knight Riders",
+        "values": [
+          81
+        ],
+        "verified": {
+          "wiki": "Los Angeles Knight Riders",
+          "date": "2026-12-15",
+          "key": "1uha7d5"
+        },
+        "views": 81341,
+        "tier": "single",
+        "aliases": [
+          "LA",
+          "LA Knight Riders",
+          "LAKR",
+          "Los Angeles"
+        ]
+      },
+      {
+        "name": "Jamaica Kingsmen",
+        "cricsheet": "Jamaica Kingsmen",
+        "values": [
+          51
+        ],
+        "verified": {
+          "wiki": "Jamaica Kingsmen",
+          "date": "2026-12-15",
+          "key": "6yuu0d"
+        },
+        "views": 29513,
+        "tier": "ootg",
+        "aliases": [
+          "Jamaica",
+          "Jamaica Tallawahs"
+        ]
+      },
+      {
+        "name": "Antigua and Barbuda Falcons",
+        "wiki": "Antigua & Barbuda Falcons",
+        "cricsheet": "Antigua and Barbuda Falcons",
+        "values": [
+          65
+        ],
+        "verified": {
+          "wiki": "Antigua & Barbuda Falcons",
+          "date": "2026-12-15",
+          "key": "1x6ckg2"
+        },
+        "views": 28207,
+        "tier": "four",
+        "aliases": [
+          "Antigua",
+          "Antigua Falcons",
+          "Antigua and Barbuda",
+          "Falcons"
+        ]
+      },
+      {
+        "name": "St Kitts and Nevis Patriots",
+        "wiki": "St Kitts & Nevis Patriots",
+        "cricsheet": "St Kitts and Nevis Patriots",
+        "values": [
+          137
+        ],
+        "verified": {
+          "wiki": "St Kitts & Nevis Patriots",
+          "date": "2026-12-15",
+          "key": "g1clgk"
+        },
+        "views": 21947,
+        "tier": "two",
+        "aliases": [
+          "Patriots",
+          "SKN Patriots",
+          "Saint Kitts",
+          "Saint Kitts and Nevis Patriots",
+          "St Kitts",
+          "St Kitts and Nevis"
+        ]
+      },
+      {
+        "name": "Galle Gallants",
+        "cricsheet": "Galle Gallants",
+        "values": [
+          60
+        ],
+        "verified": {
+          "wiki": "Galle Gallants",
+          "date": "2026-12-15",
+          "key": "vwepar"
+        },
+        "views": 11102,
+        "tier": "six",
+        "aliases": [
+          "Gallants",
+          "Galle"
+        ]
+      },
+      {
+        "name": "Jaffna Kings",
+        "cricsheet": "Jaffna Kings",
+        "values": [
+          93
+        ],
+        "verified": {
+          "wiki": "Jaffna Kings",
+          "date": "2026-12-15",
+          "key": "z86a3z"
+        },
+        "views": 31776,
+        "tier": "two",
+        "aliases": [
+          "Jaffna",
+          "Jaffna Stallions"
+        ]
+      },
+      {
+        "name": "Colombo Kaps",
+        "cricsheet": "Colombo Kaps",
+        "values": [
+          68
+        ],
+        "verified": {
+          "wiki": "Colombo Kaps",
+          "date": "2026-12-15",
+          "key": "dpo1iy"
+        },
+        "views": 12756,
+        "tier": "four"
+      },
+      {
+        "name": "Amsterdam Flames",
+        "cricsheet": "Amsterdam Flames",
+        "values": [
+          59
+        ],
+        "verified": {
+          "wiki": "Amsterdam Flames",
+          "date": "2026-12-15",
+          "key": "ntxl1u"
+        },
+        "views": 30077,
+        "tier": "six"
+      },
+      {
+        "name": "Belfast Wolves",
+        "cricsheet": "Belfast Wolves",
+        "values": [
+          103
+        ],
+        "verified": {
+          "wiki": "Belfast Wolves",
+          "date": "2026-12-15",
+          "key": "1kxcuuo"
+        },
+        "views": 15715,
+        "tier": "four"
+      },
+      {
+        "name": "Edinburgh Castle Rockers",
+        "cricsheet": "Edinburgh Castle Rockers",
+        "values": [
+          59
+        ],
+        "verified": {
+          "wiki": "Edinburgh Castle Rockers",
+          "date": "2026-12-15",
+          "key": "r9xqyk"
+        },
+        "views": 22944,
+        "tier": "six"
+      },
+      {
+        "name": "Chitwan Rhinos",
+        "wiki": "Nepal Premier League",
+        "cricsheet": "Chitwan Rhinos",
+        "values": [
+          61
+        ],
+        "verified": {
+          "wiki": "Nepal Premier League",
+          "date": "2026-12-15",
+          "key": "1epr0gk"
+        },
+        "views": 153696,
+        "tier": "two",
+        "aliases": [
+          "Chitwan"
+        ]
+      },
+      {
+        "name": "Pokhara Avengers",
+        "aliases": [
+          "Pokhara"
+        ],
+        "cricsheet": "Pokhara Avengers",
+        "wiki": "Nepal Premier League",
+        "values": [
+          63
+        ],
+        "verified": {
+          "wiki": "Nepal Premier League",
+          "date": "2026-12-15",
+          "key": "tuxbvw"
+        },
+        "views": 153696,
+        "tier": "single"
+      },
+      {
+        "name": "Vancouver Guardians",
+        "wiki": "Global T20 Canada",
+        "values": [
+          96
+        ],
+        "missingFromCricsheet": "Cricsheet has no Global T20 Canada matches. Beat Brampton Blazers by 96 runs, 28 October 2026: https://en.wikipedia.org/wiki/2026_Global_T20_Canada",
+        "aliases": [
+          "Vancouver"
+        ],
+        "verified": {
+          "wiki": "Global T20 Canada",
+          "date": "2026-12-15",
+          "key": "40fou0"
+        },
+        "views": 37112,
+        "tier": "two"
+      },
+      {
+        "name": "Montreal Warriors",
+        "wiki": "Global T20 Canada",
+        "values": [
+          95
+        ],
+        "missingFromCricsheet": "Cricsheet has no Global T20 Canada matches. Beat Vancouver Guardians by 95 runs, 29 October 2026: https://en.wikipedia.org/wiki/2026_Global_T20_Canada",
+        "aliases": [
+          "Montreal"
+        ],
+        "verified": {
+          "wiki": "Global T20 Canada",
+          "date": "2026-12-15",
+          "key": "vvsg61"
+        },
+        "views": 37112,
+        "tier": "two"
+      },
+      {
+        "name": "Toronto Kings",
+        "wiki": "Global T20 Canada",
+        "values": [
+          84
+        ],
+        "missingFromCricsheet": "Cricsheet has no Global T20 Canada matches. Beat Vancouver Guardians by 84 runs, 24 October 2026: https://en.wikipedia.org/wiki/2026_Global_T20_Canada",
+        "aliases": [
+          "Toronto"
+        ],
+        "verified": {
+          "wiki": "Global T20 Canada",
+          "date": "2026-12-15",
+          "key": "130dhed"
+        },
+        "views": 37112,
+        "tier": "two"
+      }
+    ],
+    "decoys": [
+      "Lucknow Super Giants",
+      "Gujarat Giants",
+      "Rangpur Riders"
+    ]
+  },
+  {
+    "id": "womens-cricket-super-league-12-wickets",
+    "prompt": "Name a bowler who took 12 or more Women's Cricket Super League wickets (2016–2019)",
+    "category": "Super League wicket-takers",
+    "answerType": "player",
+    "tags": [
+      "women",
+      "t20",
+      "franchise",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Women's_Cricket_Super_League"
+    ],
+    "metrics": [
+      {
+        "label": "Women's Cricket Super League wickets",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 1,
+      "conditions": 0
+    },
+    "delivery": "Reverse swing",
+    "cricsheet": {
+      "gender": "female",
+      "teamType": "club",
+      "matchTypes": [
+        "T20"
+      ],
+      "competitions": [
+        "Women's Cricket Super League"
+      ],
+      "to": "2019-12-31",
+      "stat": "wickets",
+      "min": 12
+    },
+    "answers": [
+      {
+        "name": "Georgia Elwiss",
+        "cricsheet": "287ed3a0",
+        "values": [
+          25
+        ],
+        "verified": {
+          "wiki": "Georgia Elwiss",
+          "date": "2026-12-14",
+          "key": "hj8pxy"
+        },
+        "views": 6598,
+        "tier": "four"
+      },
+      {
+        "name": "Dane van Niekerk",
+        "cricsheet": "8c5775f3",
+        "values": [
+          32
+        ],
+        "verified": {
+          "wiki": "Dane van Niekerk",
+          "date": "2026-12-14",
+          "key": "15xdrbz"
+        },
+        "views": 57706,
+        "tier": "single"
+      },
+      {
+        "name": "Sophie Devine",
+        "cricsheet": "de69af96",
+        "values": [
+          23
+        ],
+        "verified": {
+          "wiki": "Sophie Devine",
+          "date": "2026-12-14",
+          "key": "dvp9da"
+        },
+        "views": 92351,
+        "tier": "two"
+      },
+      {
+        "name": "Sonia Odedra",
+        "cricsheet": "c4e8d728",
+        "values": [
+          13
+        ],
+        "verified": {
+          "wiki": "Sonia Odedra",
+          "date": "2026-12-14",
+          "key": "kmlyqn"
+        },
+        "views": 1011,
+        "tier": "six"
+      },
+      {
+        "name": "Rebecca Grundy",
+        "cricsheet": "e149d0ae",
+        "values": [
+          12
+        ],
+        "aliases": [
+          "Becky Grundy"
+        ],
+        "verified": {
+          "wiki": "Rebecca Grundy",
+          "date": "2026-12-14",
+          "key": "t8bneh"
+        },
+        "views": 846,
+        "tier": "ootg"
+      },
+      {
+        "name": "Beth Langston",
+        "cricsheet": "fb192f98",
+        "values": [
+          18
+        ],
+        "verified": {
+          "wiki": "Beth Langston",
+          "date": "2026-12-14",
+          "key": "1aamsd9"
+        },
+        "views": 1021,
+        "tier": "six"
+      },
+      {
+        "name": "Stafanie Taylor",
+        "cricsheet": "92cf79a8",
+        "values": [
+          34
+        ],
+        "aliases": [
+          "Stephanie Taylor"
+        ],
+        "verified": {
+          "wiki": "Stafanie Taylor",
+          "date": "2026-12-14",
+          "key": "1y3anao"
+        },
+        "views": 12870,
+        "tier": "single"
+      },
+      {
+        "name": "Heather Knight",
+        "cricsheet": "4ba0289e",
+        "values": [
+          21
+        ],
+        "verified": {
+          "wiki": "Heather Knight",
+          "date": "2026-12-14",
+          "key": "1fcn09o"
+        },
+        "views": 41170,
+        "tier": "two"
+      },
+      {
+        "name": "Anya Shrubsole",
+        "cricsheet": "32497ecd",
+        "values": [
+          34
+        ],
+        "verified": {
+          "wiki": "Anya Shrubsole",
+          "date": "2026-12-14",
+          "key": "1vhkj6g"
+        },
+        "views": 13281,
+        "tier": "single"
+      },
+      {
+        "name": "Freya Davies",
+        "cricsheet": "2479daa6",
+        "values": [
+          37
+        ],
+        "verified": {
+          "wiki": "Freya Davies",
+          "date": "2026-12-14",
+          "key": "11nik50"
+        },
+        "views": 1837,
+        "tier": "two"
+      },
+      {
+        "name": "Suzie Bates",
+        "cricsheet": "89bbc67a",
+        "values": [
+          34
+        ],
+        "verified": {
+          "wiki": "Suzie Bates",
+          "date": "2026-12-14",
+          "key": "rkxmi"
+        },
+        "views": 39988,
+        "tier": "single"
+      },
+      {
+        "name": "Arran Brindle",
+        "cricsheet": "053dc208",
+        "values": [
+          15
+        ],
+        "verified": {
+          "wiki": "Arran Brindle",
+          "date": "2026-12-14",
+          "key": "15ew10q"
+        },
+        "views": 907,
+        "tier": "six"
+      },
+      {
+        "name": "Linsey Smith",
+        "cricsheet": "340202b0",
+        "values": [
+          32
+        ],
+        "verified": {
+          "wiki": "Linsey Smith",
+          "date": "2026-12-14",
+          "key": "jd5zkj"
+        },
+        "views": 20302,
+        "tier": "two"
+      },
+      {
+        "name": "Tash Farrant",
+        "cricsheet": "15f609ed",
+        "values": [
+          35
+        ],
+        "aliases": [
+          "Natasha Farrant"
+        ],
+        "verified": {
+          "wiki": "Tash Farrant",
+          "date": "2026-12-14",
+          "key": "j65xp3"
+        },
+        "views": 25526,
+        "tier": "single"
+      },
+      {
+        "name": "Claire Nicholas",
+        "cricsheet": "efc40724",
+        "values": [
+          27
+        ],
+        "verified": {
+          "wiki": "Claire Nicholas",
+          "date": "2026-12-14",
+          "key": "kvg17l"
+        },
+        "views": 701,
+        "tier": "six"
+      },
+      {
+        "name": "Hayley Matthews",
+        "cricsheet": "d32cf49a",
+        "values": [
+          22
+        ],
+        "verified": {
+          "wiki": "Hayley Matthews",
+          "date": "2026-12-14",
+          "key": "1ryjkty"
+        },
+        "views": 34695,
+        "tier": "two"
+      },
+      {
+        "name": "Katherine Sciver-Brunt",
+        "cricsheet": "6a434bd3",
+        "values": [
+          16
+        ],
+        "aliases": [
+          "Katherine Brunt"
+        ],
+        "verified": {
+          "wiki": "Katherine Sciver-Brunt",
+          "date": "2026-12-14",
+          "key": "1ci9bhd"
+        },
+        "views": 58516,
+        "tier": "two"
+      },
+      {
+        "name": "Alice Davidson-Richards",
+        "cricsheet": "35828bdd",
+        "values": [
+          25
+        ],
+        "verified": {
+          "wiki": "Alice Davidson-Richards",
+          "date": "2026-12-14",
+          "key": "f9z8nm"
+        },
+        "views": 5381,
+        "tier": "four"
+      },
+      {
+        "name": "Jenny Gunn",
+        "cricsheet": "907c51ab",
+        "values": [
+          28
+        ],
+        "verified": {
+          "wiki": "Jenny Gunn",
+          "date": "2026-12-14",
+          "key": "11qeyob"
+        },
+        "views": 2781,
+        "tier": "four"
+      },
+      {
+        "name": "Katie Levick",
+        "cricsheet": "8f30d191",
+        "values": [
+          28
+        ],
+        "verified": {
+          "wiki": "Katie Levick",
+          "date": "2026-12-14",
+          "key": "sk9747"
+        },
+        "views": 1580,
+        "tier": "four"
+      },
+      {
+        "name": "Emma Lamb",
+        "cricsheet": "02181d9a",
+        "values": [
+          21
+        ],
+        "verified": {
+          "wiki": "Emma Lamb",
+          "date": "2026-12-14",
+          "key": "1uultm9"
+        },
+        "views": 8013,
+        "tier": "four"
+      },
+      {
+        "name": "Danielle Hazell",
+        "cricsheet": "ea8b65ab",
+        "values": [
+          18
+        ],
+        "aliases": [
+          "Dani Hazell"
+        ],
+        "verified": {
+          "wiki": "Danielle Hazell",
+          "date": "2026-12-14",
+          "key": "3xcepj"
+        },
+        "views": 1755,
+        "tier": "six"
+      },
+      {
+        "name": "Sophie Ecclestone",
+        "cricsheet": "cdb82f1c",
+        "values": [
+          38
+        ],
+        "aliases": [
+          "Eccles"
+        ],
+        "verified": {
+          "wiki": "Sophie Ecclestone",
+          "date": "2026-12-14",
+          "key": "1vjnnb8"
+        },
+        "views": 57019,
+        "tier": "single"
+      },
+      {
+        "name": "Marizanne Kapp",
+        "cricsheet": "63e3b6b3",
+        "values": [
+          25
+        ],
+        "verified": {
+          "wiki": "Marizanne Kapp",
+          "date": "2026-12-14",
+          "key": "124u56k"
+        },
+        "views": 75968,
+        "tier": "two"
+      },
+      {
+        "name": "Nat Sciver-Brunt",
+        "cricsheet": "f3a18a0c",
+        "values": [
+          32
+        ],
+        "aliases": [
+          "Nat Sciver",
+          "Natalie Sciver",
+          "Natalie Sciver-Brunt"
+        ],
+        "verified": {
+          "wiki": "Nat Sciver-Brunt",
+          "date": "2026-12-14",
+          "key": "dxlcsu"
+        },
+        "views": 134070,
+        "tier": "single"
+      },
+      {
+        "name": "Laura Marsh",
+        "cricsheet": "9706e64b",
+        "values": [
+          28
+        ],
+        "verified": {
+          "wiki": "Laura Marsh",
+          "date": "2026-12-14",
+          "key": "e46u"
+        },
+        "views": 2789,
+        "tier": "four"
+      },
+      {
+        "name": "Alex Hartley",
+        "wiki": "Alex Hartley (cricketer)",
+        "cricsheet": "53d50717",
+        "values": [
+          33
+        ],
+        "aliases": [
+          "Alexandra Hartley"
+        ],
+        "verified": {
+          "wiki": "Alex Hartley (cricketer)",
+          "date": "2026-12-14",
+          "key": "588wzw"
+        },
+        "views": 128287,
+        "tier": "single"
+      },
+      {
+        "name": "Sarah Glenn",
+        "cricsheet": "b34e0c77",
+        "values": [
+          18
+        ],
+        "verified": {
+          "wiki": "Sarah Glenn",
+          "date": "2026-12-14",
+          "key": "p79jf1"
+        },
+        "views": 17123,
+        "tier": "four"
+      },
+      {
+        "name": "Kate Cross",
+        "cricsheet": "1ade138e",
+        "values": [
+          21
+        ],
+        "verified": {
+          "wiki": "Kate Cross",
+          "date": "2026-12-14",
+          "key": "1nmarnq"
+        },
+        "views": 37587,
+        "tier": "two"
+      },
+      {
+        "name": "Fi Morris",
+        "cricsheet": "3a9b3866",
+        "values": [
+          15
+        ],
+        "aliases": [
+          "Fiona Morris"
+        ],
+        "verified": {
+          "wiki": "Fi Morris",
+          "date": "2026-12-14",
+          "key": "101pqi3"
+        },
+        "views": 2469,
+        "tier": "six"
+      },
+      {
+        "name": "Kirstie Gordon",
+        "cricsheet": "00823a96",
+        "values": [
+          28
+        ],
+        "verified": {
+          "wiki": "Kirstie Gordon",
+          "date": "2026-12-14",
+          "key": "vibu1o"
+        },
+        "views": 8397,
+        "tier": "two"
+      },
+      {
+        "name": "Amanda-Jade Wellington",
+        "cricsheet": "9b3bcca4",
+        "values": [
+          15
+        ],
+        "aliases": [
+          "Amanda Wellington"
+        ],
+        "verified": {
+          "wiki": "Amanda-Jade Wellington",
+          "date": "2026-12-14",
+          "key": "djopnz"
+        },
+        "views": 9959,
+        "tier": "four"
+      }
+    ],
+    "decoys": [
+      "Sarah Taylor",
+      "Lauren Bell",
+      "Isabelle Wong"
+    ]
+  },
+  {
+    "id": "super-smash-40-wickets-2017-2026",
+    "prompt": "Name a bowler who took 40 or more men's Super Smash wickets from 2017–18 to 2025–26",
+    "category": "Super Smash wicket-takers",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "t20",
+      "domestic",
+      "new-zealand"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Super_Smash_(cricket)"
+    ],
+    "metrics": [
+      {
+        "label": "Men's Super Smash wickets",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 0
+    },
+    "delivery": "Knuckle ball",
+    "cricsheet": {
+      "gender": "male",
+      "teamType": "club",
+      "matchTypes": [
+        "T20"
+      ],
+      "competitions": [
+        "Super Smash"
+      ],
+      "from": "2017-10-01",
+      "to": "2026-02-28",
+      "stat": "wickets",
+      "min": 40
+    },
+    "answers": [
+      {
+        "name": "Doug Bracewell",
+        "cricsheet": "2e9fdf9b",
+        "values": [
+          43
+        ],
+        "aliases": [
+          "Douglas Bracewell"
+        ],
+        "verified": {
+          "wiki": "Doug Bracewell",
+          "date": "2026-12-14",
+          "key": "1xzqyxe"
+        },
+        "views": 32012,
+        "tier": "four"
+      },
+      {
+        "name": "Seth Rance",
+        "cricsheet": "69c994e4",
+        "values": [
+          42
+        ],
+        "verified": {
+          "wiki": "Seth Rance",
+          "date": "2026-12-14",
+          "key": "1s0bz2f"
+        },
+        "views": 647,
+        "tier": "ootg"
+      },
+      {
+        "name": "Blair Tickner",
+        "cricsheet": "48ad3373",
+        "values": [
+          104
+        ],
+        "verified": {
+          "wiki": "Blair Tickner",
+          "date": "2026-12-14",
+          "key": "ttm1f4"
+        },
+        "views": 31971,
+        "tier": "single"
+      },
+      {
+        "name": "Ben Lister",
+        "cricsheet": "79f5bc26",
+        "values": [
+          54
+        ],
+        "verified": {
+          "wiki": "Ben Lister",
+          "date": "2026-12-14",
+          "key": "1gfnzwn"
+        },
+        "views": 3116,
+        "tier": "four"
+      },
+      {
+        "name": "Cole McConchie",
+        "cricsheet": "d285acaf",
+        "values": [
+          68
+        ],
+        "verified": {
+          "wiki": "Cole McConchie",
+          "date": "2026-12-14",
+          "key": "1hvg0fz"
+        },
+        "views": 45116,
+        "tier": "single"
+      },
+      {
+        "name": "Matt Henry",
+        "wiki": "Matt Henry (cricketer)",
+        "cricsheet": "e84ac20c",
+        "values": [
+          47
+        ],
+        "aliases": [
+          "Matthew Henry"
+        ],
+        "verified": {
+          "wiki": "Matt Henry (cricketer)",
+          "date": "2026-12-14",
+          "key": "144crfx"
+        },
+        "views": 143661,
+        "tier": "two"
+      },
+      {
+        "name": "James Neesham",
+        "cricsheet": "9219eff0",
+        "values": [
+          42
+        ],
+        "aliases": [
+          "Jimmy Neesham"
+        ],
+        "verified": {
+          "wiki": "James Neesham",
+          "date": "2026-12-14",
+          "key": "kxv56v"
+        },
+        "views": 92246,
+        "tier": "four"
+      },
+      {
+        "name": "Jacob Duffy",
+        "cricsheet": "dadbdb68",
+        "values": [
+          62
+        ],
+        "verified": {
+          "wiki": "Jacob Duffy",
+          "date": "2026-12-14",
+          "key": "8heqx7"
+        },
+        "views": 138077,
+        "tier": "single"
+      },
+      {
+        "name": "Ish Sodhi",
+        "cricsheet": "641ac5ff",
+        "values": [
+          53
+        ],
+        "aliases": [
+          "Inderbir Sodhi"
+        ],
+        "verified": {
+          "wiki": "Ish Sodhi",
+          "date": "2026-12-14",
+          "key": "r102xg"
+        },
+        "views": 135564,
+        "tier": "two"
+      },
+      {
+        "name": "Ajaz Patel",
+        "cricsheet": "fbd4f01f",
+        "values": [
+          71
+        ],
+        "verified": {
+          "wiki": "Ajaz Patel",
+          "date": "2026-12-14",
+          "key": "3cvr6k"
+        },
+        "views": 44797,
+        "tier": "single"
+      },
+      {
+        "name": "Hamish Bennett",
+        "wiki": "Hamish Bennett (cricketer)",
+        "cricsheet": "94238673",
+        "values": [
+          48
+        ],
+        "verified": {
+          "wiki": "Hamish Bennett (cricketer)",
+          "date": "2026-12-14",
+          "key": "pmyglv"
+        },
+        "views": 3083,
+        "tier": "six"
+      },
+      {
+        "name": "Scott Kuggeleijn",
+        "cricsheet": "fef92afc",
+        "values": [
+          82
+        ],
+        "aliases": [
+          "Kuggs"
+        ],
+        "verified": {
+          "wiki": "Scott Kuggeleijn",
+          "date": "2026-12-14",
+          "key": "1ll1vbw"
+        },
+        "views": 58620,
+        "tier": "single"
+      },
+      {
+        "name": "Logan van Beek",
+        "cricsheet": "782fb776",
+        "values": [
+          88
+        ],
+        "verified": {
+          "wiki": "Logan van Beek",
+          "date": "2026-12-14",
+          "key": "118pg3v"
+        },
+        "views": 21660,
+        "tier": "single"
+      },
+      {
+        "name": "Edward Nuttall",
+        "cricsheet": "c9bb898a",
+        "values": [
+          53
+        ],
+        "aliases": [
+          "Ed Nuttall"
+        ],
+        "verified": {
+          "wiki": "Edward Nuttall",
+          "date": "2026-12-14",
+          "key": "12hv89r"
+        },
+        "views": 599,
+        "tier": "six"
+      },
+      {
+        "name": "Brett Randell",
+        "cricsheet": "dbeb6733",
+        "values": [
+          48
+        ],
+        "verified": {
+          "wiki": "Brett Randell",
+          "date": "2026-12-14",
+          "key": "sz5tti"
+        },
+        "views": 6620,
+        "tier": "four"
+      },
+      {
+        "name": "Matthew Bacon",
+        "wiki": "Matthew Bacon (cricketer)",
+        "cricsheet": "90701232",
+        "values": [
+          59
+        ],
+        "verified": {
+          "wiki": "Matthew Bacon (cricketer)",
+          "date": "2026-12-14",
+          "key": "6kgdyb"
+        },
+        "views": 1023,
+        "tier": "four"
+      },
+      {
+        "name": "Michael Rippon",
+        "cricsheet": "b03db6fa",
+        "values": [
+          42
+        ],
+        "verified": {
+          "wiki": "Michael Rippon",
+          "date": "2026-12-14",
+          "key": "1kcuztg"
+        },
+        "views": 2769,
+        "tier": "six"
+      },
+      {
+        "name": "Michael Rae",
+        "cricsheet": "1c06d60a",
+        "values": [
+          60
+        ],
+        "verified": {
+          "wiki": "Michael Rae",
+          "date": "2026-12-14",
+          "key": "nqif61"
+        },
+        "views": 12234,
+        "tier": "two"
+      },
+      {
+        "name": "Kyle Jamieson",
+        "cricsheet": "68c56d09",
+        "values": [
+          57
+        ],
+        "verified": {
+          "wiki": "Kyle Jamieson",
+          "date": "2026-12-14",
+          "key": "1q8bulv"
+        },
+        "views": 106538,
+        "tier": "two"
+      },
+      {
+        "name": "Nathan Smith",
+        "wiki": "Nathan Smith (New Zealand cricketer)",
+        "cricsheet": "05b1aef8",
+        "values": [
+          58
+        ],
+        "verified": {
+          "wiki": "Nathan Smith (New Zealand cricketer)",
+          "date": "2026-12-14",
+          "key": "a2c33g"
+        },
+        "views": 55520,
+        "tier": "two"
+      },
+      {
+        "name": "Peter Younghusband",
+        "cricsheet": "149d0c18",
+        "values": [
+          55
+        ],
+        "misspellings": [
+          "Pete Younghusband"
+        ],
+        "verified": {
+          "wiki": "Peter Younghusband",
+          "date": "2026-12-14",
+          "key": "bvqqf2"
+        },
+        "views": 2180,
+        "tier": "six"
+      },
+      {
+        "name": "Ben Sears",
+        "cricsheet": "e1891e00",
+        "values": [
+          59
+        ],
+        "verified": {
+          "wiki": "Ben Sears",
+          "date": "2026-12-14",
+          "key": "wzk2tp"
+        },
+        "views": 17186,
+        "tier": "two"
+      },
+      {
+        "name": "Henry Shipley",
+        "cricsheet": "5426de63",
+        "values": [
+          43
+        ],
+        "verified": {
+          "wiki": "Henry Shipley",
+          "date": "2026-12-14",
+          "key": "16v1yp2"
+        },
+        "views": 2416,
+        "tier": "six"
+      },
+      {
+        "name": "Danru Ferns",
+        "cricsheet": "f28c7456",
+        "values": [
+          49
+        ],
+        "verified": {
+          "wiki": "Danru Ferns",
+          "date": "2026-12-14",
+          "key": "1fx8zng"
+        },
+        "views": 3511,
+        "tier": "four"
+      },
+      {
+        "name": "Jayden Lennox",
+        "cricsheet": "07793daf",
+        "values": [
+          59
+        ],
+        "verified": {
+          "wiki": "Jayden Lennox",
+          "date": "2026-12-14",
+          "key": "8dwbqf"
+        },
+        "views": 17115,
+        "tier": "two"
+      }
+    ],
+    "decoys": [
+      "Michael Bracewell",
+      "Trent Boult",
+      "Tim Southee"
+    ]
+  },
+  {
+    "id": "major-league-cricket-400-runs-2023-2026",
+    "prompt": "Name a batter who scored 400 or more Major League Cricket runs (2023–2026)",
+    "category": "Major League Cricket runs",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "t20",
+      "franchise"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Major_League_Cricket"
+    ],
+    "metrics": [
+      {
+        "label": "Major League Cricket runs",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 2,
+      "conditions": 0
+    },
+    "delivery": "Full toss",
+    "cricsheet": {
+      "gender": "male",
+      "teamType": "club",
+      "matchTypes": [
+        "T20"
+      ],
+      "competitions": [
+        "Major League Cricket"
+      ],
+      "to": "2026-11-30",
+      "stat": "runs",
+      "min": 400
+    },
+    "answers": [
+      {
+        "name": "Devon Conway",
+        "cricsheet": "df5a6881",
+        "values": [
+          649
+        ],
+        "verified": {
+          "wiki": "Devon Conway",
+          "date": "2026-12-14",
+          "key": "asag7s"
+        },
+        "views": 113809,
+        "tier": "two"
+      },
+      {
+        "name": "Faf du Plessis",
+        "cricsheet": "3355b542",
+        "values": [
+          1226
+        ],
+        "aliases": [
+          "Faf",
+          "Francois du Plessis"
+        ],
+        "verified": {
+          "wiki": "Faf du Plessis",
+          "date": "2026-12-14",
+          "key": "1v8kxky"
+        },
+        "views": 124938,
+        "tier": "single"
+      },
+      {
+        "name": "Unmukt Chand",
+        "cricsheet": "0c94f480",
+        "values": [
+          573
+        ],
+        "verified": {
+          "wiki": "Unmukt Chand",
+          "date": "2026-12-14",
+          "key": "1tfr54q"
+        },
+        "views": 113007,
+        "tier": "four"
+      },
+      {
+        "name": "Andre Russell",
+        "cricsheet": "bbd41817",
+        "values": [
+          601
+        ],
+        "aliases": [
+          "Dre Russ"
+        ],
+        "verified": {
+          "wiki": "Andre Russell",
+          "date": "2026-12-14",
+          "key": "1raevk9"
+        },
+        "views": 98494,
+        "tier": "four"
+      },
+      {
+        "name": "Finn Allen",
+        "cricsheet": "bf74b130",
+        "values": [
+          904
+        ],
+        "verified": {
+          "wiki": "Finn Allen",
+          "date": "2026-12-14",
+          "key": "mj0ml4"
+        },
+        "views": 351171,
+        "tier": "single"
+      },
+      {
+        "name": "Marcus Stoinis",
+        "cricsheet": "d9273ee7",
+        "values": [
+          433
+        ],
+        "verified": {
+          "wiki": "Marcus Stoinis",
+          "date": "2026-12-14",
+          "key": "8gdr6g"
+        },
+        "views": 112282,
+        "tier": "six"
+      },
+      {
+        "name": "Monank Patel",
+        "cricsheet": "25d7f1ac",
+        "values": [
+          811
+        ],
+        "verified": {
+          "wiki": "Monank Patel",
+          "date": "2026-12-14",
+          "key": "bj45fh"
+        },
+        "views": 150242,
+        "tier": "single"
+      },
+      {
+        "name": "Nicholas Pooran",
+        "cricsheet": "3241e3fd",
+        "values": [
+          1352
+        ],
+        "verified": {
+          "wiki": "Nicholas Pooran",
+          "date": "2026-12-14",
+          "key": "1kyuuwm"
+        },
+        "views": 158941,
+        "tier": "single"
+      },
+      {
+        "name": "Kieron Pollard",
+        "cricsheet": "a757b0d8",
+        "values": [
+          809
+        ],
+        "aliases": [
+          "Polly"
+        ],
+        "verified": {
+          "wiki": "Kieron Pollard",
+          "date": "2026-12-14",
+          "key": "2vj6z2"
+        },
+        "views": 115912,
+        "tier": "two"
+      },
+      {
+        "name": "Matthew Short",
+        "cricsheet": "a90e53ec",
+        "values": [
+          1195
+        ],
+        "aliases": [
+          "Matt Short"
+        ],
+        "verified": {
+          "wiki": "Matthew Short",
+          "date": "2026-12-14",
+          "key": "hlhz1v"
+        },
+        "views": 120033,
+        "tier": "single"
+      },
+      {
+        "name": "Andries Gous",
+        "cricsheet": "d1305df0",
+        "values": [
+          1058
+        ],
+        "verified": {
+          "wiki": "Andries Gous",
+          "date": "2026-12-14",
+          "key": "1pa1idf"
+        },
+        "views": 63167,
+        "tier": "two"
+      },
+      {
+        "name": "Quinton de Kock",
+        "cricsheet": "372455c4",
+        "values": [
+          1007
+        ],
+        "aliases": [
+          "Quinny"
+        ],
+        "verified": {
+          "wiki": "Quinton de Kock",
+          "date": "2026-12-14",
+          "key": "wktgza"
+        },
+        "views": 207207,
+        "tier": "single"
+      },
+      {
+        "name": "Heinrich Klaasen",
+        "cricsheet": "235c2bb6",
+        "values": [
+          474
+        ],
+        "verified": {
+          "wiki": "Heinrich Klaasen",
+          "date": "2026-12-14",
+          "key": "1iz6jkk"
+        },
+        "views": 154678,
+        "tier": "two"
+      },
+      {
+        "name": "Shimron Hetmyer",
+        "cricsheet": "48a1d7b7",
+        "values": [
+          563
+        ],
+        "verified": {
+          "wiki": "Shimron Hetmyer",
+          "date": "2026-12-14",
+          "key": "1r74m36"
+        },
+        "views": 78974,
+        "tier": "six"
+      },
+      {
+        "name": "Shubham Ranjane",
+        "cricsheet": "6c7a68d0",
+        "values": [
+          630
+        ],
+        "verified": {
+          "wiki": "Shubham Ranjane",
+          "date": "2026-12-14",
+          "key": "1jdjs1u"
+        },
+        "views": 106169,
+        "tier": "two"
+      },
+      {
+        "name": "Shayan Jahangir",
+        "cricsheet": "571e1d2a",
+        "values": [
+          619
+        ],
+        "verified": {
+          "wiki": "Shayan Jahangir",
+          "date": "2026-12-14",
+          "key": "wy7c14"
+        },
+        "views": 56645,
+        "tier": "four"
+      },
+      {
+        "name": "Steve Smith",
+        "wiki": "Steve Smith (cricketer)",
+        "cricsheet": "30a45b23",
+        "values": [
+          735
+        ],
+        "aliases": [
+          "Smudge",
+          "Steven Smith"
+        ],
+        "verified": {
+          "wiki": "Steve Smith (cricketer)",
+          "date": "2026-12-14",
+          "key": "qqygq5"
+        },
+        "views": 594157,
+        "tier": "single"
+      },
+      {
+        "name": "Glenn Maxwell",
+        "cricsheet": "b681e71e",
+        "values": [
+          444
+        ],
+        "aliases": [
+          "Maxi",
+          "The Big Show"
+        ],
+        "verified": {
+          "wiki": "Glenn Maxwell",
+          "date": "2026-12-14",
+          "key": "13ruvma"
+        },
+        "views": 206897,
+        "tier": "two"
+      },
+      {
+        "name": "Hassan Khan",
+        "wiki": "Hassan Khan (cricketer)",
+        "cricsheet": "486065b3",
+        "values": [
+          609
+        ],
+        "verified": {
+          "wiki": "Hassan Khan (cricketer)",
+          "date": "2026-12-14",
+          "key": "1eqw7g2"
+        },
+        "views": 40266,
+        "tier": "six"
+      },
+      {
+        "name": "Sanjay Krishnamurthi",
+        "cricsheet": "3b8e7647",
+        "values": [
+          615
+        ],
+        "aliases": [
+          "Sanjay Krishnamurthy"
+        ],
+        "verified": {
+          "wiki": "Sanjay Krishnamurthi",
+          "date": "2026-12-14",
+          "key": "njlyds"
+        },
+        "views": 111470,
+        "tier": "four"
+      },
+      {
+        "name": "Rachin Ravindra",
+        "cricsheet": "ba5e1069",
+        "values": [
+          491
+        ],
+        "verified": {
+          "wiki": "Rachin Ravindra",
+          "date": "2026-12-14",
+          "key": "m4cieh"
+        },
+        "views": 342705,
+        "tier": "two"
+      },
+      {
+        "name": "Tim Seifert",
+        "cricsheet": "4663bd23",
+        "values": [
+          493
+        ],
+        "verified": {
+          "wiki": "Tim Seifert",
+          "date": "2026-12-14",
+          "key": "iujlg0"
+        },
+        "views": 135450,
+        "tier": "two"
+      },
+      {
+        "name": "Mitchell Owen",
+        "cricsheet": "f2c936d7",
+        "values": [
+          740
+        ],
+        "verified": {
+          "wiki": "Mitchell Owen",
+          "date": "2026-12-14",
+          "key": "1ltgbpt"
+        },
+        "views": 37370,
+        "tier": "four"
+      },
+      {
+        "name": "Saiteja Mukkamalla",
+        "cricsheet": "156d0ea2",
+        "values": [
+          446
+        ],
+        "verified": {
+          "wiki": "Saiteja Mukkamalla",
+          "date": "2026-12-14",
+          "key": "7v655v"
+        },
+        "views": 115824,
+        "tier": "four"
+      },
+      {
+        "name": "Donovan Ferreira",
+        "cricsheet": "f0af99a7",
+        "values": [
+          430
+        ],
+        "verified": {
+          "wiki": "Donovan Ferreira",
+          "date": "2026-12-14",
+          "key": "1ppu4kc"
+        },
+        "views": 126958,
+        "tier": "four"
+      },
+      {
+        "name": "Andre Fletcher",
+        "cricsheet": "1bae756b",
+        "values": [
+          626
+        ],
+        "aliases": [
+          "Spiceman"
+        ],
+        "verified": {
+          "wiki": "Andre Fletcher",
+          "date": "2026-12-14",
+          "key": "1ep13hw"
+        },
+        "views": 14315,
+        "tier": "six"
+      },
+      {
+        "name": "Colin Munro",
+        "cricsheet": "af2c687b",
+        "values": [
+          438
+        ],
+        "verified": {
+          "wiki": "Colin Munro",
+          "date": "2026-12-14",
+          "key": "jk7wpr"
+        },
+        "views": 27955,
+        "tier": "ootg"
+      },
+      {
+        "name": "Lhuan-dre Pretorius",
+        "aliases": [
+          "Dre Pretorius"
+        ],
+        "misspellings": [
+          "Luan-dre Pretorius"
+        ],
+        "cricsheet": "60aa2db3",
+        "wiki": "Lhuan-dre Pretorius",
+        "values": [
+          465
+        ],
+        "verified": {
+          "wiki": "Lhuan-dre Pretorius",
+          "date": "2026-12-14",
+          "key": "3n2yp8"
+        },
+        "views": 60825,
+        "tier": "six"
+      }
+    ],
+    "decoys": [
+      "Travis Head",
+      "Corey Anderson",
+      "Aaron Jones"
+    ]
+  },
+  {
+    "id": "pakistan-test-wickets-v-south-africa-2007",
+    "prompt": "Name a Pakistan bowler who took 5 or more Test wickets against South Africa from 2007 to November 2026",
+    "category": "Pakistan Test wickets v South Africa",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "international",
+      "test",
+      "pakistan",
+      "south-africa"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pakistan_national_cricket_team"
+    ],
+    "cricsheet": {
+      "matchTypes": [
+        "Test"
+      ],
+      "gender": "male",
+      "teamType": "international",
+      "teams": [
+        "Pakistan"
+      ],
+      "opponents": [
+        "South Africa"
+      ],
+      "from": "2007-01-01",
+      "to": "2026-11-30",
+      "stat": "wickets",
+      "min": 5
+    },
+    "decoys": [],
+    "metrics": [
+      {
+        "label": "Test wickets against South Africa",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 1,
+      "conditions": 2
+    },
+    "delivery": "Googly",
+    "answers": [
+      {
+        "name": "Mohammad Amir",
+        "cricsheet": "e174dadd",
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "Mohammad Amir",
+          "date": "2026-12-15",
+          "key": "y29qc3"
+        },
+        "views": 189212,
+        "tier": "single"
+      },
+      {
+        "name": "Yasir Shah",
+        "cricsheet": "f2800ef3",
+        "values": [
+          9
+        ],
+        "verified": {
+          "wiki": "Yasir Shah",
+          "date": "2026-12-15",
+          "key": "56w30e"
+        },
+        "views": 25585,
+        "tier": "four"
+      },
+      {
+        "name": "Hasan Ali",
+        "wiki": "Hasan Ali (cricketer)",
+        "cricsheet": "2911de16",
+        "values": [
+          18
+        ],
+        "verified": {
+          "wiki": "Hasan Ali (cricketer)",
+          "date": "2026-12-15",
+          "key": "f9hevt"
+        },
+        "views": 55146,
+        "tier": "two"
+      },
+      {
+        "name": "Shaheen Shah Afridi",
+        "cricsheet": "45a7e761",
+        "values": [
+          21
+        ],
+        "verified": {
+          "wiki": "Shaheen Shah Afridi",
+          "date": "2026-12-15",
+          "key": "a6ivq2"
+        },
+        "views": 116864,
+        "tier": "single",
+        "aliases": [
+          "Shaheen",
+          "Shaheen Afridi"
+        ]
+      },
+      {
+        "name": "Mohammad Abbas",
+        "wiki": "Mohammad Abbas (cricketer)",
+        "cricsheet": "a089f93f",
+        "values": [
+          15
+        ],
+        "verified": {
+          "wiki": "Mohammad Abbas (cricketer)",
+          "date": "2026-12-15",
+          "key": "18s45i6"
+        },
+        "views": 115114,
+        "tier": "single"
+      },
+      {
+        "name": "Faheem Ashraf",
+        "cricsheet": "bd4ea627",
+        "values": [
+          7
+        ],
+        "verified": {
+          "wiki": "Faheem Ashraf",
+          "date": "2026-12-15",
+          "key": "1b6ik5w"
+        },
+        "views": 43813,
+        "tier": "four"
+      },
+      {
+        "name": "Noman Ali",
+        "cricsheet": "54c58a5e",
+        "values": [
+          22
+        ],
+        "verified": {
+          "wiki": "Noman Ali",
+          "date": "2026-12-15",
+          "key": "1xm0qkd"
+        },
+        "views": 21794,
+        "tier": "two"
+      },
+      {
+        "name": "Khurram Shahzad",
+        "wiki": "Khurram Shahzad (Pakistani cricketer, born 1999)",
+        "cricsheet": "27c5715d",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Khurram Shahzad (Pakistani cricketer, born 1999)",
+          "date": "2026-12-15",
+          "key": "1pnp339"
+        },
+        "views": 20371,
+        "tier": "six"
+      },
+      {
+        "name": "Sajid Khan",
+        "wiki": "Sajid Khan (cricketer)",
+        "cricsheet": "bbc192a4",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Sajid Khan (cricketer)",
+          "date": "2026-12-15",
+          "key": "15nuow2"
+        },
+        "views": 24676,
+        "tier": "six"
+      },
+      {
+        "name": "Asif Afridi",
+        "cricsheet": "9489623e",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Asif Afridi",
+          "date": "2026-12-15",
+          "key": "r8aqki"
+        },
+        "views": 10769,
+        "tier": "six"
+      },
+      {
+        "name": "Mohammad Hafeez",
+        "cricsheet": "9ab63e7b",
+        "values": [
+          8
+        ],
+        "verified": {
+          "wiki": "Mohammad Hafeez",
+          "date": "2026-12-15",
+          "key": "1mamgu6"
+        },
+        "views": 37583,
+        "tier": "four"
+      },
+      {
+        "name": "Danish Kaneria",
+        "cricsheet": "0be1b885",
+        "values": [
+          22
+        ],
+        "verified": {
+          "wiki": "Danish Kaneria",
+          "date": "2026-12-15",
+          "key": "elmj6z"
+        },
+        "views": 70689,
+        "tier": "single"
+      },
+      {
+        "name": "Mohammad Asif",
+        "wiki": "Mohammad Asif (cricketer)",
+        "cricsheet": "e03b66ec",
+        "values": [
+          14
+        ],
+        "verified": {
+          "wiki": "Mohammad Asif (cricketer)",
+          "date": "2026-12-15",
+          "key": "3opnf2"
+        },
+        "views": 88492,
+        "tier": "two"
+      },
+      {
+        "name": "Abdur Rehman",
+        "wiki": "Abdur Rehman (cricketer, born 1980)",
+        "cricsheet": "d094e7d1",
+        "values": [
+          20
+        ],
+        "verified": {
+          "wiki": "Abdur Rehman (cricketer, born 1980)",
+          "date": "2026-12-15",
+          "key": "1j90dy7"
+        },
+        "views": 4822,
+        "tier": "four"
+      },
+      {
+        "name": "Umar Gul",
+        "cricsheet": "16dfcc19",
+        "values": [
+          15
+        ],
+        "verified": {
+          "wiki": "Umar Gul",
+          "date": "2026-12-15",
+          "key": "13puhfw"
+        },
+        "views": 39579,
+        "tier": "two"
+      },
+      {
+        "name": "Saeed Ajmal",
+        "cricsheet": "05d74535",
+        "values": [
+          26
+        ],
+        "verified": {
+          "wiki": "Saeed Ajmal",
+          "date": "2026-12-15",
+          "key": "mhqbi4"
+        },
+        "views": 41114,
+        "tier": "single"
+      },
+      {
+        "name": "Tanvir Ahmed",
+        "cricsheet": "93f104b4",
+        "values": [
+          7
+        ],
+        "verified": {
+          "wiki": "Tanvir Ahmed",
+          "date": "2026-12-15",
+          "key": "ozrh76"
+        },
+        "views": 53203,
+        "tier": "two"
+      },
+      {
+        "name": "Junaid Khan",
+        "wiki": "Junaid Khan (cricketer)",
+        "cricsheet": "086f5984",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Junaid Khan (cricketer)",
+          "date": "2026-12-15",
+          "key": "1xcbwr4"
+        },
+        "views": 55034,
+        "tier": "four"
+      },
+      {
+        "name": "Rahat Ali",
+        "wiki": "Rahat Ali (cricketer)",
+        "cricsheet": "a63775d6",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Rahat Ali (cricketer)",
+          "date": "2026-12-15",
+          "key": "1b5cnlr"
+        },
+        "views": 3106,
+        "tier": "ootg"
+      },
+      {
+        "name": "Mohammad Irfan",
+        "cricsheet": "a8e3170f",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "Mohammad Irfan",
+          "date": "2026-12-15",
+          "key": "f1x8hj"
+        },
+        "views": 40820,
+        "tier": "two"
+      },
+      {
+        "name": "Zulfiqar Babar",
+        "cricsheet": "3a0f6df2",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Zulfiqar Babar",
+          "date": "2026-12-15",
+          "key": "10d8a6c"
+        },
+        "views": 3563,
+        "tier": "six"
+      }
+    ]
+  },
+  {
+    "id": "india-test-wickets-v-england-2007",
+    "prompt": "Name an India bowler who took 8 or more Test wickets against England from 2007 to November 2026",
+    "category": "India Test wickets v England",
+    "answerType": "player",
+    "tags": [
+      "men",
+      "international",
+      "test",
+      "india",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/India_national_cricket_team"
+    ],
+    "cricsheet": {
+      "matchTypes": [
+        "Test"
+      ],
+      "gender": "male",
+      "teamType": "international",
+      "teams": [
+        "India"
+      ],
+      "opponents": [
+        "England"
+      ],
+      "from": "2007-01-01",
+      "to": "2026-11-30",
+      "stat": "wickets",
+      "min": 8
+    },
+    "decoys": [],
+    "metrics": [
+      {
+        "label": "Test wickets against England",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 1,
+      "breadth": 1,
+      "conditions": 2
+    },
+    "delivery": "Doosra",
+    "answers": [
+      {
+        "name": "Amit Mishra",
+        "cricsheet": "6b19d823",
+        "values": [
+          14
+        ],
+        "verified": {
+          "wiki": "Amit Mishra",
+          "date": "2026-12-14",
+          "key": "ovcrtf"
+        },
+        "views": 46851,
+        "tier": "six"
+      },
+      {
+        "name": "Ravichandran Ashwin",
+        "cricsheet": "495d42a5",
+        "values": [
+          114
+        ],
+        "verified": {
+          "wiki": "Ravichandran Ashwin",
+          "date": "2026-12-14",
+          "key": "1yepvg0"
+        },
+        "views": 218912,
+        "tier": "single"
+      },
+      {
+        "name": "Ravindra Jadeja",
+        "cricsheet": "fe93fd9d",
+        "values": [
+          77
+        ],
+        "verified": {
+          "wiki": "Ravindra Jadeja",
+          "date": "2026-12-14",
+          "key": "11qk2qh"
+        },
+        "views": 460111,
+        "tier": "single"
+      },
+      {
+        "name": "Umesh Yadav",
+        "cricsheet": "cc1e8c68",
+        "values": [
+          21
+        ],
+        "verified": {
+          "wiki": "Umesh Yadav",
+          "date": "2026-12-14",
+          "key": "j4hhpn"
+        },
+        "views": 100350,
+        "tier": "two"
+      },
+      {
+        "name": "Mohammed Shami",
+        "cricsheet": "8cf9814c",
+        "values": [
+          44
+        ],
+        "verified": {
+          "wiki": "Mohammed Shami",
+          "date": "2026-12-14",
+          "key": "1ywvtvj"
+        },
+        "views": 298624,
+        "tier": "single"
+      },
+      {
+        "name": "Jayant Yadav",
+        "cricsheet": "81049310",
+        "values": [
+          9
+        ],
+        "verified": {
+          "wiki": "Jayant Yadav",
+          "date": "2026-12-14",
+          "key": "1834utf"
+        },
+        "views": 17167,
+        "tier": "ootg"
+      },
+      {
+        "name": "Bhuvneshwar Kumar",
+        "cricsheet": "2e81a32d",
+        "values": [
+          20
+        ],
+        "verified": {
+          "wiki": "Bhuvneshwar Kumar",
+          "date": "2026-12-14",
+          "key": "1ljwxzs"
+        },
+        "views": 406036,
+        "tier": "single"
+      },
+      {
+        "name": "Ishant Sharma",
+        "cricsheet": "5bb1a1c4",
+        "values": [
+          67
+        ],
+        "verified": {
+          "wiki": "Ishant Sharma",
+          "date": "2026-12-14",
+          "key": "1jmfwpt"
+        },
+        "views": 120639,
+        "tier": "two"
+      },
+      {
+        "name": "Hardik Pandya",
+        "cricsheet": "dbe50b21",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "Hardik Pandya",
+          "date": "2026-12-14",
+          "key": "19u1neq"
+        },
+        "views": 905804,
+        "tier": "two"
+      },
+      {
+        "name": "Kuldeep Yadav",
+        "cricsheet": "8d2c70ad",
+        "values": [
+          21
+        ],
+        "verified": {
+          "wiki": "Kuldeep Yadav",
+          "date": "2026-12-14",
+          "key": "flzvh5"
+        },
+        "views": 234773,
+        "tier": "two"
+      },
+      {
+        "name": "Jasprit Bumrah",
+        "cricsheet": "462411b3",
+        "values": [
+          74
+        ],
+        "verified": {
+          "wiki": "Jasprit Bumrah",
+          "date": "2026-12-14",
+          "key": "8o274k"
+        },
+        "views": 1003331,
+        "tier": "single"
+      },
+      {
+        "name": "Shardul Thakur",
+        "cricsheet": "1abb78f8",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "Shardul Thakur",
+          "date": "2026-12-14",
+          "key": "kmuvqq"
+        },
+        "views": 85636,
+        "tier": "six"
+      },
+      {
+        "name": "Mohammed Siraj",
+        "cricsheet": "2f49c897",
+        "values": [
+          50
+        ],
+        "verified": {
+          "wiki": "Mohammed Siraj",
+          "date": "2026-12-14",
+          "key": "14fw5m"
+        },
+        "views": 343232,
+        "tier": "single"
+      },
+      {
+        "name": "Washington Sundar",
+        "cricsheet": "f19ccfad",
+        "values": [
+          9
+        ],
+        "verified": {
+          "wiki": "Washington Sundar",
+          "date": "2026-12-14",
+          "key": "1ejmump"
+        },
+        "views": 268961,
+        "tier": "four"
+      },
+      {
+        "name": "Axar Patel",
+        "cricsheet": "2e171977",
+        "values": [
+          32
+        ],
+        "verified": {
+          "wiki": "Axar Patel",
+          "date": "2026-12-14",
+          "key": "dcbvyy"
+        },
+        "views": 290056,
+        "tier": "single"
+      },
+      {
+        "name": "Akash Deep",
+        "cricsheet": "0a67aec0",
+        "values": [
+          16
+        ],
+        "verified": {
+          "wiki": "Akash Deep",
+          "date": "2026-12-14",
+          "key": "14oljke"
+        },
+        "views": 99499,
+        "tier": "four"
+      },
+      {
+        "name": "Prasidh Krishna",
+        "cricsheet": "85e0cf10",
+        "values": [
+          14
+        ],
+        "verified": {
+          "wiki": "Prasidh Krishna",
+          "date": "2026-12-14",
+          "key": "5ym7fu"
+        },
+        "views": 164155,
+        "tier": "four"
+      },
+      {
+        "name": "Anil Kumble",
+        "cricsheet": "0c2730df",
+        "values": [
+          14
+        ],
+        "verified": {
+          "wiki": "Anil Kumble",
+          "date": "2026-12-14",
+          "key": "zvc29g"
+        },
+        "views": 212770,
+        "tier": "four"
+      },
+      {
+        "name": "Zaheer Khan",
+        "cricsheet": "91a4a398",
+        "values": [
+          32
+        ],
+        "verified": {
+          "wiki": "Zaheer Khan",
+          "date": "2026-12-14",
+          "key": "1b2q3ni"
+        },
+        "views": 256372,
+        "tier": "two"
+      },
+      {
+        "name": "R. P. Singh",
+        "cricsheet": "c3d1402f",
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "R. P. Singh",
+          "date": "2026-12-14",
+          "key": "t9apr1"
+        },
+        "views": 64860,
+        "tier": "six"
+      },
+      {
+        "name": "S. Sreesanth",
+        "cricsheet": "6b8eb6e5",
+        "values": [
+          17
+        ],
+        "verified": {
+          "wiki": "S. Sreesanth",
+          "date": "2026-12-14",
+          "key": "eyqn9i"
+        },
+        "views": 217235,
+        "tier": "two"
+      },
+      {
+        "name": "Harbhajan Singh",
+        "cricsheet": "8b5b6769",
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "Harbhajan Singh",
+          "date": "2026-12-14",
+          "key": "1qcjfqa"
+        },
+        "views": 291155,
+        "tier": "four"
+      },
+      {
+        "name": "Praveen Kumar",
+        "wiki": "Praveen Kumar (cricketer)",
+        "cricsheet": "e938e1bc",
+        "values": [
+          15
+        ],
+        "verified": {
+          "wiki": "Praveen Kumar (cricketer)",
+          "date": "2026-12-14",
+          "key": "1i33g0r"
+        },
+        "views": 56095,
+        "tier": "six"
+      },
+      {
+        "name": "Pragyan Ojha",
+        "cricsheet": "6c6591ab",
+        "values": [
+          20
+        ],
+        "verified": {
+          "wiki": "Pragyan Ojha",
+          "date": "2026-12-14",
+          "key": "124gk7m"
+        },
+        "views": 91435,
+        "tier": "four"
+      }
+    ]
+  }
+]

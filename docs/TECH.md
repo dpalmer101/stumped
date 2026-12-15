@@ -19,7 +19,9 @@ Day files: `npm run days` (`tools/build-days.ts`) writes `public/days/N.json` wi
 for each scheduled day. It runs automatically before `dev` and `build`; the files are generated, not committed.
 
 Content tooling: `tools/content.ts`, run with `tsx` (MIT), calls the public Wikipedia and Wikimedia
-pageview APIs with a generic user agent. See [CONTENT.md](CONTENT.md).
+pageview APIs with a generic user agent. Stats questions use [Cricsheet](https://cricsheet.org)
+ball-by-ball data, downloaded and indexed in `.cache/cricsheet/` (not committed), and Wikidata to
+match its players to Wikipedia articles. See [CONTENT.md](CONTENT.md).
 
 ## Structure (planned)
 

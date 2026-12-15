@@ -140,6 +140,7 @@ const HOW_TO_PLAY = `<div class="sheet-backdrop">
       .join("")}</ul>
     <p>Wrong guesses are misses: they cost time, not runs. Run out of time and you're <b>out</b>.</p>
     <p>One over a day, the same for everyone.</p>
+    <p class="credit">Questions are checked against <a href="https://en.wikipedia.org" target="_blank" rel="noopener">Wikipedia</a> and <a href="https://cricsheet.org" target="_blank" rel="noopener">Cricsheet</a>.</p>
     <p class="privacy">We count visits and overs played, anonymously: no cookies, no personal data.</p>
     <button class="btn wide" data-act="help-close">Got it</button>
   </section>

@@ -18,6 +18,7 @@ Items marked 🤖 must be enforced by an automated test.
 - [ ] The only exception is question answers, which may name real things as facts (players, grounds including sponsored names, teams, tournaments).
 - [ ] Every dependency (runtime and dev) is open source and free to use with no commercial restrictions. Allowed licences: MIT, ISC, BSD-2-Clause, BSD-3-Clause, 0BSD, Apache-2.0, MPL-2.0, CC0-1.0, Unlicense. Not allowed: GPL/AGPL/LGPL, SSPL, BUSL, Elastic, Commons Clause, CC-BY-NC, unlicensed or proprietary. 🤖
 - [ ] Prefer no runtime dependencies; adding one needs a reason.
+- [ ] How to play credits the question sources: "Questions are checked against Wikipedia and Cricsheet", both linked (Cricsheet's Open Data Commons Attribution License needs it). 🤖
 - [ ] All rights are reserved: the repo has no licence, and the README ends with "© 2026 Daniel Palmer. All rights reserved."
 - [ ] The home screen footer reads "© 2026 Daniel Palmer. All rights reserved." 🤖
 
@@ -59,17 +60,19 @@ Items marked 🤖 must be enforced by an automated test.
 
 Follow [CONTENT.md](CONTENT.md): write → verify → rank → schedule.
 
-- [ ] Every answer is verified against English Wikipedia by `content:verify` (stored `verified`), never by hand.
+- [ ] Every answer is verified by `content:verify` (stored `verified`), never by hand: against English Wikipedia, or for a question with a `cricsheet` query, as exactly the players the query finds in Cricsheet data, each with a Wikipedia article. The one exception is a right answer missing from Cricsheet (Afghanistan's matches), added with `missingFromCricsheet` giving its figure and a source.
 - [ ] Every tier comes from `content:rank` (page views plus question-specific metrics); manual overrides need a written reason.
-- [ ] Every day passes the variety rules: unique categories, one question per answer type (players up to two), ≤ 2 general-knowledge, ≤ 3 of one format, at least one question beyond men's international cricket.
+- [ ] Every day passes the variety rules: unique categories, one question per answer type (players up to three), ≤ 2 general-knowledge, ≤ 3 of one format, at least one question beyond men's international cricket.
 - [ ] From day 5, no two questions on a day share a country tag, except that England may have two. 🤖
 - [ ] From day 4, a day has at most one women's cricket question (`women` without `men`). 🤖
 - [ ] In any 7 days in a row a category appears on at most 2 days; a question is re-used only after 30 days. 🤖
 
+- [ ] Each batch of new questions is about two-thirds international, with at most a few from any one domestic or franchise league (CONTENT.md, Write).
 - [ ] Every question: ≥ 20 answers (≥ 16 for county questions), exactly 1 OOTG, ≥ 2 each of Six/Four/Two/Single.
 - [ ] Every answer list is **complete**: any correct answer a player could give is accepted (otherwise a right answer counts as a miss). Prefer closed sets of 20–60 answers (at least 16 for county questions; easy questions up to about 110 from a complete list); bound time-sensitive sets by date.
 - [ ] No duplicate answers or aliases within a question after normalisation.
 - [ ] Nearly every question has a few answers a UK fan of county and international cricket since the mid-1990s would know, or answers guessable from geography; teams named after a place accept the place name.
+- [ ] Every new question's prompt is simple: one idea, at most 20 words, no bracketed caveats, "except" clauses or long "or" lists (`content:prompts` lists nothing; CONTENT.md, Simplify).
 - [ ] Every question has `id`, `prompt`, `category`, `answerType`, `tags` and English Wikipedia `sources`; time-sensitive prompts are bounded by date.
 - [ ] Every question has the writer's difficulty `rating` (recency, breadth and conditions, each 0–2), so the content tools can score it 1–10. 🤖
 - [ ] Every question has a `delivery` from its difficulty band (CONTENT.md, Deliveries); each delivery has one name in one band. Questions not on a started day have a delivery from their current band. 🤖

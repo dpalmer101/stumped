@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import type { Question } from "../../src/engine/types";
-import { validateBank, validateQuestion } from "../../src/engine/validate";
+import type { Answer, Question } from "../../src/engine/types";
+import { validateBank, validateQuestion, verificationKey } from "../../src/engine/validate";
 import { groundsQuestion, variedQuestion } from "./fixtures";
 
 const ids = (prefix: string) => Array.from({ length: 6 }, (_, i) => `${prefix}${i}`);
@@ -21,6 +21,74 @@ describe("validateQuestion", () => {
     const at = (n: number) => validateQuestion({ ...county, answers: county.answers.slice(0, n) });
     expect(at(16).join()).not.toMatch(/answers, needs/);
     expect(at(15).join()).toMatch(/needs 16/);
+  });
+
+  it("checks a Cricsheet query suits the answers", () => {
+    const answers = groundsQuestion.answers.map((a) => ({ ...a, cricsheet: a.name }));
+    const query = {
+      matchTypes: ["Test"],
+      gender: "male" as const,
+      teamType: "international" as const,
+      to: "2025-12-31",
+      min: 1,
+    };
+    const at = (answerType: Question["answerType"], cricsheet: Question["cricsheet"]) =>
+      validateQuestion({ ...groundsQuestion, answerType, answers, cricsheet }).join();
+    expect(at("country", { ...query, by: "team", stat: "wins" })).not.toMatch(/cricsheet/);
+    expect(at("country", { ...query, by: "team", stat: "hundreds" })).toMatch(
+      /isn't one for teams/,
+    );
+    expect(at("ground", { ...query, by: "team", stat: "wins" })).toMatch(/doesn't suit answerType/);
+    expect(at("player", { ...query, stat: "wins" })).toMatch(/isn't one for players/);
+    expect(at("country", { ...query, teamType: undefined, by: "team", stat: "wins" })).toMatch(
+      /needs teamType/,
+    );
+  });
+
+  describe("answers missing from Cricsheet", () => {
+    const query = {
+      by: "team" as const,
+      matchTypes: ["T20"],
+      gender: "male" as const,
+      teamType: "international" as const,
+      to: "2025-12-31",
+      stat: "wins" as const,
+      min: 1,
+    };
+    const reason = "No Afghanistan matches in Cricsheet: 278/3 v Ireland, 2019";
+    const answers: Answer[] = groundsQuestion.answers.map((a) => ({ ...a, cricsheet: a.name }));
+    const question = (first: Partial<Answer>, by: "team" | "player" = "team"): Question => ({
+      ...groundsQuestion,
+      answerType: by === "team" ? "country" : "player",
+      cricsheet: { ...query, by, stat: by === "team" ? "wins" : "runs" },
+      answers: answers.map((a, i) => (i ? a : { ...a, cricsheet: undefined, ...first })),
+    });
+    const at = (first: Partial<Answer>, by?: "team" | "player") =>
+      validateQuestion(question(first, by)).join();
+
+    it("are taken on team questions with a reason", () => {
+      expect(at({ missingFromCricsheet: reason })).not.toMatch(/Cricsheet/);
+      expect(at({})).toMatch(/needs its Cricsheet id/);
+      expect(at({ missingFromCricsheet: " " })).toMatch(/needs a reason/);
+    });
+
+    it("aren't taken on player questions or alongside a Cricsheet id", () => {
+      expect(at({ missingFromCricsheet: reason }, "player")).toMatch(/only for team questions/);
+      expect(at({ missingFromCricsheet: reason, cricsheet: "Afghanistan" })).toMatch(
+        /has a Cricsheet id/,
+      );
+    });
+
+    it("tie their verification to the reason and the hand-set figure", () => {
+      const key = (first: Partial<Answer>) => {
+        const q = question(first);
+        return verificationKey(q, q.answers[0] as Answer);
+      };
+      const base = { missingFromCricsheet: reason, values: [278] };
+      expect(key(base)).not.toBe(key({ ...base, missingFromCricsheet: `${reason}.` }));
+      expect(key(base)).not.toBe(key({ ...base, values: [250] }));
+      expect(key({ values: [278] })).toBe(key({ values: [250] }));
+    });
   });
 
   it("needs exactly one out-of-the-ground answer", () => {

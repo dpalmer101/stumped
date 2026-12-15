@@ -1,0 +1,6775 @@
+[
+  {
+    "id": "women-odi-world-cup-10-wickets-2017-2025",
+    "prompt": "Name a woman who took 10 or more wickets at Women's ODI World Cups (2017–2025)",
+    "category": "Women's World Cup wicket-takers",
+    "answerType": "player",
+    "tags": [
+      "women",
+      "odi",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Women%27s_Cricket_World_Cup"
+    ],
+    "metrics": [
+      {
+        "label": "World Cup wickets",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 0,
+      "conditions": 1
+    },
+    "delivery": "Flipper",
+    "cricsheet": {
+      "gender": "female",
+      "teamType": "international",
+      "to": "2026-12-07",
+      "matchTypes": [
+        "ODI"
+      ],
+      "competitions": [
+        "ICC Women's World Cup"
+      ],
+      "from": "2017-01-01",
+      "stat": "wickets",
+      "min": 10
+    },
+    "answers": [
+      {
+        "name": "Lea Tahuhu",
+        "cricsheet": "60471339",
+        "values": [
+          29
+        ],
+        "verified": {
+          "wiki": "Lea Tahuhu",
+          "date": "2026-12-14",
+          "key": "5cbwk7"
+        },
+        "views": 10920,
+        "tier": "two"
+      },
+      {
+        "name": "Amelia Kerr",
+        "cricsheet": "7673c908",
+        "values": [
+          26
+        ],
+        "aliases": [
+          "Melie Kerr"
+        ],
+        "verified": {
+          "wiki": "Amelia Kerr",
+          "date": "2026-12-14",
+          "key": "1bj2xcd"
+        },
+        "views": 105458,
+        "tier": "single"
+      },
+      {
+        "name": "Inoka Ranaweera",
+        "cricsheet": "a61850e6",
+        "values": [
+          13
+        ],
+        "verified": {
+          "wiki": "Inoka Ranaweera",
+          "date": "2026-12-14",
+          "key": "rkvzgn"
+        },
+        "views": 2141,
+        "tier": "six"
+      },
+      {
+        "name": "Heather Knight",
+        "cricsheet": "4ba0289e",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "Heather Knight",
+          "date": "2026-12-14",
+          "key": "1443bkk"
+        },
+        "views": 41170,
+        "tier": "four"
+      },
+      {
+        "name": "Nat Sciver-Brunt",
+        "cricsheet": "f3a18a0c",
+        "values": [
+          20
+        ],
+        "aliases": [
+          "Nat Sciver",
+          "Natalie Sciver",
+          "Natalie Sciver-Brunt",
+          "Sciver"
+        ],
+        "verified": {
+          "wiki": "Nat Sciver-Brunt",
+          "date": "2026-12-14",
+          "key": "teymnm"
+        },
+        "views": 134070,
+        "tier": "single"
+      },
+      {
+        "name": "Anya Shrubsole",
+        "cricsheet": "32497ecd",
+        "values": [
+          21
+        ],
+        "verified": {
+          "wiki": "Anya Shrubsole",
+          "date": "2026-12-14",
+          "key": "1sshicw"
+        },
+        "views": 13281,
+        "tier": "two"
+      },
+      {
+        "name": "Alex Hartley",
+        "wiki": "Alex Hartley (cricketer)",
+        "cricsheet": "53d50717",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "Alex Hartley (cricketer)",
+          "date": "2026-12-14",
+          "key": "1a6e4m3"
+        },
+        "views": 128287,
+        "tier": "two"
+      },
+      {
+        "name": "Deepti Sharma",
+        "cricsheet": "201fef33",
+        "values": [
+          36
+        ],
+        "verified": {
+          "wiki": "Deepti Sharma",
+          "date": "2026-12-14",
+          "key": "64qbyw"
+        },
+        "views": 146894,
+        "tier": "single"
+      },
+      {
+        "name": "Jhulan Goswami",
+        "cricsheet": "84f1ae7f",
+        "values": [
+          17
+        ],
+        "verified": {
+          "wiki": "Jhulan Goswami",
+          "date": "2026-12-14",
+          "key": "1bhilvy"
+        },
+        "views": 80622,
+        "tier": "single",
+        "aliases": [
+          "Jhulan"
+        ]
+      },
+      {
+        "name": "Poonam Yadav",
+        "cricsheet": "d0bb40b8",
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "Poonam Yadav",
+          "date": "2026-12-14",
+          "key": "zlk0eo"
+        },
+        "views": 12514,
+        "tier": "four"
+      },
+      {
+        "name": "Nashra Sandhu",
+        "cricsheet": "c981d3c2",
+        "values": [
+          23
+        ],
+        "verified": {
+          "wiki": "Nashra Sandhu",
+          "date": "2026-12-14",
+          "key": "1qbeq4e"
+        },
+        "views": 42573,
+        "tier": "single"
+      },
+      {
+        "name": "Marizanne Kapp",
+        "cricsheet": "63e3b6b3",
+        "values": [
+          37
+        ],
+        "verified": {
+          "wiki": "Marizanne Kapp",
+          "date": "2026-12-14",
+          "key": "yopdkq"
+        },
+        "views": 75968,
+        "tier": "single"
+      },
+      {
+        "name": "Dane van Niekerk",
+        "cricsheet": "8c5775f3",
+        "values": [
+          15
+        ],
+        "verified": {
+          "wiki": "Dane van Niekerk",
+          "date": "2026-12-14",
+          "key": "10l2buv"
+        },
+        "views": 57706,
+        "tier": "two",
+        "misspellings": [
+          "Dane van Nierkerk"
+        ]
+      },
+      {
+        "name": "Suné Luus",
+        "cricsheet": "6d76bc23",
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "Suné Luus",
+          "date": "2026-12-14",
+          "key": "1ccnp2i"
+        },
+        "views": 16694,
+        "tier": "four"
+      },
+      {
+        "name": "Shabnim Ismail",
+        "cricsheet": "108c4c09",
+        "values": [
+          24
+        ],
+        "verified": {
+          "wiki": "Shabnim Ismail",
+          "date": "2026-12-14",
+          "key": "1nj64m8"
+        },
+        "views": 44718,
+        "tier": "single"
+      },
+      {
+        "name": "Ayabonga Khaka",
+        "cricsheet": "0d518f89",
+        "values": [
+          23
+        ],
+        "verified": {
+          "wiki": "Ayabonga Khaka",
+          "date": "2026-12-14",
+          "key": "c37vb4"
+        },
+        "views": 4559,
+        "tier": "two"
+      },
+      {
+        "name": "Ellyse Perry",
+        "cricsheet": "be150fc8",
+        "values": [
+          14
+        ],
+        "misspellings": [
+          "Elyse Perry"
+        ],
+        "verified": {
+          "wiki": "Ellyse Perry",
+          "date": "2026-12-14",
+          "key": "1bxs4kn"
+        },
+        "views": 283579,
+        "tier": "single"
+      },
+      {
+        "name": "Jess Jonassen",
+        "cricsheet": "0475a86b",
+        "values": [
+          22
+        ],
+        "verified": {
+          "wiki": "Jess Jonassen",
+          "date": "2026-12-14",
+          "key": "a9rcfy"
+        },
+        "views": 14251,
+        "tier": "two"
+      },
+      {
+        "name": "Ashleigh Gardner",
+        "cricsheet": "bc969efb",
+        "values": [
+          25
+        ],
+        "verified": {
+          "wiki": "Ashleigh Gardner",
+          "date": "2026-12-14",
+          "key": "hllprk"
+        },
+        "views": 170046,
+        "tier": "single",
+        "aliases": [
+          "Ash Gardner"
+        ]
+      },
+      {
+        "name": "Megan Schutt",
+        "cricsheet": "17608a6f",
+        "values": [
+          24
+        ],
+        "aliases": [
+          "Meg Schutt"
+        ],
+        "verified": {
+          "wiki": "Megan Schutt",
+          "date": "2026-12-14",
+          "key": "1o1qmih"
+        },
+        "views": 15428,
+        "tier": "two"
+      },
+      {
+        "name": "Kristen Beams",
+        "cricsheet": "fa8f9dc3",
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "Kristen Beams",
+          "date": "2026-12-14",
+          "key": "1x0c72x"
+        },
+        "views": 1902,
+        "tier": "six"
+      },
+      {
+        "name": "Hayley Matthews",
+        "cricsheet": "d32cf49a",
+        "values": [
+          13
+        ],
+        "verified": {
+          "wiki": "Hayley Matthews",
+          "date": "2026-12-14",
+          "key": "wdwv6o"
+        },
+        "views": 34695,
+        "tier": "four"
+      },
+      {
+        "name": "Anisa Mohammed",
+        "cricsheet": "a49985e6",
+        "values": [
+          13
+        ],
+        "verified": {
+          "wiki": "Anisa Mohammed",
+          "date": "2026-12-14",
+          "key": "1w727ew"
+        },
+        "views": 3715,
+        "tier": "four"
+      },
+      {
+        "name": "Diana Baig",
+        "cricsheet": "a51e6c6e",
+        "values": [
+          17
+        ],
+        "verified": {
+          "wiki": "Diana Baig",
+          "date": "2026-12-14",
+          "key": "nv6kgj"
+        },
+        "views": 7552,
+        "tier": "four"
+      },
+      {
+        "name": "Leigh Kasperek",
+        "cricsheet": "9b73d523",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "Leigh Kasperek",
+          "date": "2026-12-14",
+          "key": "x9t7mn"
+        },
+        "views": 1798,
+        "tier": "ootg"
+      },
+      {
+        "name": "Hannah Rowe",
+        "cricsheet": "8ca1f93a",
+        "values": [
+          14
+        ],
+        "verified": {
+          "wiki": "Hannah Rowe",
+          "date": "2026-12-14",
+          "key": "12kods6"
+        },
+        "views": 1820,
+        "tier": "six"
+      },
+      {
+        "name": "Masabata Klaas",
+        "cricsheet": "ce85fcaf",
+        "values": [
+          13
+        ],
+        "verified": {
+          "wiki": "Masabata Klaas",
+          "date": "2026-12-14",
+          "key": "ud61dv"
+        },
+        "views": 1310,
+        "tier": "six",
+        "aliases": [
+          "Mosie Klaas"
+        ]
+      },
+      {
+        "name": "Rajeshwari Gayakwad",
+        "cricsheet": "237ec05b",
+        "values": [
+          18
+        ],
+        "misspellings": [
+          "Rajeshwari Gaikwad"
+        ],
+        "verified": {
+          "wiki": "Rajeshwari Gayakwad",
+          "date": "2026-12-14",
+          "key": "1ys2fxl"
+        },
+        "views": 13632,
+        "tier": "two"
+      },
+      {
+        "name": "Jess Kerr",
+        "cricsheet": "9af58032",
+        "values": [
+          13
+        ],
+        "verified": {
+          "wiki": "Jess Kerr",
+          "date": "2026-12-14",
+          "key": "1saavs2"
+        },
+        "views": 27676,
+        "tier": "four"
+      },
+      {
+        "name": "Nahida Akter",
+        "cricsheet": "66078174",
+        "values": [
+          11
+        ],
+        "verified": {
+          "wiki": "Nahida Akter",
+          "date": "2026-12-14",
+          "key": "4ynbom"
+        },
+        "views": 4481,
+        "tier": "six"
+      },
+      {
+        "name": "Salma Khatun",
+        "cricsheet": "037f2b86",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "Salma Khatun",
+          "date": "2026-12-14",
+          "key": "xudykw"
+        },
+        "views": 2785,
+        "tier": "six"
+      },
+      {
+        "name": "Alana King",
+        "cricsheet": "83558266",
+        "values": [
+          25
+        ],
+        "verified": {
+          "wiki": "Alana King",
+          "date": "2026-12-14",
+          "key": "xgsuk4"
+        },
+        "views": 50102,
+        "tier": "single"
+      },
+      {
+        "name": "Annabel Sutherland",
+        "cricsheet": "65d9b6b6",
+        "values": [
+          20
+        ],
+        "verified": {
+          "wiki": "Annabel Sutherland",
+          "date": "2026-12-14",
+          "key": "4q7zcm"
+        },
+        "views": 41862,
+        "tier": "two"
+      },
+      {
+        "name": "Sophie Ecclestone",
+        "cricsheet": "cdb82f1c",
+        "values": [
+          37
+        ],
+        "verified": {
+          "wiki": "Sophie Ecclestone",
+          "date": "2026-12-14",
+          "key": "gu7fdz"
+        },
+        "views": 57019,
+        "tier": "single"
+      },
+      {
+        "name": "Sneh Rana",
+        "wiki": "Sneh Rana (cricketer)",
+        "cricsheet": "c4c374d9",
+        "values": [
+          17
+        ],
+        "verified": {
+          "wiki": "Sneh Rana (cricketer)",
+          "date": "2026-12-14",
+          "key": "x1zz9s"
+        },
+        "views": 38541,
+        "tier": "two"
+      },
+      {
+        "name": "Pooja Vastrakar",
+        "cricsheet": "8026ea72",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "Pooja Vastrakar",
+          "date": "2026-12-14",
+          "key": "icf17i"
+        },
+        "views": 21435,
+        "tier": "four"
+      },
+      {
+        "name": "Nida Dar",
+        "cricsheet": "ed840f44",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "Nida Dar",
+          "date": "2026-12-14",
+          "key": "7o86zb"
+        },
+        "views": 15865,
+        "tier": "four"
+      },
+      {
+        "name": "Fatima Sana",
+        "cricsheet": "ea9c54de",
+        "values": [
+          17
+        ],
+        "verified": {
+          "wiki": "Fatima Sana",
+          "date": "2026-12-14",
+          "key": "137vqdo"
+        },
+        "views": 129286,
+        "tier": "single"
+      },
+      {
+        "name": "Frances Mackay",
+        "cricsheet": "7391f160",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "Frances Mackay",
+          "date": "2026-12-14",
+          "key": "1x51juk"
+        },
+        "views": 7808,
+        "tier": "six"
+      },
+      {
+        "name": "Charlie Dean",
+        "cricsheet": "c6625a26",
+        "values": [
+          19
+        ],
+        "verified": {
+          "wiki": "Charlie Dean",
+          "date": "2026-12-14",
+          "key": "1j73g5s"
+        },
+        "views": 50196,
+        "tier": "two",
+        "aliases": [
+          "Charlotte Dean"
+        ]
+      },
+      {
+        "name": "Fahima Khatun",
+        "cricsheet": "558cdd64",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "Fahima Khatun",
+          "date": "2026-12-14",
+          "key": "1rjqe1d"
+        },
+        "views": 3180,
+        "tier": "six"
+      },
+      {
+        "name": "Shree Charani",
+        "cricsheet": "583ce32c",
+        "values": [
+          14
+        ],
+        "aliases": [
+          "N Shree Charani",
+          "Sree Charani"
+        ],
+        "verified": {
+          "wiki": "Shree Charani",
+          "date": "2026-12-14",
+          "key": "tefqes"
+        },
+        "views": 79185,
+        "tier": "two"
+      },
+      {
+        "name": "Nonkululeko Mlaba",
+        "cricsheet": "686362af",
+        "values": [
+          13
+        ],
+        "verified": {
+          "wiki": "Nonkululeko Mlaba",
+          "date": "2026-12-14",
+          "key": "1ddcpxj"
+        },
+        "views": 4949,
+        "tier": "four"
+      },
+      {
+        "name": "Linsey Smith",
+        "cricsheet": "340202b0",
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "Linsey Smith",
+          "date": "2026-12-14",
+          "key": "mb27bp"
+        },
+        "views": 20302,
+        "tier": "four"
+      }
+    ],
+    "decoys": [
+      "Katherine Sciver-Brunt"
+    ]
+  },
+  {
+    "id": "women-odi-world-cup-hundreds-2017-2025",
+    "prompt": "Name a woman who scored a hundred at a Women's ODI World Cup (2017–2025)",
+    "category": "Women's World Cup centurions",
+    "answerType": "player",
+    "tags": [
+      "women",
+      "odi",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Women%27s_Cricket_World_Cup"
+    ],
+    "metrics": [
+      {
+        "label": "World Cup hundreds",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 0,
+      "conditions": 1
+    },
+    "delivery": "Bouncer",
+    "cricsheet": {
+      "gender": "female",
+      "teamType": "international",
+      "to": "2026-12-07",
+      "matchTypes": [
+        "ODI"
+      ],
+      "competitions": [
+        "ICC Women's World Cup"
+      ],
+      "from": "2017-01-01",
+      "stat": "hundreds",
+      "min": 1
+    },
+    "answers": [
+      {
+        "name": "Suzie Bates",
+        "cricsheet": "89bbc67a",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Suzie Bates",
+          "date": "2026-12-14",
+          "key": "r3cu8b"
+        },
+        "views": 39988,
+        "tier": "two"
+      },
+      {
+        "name": "Sophie Devine",
+        "cricsheet": "de69af96",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Sophie Devine",
+          "date": "2026-12-14",
+          "key": "v3ska7"
+        },
+        "views": 92351,
+        "tier": "two"
+      },
+      {
+        "name": "Chamari Athapaththu",
+        "cricsheet": "ac56b5a7",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "Chamari Atapattu",
+          "Chamari Athapaththu Jayangani",
+          "Chamari Jayangani",
+          "Chamari"
+        ],
+        "verified": {
+          "wiki": "Chamari Athapaththu",
+          "date": "2026-12-14",
+          "key": "idoxst"
+        },
+        "views": 64429,
+        "tier": "four",
+        "misspellings": [
+          "Chamari Athapathu"
+        ]
+      },
+      {
+        "name": "Tammy Beaumont",
+        "cricsheet": "b2664905",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Tammy Beaumont",
+          "date": "2026-12-14",
+          "key": "1il39in"
+        },
+        "views": 47256,
+        "tier": "four"
+      },
+      {
+        "name": "Sarah Taylor",
+        "wiki": "Sarah Taylor (cricketer)",
+        "cricsheet": "e6f36f83",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Sarah Taylor (cricketer)",
+          "date": "2026-12-14",
+          "key": "352gbn"
+        },
+        "views": 59737,
+        "tier": "four"
+      },
+      {
+        "name": "Heather Knight",
+        "cricsheet": "4ba0289e",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Heather Knight",
+          "date": "2026-12-14",
+          "key": "manv3"
+        },
+        "views": 41170,
+        "tier": "two"
+      },
+      {
+        "name": "Nat Sciver-Brunt",
+        "cricsheet": "f3a18a0c",
+        "values": [
+          5
+        ],
+        "aliases": [
+          "Nat Sciver",
+          "Natalie Sciver",
+          "Natalie Sciver-Brunt",
+          "Sciver"
+        ],
+        "verified": {
+          "wiki": "Nat Sciver-Brunt",
+          "date": "2026-12-14",
+          "key": "y9w1ed"
+        },
+        "views": 134070,
+        "tier": "single"
+      },
+      {
+        "name": "Danni Wyatt-Hodge",
+        "cricsheet": "a139c379",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "Danielle Wyatt",
+          "Danni Wyatt",
+          "Wyatt"
+        ],
+        "verified": {
+          "wiki": "Danni Wyatt-Hodge",
+          "date": "2026-12-14",
+          "key": "k2wg9k"
+        },
+        "views": 98278,
+        "tier": "four"
+      },
+      {
+        "name": "Punam Raut",
+        "cricsheet": "4958ad5f",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Punam Raut",
+          "date": "2026-12-14",
+          "key": "b4it51"
+        },
+        "views": 8125,
+        "tier": "six"
+      },
+      {
+        "name": "Smriti Mandhana",
+        "cricsheet": "5d2eda89",
+        "values": [
+          3
+        ],
+        "misspellings": [
+          "Smriti Mandana"
+        ],
+        "verified": {
+          "wiki": "Smriti Mandhana",
+          "date": "2026-12-14",
+          "key": "1572t10"
+        },
+        "views": 832260,
+        "tier": "single",
+        "aliases": [
+          "Mandhana",
+          "Smriti"
+        ]
+      },
+      {
+        "name": "Mithali Raj",
+        "cricsheet": "ec2269dc",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Mithali Raj",
+          "date": "2026-12-14",
+          "key": "17oml11"
+        },
+        "views": 258385,
+        "tier": "two"
+      },
+      {
+        "name": "Harmanpreet Kaur",
+        "cricsheet": "53cd8da6",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Harmanpreet Kaur",
+          "date": "2026-12-14",
+          "key": "rrm0yl"
+        },
+        "views": 377736,
+        "tier": "single",
+        "aliases": [
+          "Harmanpreet"
+        ]
+      },
+      {
+        "name": "Laura Wolvaardt",
+        "cricsheet": "e60f81c9",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Laura Wolvaardt",
+          "date": "2026-12-14",
+          "key": "1ychn4r"
+        },
+        "views": 105705,
+        "tier": "single",
+        "aliases": [
+          "Wolvaardt"
+        ],
+        "misspellings": [
+          "Laura Wolvardt",
+          "Laura Woolvardt"
+        ]
+      },
+      {
+        "name": "Beth Mooney",
+        "cricsheet": "52d1dbc8",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Beth Mooney",
+          "date": "2026-12-14",
+          "key": "6xh23b"
+        },
+        "views": 83059,
+        "tier": "four"
+      },
+      {
+        "name": "Nicole Bolton",
+        "cricsheet": "dd883071",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Nicole Bolton",
+          "date": "2026-12-14",
+          "key": "9vncrn"
+        },
+        "views": 3170,
+        "tier": "ootg"
+      },
+      {
+        "name": "Meg Lanning",
+        "cricsheet": "27e003ce",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Meg Lanning",
+          "date": "2026-12-14",
+          "key": "b0cqw7"
+        },
+        "views": 96214,
+        "tier": "two"
+      },
+      {
+        "name": "Alyssa Healy",
+        "cricsheet": "321644de",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Alyssa Healy",
+          "date": "2026-12-14",
+          "key": "7o8raj"
+        },
+        "views": 348253,
+        "tier": "single"
+      },
+      {
+        "name": "Ashleigh Gardner",
+        "cricsheet": "bc969efb",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Ashleigh Gardner",
+          "date": "2026-12-14",
+          "key": "zij55z"
+        },
+        "views": 170046,
+        "tier": "single",
+        "aliases": [
+          "Ash Gardner"
+        ]
+      },
+      {
+        "name": "Hayley Matthews",
+        "cricsheet": "d32cf49a",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Hayley Matthews",
+          "date": "2026-12-14",
+          "key": "1qu8ks3"
+        },
+        "views": 34695,
+        "tier": "four"
+      },
+      {
+        "name": "Deandra Dottin",
+        "cricsheet": "53bee17f",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Deandra Dottin",
+          "date": "2026-12-14",
+          "key": "1tvw1ob"
+        },
+        "views": 17919,
+        "tier": "six",
+        "aliases": [
+          "Dottin"
+        ]
+      },
+      {
+        "name": "Rachael Haynes",
+        "cricsheet": "d7c6b0fb",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "Rachel Haynes"
+        ],
+        "verified": {
+          "wiki": "Rachael Haynes",
+          "date": "2026-12-14",
+          "key": "rqw3of"
+        },
+        "views": 10072,
+        "tier": "six"
+      },
+      {
+        "name": "Tazmin Brits",
+        "cricsheet": "06659caa",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Tazmin Brits",
+          "date": "2026-12-14",
+          "key": "18be8yo"
+        },
+        "views": 16731,
+        "tier": "six"
+      },
+      {
+        "name": "Sidra Ameen",
+        "cricsheet": "72c9ad99",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Sidra Ameen",
+          "date": "2026-12-14",
+          "key": "1h07z1n"
+        },
+        "views": 12273,
+        "tier": "six",
+        "misspellings": [
+          "Sidra Amin"
+        ]
+      },
+      {
+        "name": "Pratika Rawal",
+        "cricsheet": "45a13dcf",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Pratika Rawal",
+          "date": "2026-12-14",
+          "key": "zahovo"
+        },
+        "views": 139527,
+        "tier": "two"
+      },
+      {
+        "name": "Jemimah Rodrigues",
+        "cricsheet": "cb08b611",
+        "values": [
+          1
+        ],
+        "misspellings": [
+          "Jemimah Rodriguez"
+        ],
+        "verified": {
+          "wiki": "Jemimah Rodrigues",
+          "date": "2026-12-14",
+          "key": "1dkomzq"
+        },
+        "views": 245682,
+        "tier": "two",
+        "aliases": [
+          "Jemi Rodrigues",
+          "Jemimah"
+        ]
+      },
+      {
+        "name": "Phoebe Litchfield",
+        "cricsheet": "4e6ef14f",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Phoebe Litchfield",
+          "date": "2026-12-14",
+          "key": "5yzxmy"
+        },
+        "views": 134247,
+        "tier": "four"
+      }
+    ],
+    "decoys": [
+      "Katherine Sciver-Brunt",
+      "Stafanie Taylor"
+    ]
+  },
+  {
+    "id": "women-t20-world-cup-2-player-of-match-2018-2026",
+    "prompt": "Name a woman who was player of the match twice or more at Women's T20 World Cups (2018–2026)",
+    "category": "Women's T20 World Cup match-winners",
+    "answerType": "player",
+    "tags": [
+      "women",
+      "t20",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/ICC_Women%27s_T20_World_Cup"
+    ],
+    "metrics": [
+      {
+        "label": "World Cup player of the match awards",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 0,
+      "conditions": 1
+    },
+    "delivery": "Yorker",
+    "cricsheet": {
+      "gender": "female",
+      "teamType": "international",
+      "to": "2026-12-07",
+      "matchTypes": [
+        "T20"
+      ],
+      "competitions": [
+        "ICC Women's T20 World Cup"
+      ],
+      "from": "2018-01-01",
+      "stat": "playerOfMatch",
+      "min": 2
+    },
+    "answers": [
+      {
+        "name": "Smriti Mandhana",
+        "cricsheet": "5d2eda89",
+        "values": [
+          3
+        ],
+        "misspellings": [
+          "Smriti Mandana"
+        ],
+        "verified": {
+          "wiki": "Smriti Mandhana",
+          "date": "2026-12-14",
+          "key": "2s36uh"
+        },
+        "aliases": [
+          "Mandhana",
+          "Smriti"
+        ],
+        "views": 832260,
+        "tier": "single"
+      },
+      {
+        "name": "Harmanpreet Kaur",
+        "cricsheet": "53cd8da6",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Harmanpreet Kaur",
+          "date": "2026-12-14",
+          "key": "uqrmzy"
+        },
+        "aliases": [
+          "Harmanpreet"
+        ],
+        "views": 377736,
+        "tier": "two"
+      },
+      {
+        "name": "Mithali Raj",
+        "cricsheet": "ec2269dc",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Mithali Raj",
+          "date": "2026-12-14",
+          "key": "6oqhoq"
+        },
+        "views": 258385,
+        "tier": "two"
+      },
+      {
+        "name": "Deepti Sharma",
+        "cricsheet": "201fef33",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Deepti Sharma",
+          "date": "2026-12-14",
+          "key": "dwvh60"
+        },
+        "views": 146894,
+        "tier": "two"
+      },
+      {
+        "name": "Sophie Devine",
+        "cricsheet": "de69af96",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Sophie Devine",
+          "date": "2026-12-14",
+          "key": "cqckes"
+        },
+        "views": 92351,
+        "tier": "four"
+      },
+      {
+        "name": "Hayley Jensen",
+        "wiki": "Hayley Jensen (cricketer)",
+        "cricsheet": "b8cce99f",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Hayley Jensen (cricketer)",
+          "date": "2026-12-14",
+          "key": "19o53po"
+        },
+        "views": 1559,
+        "tier": "ootg"
+      },
+      {
+        "name": "Amelia Kerr",
+        "cricsheet": "7673c908",
+        "values": [
+          3
+        ],
+        "aliases": [
+          "Melie Kerr"
+        ],
+        "verified": {
+          "wiki": "Amelia Kerr",
+          "date": "2026-12-14",
+          "key": "1c5ojil"
+        },
+        "views": 105458,
+        "tier": "two"
+      },
+      {
+        "name": "Alyssa Healy",
+        "cricsheet": "321644de",
+        "values": [
+          7
+        ],
+        "verified": {
+          "wiki": "Alyssa Healy",
+          "date": "2026-12-14",
+          "key": "obvt4i"
+        },
+        "views": 348253,
+        "tier": "single"
+      },
+      {
+        "name": "Beth Mooney",
+        "cricsheet": "52d1dbc8",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Beth Mooney",
+          "date": "2026-12-14",
+          "key": "1pdcdty"
+        },
+        "views": 83059,
+        "tier": "two"
+      },
+      {
+        "name": "Ashleigh Gardner",
+        "cricsheet": "bc969efb",
+        "values": [
+          5
+        ],
+        "verified": {
+          "wiki": "Ashleigh Gardner",
+          "date": "2026-12-14",
+          "key": "1hzrxs"
+        },
+        "aliases": [
+          "Ash Gardner"
+        ],
+        "views": 170046,
+        "tier": "single"
+      },
+      {
+        "name": "Ellyse Perry",
+        "cricsheet": "be150fc8",
+        "values": [
+          3
+        ],
+        "misspellings": [
+          "Elyse Perry"
+        ],
+        "verified": {
+          "wiki": "Ellyse Perry",
+          "date": "2026-12-14",
+          "key": "1scnsvp"
+        },
+        "views": 283579,
+        "tier": "single"
+      },
+      {
+        "name": "Georgia Wareham",
+        "cricsheet": "f0b4e47d",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Georgia Wareham",
+          "date": "2026-12-14",
+          "key": "181qm42"
+        },
+        "views": 19812,
+        "tier": "two"
+      },
+      {
+        "name": "Megan Schutt",
+        "cricsheet": "17608a6f",
+        "values": [
+          2
+        ],
+        "aliases": [
+          "Meg Schutt"
+        ],
+        "verified": {
+          "wiki": "Megan Schutt",
+          "date": "2026-12-14",
+          "key": "a3i4g9"
+        },
+        "views": 15428,
+        "tier": "six"
+      },
+      {
+        "name": "Javeria Khan",
+        "cricsheet": "d921449d",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Javeria Khan",
+          "date": "2026-12-14",
+          "key": "m4obtk"
+        },
+        "views": 3291,
+        "tier": "six"
+      },
+      {
+        "name": "Hayley Matthews",
+        "cricsheet": "d32cf49a",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Hayley Matthews",
+          "date": "2026-12-14",
+          "key": "hw7vyw"
+        },
+        "views": 34695,
+        "tier": "two"
+      },
+      {
+        "name": "Deandra Dottin",
+        "cricsheet": "53bee17f",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Deandra Dottin",
+          "date": "2026-12-14",
+          "key": "1qotgz4"
+        },
+        "aliases": [
+          "Dottin"
+        ],
+        "views": 17919,
+        "tier": "four"
+      },
+      {
+        "name": "Stafanie Taylor",
+        "cricsheet": "92cf79a8",
+        "values": [
+          3
+        ],
+        "misspellings": [
+          "Stephanie Taylor",
+          "Stefanie Taylor"
+        ],
+        "verified": {
+          "wiki": "Stafanie Taylor",
+          "date": "2026-12-14",
+          "key": "dcth94"
+        },
+        "views": 12870,
+        "tier": "four"
+      },
+      {
+        "name": "Danni Wyatt-Hodge",
+        "cricsheet": "a139c379",
+        "values": [
+          4
+        ],
+        "aliases": [
+          "Danielle Wyatt",
+          "Danni Wyatt",
+          "Wyatt"
+        ],
+        "verified": {
+          "wiki": "Danni Wyatt-Hodge",
+          "date": "2026-12-14",
+          "key": "gup4x9"
+        },
+        "views": 98278,
+        "tier": "single"
+      },
+      {
+        "name": "Nat Sciver-Brunt",
+        "cricsheet": "f3a18a0c",
+        "values": [
+          6
+        ],
+        "aliases": [
+          "Nat Sciver",
+          "Natalie Sciver",
+          "Natalie Sciver-Brunt",
+          "Sciver"
+        ],
+        "verified": {
+          "wiki": "Nat Sciver-Brunt",
+          "date": "2026-12-14",
+          "key": "1x9jn9s"
+        },
+        "views": 134070,
+        "tier": "single"
+      },
+      {
+        "name": "Heather Knight",
+        "cricsheet": "4ba0289e",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Heather Knight",
+          "date": "2026-12-14",
+          "key": "1990kfq"
+        },
+        "views": 41170,
+        "tier": "four"
+      },
+      {
+        "name": "Sophie Ecclestone",
+        "cricsheet": "cdb82f1c",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Sophie Ecclestone",
+          "date": "2026-12-14",
+          "key": "1ca8jy7"
+        },
+        "views": 57019,
+        "tier": "four"
+      },
+      {
+        "name": "Chamari Athapaththu",
+        "cricsheet": "ac56b5a7",
+        "values": [
+          2
+        ],
+        "aliases": [
+          "Chamari Atapattu",
+          "Chamari Athapaththu Jayangani",
+          "Chamari Jayangani",
+          "Chamari"
+        ],
+        "verified": {
+          "wiki": "Chamari Athapaththu",
+          "date": "2026-12-14",
+          "key": "1se5ip6"
+        },
+        "misspellings": [
+          "Chamari Athapathu"
+        ],
+        "views": 64429,
+        "tier": "four"
+      },
+      {
+        "name": "Shashikala Siriwardene",
+        "cricsheet": "dbd79036",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Shashikala Siriwardene",
+          "date": "2026-12-14",
+          "key": "1467tbs"
+        },
+        "views": 2055,
+        "tier": "six"
+      },
+      {
+        "name": "Nilakshi de Silva",
+        "cricsheet": "f0b4294e",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Nilakshi de Silva",
+          "date": "2026-12-14",
+          "key": "1xflz6k"
+        },
+        "views": 6044,
+        "tier": "six"
+      },
+      {
+        "name": "Laura Wolvaardt",
+        "cricsheet": "e60f81c9",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Laura Wolvaardt",
+          "date": "2026-12-14",
+          "key": "qhsp54"
+        },
+        "aliases": [
+          "Wolvaardt"
+        ],
+        "misspellings": [
+          "Laura Wolvardt",
+          "Laura Woolvardt"
+        ],
+        "views": 105705,
+        "tier": "two"
+      },
+      {
+        "name": "Marizanne Kapp",
+        "cricsheet": "63e3b6b3",
+        "values": [
+          4
+        ],
+        "verified": {
+          "wiki": "Marizanne Kapp",
+          "date": "2026-12-14",
+          "key": "13jfr16"
+        },
+        "views": 75968,
+        "tier": "single"
+      },
+      {
+        "name": "Shafali Verma",
+        "cricsheet": "d8f59089",
+        "values": [
+          3
+        ],
+        "misspellings": [
+          "Shefali Verma"
+        ],
+        "verified": {
+          "wiki": "Shafali Verma",
+          "date": "2026-12-14",
+          "key": "6bqfw5"
+        },
+        "views": 140027,
+        "tier": "single"
+      },
+      {
+        "name": "Tazmin Brits",
+        "cricsheet": "06659caa",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Tazmin Brits",
+          "date": "2026-12-14",
+          "key": "qukjs3"
+        },
+        "views": 16731,
+        "tier": "four"
+      },
+      {
+        "name": "Eden Carson",
+        "cricsheet": "7693851c",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Eden Carson",
+          "date": "2026-12-14",
+          "key": "1qz26p5"
+        },
+        "views": 2619,
+        "tier": "six"
+      }
+    ],
+    "decoys": [
+      "Jess Kerr",
+      "Katherine Sciver-Brunt",
+      "Sarah Taylor"
+    ]
+  },
+  {
+    "id": "women-new-zealand-australia-150-runs-2019-2026",
+    "prompt": "Name a woman with 150 or more runs in New Zealand v Australia ODIs and T20Is, 2019 to November 2026",
+    "category": "New Zealand v Australia women's runs",
+    "answerType": "player",
+    "tags": [
+      "women",
+      "odi",
+      "t20",
+      "international",
+      "new-zealand",
+      "australia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Women%27s_One_Day_International",
+      "https://en.wikipedia.org/wiki/Women%27s_Twenty20_International"
+    ],
+    "metrics": [
+      {
+        "label": "Runs in New Zealand v Australia ODIs and T20Is",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Slower ball",
+    "cricsheet": {
+      "gender": "female",
+      "teamType": "international",
+      "to": "2026-11-30",
+      "matchTypes": [
+        "ODI",
+        "T20"
+      ],
+      "teams": [
+        "New Zealand",
+        "Australia"
+      ],
+      "opponents": [
+        "New Zealand",
+        "Australia"
+      ],
+      "from": "2019-01-01",
+      "stat": "runs",
+      "min": 150
+    },
+    "answers": [
+      {
+        "name": "Alyssa Healy",
+        "cricsheet": "321644de",
+        "values": [
+          739
+        ],
+        "verified": {
+          "wiki": "Alyssa Healy",
+          "date": "2026-12-14",
+          "key": "72ial1"
+        },
+        "views": 348253,
+        "tier": "single"
+      },
+      {
+        "name": "Rachael Haynes",
+        "cricsheet": "d7c6b0fb",
+        "values": [
+          618
+        ],
+        "misspellings": [
+          "Rachel Haynes"
+        ],
+        "verified": {
+          "wiki": "Rachael Haynes",
+          "date": "2026-12-14",
+          "key": "139rxme"
+        },
+        "views": 10072,
+        "tier": "two"
+      },
+      {
+        "name": "Meg Lanning",
+        "cricsheet": "27e003ce",
+        "values": [
+          489
+        ],
+        "verified": {
+          "wiki": "Meg Lanning",
+          "date": "2026-12-14",
+          "key": "9oe5v9"
+        },
+        "views": 96214,
+        "tier": "two"
+      },
+      {
+        "name": "Ellyse Perry",
+        "cricsheet": "be150fc8",
+        "values": [
+          717
+        ],
+        "verified": {
+          "wiki": "Ellyse Perry",
+          "date": "2026-12-14",
+          "key": "1k2wna6"
+        },
+        "views": 283579,
+        "tier": "single"
+      },
+      {
+        "name": "Beth Mooney",
+        "cricsheet": "52d1dbc8",
+        "values": [
+          775
+        ],
+        "verified": {
+          "wiki": "Beth Mooney",
+          "date": "2026-12-14",
+          "key": "slkkg9"
+        },
+        "views": 83059,
+        "tier": "single"
+      },
+      {
+        "name": "Ashleigh Gardner",
+        "cricsheet": "bc969efb",
+        "values": [
+          769
+        ],
+        "aliases": [
+          "Ash Gardner"
+        ],
+        "verified": {
+          "wiki": "Ashleigh Gardner",
+          "date": "2026-12-14",
+          "key": "nsj0j5"
+        },
+        "views": 170046,
+        "tier": "single"
+      },
+      {
+        "name": "Sophie Devine",
+        "cricsheet": "de69af96",
+        "values": [
+          576
+        ],
+        "verified": {
+          "wiki": "Sophie Devine",
+          "date": "2026-12-14",
+          "key": "1cs1m21"
+        },
+        "views": 92351,
+        "tier": "two"
+      },
+      {
+        "name": "Suzie Bates",
+        "cricsheet": "89bbc67a",
+        "values": [
+          352
+        ],
+        "verified": {
+          "wiki": "Suzie Bates",
+          "date": "2026-12-14",
+          "key": "5rp8mt"
+        },
+        "views": 39988,
+        "tier": "two"
+      },
+      {
+        "name": "Amy Satterthwaite",
+        "cricsheet": "72b7ed1e",
+        "values": [
+          506
+        ],
+        "verified": {
+          "wiki": "Amy Satterthwaite",
+          "date": "2026-12-14",
+          "key": "rgm2vt"
+        },
+        "views": 10105,
+        "tier": "four"
+      },
+      {
+        "name": "Katey Martin",
+        "cricsheet": "cf75a839",
+        "values": [
+          223
+        ],
+        "verified": {
+          "wiki": "Katey Martin",
+          "date": "2026-12-14",
+          "key": "t2x1d5"
+        },
+        "views": 33579,
+        "tier": "six"
+      },
+      {
+        "name": "Katie Perkins",
+        "cricsheet": "78ad3258",
+        "values": [
+          159
+        ],
+        "verified": {
+          "wiki": "Katie Perkins",
+          "date": "2026-12-14",
+          "key": "cmslz4"
+        },
+        "views": 849,
+        "tier": "six"
+      },
+      {
+        "name": "Amelia Kerr",
+        "cricsheet": "7673c908",
+        "values": [
+          652
+        ],
+        "aliases": [
+          "Melie Kerr"
+        ],
+        "verified": {
+          "wiki": "Amelia Kerr",
+          "date": "2026-12-14",
+          "key": "xri4w"
+        },
+        "views": 105458,
+        "tier": "single"
+      },
+      {
+        "name": "Hayley Jensen",
+        "wiki": "Hayley Jensen (cricketer)",
+        "cricsheet": "b8cce99f",
+        "values": [
+          156
+        ],
+        "verified": {
+          "wiki": "Hayley Jensen (cricketer)",
+          "date": "2026-12-14",
+          "key": "38r1f"
+        },
+        "views": 1559,
+        "tier": "ootg"
+      },
+      {
+        "name": "Annabel Sutherland",
+        "cricsheet": "65d9b6b6",
+        "values": [
+          269
+        ],
+        "verified": {
+          "wiki": "Annabel Sutherland",
+          "date": "2026-12-14",
+          "key": "1h42lmf"
+        },
+        "views": 41862,
+        "tier": "four"
+      },
+      {
+        "name": "Maddy Green",
+        "cricsheet": "865eae1f",
+        "values": [
+          536
+        ],
+        "verified": {
+          "wiki": "Maddy Green",
+          "date": "2026-12-14",
+          "key": "pd6n2r"
+        },
+        "views": 7794,
+        "tier": "four"
+      },
+      {
+        "name": "Tahlia McGrath",
+        "cricsheet": "ca5acfa4",
+        "values": [
+          246
+        ],
+        "verified": {
+          "wiki": "Tahlia McGrath",
+          "date": "2026-12-14",
+          "key": "o554tn"
+        },
+        "views": 27199,
+        "tier": "four"
+      },
+      {
+        "name": "Brooke Halliday",
+        "cricsheet": "efb6cb2a",
+        "values": [
+          179
+        ],
+        "verified": {
+          "wiki": "Brooke Halliday",
+          "date": "2026-12-14",
+          "key": "1uh30bx"
+        },
+        "views": 5366,
+        "tier": "six"
+      },
+      {
+        "name": "Georgia Plimmer",
+        "cricsheet": "575494db",
+        "values": [
+          232
+        ],
+        "verified": {
+          "wiki": "Georgia Plimmer",
+          "date": "2026-12-14",
+          "key": "13n21yc"
+        },
+        "views": 5341,
+        "tier": "six"
+      },
+      {
+        "name": "Phoebe Litchfield",
+        "cricsheet": "4e6ef14f",
+        "values": [
+          282
+        ],
+        "verified": {
+          "wiki": "Phoebe Litchfield",
+          "date": "2026-12-14",
+          "key": "192qqd0"
+        },
+        "views": 134247,
+        "tier": "two"
+      },
+      {
+        "name": "Georgia Voll",
+        "cricsheet": "5c30d455",
+        "values": [
+          161
+        ],
+        "verified": {
+          "wiki": "Georgia Voll",
+          "date": "2026-12-14",
+          "key": "kj3etu"
+        },
+        "views": 124893,
+        "tier": "four"
+      }
+    ],
+    "decoys": []
+  },
+  {
+    "id": "women-odi-10-sixes-full-member-2019-2026",
+    "prompt": "Name a woman who hit 10 or more ODI sixes for a Full Member nation from 2019 to November 2026",
+    "category": "Women's ODI six-hitters",
+    "answerType": "player",
+    "tags": [
+      "women",
+      "odi",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Women%27s_One_Day_International"
+    ],
+    "metrics": [
+      {
+        "label": "ODI sixes",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 0,
+      "conditions": 1
+    },
+    "delivery": "Reverse swing",
+    "cricsheet": {
+      "gender": "female",
+      "teamType": "international",
+      "to": "2026-11-30",
+      "matchTypes": [
+        "ODI"
+      ],
+      "teams": [
+        "Australia",
+        "England",
+        "India",
+        "New Zealand",
+        "South Africa",
+        "West Indies",
+        "Pakistan",
+        "Sri Lanka",
+        "Bangladesh",
+        "Ireland",
+        "Zimbabwe"
+      ],
+      "from": "2019-01-01",
+      "stat": "sixes",
+      "min": 10
+    },
+    "answers": [
+      {
+        "name": "Alyssa Healy",
+        "cricsheet": "321644de",
+        "values": [
+          27
+        ],
+        "verified": {
+          "wiki": "Alyssa Healy",
+          "date": "2026-12-14",
+          "key": "klql43"
+        },
+        "views": 348253,
+        "tier": "single"
+      },
+      {
+        "name": "Meg Lanning",
+        "cricsheet": "27e003ce",
+        "values": [
+          14
+        ],
+        "verified": {
+          "wiki": "Meg Lanning",
+          "date": "2026-12-14",
+          "key": "1qfiftr"
+        },
+        "views": 96214,
+        "tier": "four"
+      },
+      {
+        "name": "Ellyse Perry",
+        "cricsheet": "be150fc8",
+        "values": [
+          32
+        ],
+        "misspellings": [
+          "Elyse Perry"
+        ],
+        "verified": {
+          "wiki": "Ellyse Perry",
+          "date": "2026-12-14",
+          "key": "1x7pdck"
+        },
+        "views": 283579,
+        "tier": "single"
+      },
+      {
+        "name": "Beth Mooney",
+        "cricsheet": "52d1dbc8",
+        "values": [
+          14
+        ],
+        "verified": {
+          "wiki": "Beth Mooney",
+          "date": "2026-12-14",
+          "key": "40hd27"
+        },
+        "views": 83059,
+        "tier": "four"
+      },
+      {
+        "name": "Ashleigh Gardner",
+        "cricsheet": "bc969efb",
+        "values": [
+          33
+        ],
+        "verified": {
+          "wiki": "Ashleigh Gardner",
+          "date": "2026-12-14",
+          "key": "188vlv1"
+        },
+        "aliases": [
+          "Ash Gardner"
+        ],
+        "views": 170046,
+        "tier": "single"
+      },
+      {
+        "name": "Georgia Wareham",
+        "cricsheet": "f0b4e47d",
+        "values": [
+          11
+        ],
+        "verified": {
+          "wiki": "Georgia Wareham",
+          "date": "2026-12-14",
+          "key": "ok37hj"
+        },
+        "views": 19812,
+        "tier": "six"
+      },
+      {
+        "name": "Sophie Devine",
+        "cricsheet": "de69af96",
+        "values": [
+          27
+        ],
+        "verified": {
+          "wiki": "Sophie Devine",
+          "date": "2026-12-14",
+          "key": "49n4qt"
+        },
+        "views": 92351,
+        "tier": "single"
+      },
+      {
+        "name": "Smriti Mandhana",
+        "cricsheet": "5d2eda89",
+        "values": [
+          58
+        ],
+        "misspellings": [
+          "Smriti Mandana"
+        ],
+        "verified": {
+          "wiki": "Smriti Mandhana",
+          "date": "2026-12-14",
+          "key": "19wgn5w"
+        },
+        "aliases": [
+          "Mandhana",
+          "Smriti"
+        ],
+        "views": 832260,
+        "tier": "single"
+      },
+      {
+        "name": "Harmanpreet Kaur",
+        "cricsheet": "53cd8da6",
+        "values": [
+          26
+        ],
+        "verified": {
+          "wiki": "Harmanpreet Kaur",
+          "date": "2026-12-14",
+          "key": "1k1zv1v"
+        },
+        "aliases": [
+          "Harmanpreet"
+        ],
+        "views": 377736,
+        "tier": "single"
+      },
+      {
+        "name": "Chinelle Henry",
+        "cricsheet": "75820733",
+        "values": [
+          20
+        ],
+        "verified": {
+          "wiki": "Chinelle Henry",
+          "date": "2026-12-14",
+          "key": "1tmq9c3"
+        },
+        "views": 14737,
+        "tier": "four"
+      },
+      {
+        "name": "Amy Jones",
+        "wiki": "Amy Jones (cricketer)",
+        "cricsheet": "b05e45e4",
+        "values": [
+          18
+        ],
+        "verified": {
+          "wiki": "Amy Jones (cricketer)",
+          "date": "2026-12-14",
+          "key": "9kmfpw"
+        },
+        "views": 45755,
+        "tier": "two"
+      },
+      {
+        "name": "Tammy Beaumont",
+        "cricsheet": "b2664905",
+        "values": [
+          14
+        ],
+        "verified": {
+          "wiki": "Tammy Beaumont",
+          "date": "2026-12-14",
+          "key": "jmungp"
+        },
+        "views": 47256,
+        "tier": "four"
+      },
+      {
+        "name": "Heather Knight",
+        "cricsheet": "4ba0289e",
+        "values": [
+          11
+        ],
+        "verified": {
+          "wiki": "Heather Knight",
+          "date": "2026-12-14",
+          "key": "77de5b"
+        },
+        "views": 41170,
+        "tier": "six"
+      },
+      {
+        "name": "Nat Sciver-Brunt",
+        "cricsheet": "f3a18a0c",
+        "values": [
+          15
+        ],
+        "aliases": [
+          "Nat Sciver",
+          "Natalie Sciver",
+          "Natalie Sciver-Brunt",
+          "Sciver"
+        ],
+        "verified": {
+          "wiki": "Nat Sciver-Brunt",
+          "date": "2026-12-14",
+          "key": "128hvct"
+        },
+        "views": 134070,
+        "tier": "two"
+      },
+      {
+        "name": "Danni Wyatt-Hodge",
+        "cricsheet": "a139c379",
+        "values": [
+          20
+        ],
+        "aliases": [
+          "Danielle Wyatt",
+          "Danni Wyatt",
+          "Wyatt"
+        ],
+        "verified": {
+          "wiki": "Danni Wyatt-Hodge",
+          "date": "2026-12-14",
+          "key": "1wrd6js"
+        },
+        "views": 98278,
+        "tier": "single"
+      },
+      {
+        "name": "Hayley Matthews",
+        "cricsheet": "d32cf49a",
+        "values": [
+          19
+        ],
+        "verified": {
+          "wiki": "Hayley Matthews",
+          "date": "2026-12-14",
+          "key": "uymld1"
+        },
+        "views": 34695,
+        "tier": "two"
+      },
+      {
+        "name": "Stafanie Taylor",
+        "cricsheet": "92cf79a8",
+        "values": [
+          14
+        ],
+        "misspellings": [
+          "Stephanie Taylor",
+          "Stefanie Taylor"
+        ],
+        "verified": {
+          "wiki": "Stafanie Taylor",
+          "date": "2026-12-14",
+          "key": "11f6vip"
+        },
+        "views": 12870,
+        "tier": "six"
+      },
+      {
+        "name": "Laura Wolvaardt",
+        "cricsheet": "e60f81c9",
+        "values": [
+          17
+        ],
+        "verified": {
+          "wiki": "Laura Wolvaardt",
+          "date": "2026-12-14",
+          "key": "zh1bft"
+        },
+        "aliases": [
+          "Wolvaardt"
+        ],
+        "misspellings": [
+          "Laura Wolvardt",
+          "Laura Woolvardt"
+        ],
+        "views": 105705,
+        "tier": "two"
+      },
+      {
+        "name": "Marizanne Kapp",
+        "cricsheet": "63e3b6b3",
+        "values": [
+          26
+        ],
+        "verified": {
+          "wiki": "Marizanne Kapp",
+          "date": "2026-12-14",
+          "key": "18brepr"
+        },
+        "views": 75968,
+        "tier": "two"
+      },
+      {
+        "name": "Chamari Athapaththu",
+        "cricsheet": "ac56b5a7",
+        "values": [
+          44
+        ],
+        "aliases": [
+          "Chamari Atapattu",
+          "Chamari Athapaththu Jayangani",
+          "Chamari Jayangani",
+          "Chamari"
+        ],
+        "verified": {
+          "wiki": "Chamari Athapaththu",
+          "date": "2026-12-14",
+          "key": "iwk27"
+        },
+        "misspellings": [
+          "Chamari Athapathu"
+        ],
+        "views": 64429,
+        "tier": "single"
+      },
+      {
+        "name": "Nilakshi de Silva",
+        "cricsheet": "f0b4294e",
+        "values": [
+          13
+        ],
+        "verified": {
+          "wiki": "Nilakshi de Silva",
+          "date": "2026-12-14",
+          "key": "8plpgd"
+        },
+        "views": 6044,
+        "tier": "six"
+      },
+      {
+        "name": "Suné Luus",
+        "cricsheet": "6d76bc23",
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "Suné Luus",
+          "date": "2026-12-14",
+          "key": "1s80ze9"
+        },
+        "views": 16694,
+        "tier": "six"
+      },
+      {
+        "name": "Nadine de Klerk",
+        "cricsheet": "ea544967",
+        "values": [
+          18
+        ],
+        "verified": {
+          "wiki": "Nadine de Klerk",
+          "date": "2026-12-14",
+          "key": "s568w"
+        },
+        "views": 43413,
+        "tier": "two"
+      },
+      {
+        "name": "Deandra Dottin",
+        "cricsheet": "53bee17f",
+        "values": [
+          18
+        ],
+        "verified": {
+          "wiki": "Deandra Dottin",
+          "date": "2026-12-14",
+          "key": "1h1xjqt"
+        },
+        "aliases": [
+          "Dottin"
+        ],
+        "views": 17919,
+        "tier": "four"
+      },
+      {
+        "name": "Aliya Riaz",
+        "cricsheet": "2904b4b6",
+        "values": [
+          18
+        ],
+        "verified": {
+          "wiki": "Aliya Riaz",
+          "date": "2026-12-14",
+          "key": "16xa5lx"
+        },
+        "views": 103329,
+        "tier": "two"
+      },
+      {
+        "name": "Chloe Tryon",
+        "cricsheet": "4d4605e6",
+        "values": [
+          36
+        ],
+        "verified": {
+          "wiki": "Chloe Tryon",
+          "date": "2026-12-14",
+          "key": "17v46oz"
+        },
+        "views": 17037,
+        "tier": "two"
+      },
+      {
+        "name": "Fatima Sana",
+        "cricsheet": "ea9c54de",
+        "values": [
+          13
+        ],
+        "verified": {
+          "wiki": "Fatima Sana",
+          "date": "2026-12-14",
+          "key": "gb5f9t"
+        },
+        "views": 129286,
+        "tier": "four"
+      },
+      {
+        "name": "Annabel Sutherland",
+        "cricsheet": "65d9b6b6",
+        "values": [
+          15
+        ],
+        "verified": {
+          "wiki": "Annabel Sutherland",
+          "date": "2026-12-14",
+          "key": "197659n"
+        },
+        "views": 41862,
+        "tier": "four"
+      },
+      {
+        "name": "Brooke Halliday",
+        "cricsheet": "efb6cb2a",
+        "values": [
+          13
+        ],
+        "verified": {
+          "wiki": "Brooke Halliday",
+          "date": "2026-12-14",
+          "key": "jmc03r"
+        },
+        "views": 5366,
+        "tier": "six"
+      },
+      {
+        "name": "Tazmin Brits",
+        "cricsheet": "06659caa",
+        "values": [
+          25
+        ],
+        "verified": {
+          "wiki": "Tazmin Brits",
+          "date": "2026-12-14",
+          "key": "jjihoe"
+        },
+        "views": 16731,
+        "tier": "four"
+      },
+      {
+        "name": "Alana King",
+        "cricsheet": "83558266",
+        "values": [
+          17
+        ],
+        "verified": {
+          "wiki": "Alana King",
+          "date": "2026-12-14",
+          "key": "1sj3ol3"
+        },
+        "views": 50102,
+        "tier": "four"
+      },
+      {
+        "name": "Shafali Verma",
+        "cricsheet": "d8f59089",
+        "values": [
+          16
+        ],
+        "misspellings": [
+          "Shefali Verma"
+        ],
+        "verified": {
+          "wiki": "Shafali Verma",
+          "date": "2026-12-14",
+          "key": "1pb9xzw"
+        },
+        "views": 140027,
+        "tier": "two"
+      },
+      {
+        "name": "Richa Ghosh",
+        "cricsheet": "721e0199",
+        "values": [
+          38
+        ],
+        "verified": {
+          "wiki": "Richa Ghosh",
+          "date": "2026-12-14",
+          "key": "1y3iuoq"
+        },
+        "views": 93372,
+        "tier": "single"
+      },
+      {
+        "name": "Qiana Joseph",
+        "cricsheet": "d6164dc0",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "Qiana Joseph",
+          "date": "2026-12-14",
+          "key": "1th0qrd"
+        },
+        "views": 2878,
+        "tier": "ootg"
+      },
+      {
+        "name": "Orla Prendergast",
+        "cricsheet": "d8f20ba5",
+        "values": [
+          12
+        ],
+        "verified": {
+          "wiki": "Orla Prendergast",
+          "date": "2026-12-14",
+          "key": "whn4ip"
+        },
+        "views": 23420,
+        "tier": "six"
+      },
+      {
+        "name": "Phoebe Litchfield",
+        "cricsheet": "4e6ef14f",
+        "values": [
+          18
+        ],
+        "verified": {
+          "wiki": "Phoebe Litchfield",
+          "date": "2026-12-14",
+          "key": "1cb4ks8"
+        },
+        "views": 134247,
+        "tier": "single"
+      },
+      {
+        "name": "Annerie Dercksen",
+        "cricsheet": "d2b1f515",
+        "values": [
+          20
+        ],
+        "misspellings": [
+          "Annerie Derksen"
+        ],
+        "verified": {
+          "wiki": "Annerie Dercksen",
+          "date": "2026-12-14",
+          "key": "1l526mj"
+        },
+        "views": 13292,
+        "tier": "four"
+      },
+      {
+        "name": "Pratika Rawal",
+        "cricsheet": "45a13dcf",
+        "values": [
+          15
+        ],
+        "verified": {
+          "wiki": "Pratika Rawal",
+          "date": "2026-12-14",
+          "key": "1tho0l6"
+        },
+        "views": 139527,
+        "tier": "two"
+      }
+    ],
+    "decoys": [
+      "Katherine Sciver-Brunt",
+      "Sarah Taylor"
+    ]
+  },
+  {
+    "id": "women-odi-average-40-full-member-2019-2026",
+    "prompt": "Name a woman who averaged 40+ over 15+ ODI innings for a Full Member nation, 2019 to November 2026",
+    "category": "Women's ODI batting averages",
+    "answerType": "player",
+    "tags": [
+      "women",
+      "odi",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Women%27s_One_Day_International"
+    ],
+    "metrics": [
+      {
+        "label": "ODI batting average",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 0,
+      "conditions": 2
+    },
+    "delivery": "Knuckle ball",
+    "cricsheet": {
+      "gender": "female",
+      "teamType": "international",
+      "to": "2026-11-30",
+      "matchTypes": [
+        "ODI"
+      ],
+      "teams": [
+        "Australia",
+        "England",
+        "India",
+        "New Zealand",
+        "South Africa",
+        "West Indies",
+        "Pakistan",
+        "Sri Lanka",
+        "Bangladesh",
+        "Ireland",
+        "Zimbabwe"
+      ],
+      "from": "2019-01-01",
+      "stat": "average",
+      "min": 40,
+      "minInnings": 15
+    },
+    "answers": [
+      {
+        "name": "Alyssa Healy",
+        "cricsheet": "321644de",
+        "values": [
+          45.08
+        ],
+        "verified": {
+          "wiki": "Alyssa Healy",
+          "date": "2026-12-14",
+          "key": "u7v1uj"
+        },
+        "views": 348253,
+        "tier": "two"
+      },
+      {
+        "name": "Rachael Haynes",
+        "cricsheet": "d7c6b0fb",
+        "values": [
+          48.55
+        ],
+        "aliases": [
+          "Rachel Haynes"
+        ],
+        "verified": {
+          "wiki": "Rachael Haynes",
+          "date": "2026-12-14",
+          "key": "1r3jzf1"
+        },
+        "views": 10072,
+        "tier": "four"
+      },
+      {
+        "name": "Meg Lanning",
+        "cricsheet": "27e003ce",
+        "values": [
+          55.44
+        ],
+        "verified": {
+          "wiki": "Meg Lanning",
+          "date": "2026-12-14",
+          "key": "1gwa7yf"
+        },
+        "views": 96214,
+        "tier": "single"
+      },
+      {
+        "name": "Ellyse Perry",
+        "cricsheet": "be150fc8",
+        "values": [
+          46.47
+        ],
+        "misspellings": [
+          "Elyse Perry"
+        ],
+        "verified": {
+          "wiki": "Ellyse Perry",
+          "date": "2026-12-14",
+          "key": "g3m1do"
+        },
+        "views": 283579,
+        "tier": "two"
+      },
+      {
+        "name": "Beth Mooney",
+        "cricsheet": "52d1dbc8",
+        "values": [
+          51.67
+        ],
+        "verified": {
+          "wiki": "Beth Mooney",
+          "date": "2026-12-14",
+          "key": "qy6v7r"
+        },
+        "views": 83059,
+        "tier": "two"
+      },
+      {
+        "name": "Amy Satterthwaite",
+        "cricsheet": "72b7ed1e",
+        "values": [
+          41.57
+        ],
+        "verified": {
+          "wiki": "Amy Satterthwaite",
+          "date": "2026-12-14",
+          "key": "8aprsr"
+        },
+        "views": 10105,
+        "tier": "six"
+      },
+      {
+        "name": "Amelia Kerr",
+        "cricsheet": "7673c908",
+        "values": [
+          41.53
+        ],
+        "aliases": [
+          "Melie Kerr"
+        ],
+        "verified": {
+          "wiki": "Amelia Kerr",
+          "date": "2026-12-14",
+          "key": "1qagk3s"
+        },
+        "views": 105458,
+        "tier": "four"
+      },
+      {
+        "name": "Smriti Mandhana",
+        "cricsheet": "5d2eda89",
+        "values": [
+          51.91
+        ],
+        "misspellings": [
+          "Smriti Mandana"
+        ],
+        "verified": {
+          "wiki": "Smriti Mandhana",
+          "date": "2026-12-14",
+          "key": "13m37g"
+        },
+        "aliases": [
+          "Mandhana",
+          "Smriti"
+        ],
+        "views": 832260,
+        "tier": "single"
+      },
+      {
+        "name": "Harmanpreet Kaur",
+        "cricsheet": "53cd8da6",
+        "values": [
+          41.47
+        ],
+        "verified": {
+          "wiki": "Harmanpreet Kaur",
+          "date": "2026-12-14",
+          "key": "wvuu53"
+        },
+        "aliases": [
+          "Harmanpreet"
+        ],
+        "views": 377736,
+        "tier": "four"
+      },
+      {
+        "name": "Mithali Raj",
+        "cricsheet": "ec2269dc",
+        "values": [
+          48.27
+        ],
+        "verified": {
+          "wiki": "Mithali Raj",
+          "date": "2026-12-14",
+          "key": "1bo61pb"
+        },
+        "views": 258385,
+        "tier": "single"
+      },
+      {
+        "name": "Nat Sciver-Brunt",
+        "cricsheet": "f3a18a0c",
+        "values": [
+          51.72
+        ],
+        "aliases": [
+          "Nat Sciver",
+          "Natalie Sciver",
+          "Natalie Sciver-Brunt",
+          "Sciver"
+        ],
+        "verified": {
+          "wiki": "Nat Sciver-Brunt",
+          "date": "2026-12-14",
+          "key": "tr6u85"
+        },
+        "views": 134070,
+        "tier": "single"
+      },
+      {
+        "name": "Hayley Matthews",
+        "cricsheet": "d32cf49a",
+        "values": [
+          45.36
+        ],
+        "verified": {
+          "wiki": "Hayley Matthews",
+          "date": "2026-12-14",
+          "key": "1quqpwh"
+        },
+        "views": 34695,
+        "tier": "four"
+      },
+      {
+        "name": "Stafanie Taylor",
+        "cricsheet": "92cf79a8",
+        "values": [
+          41.67
+        ],
+        "misspellings": [
+          "Stephanie Taylor",
+          "Stefanie Taylor"
+        ],
+        "verified": {
+          "wiki": "Stafanie Taylor",
+          "date": "2026-12-14",
+          "key": "16zedtl"
+        },
+        "views": 12870,
+        "tier": "six"
+      },
+      {
+        "name": "Laura Wolvaardt",
+        "cricsheet": "e60f81c9",
+        "values": [
+          53.45
+        ],
+        "verified": {
+          "wiki": "Laura Wolvaardt",
+          "date": "2026-12-14",
+          "key": "kps55x"
+        },
+        "aliases": [
+          "Wolvaardt"
+        ],
+        "misspellings": [
+          "Laura Wolvardt",
+          "Laura Woolvardt"
+        ],
+        "views": 105705,
+        "tier": "two"
+      },
+      {
+        "name": "Marizanne Kapp",
+        "cricsheet": "63e3b6b3",
+        "values": [
+          50.95
+        ],
+        "verified": {
+          "wiki": "Marizanne Kapp",
+          "date": "2026-12-14",
+          "key": "1eury57"
+        },
+        "views": 75968,
+        "tier": "two"
+      },
+      {
+        "name": "Sidra Ameen",
+        "cricsheet": "72c9ad99",
+        "values": [
+          44.38
+        ],
+        "verified": {
+          "wiki": "Sidra Ameen",
+          "date": "2026-12-14",
+          "key": "i11ied"
+        },
+        "misspellings": [
+          "Sidra Amin"
+        ],
+        "views": 12273,
+        "tier": "six"
+      },
+      {
+        "name": "Lizelle Lee",
+        "cricsheet": "7b01ce83",
+        "values": [
+          44.52
+        ],
+        "verified": {
+          "wiki": "Lizelle Lee",
+          "date": "2026-12-14",
+          "key": "1kgkih4"
+        },
+        "views": 127050,
+        "tier": "four"
+      },
+      {
+        "name": "Annabel Sutherland",
+        "cricsheet": "65d9b6b6",
+        "values": [
+          44.65
+        ],
+        "verified": {
+          "wiki": "Annabel Sutherland",
+          "date": "2026-12-14",
+          "key": "15fayyf"
+        },
+        "views": 41862,
+        "tier": "four"
+      },
+      {
+        "name": "Josephine Nkomo",
+        "cricsheet": "36dfa62e",
+        "values": [
+          40.81
+        ],
+        "verified": {
+          "wiki": "Josephine Nkomo",
+          "date": "2026-12-14",
+          "key": "18kwn16"
+        },
+        "views": 1415,
+        "tier": "ootg"
+      },
+      {
+        "name": "Phoebe Litchfield",
+        "cricsheet": "4e6ef14f",
+        "values": [
+          46.08
+        ],
+        "verified": {
+          "wiki": "Phoebe Litchfield",
+          "date": "2026-12-14",
+          "key": "1wepvys"
+        },
+        "views": 134247,
+        "tier": "two"
+      },
+      {
+        "name": "Maia Bouchier",
+        "cricsheet": "c2554b59",
+        "values": [
+          42.88
+        ],
+        "verified": {
+          "wiki": "Maia Bouchier",
+          "date": "2026-12-14",
+          "key": "mn5rig"
+        },
+        "views": 37664,
+        "tier": "six"
+      },
+      {
+        "name": "Georgia Voll",
+        "cricsheet": "5c30d455",
+        "values": [
+          54.62
+        ],
+        "verified": {
+          "wiki": "Georgia Voll",
+          "date": "2026-12-14",
+          "key": "1q3e43u"
+        },
+        "views": 124893,
+        "tier": "single"
+      },
+      {
+        "name": "Pratika Rawal",
+        "cricsheet": "45a13dcf",
+        "values": [
+          54.19
+        ],
+        "verified": {
+          "wiki": "Pratika Rawal",
+          "date": "2026-12-14",
+          "key": "oo75zy"
+        },
+        "views": 139527,
+        "tier": "single"
+      }
+    ],
+    "decoys": [
+      "Jess Kerr",
+      "Katherine Sciver-Brunt",
+      "Sarah Taylor"
+    ]
+  },
+  {
+    "id": "women-ashes-white-ball-100-runs-2019-2026",
+    "prompt": "Name a woman with 100 or more runs in England v Australia ODIs and T20Is, 2019 to November 2026",
+    "category": "Women's Ashes white-ball runs",
+    "answerType": "player",
+    "tags": [
+      "women",
+      "odi",
+      "t20",
+      "international",
+      "england",
+      "australia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Women%27s_Ashes"
+    ],
+    "metrics": [
+      {
+        "label": "Runs in England v Australia ODIs and T20Is",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Googly",
+    "cricsheet": {
+      "gender": "female",
+      "teamType": "international",
+      "to": "2026-11-30",
+      "matchTypes": [
+        "ODI",
+        "T20"
+      ],
+      "teams": [
+        "England",
+        "Australia"
+      ],
+      "opponents": [
+        "England",
+        "Australia"
+      ],
+      "from": "2019-01-01",
+      "stat": "runs",
+      "min": 100
+    },
+    "answers": [
+      {
+        "name": "Tammy Beaumont",
+        "cricsheet": "b2664905",
+        "values": [
+          651
+        ],
+        "verified": {
+          "wiki": "Tammy Beaumont",
+          "date": "2026-12-14",
+          "key": "1ejr42n"
+        },
+        "views": 47256,
+        "tier": "two"
+      },
+      {
+        "name": "Amy Jones",
+        "wiki": "Amy Jones (cricketer)",
+        "cricsheet": "b05e45e4",
+        "values": [
+          351
+        ],
+        "verified": {
+          "wiki": "Amy Jones (cricketer)",
+          "date": "2026-12-14",
+          "key": "lqbt7i"
+        },
+        "views": 45755,
+        "tier": "two"
+      },
+      {
+        "name": "Heather Knight",
+        "cricsheet": "4ba0289e",
+        "values": [
+          642
+        ],
+        "verified": {
+          "wiki": "Heather Knight",
+          "date": "2026-12-14",
+          "key": "mzsk91"
+        },
+        "views": 41170,
+        "tier": "two"
+      },
+      {
+        "name": "Nat Sciver-Brunt",
+        "cricsheet": "f3a18a0c",
+        "values": [
+          1077
+        ],
+        "aliases": [
+          "Nat Sciver",
+          "Natalie Sciver",
+          "Natalie Sciver-Brunt",
+          "Sciver"
+        ],
+        "verified": {
+          "wiki": "Nat Sciver-Brunt",
+          "date": "2026-12-14",
+          "key": "jiaul3"
+        },
+        "views": 134070,
+        "tier": "single"
+      },
+      {
+        "name": "Katherine Sciver-Brunt",
+        "cricsheet": "6a434bd3",
+        "values": [
+          172
+        ],
+        "aliases": [
+          "Katherine Brunt"
+        ],
+        "verified": {
+          "wiki": "Katherine Sciver-Brunt",
+          "date": "2026-12-14",
+          "key": "90zklg"
+        },
+        "views": 58516,
+        "tier": "four"
+      },
+      {
+        "name": "Sophie Ecclestone",
+        "cricsheet": "cdb82f1c",
+        "values": [
+          175
+        ],
+        "verified": {
+          "wiki": "Sophie Ecclestone",
+          "date": "2026-12-14",
+          "key": "178021w"
+        },
+        "views": 57019,
+        "tier": "four"
+      },
+      {
+        "name": "Alyssa Healy",
+        "cricsheet": "321644de",
+        "values": [
+          701
+        ],
+        "verified": {
+          "wiki": "Alyssa Healy",
+          "date": "2026-12-14",
+          "key": "1dihv25"
+        },
+        "views": 348253,
+        "tier": "single"
+      },
+      {
+        "name": "Meg Lanning",
+        "cricsheet": "27e003ce",
+        "values": [
+          539
+        ],
+        "verified": {
+          "wiki": "Meg Lanning",
+          "date": "2026-12-14",
+          "key": "rah711"
+        },
+        "views": 96214,
+        "tier": "two"
+      },
+      {
+        "name": "Ellyse Perry",
+        "cricsheet": "be150fc8",
+        "values": [
+          716
+        ],
+        "misspellings": [
+          "Elyse Perry"
+        ],
+        "verified": {
+          "wiki": "Ellyse Perry",
+          "date": "2026-12-14",
+          "key": "139qdx2"
+        },
+        "views": 283579,
+        "tier": "single"
+      },
+      {
+        "name": "Rachael Haynes",
+        "cricsheet": "d7c6b0fb",
+        "values": [
+          327
+        ],
+        "aliases": [
+          "Rachel Haynes"
+        ],
+        "verified": {
+          "wiki": "Rachael Haynes",
+          "date": "2026-12-14",
+          "key": "o2us5r"
+        },
+        "views": 10072,
+        "tier": "six"
+      },
+      {
+        "name": "Beth Mooney",
+        "cricsheet": "52d1dbc8",
+        "values": [
+          1061
+        ],
+        "verified": {
+          "wiki": "Beth Mooney",
+          "date": "2026-12-14",
+          "key": "1r8xuv5"
+        },
+        "views": 83059,
+        "tier": "single"
+      },
+      {
+        "name": "Ashleigh Gardner",
+        "cricsheet": "bc969efb",
+        "values": [
+          567
+        ],
+        "verified": {
+          "wiki": "Ashleigh Gardner",
+          "date": "2026-12-14",
+          "key": "1elg44f"
+        },
+        "aliases": [
+          "Ash Gardner"
+        ],
+        "views": 170046,
+        "tier": "single"
+      },
+      {
+        "name": "Jess Jonassen",
+        "cricsheet": "0475a86b",
+        "values": [
+          141
+        ],
+        "verified": {
+          "wiki": "Jess Jonassen",
+          "date": "2026-12-14",
+          "key": "15h06j3"
+        },
+        "views": 14251,
+        "tier": "six"
+      },
+      {
+        "name": "Georgia Wareham",
+        "cricsheet": "f0b4e47d",
+        "values": [
+          139
+        ],
+        "verified": {
+          "wiki": "Georgia Wareham",
+          "date": "2026-12-14",
+          "key": "w151xt"
+        },
+        "views": 19812,
+        "tier": "ootg"
+      },
+      {
+        "name": "Danni Wyatt-Hodge",
+        "cricsheet": "a139c379",
+        "values": [
+          531
+        ],
+        "aliases": [
+          "Danielle Wyatt",
+          "Danni Wyatt",
+          "Wyatt"
+        ],
+        "verified": {
+          "wiki": "Danni Wyatt-Hodge",
+          "date": "2026-12-14",
+          "key": "1iqnw5y"
+        },
+        "views": 98278,
+        "tier": "two"
+      },
+      {
+        "name": "Lauren Winfield-Hill",
+        "cricsheet": "5230a33d",
+        "values": [
+          131
+        ],
+        "aliases": [
+          "Lauren Winfield"
+        ],
+        "verified": {
+          "wiki": "Lauren Winfield-Hill",
+          "date": "2026-12-14",
+          "key": "10xn331"
+        },
+        "views": 21717,
+        "tier": "six"
+      },
+      {
+        "name": "Annabel Sutherland",
+        "cricsheet": "65d9b6b6",
+        "values": [
+          277
+        ],
+        "verified": {
+          "wiki": "Annabel Sutherland",
+          "date": "2026-12-14",
+          "key": "1q5q32d"
+        },
+        "views": 41862,
+        "tier": "four"
+      },
+      {
+        "name": "Tahlia McGrath",
+        "cricsheet": "ca5acfa4",
+        "values": [
+          389
+        ],
+        "verified": {
+          "wiki": "Tahlia McGrath",
+          "date": "2026-12-14",
+          "key": "jgzc7d"
+        },
+        "views": 27199,
+        "tier": "four"
+      },
+      {
+        "name": "Sophia Dunkley",
+        "cricsheet": "3a9e9cb2",
+        "values": [
+          296
+        ],
+        "verified": {
+          "wiki": "Sophia Dunkley",
+          "date": "2026-12-14",
+          "key": "aojsl0"
+        },
+        "views": 27548,
+        "tier": "four"
+      },
+      {
+        "name": "Alice Capsey",
+        "cricsheet": "910dd54e",
+        "values": [
+          186
+        ],
+        "verified": {
+          "wiki": "Alice Capsey",
+          "date": "2026-12-14",
+          "key": "1awkdcr"
+        },
+        "views": 30633,
+        "tier": "six"
+      },
+      {
+        "name": "Phoebe Litchfield",
+        "cricsheet": "4e6ef14f",
+        "values": [
+          190
+        ],
+        "verified": {
+          "wiki": "Phoebe Litchfield",
+          "date": "2026-12-14",
+          "key": "1dtanvm"
+        },
+        "views": 134247,
+        "tier": "two"
+      }
+    ]
+  },
+  {
+    "id": "women-india-australia-6-wickets-2019-2026",
+    "prompt": "Name a woman with 6 or more wickets in India v Australia ODIs and T20Is, 2019 to November 2026",
+    "category": "India v Australia women's wickets",
+    "answerType": "player",
+    "tags": [
+      "women",
+      "odi",
+      "t20",
+      "international",
+      "india",
+      "australia"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Women%27s_One_Day_International",
+      "https://en.wikipedia.org/wiki/Women%27s_Twenty20_International"
+    ],
+    "metrics": [
+      {
+        "label": "Wickets in India v Australia ODIs and T20Is",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Doosra",
+    "cricsheet": {
+      "gender": "female",
+      "teamType": "international",
+      "to": "2026-11-30",
+      "matchTypes": [
+        "ODI",
+        "T20"
+      ],
+      "teams": [
+        "India",
+        "Australia"
+      ],
+      "opponents": [
+        "India",
+        "Australia"
+      ],
+      "from": "2019-01-01",
+      "stat": "wickets",
+      "min": 6
+    },
+    "answers": [
+      {
+        "name": "Deepti Sharma",
+        "cricsheet": "201fef33",
+        "values": [
+          50
+        ],
+        "verified": {
+          "wiki": "Deepti Sharma",
+          "date": "2026-12-14",
+          "key": "1bihcix"
+        },
+        "views": 146894,
+        "tier": "single"
+      },
+      {
+        "name": "Shikha Pandey",
+        "cricsheet": "5463cb7a",
+        "values": [
+          7
+        ],
+        "verified": {
+          "wiki": "Shikha Pandey",
+          "date": "2026-12-14",
+          "key": "1h9tae4"
+        },
+        "views": 20529,
+        "tier": "six"
+      },
+      {
+        "name": "Arundhati Reddy",
+        "cricsheet": "eadc8924",
+        "values": [
+          18
+        ],
+        "verified": {
+          "wiki": "Arundhati Reddy",
+          "date": "2026-12-14",
+          "key": "1kyh2rk"
+        },
+        "views": 46685,
+        "tier": "two"
+      },
+      {
+        "name": "Poonam Yadav",
+        "cricsheet": "d0bb40b8",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Poonam Yadav",
+          "date": "2026-12-14",
+          "key": "x07w4t"
+        },
+        "views": 12514,
+        "tier": "six"
+      },
+      {
+        "name": "Rajeshwari Gayakwad",
+        "cricsheet": "237ec05b",
+        "values": [
+          11
+        ],
+        "misspellings": [
+          "Rajeshwari Gaikwad"
+        ],
+        "verified": {
+          "wiki": "Rajeshwari Gayakwad",
+          "date": "2026-12-14",
+          "key": "kits7k"
+        },
+        "views": 13632,
+        "tier": "six"
+      },
+      {
+        "name": "Ashleigh Gardner",
+        "cricsheet": "bc969efb",
+        "values": [
+          44
+        ],
+        "verified": {
+          "wiki": "Ashleigh Gardner",
+          "date": "2026-12-14",
+          "key": "z9z0rx"
+        },
+        "aliases": [
+          "Ash Gardner"
+        ],
+        "views": 170046,
+        "tier": "single"
+      },
+      {
+        "name": "Ellyse Perry",
+        "cricsheet": "be150fc8",
+        "values": [
+          9
+        ],
+        "misspellings": [
+          "Elyse Perry"
+        ],
+        "verified": {
+          "wiki": "Ellyse Perry",
+          "date": "2026-12-14",
+          "key": "15m2kfg"
+        },
+        "views": 283579,
+        "tier": "two"
+      },
+      {
+        "name": "Jess Jonassen",
+        "cricsheet": "0475a86b",
+        "values": [
+          18
+        ],
+        "verified": {
+          "wiki": "Jess Jonassen",
+          "date": "2026-12-14",
+          "key": "yrqvrd"
+        },
+        "views": 14251,
+        "tier": "four"
+      },
+      {
+        "name": "Annabel Sutherland",
+        "cricsheet": "65d9b6b6",
+        "values": [
+          42
+        ],
+        "verified": {
+          "wiki": "Annabel Sutherland",
+          "date": "2026-12-14",
+          "key": "1nmi693"
+        },
+        "views": 41862,
+        "tier": "single"
+      },
+      {
+        "name": "Megan Schutt",
+        "cricsheet": "17608a6f",
+        "values": [
+          35
+        ],
+        "aliases": [
+          "Meg Schutt"
+        ],
+        "verified": {
+          "wiki": "Megan Schutt",
+          "date": "2026-12-14",
+          "key": "1fmofz4"
+        },
+        "views": 15428,
+        "tier": "two"
+      },
+      {
+        "name": "Nicola Carey",
+        "cricsheet": "dff806f4",
+        "values": [
+          9
+        ],
+        "verified": {
+          "wiki": "Nicola Carey",
+          "date": "2026-12-14",
+          "key": "mtaz0u"
+        },
+        "views": 48227,
+        "tier": "four"
+      },
+      {
+        "name": "Sophie Molineux",
+        "cricsheet": "99e23670",
+        "values": [
+          22
+        ],
+        "misspellings": [
+          "Sophie Molyneux"
+        ],
+        "verified": {
+          "wiki": "Sophie Molineux",
+          "date": "2026-12-14",
+          "key": "w7yenk"
+        },
+        "views": 67223,
+        "tier": "single"
+      },
+      {
+        "name": "Georgia Wareham",
+        "cricsheet": "f0b4e47d",
+        "values": [
+          18
+        ],
+        "verified": {
+          "wiki": "Georgia Wareham",
+          "date": "2026-12-14",
+          "key": "44w60r"
+        },
+        "views": 19812,
+        "tier": "four"
+      },
+      {
+        "name": "Radha Yadav",
+        "cricsheet": "6c3aef71",
+        "values": [
+          10
+        ],
+        "verified": {
+          "wiki": "Radha Yadav",
+          "date": "2026-12-14",
+          "key": "286tat"
+        },
+        "views": 49972,
+        "tier": "two"
+      },
+      {
+        "name": "Tayla Vlaeminck",
+        "cricsheet": "ef70a34b",
+        "values": [
+          7
+        ],
+        "verified": {
+          "wiki": "Tayla Vlaeminck",
+          "date": "2026-12-14",
+          "key": "n5ano9"
+        },
+        "views": 5139,
+        "tier": "ootg"
+      },
+      {
+        "name": "Alana King",
+        "cricsheet": "83558266",
+        "values": [
+          21
+        ],
+        "verified": {
+          "wiki": "Alana King",
+          "date": "2026-12-14",
+          "key": "1u1p8f"
+        },
+        "views": 50102,
+        "tier": "single"
+      },
+      {
+        "name": "Sneh Rana",
+        "wiki": "Sneh Rana (cricketer)",
+        "cricsheet": "c4c374d9",
+        "values": [
+          11
+        ],
+        "verified": {
+          "wiki": "Sneh Rana (cricketer)",
+          "date": "2026-12-14",
+          "key": "1hcm1ob"
+        },
+        "views": 38541,
+        "tier": "two"
+      },
+      {
+        "name": "Pooja Vastrakar",
+        "cricsheet": "8026ea72",
+        "values": [
+          14
+        ],
+        "verified": {
+          "wiki": "Pooja Vastrakar",
+          "date": "2026-12-14",
+          "key": "hlgbn5"
+        },
+        "views": 21435,
+        "tier": "four"
+      },
+      {
+        "name": "Tahlia McGrath",
+        "cricsheet": "ca5acfa4",
+        "values": [
+          9
+        ],
+        "verified": {
+          "wiki": "Tahlia McGrath",
+          "date": "2026-12-14",
+          "key": "1on9eyj"
+        },
+        "views": 27199,
+        "tier": "four"
+      },
+      {
+        "name": "Darcie Brown",
+        "cricsheet": "2e81be88",
+        "values": [
+          21
+        ],
+        "verified": {
+          "wiki": "Darcie Brown",
+          "date": "2026-12-14",
+          "key": "16874pn"
+        },
+        "views": 7063,
+        "tier": "four"
+      },
+      {
+        "name": "Renuka Singh",
+        "wiki": "Renuka Singh (cricketer)",
+        "cricsheet": "7298db76",
+        "values": [
+          26
+        ],
+        "verified": {
+          "wiki": "Renuka Singh (cricketer)",
+          "date": "2026-12-14",
+          "key": "1j7jnl1"
+        },
+        "views": 64890,
+        "tier": "single"
+      },
+      {
+        "name": "Kim Garth",
+        "cricsheet": "0b69a844",
+        "values": [
+          15
+        ],
+        "verified": {
+          "wiki": "Kim Garth",
+          "date": "2026-12-14",
+          "key": "1pidmyz"
+        },
+        "views": 20608,
+        "tier": "four"
+      },
+      {
+        "name": "Heather Graham",
+        "wiki": "Heather Graham (cricketer)",
+        "cricsheet": "99812d10",
+        "values": [
+          7
+        ],
+        "verified": {
+          "wiki": "Heather Graham (cricketer)",
+          "date": "2026-12-14",
+          "key": "1x6zzp8"
+        },
+        "views": 12389,
+        "tier": "six"
+      },
+      {
+        "name": "Amanjot Kaur",
+        "cricsheet": "9565fda6",
+        "values": [
+          6
+        ],
+        "verified": {
+          "wiki": "Amanjot Kaur",
+          "date": "2026-12-14",
+          "key": "1jbezs1"
+        },
+        "aliases": [
+          "Amanjot"
+        ],
+        "views": 27100,
+        "tier": "six"
+      },
+      {
+        "name": "Shreyanka Patil",
+        "cricsheet": "33946d69",
+        "values": [
+          11
+        ],
+        "verified": {
+          "wiki": "Shreyanka Patil",
+          "date": "2026-12-14",
+          "key": "ezy8as"
+        },
+        "views": 153524,
+        "tier": "two"
+      },
+      {
+        "name": "Kranti Gaud",
+        "cricsheet": "4d622fee",
+        "values": [
+          9
+        ],
+        "aliases": [
+          "Kranti Goud"
+        ],
+        "verified": {
+          "wiki": "Kranti Gaud",
+          "date": "2026-12-14",
+          "key": "hmw7us"
+        },
+        "views": 66685,
+        "tier": "two"
+      },
+      {
+        "name": "Shree Charani",
+        "cricsheet": "583ce32c",
+        "values": [
+          16
+        ],
+        "aliases": [
+          "N Shree Charani",
+          "Sree Charani"
+        ],
+        "verified": {
+          "wiki": "Shree Charani",
+          "date": "2026-12-14",
+          "key": "14hm5ol"
+        },
+        "views": 79185,
+        "tier": "single"
+      }
+    ]
+  },
+  {
+    "id": "women-west-indies-england-100-runs-2019-2026",
+    "prompt": "Name a woman with 100 or more runs in West Indies v England ODIs and T20Is, 2019 to November 2026",
+    "category": "West Indies v England women's runs",
+    "answerType": "player",
+    "tags": [
+      "women",
+      "odi",
+      "t20",
+      "international",
+      "west-indies",
+      "england"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Women%27s_One_Day_International",
+      "https://en.wikipedia.org/wiki/Women%27s_Twenty20_International"
+    ],
+    "metrics": [
+      {
+        "label": "Runs in West Indies v England ODIs and T20Is",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Slower ball",
+    "cricsheet": {
+      "gender": "female",
+      "teamType": "international",
+      "to": "2026-11-30",
+      "matchTypes": [
+        "ODI",
+        "T20"
+      ],
+      "teams": [
+        "West Indies",
+        "England"
+      ],
+      "opponents": [
+        "West Indies",
+        "England"
+      ],
+      "from": "2019-01-01",
+      "stat": "runs",
+      "min": 100
+    },
+    "answers": [
+      {
+        "name": "Chinelle Henry",
+        "cricsheet": "75820733",
+        "values": [
+          152
+        ],
+        "verified": {
+          "wiki": "Chinelle Henry",
+          "date": "2026-12-14",
+          "key": "a3qupe"
+        },
+        "views": 14737,
+        "tier": "four"
+      },
+      {
+        "name": "Amy Jones",
+        "wiki": "Amy Jones (cricketer)",
+        "cricsheet": "b05e45e4",
+        "values": [
+          803
+        ],
+        "verified": {
+          "wiki": "Amy Jones (cricketer)",
+          "date": "2026-12-14",
+          "key": "1yvyw45"
+        },
+        "views": 45755,
+        "tier": "single"
+      },
+      {
+        "name": "Tammy Beaumont",
+        "cricsheet": "b2664905",
+        "values": [
+          600
+        ],
+        "verified": {
+          "wiki": "Tammy Beaumont",
+          "date": "2026-12-14",
+          "key": "mg7bcq"
+        },
+        "views": 47256,
+        "tier": "single"
+      },
+      {
+        "name": "Heather Knight",
+        "cricsheet": "4ba0289e",
+        "values": [
+          616
+        ],
+        "verified": {
+          "wiki": "Heather Knight",
+          "date": "2026-12-14",
+          "key": "j6pfce"
+        },
+        "views": 41170,
+        "tier": "single"
+      },
+      {
+        "name": "Nat Sciver-Brunt",
+        "cricsheet": "f3a18a0c",
+        "values": [
+          808
+        ],
+        "aliases": [
+          "Nat Sciver",
+          "Natalie Sciver",
+          "Natalie Sciver-Brunt",
+          "Sciver"
+        ],
+        "verified": {
+          "wiki": "Nat Sciver-Brunt",
+          "date": "2026-12-14",
+          "key": "tsw26s"
+        },
+        "views": 134070,
+        "tier": "single"
+      },
+      {
+        "name": "Danni Wyatt-Hodge",
+        "cricsheet": "a139c379",
+        "values": [
+          523
+        ],
+        "aliases": [
+          "Danielle Wyatt",
+          "Danni Wyatt",
+          "Wyatt"
+        ],
+        "verified": {
+          "wiki": "Danni Wyatt-Hodge",
+          "date": "2026-12-14",
+          "key": "kyz0w5"
+        },
+        "views": 98278,
+        "tier": "single"
+      },
+      {
+        "name": "Katherine Sciver-Brunt",
+        "cricsheet": "6a434bd3",
+        "values": [
+          132
+        ],
+        "aliases": [
+          "Katherine Brunt"
+        ],
+        "verified": {
+          "wiki": "Katherine Sciver-Brunt",
+          "date": "2026-12-14",
+          "key": "1gfjs9d"
+        },
+        "views": 58516,
+        "tier": "two"
+      },
+      {
+        "name": "Sophie Ecclestone",
+        "cricsheet": "cdb82f1c",
+        "values": [
+          116
+        ],
+        "verified": {
+          "wiki": "Sophie Ecclestone",
+          "date": "2026-12-14",
+          "key": "apve4l"
+        },
+        "views": 57019,
+        "tier": "two"
+      },
+      {
+        "name": "Hayley Matthews",
+        "cricsheet": "d32cf49a",
+        "values": [
+          603
+        ],
+        "verified": {
+          "wiki": "Hayley Matthews",
+          "date": "2026-12-14",
+          "key": "16kxfx6"
+        },
+        "views": 34695,
+        "tier": "two"
+      },
+      {
+        "name": "Kycia Knight",
+        "cricsheet": "552f664a",
+        "values": [
+          141
+        ],
+        "verified": {
+          "wiki": "Kycia Knight",
+          "date": "2026-12-14",
+          "key": "n00932"
+        },
+        "views": 732,
+        "tier": "six"
+      },
+      {
+        "name": "Shemaine Campbelle",
+        "cricsheet": "a7cd72b2",
+        "values": [
+          299
+        ],
+        "misspellings": [
+          "Shemaine Campbell"
+        ],
+        "verified": {
+          "wiki": "Shemaine Campbelle",
+          "date": "2026-12-14",
+          "key": "4qukmk"
+        },
+        "views": 3906,
+        "tier": "two"
+      },
+      {
+        "name": "Stafanie Taylor",
+        "cricsheet": "92cf79a8",
+        "values": [
+          143
+        ],
+        "misspellings": [
+          "Stefanie Taylor",
+          "Stephanie Taylor"
+        ],
+        "verified": {
+          "wiki": "Stafanie Taylor",
+          "date": "2026-12-14",
+          "key": "1rtsjok"
+        },
+        "views": 12870,
+        "tier": "four"
+      },
+      {
+        "name": "Chedean Nation",
+        "cricsheet": "639000b6",
+        "values": [
+          232
+        ],
+        "verified": {
+          "wiki": "Chedean Nation",
+          "date": "2026-12-14",
+          "key": "k3wdhw"
+        },
+        "views": 1364,
+        "tier": "four"
+      },
+      {
+        "name": "Afy Fletcher",
+        "cricsheet": "42d9dd09",
+        "values": [
+          123
+        ],
+        "verified": {
+          "wiki": "Afy Fletcher",
+          "date": "2026-12-14",
+          "key": "pc52ms"
+        },
+        "views": 3543,
+        "tier": "six"
+      },
+      {
+        "name": "Deandra Dottin",
+        "cricsheet": "53bee17f",
+        "values": [
+          271
+        ],
+        "aliases": [
+          "Dottin"
+        ],
+        "verified": {
+          "wiki": "Deandra Dottin",
+          "date": "2026-12-14",
+          "key": "dk1i42"
+        },
+        "views": 17919,
+        "tier": "two"
+      },
+      {
+        "name": "Aaliyah Alleyne",
+        "cricsheet": "4b0e3049",
+        "values": [
+          159
+        ],
+        "verified": {
+          "wiki": "Aaliyah Alleyne",
+          "date": "2026-12-14",
+          "key": "1prmujf"
+        },
+        "views": 3506,
+        "tier": "four"
+      },
+      {
+        "name": "Sophia Dunkley",
+        "cricsheet": "3a9e9cb2",
+        "values": [
+          492
+        ],
+        "verified": {
+          "wiki": "Sophia Dunkley",
+          "date": "2026-12-14",
+          "key": "1ulvz2j"
+        },
+        "views": 27548,
+        "tier": "two"
+      },
+      {
+        "name": "Shabika Gajnabi",
+        "cricsheet": "c35739a1",
+        "values": [
+          115
+        ],
+        "verified": {
+          "wiki": "Shabika Gajnabi",
+          "date": "2026-12-14",
+          "key": "1cx6a22"
+        },
+        "views": 949,
+        "tier": "ootg"
+      },
+      {
+        "name": "Rashada Williams",
+        "cricsheet": "406de451",
+        "values": [
+          157
+        ],
+        "verified": {
+          "wiki": "Rashada Williams",
+          "date": "2026-12-14",
+          "key": "aueega"
+        },
+        "views": 645,
+        "tier": "six"
+      },
+      {
+        "name": "Alice Capsey",
+        "cricsheet": "910dd54e",
+        "values": [
+          123
+        ],
+        "verified": {
+          "wiki": "Alice Capsey",
+          "date": "2026-12-14",
+          "key": "9clfsa"
+        },
+        "views": 30633,
+        "tier": "four"
+      },
+      {
+        "name": "Emma Lamb",
+        "cricsheet": "02181d9a",
+        "values": [
+          111
+        ],
+        "verified": {
+          "wiki": "Emma Lamb",
+          "date": "2026-12-14",
+          "key": "4glz0b"
+        },
+        "views": 8013,
+        "tier": "six"
+      },
+      {
+        "name": "Qiana Joseph",
+        "cricsheet": "d6164dc0",
+        "values": [
+          154
+        ],
+        "verified": {
+          "wiki": "Qiana Joseph",
+          "date": "2026-12-14",
+          "key": "ved2bq"
+        },
+        "views": 2878,
+        "tier": "four"
+      }
+    ],
+    "decoys": []
+  },
+  {
+    "id": "women-t20i-70-matches-full-member-2022-2026",
+    "prompt": "Name a woman who played 70 or more T20Is for a Full Member nation from 2022 to November 2026",
+    "category": "Women's T20I regulars",
+    "answerType": "player",
+    "tags": [
+      "women",
+      "t20",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Women%27s_Twenty20_International"
+    ],
+    "metrics": [
+      {
+        "label": "T20Is played",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 0,
+      "conditions": 1
+    },
+    "delivery": "Flipper",
+    "cricsheet": {
+      "gender": "female",
+      "teamType": "international",
+      "to": "2026-11-30",
+      "matchTypes": [
+        "T20"
+      ],
+      "teams": [
+        "Australia",
+        "England",
+        "India",
+        "New Zealand",
+        "South Africa",
+        "West Indies",
+        "Pakistan",
+        "Sri Lanka",
+        "Bangladesh",
+        "Ireland",
+        "Zimbabwe"
+      ],
+      "from": "2022-01-01",
+      "stat": "matches",
+      "min": 70
+    },
+    "answers": [
+      {
+        "name": "Amy Jones",
+        "wiki": "Amy Jones (cricketer)",
+        "cricsheet": "b05e45e4",
+        "values": [
+          75
+        ],
+        "verified": {
+          "wiki": "Amy Jones (cricketer)",
+          "date": "2026-12-14",
+          "key": "ckicjr"
+        },
+        "views": 45755,
+        "tier": "two"
+      },
+      {
+        "name": "Maddy Green",
+        "cricsheet": "865eae1f",
+        "values": [
+          71
+        ],
+        "aliases": [
+          "Madeline Green"
+        ],
+        "verified": {
+          "wiki": "Maddy Green",
+          "date": "2026-12-14",
+          "key": "ovdq9y"
+        },
+        "views": 7794,
+        "tier": "six"
+      },
+      {
+        "name": "Shafali Verma",
+        "cricsheet": "d8f59089",
+        "values": [
+          94
+        ],
+        "misspellings": [
+          "Shefali Verma"
+        ],
+        "verified": {
+          "wiki": "Shafali Verma",
+          "date": "2026-12-14",
+          "key": "17voji1"
+        },
+        "views": 140027,
+        "tier": "single"
+      },
+      {
+        "name": "Harmanpreet Kaur",
+        "cricsheet": "53cd8da6",
+        "values": [
+          93
+        ],
+        "verified": {
+          "wiki": "Harmanpreet Kaur",
+          "date": "2026-12-14",
+          "key": "xpka2a"
+        },
+        "aliases": [
+          "Harmanpreet"
+        ],
+        "views": 377736,
+        "tier": "single"
+      },
+      {
+        "name": "Richa Ghosh",
+        "cricsheet": "721e0199",
+        "values": [
+          87
+        ],
+        "verified": {
+          "wiki": "Richa Ghosh",
+          "date": "2026-12-14",
+          "key": "1l9j18p"
+        },
+        "views": 93372,
+        "tier": "single"
+      },
+      {
+        "name": "Deepti Sharma",
+        "cricsheet": "201fef33",
+        "values": [
+          103
+        ],
+        "verified": {
+          "wiki": "Deepti Sharma",
+          "date": "2026-12-14",
+          "key": "qiwqn4"
+        },
+        "views": 146894,
+        "tier": "single"
+      },
+      {
+        "name": "Smriti Mandhana",
+        "cricsheet": "5d2eda89",
+        "values": [
+          98
+        ],
+        "misspellings": [
+          "Smriti Mandana"
+        ],
+        "verified": {
+          "wiki": "Smriti Mandhana",
+          "date": "2026-12-14",
+          "key": "si6t1v"
+        },
+        "aliases": [
+          "Mandhana",
+          "Smriti"
+        ],
+        "views": 832260,
+        "tier": "single"
+      },
+      {
+        "name": "Jemimah Rodrigues",
+        "cricsheet": "cb08b611",
+        "values": [
+          81
+        ],
+        "misspellings": [
+          "Jemimah Rodriguez"
+        ],
+        "verified": {
+          "wiki": "Jemimah Rodrigues",
+          "date": "2026-12-14",
+          "key": "hbhju9"
+        },
+        "aliases": [
+          "Jemi Rodrigues",
+          "Jemimah"
+        ],
+        "views": 245682,
+        "tier": "single"
+      },
+      {
+        "name": "Muneeba Ali",
+        "cricsheet": "86fdf668",
+        "values": [
+          86
+        ],
+        "verified": {
+          "wiki": "Muneeba Ali",
+          "date": "2026-12-14",
+          "key": "5wj1eg"
+        },
+        "views": 25428,
+        "tier": "two"
+      },
+      {
+        "name": "Laura Wolvaardt",
+        "cricsheet": "e60f81c9",
+        "values": [
+          76
+        ],
+        "verified": {
+          "wiki": "Laura Wolvaardt",
+          "date": "2026-12-14",
+          "key": "1twq8kk"
+        },
+        "aliases": [
+          "Wolvaardt"
+        ],
+        "misspellings": [
+          "Laura Wolvardt",
+          "Laura Woolvardt"
+        ],
+        "views": 105705,
+        "tier": "two"
+      },
+      {
+        "name": "Chamari Athapaththu",
+        "cricsheet": "ac56b5a7",
+        "values": [
+          88
+        ],
+        "aliases": [
+          "Chamari Atapattu",
+          "Chamari Athapaththu Jayangani",
+          "Chamari Jayangani",
+          "Chamari"
+        ],
+        "verified": {
+          "wiki": "Chamari Athapaththu",
+          "date": "2026-12-14",
+          "key": "1fu57wq"
+        },
+        "misspellings": [
+          "Chamari Athapathu"
+        ],
+        "views": 64429,
+        "tier": "two"
+      },
+      {
+        "name": "Hasini Perera",
+        "cricsheet": "53068b45",
+        "values": [
+          75
+        ],
+        "verified": {
+          "wiki": "Hasini Perera",
+          "date": "2026-12-14",
+          "key": "11y93g7"
+        },
+        "views": 4895,
+        "tier": "six"
+      },
+      {
+        "name": "Nilakshi de Silva",
+        "cricsheet": "f0b4294e",
+        "values": [
+          91
+        ],
+        "verified": {
+          "wiki": "Nilakshi de Silva",
+          "date": "2026-12-14",
+          "key": "7ysopc"
+        },
+        "views": 6044,
+        "tier": "two"
+      },
+      {
+        "name": "Kavisha Dilhari",
+        "cricsheet": "c34a15e6",
+        "values": [
+          94
+        ],
+        "verified": {
+          "wiki": "Kavisha Dilhari",
+          "date": "2026-12-14",
+          "key": "1dkom9j"
+        },
+        "views": 4394,
+        "tier": "four"
+      },
+      {
+        "name": "Sugandika Kumari",
+        "cricsheet": "b55fb828",
+        "values": [
+          80
+        ],
+        "verified": {
+          "wiki": "Sugandika Kumari",
+          "date": "2026-12-14",
+          "key": "1qbbf63"
+        },
+        "views": 3355,
+        "tier": "four"
+      },
+      {
+        "name": "Harshitha Samarawickrama",
+        "cricsheet": "85021bcd",
+        "values": [
+          94
+        ],
+        "aliases": [
+          "Harshitha Madavi"
+        ],
+        "verified": {
+          "wiki": "Harshitha Samarawickrama",
+          "date": "2026-12-14",
+          "key": "1xqjklu"
+        },
+        "views": 8462,
+        "tier": "two"
+      },
+      {
+        "name": "Nahida Akter",
+        "cricsheet": "66078174",
+        "values": [
+          73
+        ],
+        "verified": {
+          "wiki": "Nahida Akter",
+          "date": "2026-12-14",
+          "key": "qujqqm"
+        },
+        "views": 4481,
+        "tier": "six"
+      },
+      {
+        "name": "Nigar Sultana",
+        "wiki": "Nigar Sultana (cricketer)",
+        "cricsheet": "3827f6a2",
+        "values": [
+          86
+        ],
+        "verified": {
+          "wiki": "Nigar Sultana (cricketer)",
+          "date": "2026-12-14",
+          "key": "g6ow5f"
+        },
+        "aliases": [
+          "Nigar Sultana Joty"
+        ],
+        "views": 14024,
+        "tier": "two"
+      },
+      {
+        "name": "Sobhana Mostary",
+        "cricsheet": "94de63bf",
+        "values": [
+          73
+        ],
+        "aliases": [
+          "Shobana Mostary"
+        ],
+        "verified": {
+          "wiki": "Sobhana Mostary",
+          "date": "2026-12-14",
+          "key": "1yvdeqy"
+        },
+        "views": 13139,
+        "tier": "four"
+      },
+      {
+        "name": "Ritu Moni",
+        "cricsheet": "ad3940a5",
+        "values": [
+          71
+        ],
+        "verified": {
+          "wiki": "Ritu Moni",
+          "date": "2026-12-14",
+          "key": "16rthjt"
+        },
+        "views": 12694,
+        "tier": "six"
+      },
+      {
+        "name": "Nashra Sandhu",
+        "cricsheet": "c981d3c2",
+        "values": [
+          71
+        ],
+        "verified": {
+          "wiki": "Nashra Sandhu",
+          "date": "2026-12-14",
+          "key": "1htotoq"
+        },
+        "views": 42573,
+        "tier": "four"
+      },
+      {
+        "name": "Amy Hunter",
+        "wiki": "Amy Hunter (Irish cricketer)",
+        "cricsheet": "e8fa03ed",
+        "values": [
+          73
+        ],
+        "verified": {
+          "wiki": "Amy Hunter (Irish cricketer)",
+          "date": "2026-12-14",
+          "key": "15wwl6q"
+        },
+        "views": 6921,
+        "tier": "six"
+      },
+      {
+        "name": "Gaby Lewis",
+        "cricsheet": "1b9d1579",
+        "values": [
+          79
+        ],
+        "aliases": [
+          "Gabby Lewis"
+        ],
+        "verified": {
+          "wiki": "Gaby Lewis",
+          "date": "2026-12-14",
+          "key": "4gu9xb"
+        },
+        "views": 9199,
+        "tier": "four"
+      },
+      {
+        "name": "Orla Prendergast",
+        "cricsheet": "d8f20ba5",
+        "values": [
+          71
+        ],
+        "verified": {
+          "wiki": "Orla Prendergast",
+          "date": "2026-12-14",
+          "key": "18tqyyw"
+        },
+        "views": 23420,
+        "tier": "four"
+      },
+      {
+        "name": "Arlene Kelly",
+        "wiki": "Arlene Kelly (cricketer)",
+        "cricsheet": "397369e0",
+        "values": [
+          71
+        ],
+        "verified": {
+          "wiki": "Arlene Kelly (cricketer)",
+          "date": "2026-12-14",
+          "key": "1rw28pb"
+        },
+        "views": 3199,
+        "tier": "ootg"
+      },
+      {
+        "name": "Kelis Ndhlovu",
+        "cricsheet": "8d25271a",
+        "values": [
+          82
+        ],
+        "aliases": [
+          "Kelis Ndlovu"
+        ],
+        "verified": {
+          "wiki": "Kelis Ndhlovu",
+          "date": "2026-12-14",
+          "key": "lc1g5"
+        },
+        "views": 1710,
+        "tier": "four"
+      }
+    ]
+  },
+  {
+    "id": "women-t20i-17-wickets-full-member-2024",
+    "prompt": "Name a woman who took 17 or more T20I wickets for a Full Member nation in 2024",
+    "category": "Women's T20I wickets in 2024",
+    "answerType": "player",
+    "tags": [
+      "women",
+      "t20",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Women%27s_Twenty20_International"
+    ],
+    "metrics": [
+      {
+        "label": "T20I wickets in 2024",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 0,
+      "conditions": 1
+    },
+    "delivery": "Bouncer",
+    "cricsheet": {
+      "gender": "female",
+      "teamType": "international",
+      "to": "2024-12-31",
+      "matchTypes": [
+        "T20"
+      ],
+      "teams": [
+        "Australia",
+        "England",
+        "India",
+        "New Zealand",
+        "South Africa",
+        "West Indies",
+        "Pakistan",
+        "Sri Lanka",
+        "Bangladesh",
+        "Ireland",
+        "Zimbabwe"
+      ],
+      "from": "2024-01-01",
+      "stat": "wickets",
+      "min": 17
+    },
+    "answers": [
+      {
+        "name": "Nonkululeko Mlaba",
+        "cricsheet": "686362af",
+        "values": [
+          17
+        ],
+        "verified": {
+          "wiki": "Nonkululeko Mlaba",
+          "date": "2026-12-14",
+          "key": "1f4kkq9"
+        },
+        "views": 4949,
+        "tier": "six"
+      },
+      {
+        "name": "Ashleigh Gardner",
+        "cricsheet": "bc969efb",
+        "values": [
+          19
+        ],
+        "verified": {
+          "wiki": "Ashleigh Gardner",
+          "date": "2026-12-14",
+          "key": "12l3tm6"
+        },
+        "aliases": [
+          "Ash Gardner"
+        ],
+        "views": 170046,
+        "tier": "two"
+      },
+      {
+        "name": "Annabel Sutherland",
+        "cricsheet": "65d9b6b6",
+        "values": [
+          19
+        ],
+        "verified": {
+          "wiki": "Annabel Sutherland",
+          "date": "2026-12-14",
+          "key": "d2px3o"
+        },
+        "views": 41862,
+        "tier": "four"
+      },
+      {
+        "name": "Georgia Wareham",
+        "cricsheet": "f0b4e47d",
+        "values": [
+          19
+        ],
+        "verified": {
+          "wiki": "Georgia Wareham",
+          "date": "2026-12-14",
+          "key": "24kdfk"
+        },
+        "views": 19812,
+        "tier": "four"
+      },
+      {
+        "name": "Charlie Dean",
+        "cricsheet": "c6625a26",
+        "values": [
+          25
+        ],
+        "verified": {
+          "wiki": "Charlie Dean",
+          "date": "2026-12-14",
+          "key": "1nw556"
+        },
+        "aliases": [
+          "Charlotte Dean"
+        ],
+        "views": 50196,
+        "tier": "single"
+      },
+      {
+        "name": "Sarah Glenn",
+        "cricsheet": "b34e0c77",
+        "values": [
+          25
+        ],
+        "verified": {
+          "wiki": "Sarah Glenn",
+          "date": "2026-12-14",
+          "key": "y9uqih"
+        },
+        "views": 17123,
+        "tier": "two"
+      },
+      {
+        "name": "Lauren Bell",
+        "cricsheet": "38b4583c",
+        "values": [
+          17
+        ],
+        "verified": {
+          "wiki": "Lauren Bell",
+          "date": "2026-12-14",
+          "key": "1jqycex"
+        },
+        "views": 256303,
+        "tier": "four"
+      },
+      {
+        "name": "Amelia Kerr",
+        "cricsheet": "7673c908",
+        "values": [
+          29
+        ],
+        "aliases": [
+          "Melie Kerr"
+        ],
+        "verified": {
+          "wiki": "Amelia Kerr",
+          "date": "2026-12-14",
+          "key": "1x0gdd7"
+        },
+        "views": 105458,
+        "tier": "single"
+      },
+      {
+        "name": "Sophie Ecclestone",
+        "cricsheet": "cdb82f1c",
+        "values": [
+          24
+        ],
+        "verified": {
+          "wiki": "Sophie Ecclestone",
+          "date": "2026-12-14",
+          "key": "1bibxwd"
+        },
+        "views": 57019,
+        "tier": "single"
+      },
+      {
+        "name": "Chamari Athapaththu",
+        "cricsheet": "ac56b5a7",
+        "values": [
+          21
+        ],
+        "aliases": [
+          "Chamari Atapattu",
+          "Chamari Athapaththu Jayangani",
+          "Chamari Jayangani",
+          "Chamari"
+        ],
+        "verified": {
+          "wiki": "Chamari Athapaththu",
+          "date": "2026-12-14",
+          "key": "829nd0"
+        },
+        "misspellings": [
+          "Chamari Athapathu"
+        ],
+        "views": 64429,
+        "tier": "two"
+      },
+      {
+        "name": "Kavisha Dilhari",
+        "cricsheet": "c34a15e6",
+        "values": [
+          22
+        ],
+        "verified": {
+          "wiki": "Kavisha Dilhari",
+          "date": "2026-12-14",
+          "key": "17cs5f1"
+        },
+        "views": 4394,
+        "tier": "four"
+      },
+      {
+        "name": "Inoshi Priyadharshani",
+        "cricsheet": "5838cb64",
+        "values": [
+          20
+        ],
+        "aliases": [
+          "Inoshi Fernando"
+        ],
+        "verified": {
+          "wiki": "Inoshi Priyadharshani",
+          "date": "2026-12-14",
+          "key": "hncfcy"
+        },
+        "views": 437,
+        "tier": "six"
+      },
+      {
+        "name": "Udeshika Prabodhani",
+        "cricsheet": "a0fdf513",
+        "values": [
+          18
+        ],
+        "aliases": [
+          "Udeshika Prabodani"
+        ],
+        "verified": {
+          "wiki": "Udeshika Prabodhani",
+          "date": "2026-12-14",
+          "key": "2920h9"
+        },
+        "views": 1142,
+        "tier": "ootg"
+      },
+      {
+        "name": "Sadia Iqbal",
+        "cricsheet": "53bb50f0",
+        "values": [
+          30
+        ],
+        "verified": {
+          "wiki": "Sadia Iqbal",
+          "date": "2026-12-14",
+          "key": "29jmav"
+        },
+        "views": 5407,
+        "tier": "single"
+      },
+      {
+        "name": "Deepti Sharma",
+        "cricsheet": "201fef33",
+        "values": [
+          30
+        ],
+        "verified": {
+          "wiki": "Deepti Sharma",
+          "date": "2026-12-14",
+          "key": "5v5k9q"
+        },
+        "views": 146894,
+        "tier": "single"
+      },
+      {
+        "name": "Pooja Vastrakar",
+        "cricsheet": "8026ea72",
+        "values": [
+          21
+        ],
+        "verified": {
+          "wiki": "Pooja Vastrakar",
+          "date": "2026-12-14",
+          "key": "1e2rug8"
+        },
+        "views": 21435,
+        "tier": "two"
+      },
+      {
+        "name": "Renuka Singh",
+        "wiki": "Renuka Singh (cricketer)",
+        "cricsheet": "7298db76",
+        "values": [
+          20
+        ],
+        "verified": {
+          "wiki": "Renuka Singh (cricketer)",
+          "date": "2026-12-14",
+          "key": "1bhrbvo"
+        },
+        "views": 64890,
+        "tier": "two"
+      },
+      {
+        "name": "Orla Prendergast",
+        "cricsheet": "d8f20ba5",
+        "values": [
+          21
+        ],
+        "verified": {
+          "wiki": "Orla Prendergast",
+          "date": "2026-12-14",
+          "key": "mj45ue"
+        },
+        "views": 23420,
+        "tier": "two"
+      },
+      {
+        "name": "Laura Delany",
+        "cricsheet": "b4f73b44",
+        "values": [
+          20
+        ],
+        "verified": {
+          "wiki": "Laura Delany",
+          "date": "2026-12-14",
+          "key": "9rss67"
+        },
+        "views": 2379,
+        "tier": "four"
+      },
+      {
+        "name": "Arlene Kelly",
+        "wiki": "Arlene Kelly (cricketer)",
+        "cricsheet": "397369e0",
+        "values": [
+          21
+        ],
+        "verified": {
+          "wiki": "Arlene Kelly (cricketer)",
+          "date": "2026-12-14",
+          "key": "1tyl9zp"
+        },
+        "views": 3199,
+        "tier": "four"
+      },
+      {
+        "name": "Kelis Ndhlovu",
+        "cricsheet": "8d25271a",
+        "values": [
+          18
+        ],
+        "aliases": [
+          "Kelis Ndlovu"
+        ],
+        "verified": {
+          "wiki": "Kelis Ndhlovu",
+          "date": "2026-12-14",
+          "key": "3yp16f"
+        },
+        "views": 1710,
+        "tier": "six"
+      },
+      {
+        "name": "Josephine Nkomo",
+        "cricsheet": "36dfa62e",
+        "values": [
+          20
+        ],
+        "verified": {
+          "wiki": "Josephine Nkomo",
+          "date": "2026-12-14",
+          "key": "mykjv1"
+        },
+        "views": 1415,
+        "tier": "six"
+      },
+      {
+        "name": "Nahida Akter",
+        "cricsheet": "66078174",
+        "values": [
+          21
+        ],
+        "verified": {
+          "wiki": "Nahida Akter",
+          "date": "2026-12-14",
+          "key": "49gdd4"
+        },
+        "views": 4481,
+        "tier": "four"
+      },
+      {
+        "name": "Rabeya Khan",
+        "cricsheet": "aaf037b1",
+        "values": [
+          18
+        ],
+        "verified": {
+          "wiki": "Rabeya Khan",
+          "date": "2026-12-14",
+          "key": "1sfozx2"
+        },
+        "views": 2650,
+        "tier": "six"
+      },
+      {
+        "name": "Afy Fletcher",
+        "cricsheet": "42d9dd09",
+        "values": [
+          29
+        ],
+        "aliases": [
+          "Aaliyah Fletcher"
+        ],
+        "verified": {
+          "wiki": "Afy Fletcher",
+          "date": "2026-12-14",
+          "key": "1714lf8"
+        },
+        "views": 3543,
+        "tier": "two"
+      },
+      {
+        "name": "Radha Yadav",
+        "cricsheet": "6c3aef71",
+        "values": [
+          29
+        ],
+        "verified": {
+          "wiki": "Radha Yadav",
+          "date": "2026-12-14",
+          "key": "pu4vzi"
+        },
+        "views": 49972,
+        "tier": "single"
+      }
+    ],
+    "decoys": [
+      "Jess Kerr"
+    ]
+  },
+  {
+    "id": "women-odi-400-runs-full-member-2025",
+    "prompt": "Name a woman who scored 400 or more ODI runs for a Full Member nation in 2025",
+    "category": "Women's ODI runs in 2025",
+    "answerType": "player",
+    "tags": [
+      "women",
+      "odi",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Women%27s_One_Day_International"
+    ],
+    "metrics": [
+      {
+        "label": "ODI runs in 2025",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 0,
+      "conditions": 1
+    },
+    "delivery": "Yorker",
+    "cricsheet": {
+      "gender": "female",
+      "teamType": "international",
+      "to": "2025-12-31",
+      "matchTypes": [
+        "ODI"
+      ],
+      "teams": [
+        "Australia",
+        "England",
+        "India",
+        "New Zealand",
+        "South Africa",
+        "West Indies",
+        "Pakistan",
+        "Sri Lanka",
+        "Bangladesh",
+        "Ireland",
+        "Zimbabwe"
+      ],
+      "from": "2025-01-01",
+      "stat": "runs",
+      "min": 400
+    },
+    "answers": [
+      {
+        "name": "Tammy Beaumont",
+        "cricsheet": "b2664905",
+        "values": [
+          534
+        ],
+        "verified": {
+          "wiki": "Tammy Beaumont",
+          "date": "2026-12-14",
+          "key": "1rwsvfg"
+        },
+        "views": 47256,
+        "tier": "four"
+      },
+      {
+        "name": "Nat Sciver-Brunt",
+        "cricsheet": "f3a18a0c",
+        "values": [
+          658
+        ],
+        "aliases": [
+          "Nat Sciver",
+          "Natalie Sciver",
+          "Natalie Sciver-Brunt",
+          "Sciver"
+        ],
+        "verified": {
+          "wiki": "Nat Sciver-Brunt",
+          "date": "2026-12-14",
+          "key": "jdidrg"
+        },
+        "views": 134070,
+        "tier": "single"
+      },
+      {
+        "name": "Amy Jones",
+        "wiki": "Amy Jones (cricketer)",
+        "cricsheet": "b05e45e4",
+        "values": [
+          630
+        ],
+        "verified": {
+          "wiki": "Amy Jones (cricketer)",
+          "date": "2026-12-14",
+          "key": "1evt7m5"
+        },
+        "views": 45755,
+        "tier": "two"
+      },
+      {
+        "name": "Phoebe Litchfield",
+        "cricsheet": "4e6ef14f",
+        "values": [
+          440
+        ],
+        "verified": {
+          "wiki": "Phoebe Litchfield",
+          "date": "2026-12-14",
+          "key": "enq60l"
+        },
+        "views": 134247,
+        "tier": "four"
+      },
+      {
+        "name": "Alyssa Healy",
+        "cricsheet": "321644de",
+        "values": [
+          479
+        ],
+        "verified": {
+          "wiki": "Alyssa Healy",
+          "date": "2026-12-14",
+          "key": "cz1w9q"
+        },
+        "views": 348253,
+        "tier": "two"
+      },
+      {
+        "name": "Beth Mooney",
+        "cricsheet": "52d1dbc8",
+        "values": [
+          534
+        ],
+        "verified": {
+          "wiki": "Beth Mooney",
+          "date": "2026-12-14",
+          "key": "91xbz6"
+        },
+        "views": 83059,
+        "tier": "two"
+      },
+      {
+        "name": "Ashleigh Gardner",
+        "cricsheet": "bc969efb",
+        "values": [
+          530
+        ],
+        "verified": {
+          "wiki": "Ashleigh Gardner",
+          "date": "2026-12-14",
+          "key": "4y8v0"
+        },
+        "aliases": [
+          "Ash Gardner"
+        ],
+        "views": 170046,
+        "tier": "two"
+      },
+      {
+        "name": "Harshitha Samarawickrama",
+        "cricsheet": "85021bcd",
+        "values": [
+          441
+        ],
+        "aliases": [
+          "Harshitha Madavi"
+        ],
+        "verified": {
+          "wiki": "Harshitha Samarawickrama",
+          "date": "2026-12-14",
+          "key": "16b0948"
+        },
+        "views": 8462,
+        "tier": "ootg"
+      },
+      {
+        "name": "Hayley Matthews",
+        "cricsheet": "d32cf49a",
+        "values": [
+          534
+        ],
+        "verified": {
+          "wiki": "Hayley Matthews",
+          "date": "2026-12-14",
+          "key": "1cg6j70"
+        },
+        "views": 34695,
+        "tier": "four"
+      },
+      {
+        "name": "Pratika Rawal",
+        "cricsheet": "45a13dcf",
+        "values": [
+          976
+        ],
+        "verified": {
+          "wiki": "Pratika Rawal",
+          "date": "2026-12-14",
+          "key": "pepye3"
+        },
+        "views": 139527,
+        "tier": "single"
+      },
+      {
+        "name": "Smriti Mandhana",
+        "cricsheet": "5d2eda89",
+        "values": [
+          1362
+        ],
+        "misspellings": [
+          "Smriti Mandana"
+        ],
+        "verified": {
+          "wiki": "Smriti Mandhana",
+          "date": "2026-12-14",
+          "key": "26t8w9"
+        },
+        "aliases": [
+          "Mandhana",
+          "Smriti"
+        ],
+        "views": 832260,
+        "tier": "single"
+      },
+      {
+        "name": "Harleen Deol",
+        "cricsheet": "3664712e",
+        "values": [
+          613
+        ],
+        "verified": {
+          "wiki": "Harleen Deol",
+          "date": "2026-12-14",
+          "key": "lh5inf"
+        },
+        "aliases": [
+          "Harleen"
+        ],
+        "views": 117739,
+        "tier": "two"
+      },
+      {
+        "name": "Harmanpreet Kaur",
+        "cricsheet": "53cd8da6",
+        "values": [
+          606
+        ],
+        "verified": {
+          "wiki": "Harmanpreet Kaur",
+          "date": "2026-12-14",
+          "key": "14jwife"
+        },
+        "aliases": [
+          "Harmanpreet"
+        ],
+        "views": 377736,
+        "tier": "single"
+      },
+      {
+        "name": "Jemimah Rodrigues",
+        "cricsheet": "cb08b611",
+        "values": [
+          771
+        ],
+        "misspellings": [
+          "Jemimah Rodriguez"
+        ],
+        "verified": {
+          "wiki": "Jemimah Rodrigues",
+          "date": "2026-12-14",
+          "key": "1ka30mh"
+        },
+        "aliases": [
+          "Jemi Rodrigues",
+          "Jemimah"
+        ],
+        "views": 245682,
+        "tier": "single"
+      },
+      {
+        "name": "Deepti Sharma",
+        "cricsheet": "201fef33",
+        "values": [
+          596
+        ],
+        "verified": {
+          "wiki": "Deepti Sharma",
+          "date": "2026-12-14",
+          "key": "1idbos8"
+        },
+        "views": 146894,
+        "tier": "two"
+      },
+      {
+        "name": "Richa Ghosh",
+        "cricsheet": "721e0199",
+        "values": [
+          532
+        ],
+        "verified": {
+          "wiki": "Richa Ghosh",
+          "date": "2026-12-14",
+          "key": "s7onlf"
+        },
+        "views": 93372,
+        "tier": "four"
+      },
+      {
+        "name": "Gaby Lewis",
+        "cricsheet": "1b9d1579",
+        "values": [
+          544
+        ],
+        "aliases": [
+          "Gabby Lewis"
+        ],
+        "verified": {
+          "wiki": "Gaby Lewis",
+          "date": "2026-12-14",
+          "key": "io6749"
+        },
+        "views": 9199,
+        "tier": "four"
+      },
+      {
+        "name": "Orla Prendergast",
+        "cricsheet": "d8f20ba5",
+        "values": [
+          444
+        ],
+        "verified": {
+          "wiki": "Orla Prendergast",
+          "date": "2026-12-14",
+          "key": "db04cw"
+        },
+        "views": 23420,
+        "tier": "six"
+      },
+      {
+        "name": "Sharmin Akhter",
+        "cricsheet": "84fdd3cf",
+        "values": [
+          568
+        ],
+        "verified": {
+          "wiki": "Sharmin Akhter",
+          "date": "2026-12-14",
+          "key": "1y0t7zg"
+        },
+        "views": 3689,
+        "tier": "six"
+      },
+      {
+        "name": "Nigar Sultana",
+        "wiki": "Nigar Sultana (cricketer)",
+        "cricsheet": "3827f6a2",
+        "values": [
+          491
+        ],
+        "verified": {
+          "wiki": "Nigar Sultana (cricketer)",
+          "date": "2026-12-14",
+          "key": "1tg5vm3"
+        },
+        "aliases": [
+          "Nigar Sultana Joty"
+        ],
+        "views": 14024,
+        "tier": "six"
+      },
+      {
+        "name": "Laura Wolvaardt",
+        "cricsheet": "e60f81c9",
+        "values": [
+          1174
+        ],
+        "verified": {
+          "wiki": "Laura Wolvaardt",
+          "date": "2026-12-14",
+          "key": "17d26rw"
+        },
+        "aliases": [
+          "Wolvaardt"
+        ],
+        "misspellings": [
+          "Laura Wolvardt",
+          "Laura Woolvardt"
+        ],
+        "views": 105705,
+        "tier": "single"
+      },
+      {
+        "name": "Tazmin Brits",
+        "cricsheet": "06659caa",
+        "values": [
+          937
+        ],
+        "verified": {
+          "wiki": "Tazmin Brits",
+          "date": "2026-12-14",
+          "key": "tgce3z"
+        },
+        "views": 16731,
+        "tier": "two"
+      },
+      {
+        "name": "Suné Luus",
+        "cricsheet": "6d76bc23",
+        "values": [
+          601
+        ],
+        "verified": {
+          "wiki": "Suné Luus",
+          "date": "2026-12-14",
+          "key": "l0xmu4"
+        },
+        "views": 16694,
+        "tier": "four"
+      },
+      {
+        "name": "Chloe Tryon",
+        "cricsheet": "4d4605e6",
+        "values": [
+          421
+        ],
+        "verified": {
+          "wiki": "Chloe Tryon",
+          "date": "2026-12-14",
+          "key": "15ct3ma"
+        },
+        "views": 17037,
+        "tier": "six"
+      },
+      {
+        "name": "Muneeba Ali",
+        "cricsheet": "86fdf668",
+        "values": [
+          409
+        ],
+        "verified": {
+          "wiki": "Muneeba Ali",
+          "date": "2026-12-14",
+          "key": "i8izk0"
+        },
+        "views": 25428,
+        "tier": "six"
+      },
+      {
+        "name": "Sidra Ameen",
+        "cricsheet": "72c9ad99",
+        "values": [
+          656
+        ],
+        "verified": {
+          "wiki": "Sidra Ameen",
+          "date": "2026-12-14",
+          "key": "1vmzqe8"
+        },
+        "misspellings": [
+          "Sidra Amin"
+        ],
+        "views": 12273,
+        "tier": "four"
+      }
+    ],
+    "decoys": [
+      "Katherine Sciver-Brunt"
+    ]
+  },
+  {
+    "id": "women-odi-five-wicket-haul-full-member-2019-2026",
+    "prompt": "Name a woman who took an ODI five-wicket haul for a Full Member nation from 2019 to November 2026",
+    "category": "Women's ODI five-fors",
+    "answerType": "player",
+    "tags": [
+      "women",
+      "odi",
+      "international"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Women%27s_One_Day_International"
+    ],
+    "metrics": [
+      {
+        "label": "ODI five-wicket hauls",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 0,
+      "conditions": 1
+    },
+    "delivery": "Reverse swing",
+    "cricsheet": {
+      "gender": "female",
+      "teamType": "international",
+      "to": "2026-11-30",
+      "matchTypes": [
+        "ODI"
+      ],
+      "teams": [
+        "Australia",
+        "England",
+        "India",
+        "New Zealand",
+        "South Africa",
+        "West Indies",
+        "Pakistan",
+        "Sri Lanka",
+        "Bangladesh",
+        "Ireland",
+        "Zimbabwe"
+      ],
+      "from": "2019-01-01",
+      "stat": "fiveWicketHauls",
+      "min": 1
+    },
+    "answers": [
+      {
+        "name": "Lea Tahuhu",
+        "cricsheet": "60471339",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Lea Tahuhu",
+          "date": "2026-12-14",
+          "key": "1ps1iou"
+        },
+        "views": 10920,
+        "tier": "four"
+      },
+      {
+        "name": "Ellyse Perry",
+        "cricsheet": "be150fc8",
+        "values": [
+          1
+        ],
+        "misspellings": [
+          "Elyse Perry"
+        ],
+        "verified": {
+          "wiki": "Ellyse Perry",
+          "date": "2026-12-14",
+          "key": "13hfyq2"
+        },
+        "views": 283579,
+        "tier": "single"
+      },
+      {
+        "name": "Ashleigh Gardner",
+        "cricsheet": "bc969efb",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Ashleigh Gardner",
+          "date": "2026-12-14",
+          "key": "cmxi2x"
+        },
+        "aliases": [
+          "Ash Gardner"
+        ],
+        "views": 170046,
+        "tier": "single"
+      },
+      {
+        "name": "Jess Jonassen",
+        "cricsheet": "0475a86b",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Jess Jonassen",
+          "date": "2026-12-14",
+          "key": "mub7c7"
+        },
+        "views": 14251,
+        "tier": "four"
+      },
+      {
+        "name": "Megan Schutt",
+        "cricsheet": "17608a6f",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "Meg Schutt"
+        ],
+        "verified": {
+          "wiki": "Megan Schutt",
+          "date": "2026-12-14",
+          "key": "sqh35g"
+        },
+        "views": 15428,
+        "tier": "four"
+      },
+      {
+        "name": "Amelia Kerr",
+        "cricsheet": "7673c908",
+        "values": [
+          2
+        ],
+        "aliases": [
+          "Melie Kerr"
+        ],
+        "verified": {
+          "wiki": "Amelia Kerr",
+          "date": "2026-12-14",
+          "key": "1tf57go"
+        },
+        "views": 105458,
+        "tier": "single"
+      },
+      {
+        "name": "Leigh Kasperek",
+        "cricsheet": "9b73d523",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Leigh Kasperek",
+          "date": "2026-12-14",
+          "key": "10pe5je"
+        },
+        "views": 1798,
+        "tier": "six"
+      },
+      {
+        "name": "Rosemary Mair",
+        "cricsheet": "d5eb8b84",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "Rosie Mair"
+        ],
+        "verified": {
+          "wiki": "Rosemary Mair",
+          "date": "2026-12-14",
+          "key": "1bgmmgo"
+        },
+        "views": 3506,
+        "tier": "four"
+      },
+      {
+        "name": "Delissa Kimmince",
+        "cricsheet": "d693012d",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Delissa Kimmince",
+          "date": "2026-12-14",
+          "key": "5zhh31"
+        },
+        "views": 9744,
+        "tier": "four"
+      },
+      {
+        "name": "Hannah Rowe",
+        "cricsheet": "8ca1f93a",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Hannah Rowe",
+          "date": "2026-12-14",
+          "key": "3chhj"
+        },
+        "views": 1820,
+        "tier": "four"
+      },
+      {
+        "name": "Deepti Sharma",
+        "cricsheet": "201fef33",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Deepti Sharma",
+          "date": "2026-12-14",
+          "key": "1jq2rw5"
+        },
+        "views": 146894,
+        "tier": "single"
+      },
+      {
+        "name": "Katherine Sciver-Brunt",
+        "cricsheet": "6a434bd3",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "Katherine Brunt"
+        ],
+        "verified": {
+          "wiki": "Katherine Sciver-Brunt",
+          "date": "2026-12-14",
+          "key": "k3ayi6"
+        },
+        "views": 58516,
+        "tier": "two"
+      },
+      {
+        "name": "Kate Cross",
+        "cricsheet": "1ade138e",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Kate Cross",
+          "date": "2026-12-14",
+          "key": "fpkt1"
+        },
+        "views": 37587,
+        "tier": "single"
+      },
+      {
+        "name": "Sophie Ecclestone",
+        "cricsheet": "cdb82f1c",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Sophie Ecclestone",
+          "date": "2026-12-14",
+          "key": "yeckgm"
+        },
+        "views": 57019,
+        "tier": "single"
+      },
+      {
+        "name": "Marizanne Kapp",
+        "cricsheet": "63e3b6b3",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Marizanne Kapp",
+          "date": "2026-12-14",
+          "key": "1fubo8r"
+        },
+        "views": 75968,
+        "tier": "single"
+      },
+      {
+        "name": "Shabnim Ismail",
+        "cricsheet": "108c4c09",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Shabnim Ismail",
+          "date": "2026-12-14",
+          "key": "9tdu49"
+        },
+        "views": 44718,
+        "tier": "two"
+      },
+      {
+        "name": "Oshadi Ranasinghe",
+        "cricsheet": "52d3b7ff",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Oshadi Ranasinghe",
+          "date": "2026-12-14",
+          "key": "1fs4th7"
+        },
+        "views": 598,
+        "tier": "six"
+      },
+      {
+        "name": "Suné Luus",
+        "cricsheet": "6d76bc23",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Suné Luus",
+          "date": "2026-12-14",
+          "key": "jmt95r"
+        },
+        "views": 16694,
+        "tier": "two"
+      },
+      {
+        "name": "Anisa Mohammed",
+        "cricsheet": "a49985e6",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Anisa Mohammed",
+          "date": "2026-12-14",
+          "key": "ruyxw5"
+        },
+        "views": 3715,
+        "tier": "four"
+      },
+      {
+        "name": "Nashra Sandhu",
+        "cricsheet": "c981d3c2",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Nashra Sandhu",
+          "date": "2026-12-14",
+          "key": "ptuyir"
+        },
+        "views": 42573,
+        "tier": "two"
+      },
+      {
+        "name": "Chloe Tryon",
+        "cricsheet": "4d4605e6",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Chloe Tryon",
+          "date": "2026-12-14",
+          "key": "1kz35bv"
+        },
+        "views": 17037,
+        "tier": "two"
+      },
+      {
+        "name": "Fatima Sana",
+        "cricsheet": "ea9c54de",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Fatima Sana",
+          "date": "2026-12-14",
+          "key": "1npzhax"
+        },
+        "views": 129286,
+        "tier": "single"
+      },
+      {
+        "name": "Ayabonga Khaka",
+        "cricsheet": "0d518f89",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Ayabonga Khaka",
+          "date": "2026-12-14",
+          "key": "1vmmoat"
+        },
+        "views": 4559,
+        "tier": "single"
+      },
+      {
+        "name": "Anam Amin",
+        "cricsheet": "06653fcc",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Anam Amin",
+          "date": "2026-12-14",
+          "key": "szuz6i"
+        },
+        "views": 805,
+        "tier": "six"
+      },
+      {
+        "name": "Annabel Sutherland",
+        "cricsheet": "65d9b6b6",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Annabel Sutherland",
+          "date": "2026-12-14",
+          "key": "1sihz7n"
+        },
+        "views": 41862,
+        "tier": "two"
+      },
+      {
+        "name": "Nahida Akter",
+        "cricsheet": "66078174",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Nahida Akter",
+          "date": "2026-12-14",
+          "key": "1lcqn"
+        },
+        "views": 4481,
+        "tier": "four"
+      },
+      {
+        "name": "Alana King",
+        "cricsheet": "83558266",
+        "values": [
+          3
+        ],
+        "verified": {
+          "wiki": "Alana King",
+          "date": "2026-12-14",
+          "key": "5zej7t"
+        },
+        "views": 50102,
+        "tier": "single"
+      },
+      {
+        "name": "Sneh Rana",
+        "wiki": "Sneh Rana (cricketer)",
+        "cricsheet": "c4c374d9",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Sneh Rana (cricketer)",
+          "date": "2026-12-14",
+          "key": "kmhy1h"
+        },
+        "views": 38541,
+        "tier": "two"
+      },
+      {
+        "name": "Ghulam Fatima",
+        "cricsheet": "3d689960",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Ghulam Fatima",
+          "date": "2026-12-14",
+          "key": "bdeffp"
+        },
+        "views": 877,
+        "tier": "six"
+      },
+      {
+        "name": "Charlie Dean",
+        "cricsheet": "c6625a26",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Charlie Dean",
+          "date": "2026-12-14",
+          "key": "18i6gtt"
+        },
+        "aliases": [
+          "Charlotte Dean"
+        ],
+        "views": 50196,
+        "tier": "two"
+      },
+      {
+        "name": "Fahima Khatun",
+        "cricsheet": "558cdd64",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Fahima Khatun",
+          "date": "2026-12-14",
+          "key": "eue6g"
+        },
+        "views": 3180,
+        "tier": "four"
+      },
+      {
+        "name": "Cara Murray",
+        "cricsheet": "5a50471c",
+        "values": [
+          2
+        ],
+        "verified": {
+          "wiki": "Cara Murray",
+          "date": "2026-12-14",
+          "key": "aaxfd5"
+        },
+        "views": 1605,
+        "tier": "two"
+      },
+      {
+        "name": "Renuka Singh",
+        "wiki": "Renuka Singh (cricketer)",
+        "cricsheet": "7298db76",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Renuka Singh (cricketer)",
+          "date": "2026-12-14",
+          "key": "vcbki3"
+        },
+        "views": 64890,
+        "tier": "single"
+      },
+      {
+        "name": "Lauren Bell",
+        "cricsheet": "38b4583c",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Lauren Bell",
+          "date": "2026-12-14",
+          "key": "76vv7y"
+        },
+        "views": 256303,
+        "tier": "single"
+      },
+      {
+        "name": "Issy Wong",
+        "cricsheet": "e5b17517",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "Isabelle Wong"
+        ],
+        "verified": {
+          "wiki": "Issy Wong",
+          "date": "2026-12-14",
+          "key": "ch8mkg"
+        },
+        "views": 63624,
+        "tier": "two"
+      },
+      {
+        "name": "Sachini Nisansala",
+        "cricsheet": "1251a339",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Sachini Nisansala",
+          "date": "2026-12-14",
+          "key": "11i8owg"
+        },
+        "views": 555,
+        "tier": "ootg"
+      },
+      {
+        "name": "Kelis Ndhlovu",
+        "cricsheet": "8d25271a",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "Kelis Ndlovu"
+        ],
+        "verified": {
+          "wiki": "Kelis Ndhlovu",
+          "date": "2026-12-14",
+          "key": "tp3cmo"
+        },
+        "views": 1710,
+        "tier": "six"
+      },
+      {
+        "name": "Zaida James",
+        "cricsheet": "816af623",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Zaida James",
+          "date": "2026-12-14",
+          "key": "1fcsese"
+        },
+        "views": 1295,
+        "tier": "six"
+      },
+      {
+        "name": "Aimee Maguire",
+        "cricsheet": "f888a374",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Aimee Maguire",
+          "date": "2026-12-14",
+          "key": "105p8p6"
+        },
+        "views": 1992,
+        "tier": "four"
+      },
+      {
+        "name": "Linsey Smith",
+        "cricsheet": "340202b0",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Linsey Smith",
+          "date": "2026-12-14",
+          "key": "1qst3go"
+        },
+        "views": 20302,
+        "tier": "two"
+      },
+      {
+        "name": "Kranti Gaud",
+        "cricsheet": "4d622fee",
+        "values": [
+          1
+        ],
+        "aliases": [
+          "Kranti Goud"
+        ],
+        "verified": {
+          "wiki": "Kranti Gaud",
+          "date": "2026-12-14",
+          "key": "1km2t06"
+        },
+        "views": 66685,
+        "tier": "single"
+      },
+      {
+        "name": "Dewmi Vihanga",
+        "cricsheet": "49dcd12c",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Dewmi Vihanga",
+          "date": "2026-12-14",
+          "key": "bk3jzs"
+        },
+        "views": 783,
+        "tier": "six"
+      },
+      {
+        "name": "Louise Little",
+        "wiki": "Louise Little (cricketer)",
+        "cricsheet": "4f86926b",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Louise Little (cricketer)",
+          "date": "2026-12-14",
+          "key": "1ndgg65"
+        },
+        "views": 4477,
+        "tier": "four"
+      },
+      {
+        "name": "Jannatul Ferdus",
+        "wiki": "Jannatul Ferdus (cricketer)",
+        "cricsheet": "fa948618",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Jannatul Ferdus (cricketer)",
+          "date": "2026-12-14",
+          "key": "2vjl2f"
+        },
+        "views": 582,
+        "tier": "six"
+      },
+      {
+        "name": "Vaishnavi Sharma",
+        "cricsheet": "86e80bff",
+        "values": [
+          1
+        ],
+        "verified": {
+          "wiki": "Vaishnavi Sharma",
+          "date": "2026-12-14",
+          "key": "1jzbgra"
+        },
+        "views": 58990,
+        "tier": "two"
+      }
+    ],
+    "decoys": [
+      "Jess Kerr",
+      "Nat Sciver-Brunt"
+    ]
+  },
+  {
+    "id": "women-t20i-25-wickets-pakistan-sri-lanka-bangladesh-2019-2026",
+    "prompt": "Name a woman with 25 or more T20I wickets for Pakistan, Sri Lanka or Bangladesh, 2019 to November 2026",
+    "category": "South Asian women's T20I wickets",
+    "answerType": "player",
+    "tags": [
+      "women",
+      "t20",
+      "international",
+      "pakistan",
+      "sri-lanka",
+      "bangladesh"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Women%27s_Twenty20_International"
+    ],
+    "metrics": [
+      {
+        "label": "T20I wickets",
+        "rarerWhen": "lower"
+      }
+    ],
+    "rating": {
+      "recency": 0,
+      "breadth": 1,
+      "conditions": 1
+    },
+    "delivery": "Slower ball",
+    "cricsheet": {
+      "gender": "female",
+      "teamType": "international",
+      "to": "2026-11-30",
+      "matchTypes": [
+        "T20"
+      ],
+      "teams": [
+        "Pakistan",
+        "Sri Lanka",
+        "Bangladesh"
+      ],
+      "from": "2019-01-01",
+      "stat": "wickets",
+      "min": 25
+    },
+    "answers": [
+      {
+        "name": "Chamari Athapaththu",
+        "cricsheet": "ac56b5a7",
+        "values": [
+          73
+        ],
+        "aliases": [
+          "Chamari Atapattu",
+          "Chamari Athapaththu Jayangani",
+          "Chamari Jayangani",
+          "Chamari"
+        ],
+        "verified": {
+          "wiki": "Chamari Athapaththu",
+          "date": "2026-12-14",
+          "key": "1dmssu"
+        },
+        "misspellings": [
+          "Chamari Athapathu"
+        ],
+        "views": 64429,
+        "tier": "single"
+      },
+      {
+        "name": "Oshadi Ranasinghe",
+        "cricsheet": "52d3b7ff",
+        "values": [
+          35
+        ],
+        "verified": {
+          "wiki": "Oshadi Ranasinghe",
+          "date": "2026-12-14",
+          "key": "4qx0li"
+        },
+        "views": 598,
+        "tier": "six"
+      },
+      {
+        "name": "Udeshika Prabodhani",
+        "cricsheet": "a0fdf513",
+        "values": [
+          39
+        ],
+        "aliases": [
+          "Udeshika Prabodani"
+        ],
+        "verified": {
+          "wiki": "Udeshika Prabodhani",
+          "date": "2026-12-14",
+          "key": "rb0jh7"
+        },
+        "views": 1142,
+        "tier": "six"
+      },
+      {
+        "name": "Inoka Ranaweera",
+        "cricsheet": "a61850e6",
+        "values": [
+          58
+        ],
+        "verified": {
+          "wiki": "Inoka Ranaweera",
+          "date": "2026-12-14",
+          "key": "7x7bk3"
+        },
+        "views": 2141,
+        "tier": "four"
+      },
+      {
+        "name": "Kavisha Dilhari",
+        "cricsheet": "c34a15e6",
+        "values": [
+          95
+        ],
+        "verified": {
+          "wiki": "Kavisha Dilhari",
+          "date": "2026-12-14",
+          "key": "14kfhz7"
+        },
+        "views": 4394,
+        "tier": "two"
+      },
+      {
+        "name": "Nida Dar",
+        "cricsheet": "ed840f44",
+        "values": [
+          62
+        ],
+        "verified": {
+          "wiki": "Nida Dar",
+          "date": "2026-12-14",
+          "key": "1lrli9n"
+        },
+        "views": 15865,
+        "tier": "single"
+      },
+      {
+        "name": "Nashra Sandhu",
+        "cricsheet": "c981d3c2",
+        "values": [
+          83
+        ],
+        "verified": {
+          "wiki": "Nashra Sandhu",
+          "date": "2026-12-14",
+          "key": "1apwbmy"
+        },
+        "views": 42573,
+        "tier": "single"
+      },
+      {
+        "name": "Sugandika Kumari",
+        "cricsheet": "b55fb828",
+        "values": [
+          68
+        ],
+        "verified": {
+          "wiki": "Sugandika Kumari",
+          "date": "2026-12-14",
+          "key": "1ltftt7"
+        },
+        "views": 3355,
+        "tier": "two"
+      },
+      {
+        "name": "Nahida Akter",
+        "cricsheet": "66078174",
+        "values": [
+          95
+        ],
+        "verified": {
+          "wiki": "Nahida Akter",
+          "date": "2026-12-14",
+          "key": "fjjtya"
+        },
+        "views": 4481,
+        "tier": "two"
+      },
+      {
+        "name": "Fahima Khatun",
+        "cricsheet": "558cdd64",
+        "values": [
+          43
+        ],
+        "verified": {
+          "wiki": "Fahima Khatun",
+          "date": "2026-12-14",
+          "key": "7tjfdx"
+        },
+        "views": 3180,
+        "tier": "four"
+      },
+      {
+        "name": "Salma Khatun",
+        "cricsheet": "037f2b86",
+        "values": [
+          30
+        ],
+        "verified": {
+          "wiki": "Salma Khatun",
+          "date": "2026-12-14",
+          "key": "1vmb9n0"
+        },
+        "views": 2785,
+        "tier": "six"
+      },
+      {
+        "name": "Diana Baig",
+        "cricsheet": "a51e6c6e",
+        "values": [
+          31
+        ],
+        "verified": {
+          "wiki": "Diana Baig",
+          "date": "2026-12-14",
+          "key": "4r8c2n"
+        },
+        "views": 7552,
+        "tier": "four"
+      },
+      {
+        "name": "Sadia Iqbal",
+        "cricsheet": "53bb50f0",
+        "values": [
+          82
+        ],
+        "verified": {
+          "wiki": "Sadia Iqbal",
+          "date": "2026-12-14",
+          "key": "1unui6x"
+        },
+        "views": 5407,
+        "tier": "single"
+      },
+      {
+        "name": "Ritu Moni",
+        "cricsheet": "ad3940a5",
+        "values": [
+          50
+        ],
+        "verified": {
+          "wiki": "Ritu Moni",
+          "date": "2026-12-14",
+          "key": "c9gfld"
+        },
+        "views": 12694,
+        "tier": "two"
+      },
+      {
+        "name": "Inoshi Priyadharshani",
+        "cricsheet": "5838cb64",
+        "values": [
+          36
+        ],
+        "aliases": [
+          "Inoshi Fernando"
+        ],
+        "verified": {
+          "wiki": "Inoshi Priyadharshani",
+          "date": "2026-12-14",
+          "key": "5owm84"
+        },
+        "views": 437,
+        "tier": "ootg"
+      },
+      {
+        "name": "Fatima Sana",
+        "cricsheet": "ea9c54de",
+        "values": [
+          72
+        ],
+        "verified": {
+          "wiki": "Fatima Sana",
+          "date": "2026-12-14",
+          "key": "mmrmyg"
+        },
+        "views": 129286,
+        "tier": "single"
+      },
+      {
+        "name": "Rabeya Khan",
+        "cricsheet": "aaf037b1",
+        "values": [
+          62
+        ],
+        "verified": {
+          "wiki": "Rabeya Khan",
+          "date": "2026-12-14",
+          "key": "lr2y2o"
+        },
+        "views": 2650,
+        "tier": "four"
+      },
+      {
+        "name": "Tuba Hassan",
+        "cricsheet": "0d56e9a5",
+        "values": [
+          41
+        ],
+        "verified": {
+          "wiki": "Tuba Hassan",
+          "date": "2026-12-14",
+          "key": "193thca"
+        },
+        "views": 6421,
+        "tier": "two"
+      },
+      {
+        "name": "Sanjida Akter Meghla",
+        "cricsheet": "a6412417",
+        "values": [
+          37
+        ],
+        "verified": {
+          "wiki": "Sanjida Akter Meghla",
+          "date": "2026-12-14",
+          "key": "1e2xzyo"
+        },
+        "views": 2053,
+        "tier": "six"
+      },
+      {
+        "name": "Shorna Akter",
+        "cricsheet": "89895ae1",
+        "values": [
+          26
+        ],
+        "verified": {
+          "wiki": "Shorna Akter",
+          "date": "2026-12-14",
+          "key": "boxxlh"
+        },
+        "views": 4661,
+        "tier": "four"
+      },
+      {
+        "name": "Marufa Akter",
+        "cricsheet": "a50797a4",
+        "values": [
+          45
+        ],
+        "verified": {
+          "wiki": "Marufa Akter",
+          "date": "2026-12-14",
+          "key": "1rybzqu"
+        },
+        "views": 4988,
+        "tier": "two"
+      }
+    ]
+  }
+]

@@ -204,9 +204,13 @@ Limits:
   answer wrong, so check whether Afghanistan, or a team that played it, qualifies. Add each
   one by hand with `missingFromCricsheet` (its figure and a source) and its `values`; the fill
   keeps it. Drop the question if you can't confirm the figure.
-- **Coverage.** Men's Tests are complete from about 2006, ODIs from about 2003, T20Is and the
-  big leagues throughout; women's internationals from about 2019 (the 2017 ODI World Cup and the 2018 T20 World Cup
-  are complete; earlier World Cups and bilaterals are patchy). Don't bound a query earlier.
+- **Coverage.** Men's Tests and ODIs are complete from 2007 (2004–06 miss whole series), T20Is
+  and the big leagues throughout, except the first five Big Bash seasons (start from 2016–17).
+  Women's internationals from about 2019 (the 2017 ODI World Cup and the 2018 T20 World Cup are
+  complete; earlier World Cups and bilaterals are patchy), and women's associate T20Is are
+  patchy throughout: check country questions against Wikipedia's records. Don't bound a query
+  earlier. A query can't run past 7 days before the data snapshot, so a span still being
+  played says where it stops ("to November 2026").
 - **Associates.** Open T20I lists fill up with associate players; limit `teams` for a fair
   question.
 

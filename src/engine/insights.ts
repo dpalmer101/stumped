@@ -94,22 +94,22 @@ export interface Insights {
   };
 }
 
-const FORMATS: [Tag, string][] = [
+export const FORMATS: [Tag, string][] = [
   ["t20", "T20"],
   ["odi", "ODI"],
   ["test", "Test"],
 ];
-const LEVELS: [Tag, string][] = [
+export const LEVELS: [Tag, string][] = [
   ["international", "International"],
   ["franchise", "Franchise"],
   ["domestic", "Domestic"],
 ];
-const GENDERS: [Tag, string][] = [
+export const GENDERS: [Tag, string][] = [
   ["men", "Men's"],
   ["women", "Women's"],
 ];
 /** Answer types with a label, and a plural for pairing with a format ("Test grounds"). */
-const ANSWER_TYPES: [AnswerType, string, string][] = [
+export const ANSWER_TYPES: [AnswerType, string, string][] = [
   ["player", "Player", "players"],
   ["country", "Country", "countries"],
   ["team", "Team", "teams"],
@@ -117,7 +117,7 @@ const ANSWER_TYPES: [AnswerType, string, string][] = [
   ["ground", "Ground", "grounds"],
   ["tournament", "Tournament", "tournaments"],
 ];
-const COUNTRY_LABEL: Partial<Record<Tag, string>> = {
+export const COUNTRY_LABEL: Partial<Record<Tag, string>> = {
   england: "England",
   india: "India",
   australia: "Australia",
@@ -136,6 +136,12 @@ const speed = (delivery?: string) => {
   const ms = deliveryMs(delivery);
   return ms < BALL_MS ? "Fast" : ms > BALL_MS ? "Slow" : "Regular";
 };
+
+/** The delivery a ball was really bowled with: none on the day before deliveries existed. */
+export const bowled = (puzzle: number, r: InningsRecord, q: QuestionFacts) =>
+  puzzle < DELIVERIES_FROM && !r.archive ? undefined : q.delivery;
+
+export const ballSpeed = (delivery?: string) => speed(delivery);
 
 const runsOf = (m: BallMark) => (m === "out" ? 0 : RUNS[m]);
 const empty = (): Tally => ({ balls: 0, hits: 0, runs: 0 });
@@ -216,7 +222,7 @@ export function computeInsights(
       const type = ANSWER_TYPES.find(([t]) => t === q.answerType);
       if (type) tally("Answer type", type[1], m);
       for (const c of countries) tally("Country", COUNTRY_LABEL[c] ?? c, m);
-      tally("Delivery", speed(p < DELIVERIES_FROM && !r.archive ? undefined : q.delivery), m);
+      tally("Delivery", speed(bowled(p, r, q)), m);
       for (const [, f] of formats) {
         for (const c of countries) addCombo(`${f} ${COUNTRY_LABEL[c] ?? c}`, m);
         // "T20 players" says nothing: nearly every question has player answers.

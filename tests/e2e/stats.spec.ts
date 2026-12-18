@@ -120,3 +120,44 @@ test("without the question facts, everything but the strengths still shows", asy
   await expect(page.getByRole("heading", { name: "Personal bests" })).toBeVisible();
   await expect(page.locator(".strength")).toHaveCount(0);
 });
+
+test("Export data shares a CSV of every ball where files can be shared", async ({ context }) => {
+  await seed(context);
+  await context.addInitScript(() => {
+    const w = window as unknown as { shared?: Promise<string> };
+    Object.defineProperty(navigator, "canShare", { value: () => true, configurable: true });
+    Object.defineProperty(navigator, "share", {
+      configurable: true,
+      value: (data: ShareData) => {
+        w.shared = data.files?.[0]?.text() ?? Promise.resolve("");
+        return Promise.resolve();
+      },
+    });
+  });
+  const page = await open(context, dayFive);
+  await page.getByRole("button", { name: /View your stats/ }).click();
+  await page.getByRole("button", { name: "Export data" }).click();
+  const csv = await page.waitForFunction(
+    () => (window as unknown as { shared?: Promise<string> }).shared,
+  );
+  const lines = ((await csv.jsonValue()) as string).trimEnd().split("\r\n");
+  expect(lines).toHaveLength(1 + 4 * 6);
+  expect(lines[1]).toMatch(/^2026-11-24,1,On the day,1,Six,6,\w/);
+});
+
+test("Export data downloads the CSV where files can't be shared", async ({ context }) => {
+  await seed(context);
+  await context.addInitScript(() => {
+    Object.defineProperty(navigator, "canShare", { value: undefined, configurable: true });
+  });
+  const page = await open(context, dayFive);
+  await page.getByRole("button", { name: /View your stats/ }).click();
+  const [download] = await Promise.all([
+    page.waitForEvent("download"),
+    page.getByRole("button", { name: "Export data" }).click(),
+  ]);
+  expect(download.suggestedFilename()).toMatch(/^stumped-\d{4}-\d{2}-\d{2}\.csv$/);
+  await expect(
+    page.getByRole("status").filter({ hasText: "Saved to your downloads." }),
+  ).toBeVisible();
+});

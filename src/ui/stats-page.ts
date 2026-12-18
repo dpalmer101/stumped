@@ -232,6 +232,9 @@ export interface StatsPage {
   freeHit: FreeHitInsights | null;
   dayLabel: (puzzle: number) => string;
   back: string;
+  /** False while what the export needs is still loading. */
+  exportReady: boolean;
+  exportStatus: string;
 }
 
 export function statsPageHtml(p: StatsPage): string {
@@ -252,5 +255,7 @@ export function statsPageHtml(p: StatsPage): string {
             : `<p class="note" role="status">Working out your strengths…</p>`,
         );
   return `${head}${statTilesHtml(s)}${spotsHtml(i)}${formHtml(i, s)}${ballsHtml(i, s)}${strengths}${overHtml(i)}${weekHtml(i)}${bestsHtml(i, s, p.dayLabel)}${freeHitHtml(p.freeHit)}
-    <p class="note fine">Worked out from the innings saved on this device.</p>${backBtn}`;
+    <p class="note fine">Worked out from the innings saved on this device.</p>
+    <div class="stats-actions"><button class="btn ghost" data-act="stats-export"${p.exportReady ? "" : " disabled"}>Export data</button>${backBtn}</div>
+    <p class="note fine" id="export-status" role="status">${p.exportStatus}</p>`;
 }

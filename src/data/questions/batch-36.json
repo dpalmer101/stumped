@@ -32,7 +32,8 @@
           "key": "7j2z3w"
         },
         "views": 32483,
-        "tier": "ootg"
+        "tier": "six",
+        "guess": 0.79
       },
       {
         "name": "Essex",
@@ -43,7 +44,8 @@
           "key": "1rro6xy"
         },
         "views": 39137,
-        "tier": "six"
+        "tier": "ootg",
+        "guess": 0.19
       },
       {
         "name": "Glamorgan",
@@ -54,7 +56,8 @@
           "key": "io5fk6"
         },
         "views": 56554,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.11
       },
       {
         "name": "Gloucestershire",
@@ -65,7 +68,8 @@
           "key": "3b502u"
         },
         "views": 40101,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.45
       },
       {
         "name": "Hampshire",
@@ -91,7 +95,8 @@
           "key": "1tqnxxy"
         },
         "views": 43110,
-        "tier": "four"
+        "tier": "six",
+        "guess": 0.19
       },
       {
         "name": "Lancashire",
@@ -113,7 +118,8 @@
           "key": "j5utna"
         },
         "views": 33236,
-        "tier": "six"
+        "tier": "four",
+        "guess": 0.58
       },
       {
         "name": "Middlesex",
@@ -127,7 +133,8 @@
           "key": "1ss89he"
         },
         "views": 48247,
-        "tier": "two"
+        "tier": "four",
+        "guess": 0.05
       },
       {
         "name": "Northamptonshire",
@@ -138,7 +145,8 @@
           "key": "11wjvhq"
         },
         "views": 44582,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.21
       },
       {
         "name": "Nottinghamshire",
@@ -149,7 +157,8 @@
           "key": "k38pla"
         },
         "views": 50492,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.05
       },
       {
         "name": "Somerset",
@@ -182,7 +191,8 @@
           "key": "d01yam"
         },
         "views": 45021,
-        "tier": "four"
+        "tier": "two",
+        "guess": 0.29
       },
       {
         "name": "Warwickshire",
@@ -197,7 +207,8 @@
           "key": "zpfugx"
         },
         "views": 54426,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.04
       },
       {
         "name": "Worcestershire",
@@ -212,7 +223,8 @@
           "key": "1vsaj22"
         },
         "views": 33199,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.52
       },
       {
         "name": "Yorkshire",
@@ -576,7 +588,8 @@
           "key": "602hgi"
         },
         "views": 40101,
-        "tier": "two"
+        "tier": "single",
+        "guess": 0.45
       },
       {
         "name": "Warwickshire",
@@ -594,7 +607,8 @@
           "key": "zq8yjl"
         },
         "views": 54426,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.04
       },
       {
         "name": "Hampshire",
@@ -629,7 +643,8 @@
           "key": "1e5m53a"
         },
         "views": 48247,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.05
       },
       {
         "name": "Somerset",
@@ -643,7 +658,7 @@
           "key": "1mg2ds2"
         },
         "views": 60353,
-        "tier": "single"
+        "tier": "two"
       },
       {
         "name": "Sussex",
@@ -657,7 +672,8 @@
           "key": "e55xl6"
         },
         "views": 45021,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.29
       },
       {
         "name": "Essex",
@@ -671,7 +687,8 @@
           "key": "14t2oo2"
         },
         "views": 39137,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.24
       },
       {
         "name": "Kent",
@@ -685,7 +702,8 @@
           "key": "1qcao7m"
         },
         "views": 43110,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.19
       },
       {
         "name": "Surrey",
@@ -731,7 +749,8 @@
           "key": "qtqvay"
         },
         "views": 50492,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.05
       },
       {
         "name": "Northamptonshire",
@@ -745,7 +764,8 @@
           "key": "1hoanq2"
         },
         "views": 44582,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.16
       },
       {
         "name": "Leicestershire",
@@ -759,7 +779,8 @@
           "key": "1frlogi"
         },
         "views": 33236,
-        "tier": "six"
+        "tier": "four",
+        "guess": 0.58
       },
       {
         "name": "Derbyshire",
@@ -777,7 +798,8 @@
           "key": "1g67h4k"
         },
         "views": 32483,
-        "tier": "ootg"
+        "tier": "six",
+        "guess": 0.79
       },
       {
         "name": "Durham",
@@ -791,7 +813,8 @@
           "key": "1ij5oby"
         },
         "views": 50017,
-        "tier": "four"
+        "tier": "six",
+        "guess": 0.09
       },
       {
         "name": "Worcestershire",
@@ -809,7 +832,8 @@
           "key": "f5cg26"
         },
         "views": 33199,
-        "tier": "six"
+        "tier": "ootg",
+        "guess": 0.52
       }
     ]
   },
@@ -865,7 +889,8 @@
           "key": "te5cmk"
         },
         "views": 2999,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.14
       },
       {
         "name": "Lincolnshire",
@@ -879,7 +904,8 @@
           "key": "1a8om5g"
         },
         "views": 2667,
-        "tier": "two"
+        "tier": "single",
+        "guess": 0.57
       },
       {
         "name": "Buckinghamshire",
@@ -893,7 +919,8 @@
           "key": "zexxl8"
         },
         "views": 3959,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.14
       },
       {
         "name": "Berkshire",
@@ -907,7 +934,7 @@
           "key": "nsljsi"
         },
         "views": 3687,
-        "tier": "single"
+        "tier": "two"
       },
       {
         "name": "Staffordshire",
@@ -921,7 +948,8 @@
           "key": "1bc1mj8"
         },
         "views": 3936,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.14
       },
       {
         "name": "Oxfordshire",
@@ -935,7 +963,8 @@
           "key": "hx42ty"
         },
         "views": 2903,
-        "tier": "four"
+        "tier": "two",
+        "guess": 0.43
       },
       {
         "name": "Cambridgeshire",
@@ -949,7 +978,8 @@
           "key": "10u546o"
         },
         "views": 2920,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.29
       },
       {
         "name": "Cumbria",
@@ -963,7 +993,8 @@
           "key": "trxkic"
         },
         "views": 2739,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.33
       },
       {
         "name": "Dorset",
@@ -977,7 +1008,8 @@
           "key": "132lla8"
         },
         "views": 2391,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.43
       },
       {
         "name": "Hertfordshire",
@@ -991,7 +1023,8 @@
           "key": "c2a8ji"
         },
         "views": 3035,
-        "tier": "two"
+        "tier": "four",
+        "guess": 0.14
       },
       {
         "name": "Suffolk",
@@ -1005,7 +1038,8 @@
           "key": "1t1550c"
         },
         "views": 2918,
-        "tier": "four"
+        "tier": "two",
+        "guess": 0.43
       },
       {
         "name": "Norfolk",
@@ -1019,7 +1053,7 @@
           "key": "d675vi"
         },
         "views": 3859,
-        "tier": "two"
+        "tier": "four"
       },
       {
         "name": "Bedfordshire",
@@ -1033,7 +1067,8 @@
           "key": "1tejb6o"
         },
         "views": 3002,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.17
       },
       {
         "name": "Durham",
@@ -1047,7 +1082,8 @@
           "key": "o7hupk"
         },
         "views": 50017,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.09
       },
       {
         "name": "Herefordshire",
@@ -1061,7 +1097,8 @@
           "key": "1cb1q2o"
         },
         "views": 1717,
-        "tier": "ootg"
+        "tier": "four",
+        "guess": 1
       },
       {
         "name": "Northumberland",
@@ -1075,7 +1112,8 @@
           "key": "go7jqk"
         },
         "views": 3516,
-        "tier": "four"
+        "tier": "six",
+        "guess": 0.17
       },
       {
         "name": "Cornwall",
@@ -1089,7 +1127,8 @@
           "key": "1buv6go"
         },
         "views": 2968,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.29
       },
       {
         "name": "Wiltshire",
@@ -1103,7 +1142,8 @@
           "key": "103luj6"
         },
         "views": 2831,
-        "tier": "six"
+        "tier": "ootg",
+        "guess": 0.43
       }
     ]
   },
@@ -1243,7 +1283,8 @@
           "key": "1bdn43"
         },
         "views": 20273,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.25
       },
       {
         "name": "Newlands",
@@ -1257,7 +1298,8 @@
           "key": "qzi8d3"
         },
         "views": 31985,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.07
       },
       {
         "name": "Trent Bridge",
@@ -1294,7 +1336,8 @@
           "key": "j0qx3s"
         },
         "views": 34129,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.08
       },
       {
         "name": "Edgbaston",
@@ -1322,7 +1365,8 @@
           "key": "fc6dq9"
         },
         "views": 17194,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.25
       },
       {
         "name": "Kensington Oval",
@@ -1336,7 +1380,8 @@
           "key": "1cdb1r5"
         },
         "views": 29813,
-        "tier": "two"
+        "tier": "single",
+        "guess": 0.13
       },
       {
         "name": "Basin Reserve",
@@ -1350,7 +1395,8 @@
           "key": "168yu8r"
         },
         "views": 18558,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.09
       },
       {
         "name": "Queen's Park Oval",
@@ -1368,7 +1414,8 @@
           "key": "1756o7m"
         },
         "views": 16068,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.22
       },
       {
         "name": "Sabina Park",
@@ -1382,7 +1429,8 @@
           "key": "ecf9c9"
         },
         "views": 18227,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.09
       },
       {
         "name": "The Gabba",
@@ -1452,7 +1500,8 @@
           "key": "vn1sk"
         },
         "views": 20203,
-        "tier": "four"
+        "tier": "two",
+        "guess": 0.25
       },
       {
         "name": "National Stadium, Karachi",
@@ -1469,7 +1518,8 @@
           "key": "w6kp04"
         },
         "views": 17422,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.31
       },
       {
         "name": "Wanderers Stadium",
@@ -1539,7 +1589,7 @@
           "key": "ltntc3"
         },
         "views": 620850,
-        "tier": "single"
+        "tier": "two"
       },
       {
         "name": "Sinhalese Sports Club Ground",
@@ -1581,7 +1631,8 @@
           "key": "1csvt4z"
         },
         "views": 11830,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.3
       },
       {
         "name": "Harare Sports Club",
@@ -1609,7 +1660,8 @@
           "key": "1rvhs29"
         },
         "views": 21100,
-        "tier": "four"
+        "tier": "two",
+        "guess": 0.14
       },
       {
         "name": "Queens Sports Club",
@@ -1626,7 +1678,8 @@
           "key": "1qh0clw"
         },
         "views": 13572,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.17
       },
       {
         "name": "Inderjit Singh Bindra Stadium",
@@ -1682,7 +1735,8 @@
           "key": "noiuxt"
         },
         "views": 10653,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.29
       },
       {
         "name": "National Cricket Stadium, Grenada",
@@ -1700,7 +1754,8 @@
           "key": "1f2ix5g"
         },
         "views": 4997,
-        "tier": "six"
+        "tier": "four",
+        "guess": 0.6
       },
       {
         "name": "Daren Sammy Cricket Ground",
@@ -1714,7 +1769,8 @@
           "key": "1800bcp"
         },
         "views": 9583,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.33
       },
       {
         "name": "Marrara Stadium",
@@ -1728,7 +1784,7 @@
           "key": "1llkafg"
         },
         "views": 34451,
-        "tier": "four"
+        "tier": "six"
       },
       {
         "name": "Zohur Ahmed Chowdhury Stadium",
@@ -1742,7 +1798,8 @@
           "key": "1pkwk3"
         },
         "views": 13849,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.17
       },
       {
         "name": "Sher-e-Bangla National Cricket Stadium",
@@ -1770,7 +1827,8 @@
           "key": "1y462sh"
         },
         "views": 17300,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.14
       },
       {
         "name": "Sir Vivian Richards Stadium",
@@ -1798,7 +1856,8 @@
           "key": "19vtk2p"
         },
         "views": 27501,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.13
       },
       {
         "name": "Rajiv Gandhi International Cricket Stadium, Hyderabad",
@@ -1829,7 +1888,8 @@
           "key": "xscvfl"
         },
         "views": 10445,
-        "tier": "six"
+        "tier": "four",
+        "guess": 0.3
       },
       {
         "name": "Pallekele International Cricket Stadium",
@@ -1843,7 +1903,7 @@
           "key": "ay60ov"
         },
         "views": 38108,
-        "tier": "two"
+        "tier": "four"
       },
       {
         "name": "Rose Bowl",
@@ -1871,7 +1931,8 @@
           "key": "noxw8y"
         },
         "views": 6017,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.33
       },
       {
         "name": "Hagley Oval",
@@ -1899,7 +1960,7 @@
           "key": "1wh3y9g"
         },
         "views": 35462,
-        "tier": "four"
+        "tier": "six"
       },
       {
         "name": "Saurashtra Cricket Association Stadium",
@@ -1913,7 +1974,7 @@
           "key": "1vtreqk"
         },
         "views": 24419,
-        "tier": "four"
+        "tier": "six"
       },
       {
         "name": "Dr. Y. S. Rajasekhara Reddy International Cricket Stadium",
@@ -1941,7 +2002,7 @@
           "key": "b4vefn"
         },
         "views": 22349,
-        "tier": "four"
+        "tier": "six"
       },
       {
         "name": "JSCA International Cricket Stadium",
@@ -1955,7 +2016,7 @@
           "key": "14kv564"
         },
         "views": 24950,
-        "tier": "four"
+        "tier": "six"
       },
       {
         "name": "Himachal Pradesh Cricket Association Stadium",
@@ -1983,7 +2044,8 @@
           "key": "bw3oah"
         },
         "views": 12471,
-        "tier": "six"
+        "tier": "four",
+        "guess": 0.4
       },
       {
         "name": "Perth Stadium",
@@ -2011,7 +2073,8 @@
           "key": "rzmd7l"
         },
         "views": 11902,
-        "tier": "six"
+        "tier": "four",
+        "guess": 0.4
       },
       {
         "name": "Tolerance Oval",
@@ -2025,7 +2088,8 @@
           "key": "1x6kthp"
         },
         "views": 1350,
-        "tier": "ootg"
+        "tier": "six",
+        "guess": 0.67
       },
       {
         "name": "Stormont",
@@ -2039,7 +2103,8 @@
           "key": "1rp7tiv"
         },
         "views": 12313,
-        "tier": "six"
+        "tier": "four",
+        "guess": 0.67
       },
       {
         "name": "Barsapara Cricket Stadium",
@@ -2056,7 +2121,8 @@
           "key": "1ajgx3m"
         },
         "views": 28684,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.17
       },
       {
         "name": "Maharaja Yadavindra Singh International Cricket Stadium",
@@ -2070,7 +2136,7 @@
           "key": "rcgfif"
         },
         "views": 125337,
-        "tier": "two"
+        "tier": "four"
       },
       {
         "name": "Brian Lara Stadium",
@@ -2084,7 +2150,8 @@
           "key": "9obqvz"
         },
         "views": 11747,
-        "tier": "six"
+        "tier": "ootg",
+        "guess": 0.33
       },
       {
         "name": "Harrup Park",
@@ -2098,7 +2165,8 @@
           "key": "1rsafz1"
         },
         "views": 13822,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.4
       }
     ]
   },
@@ -2141,7 +2209,7 @@
           "key": "1lmtwl9"
         },
         "views": 73226,
-        "tier": "two"
+        "tier": "four"
       },
       {
         "name": "Bombay Gymkhana Ground",
@@ -2219,7 +2287,8 @@
           "key": "tkl1yf"
         },
         "views": 1623,
-        "tier": "six"
+        "tier": "two",
+        "guess": 1
       },
       {
         "name": "Ibn-e-Qasim Bagh Stadium",
@@ -2233,7 +2302,8 @@
           "key": "11iutvp"
         },
         "views": 2095,
-        "tier": "six"
+        "tier": "four",
+        "guess": 0.67
       },
       {
         "name": "Gandhi Stadium, Jalandhar",
@@ -2250,7 +2320,7 @@
           "key": "l0gm5w"
         },
         "views": 3829,
-        "tier": "four"
+        "tier": "six"
       },
       {
         "name": "Sawai Mansingh Stadium",
@@ -2264,7 +2334,7 @@
           "key": "dynqq5"
         },
         "views": 34426,
-        "tier": "two"
+        "tier": "four"
       },
       {
         "name": "Sector 16 Stadium",
@@ -2281,7 +2351,8 @@
           "key": "1k4ee4a"
         },
         "views": 5989,
-        "tier": "four"
+        "tier": "two",
+        "guess": 0.67
       },
       {
         "name": "Jinnah Stadium, Gujranwala",
@@ -2295,7 +2366,8 @@
           "key": "1a9oky9"
         },
         "views": 3538,
-        "tier": "four"
+        "tier": "two",
+        "guess": 0.5
       },
       {
         "name": "Bulawayo Athletic Club",
@@ -2309,7 +2381,7 @@
           "key": "1wt49qd"
         },
         "views": 2471,
-        "tier": "four"
+        "tier": "six"
       },
       {
         "name": "Southend Club Cricket Stadium",
@@ -2337,7 +2409,8 @@
           "key": "1533y7i"
         },
         "views": 10522,
-        "tier": "two"
+        "tier": "single",
+        "guess": 0.67
       },
       {
         "name": "Buffalo Park",
@@ -2351,7 +2424,8 @@
           "key": "1yehmgp"
         },
         "views": 10577,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.4
       },
       {
         "name": "Shaheed Chandu Stadium",
@@ -2365,7 +2439,8 @@
           "key": "dnxo65"
         },
         "views": 2625,
-        "tier": "two"
+        "tier": "four",
+        "guess": 0.33
       },
       {
         "name": "Malahide",
@@ -2401,7 +2476,7 @@
           "key": "1gpwlaz"
         },
         "views": 21782,
-        "tier": "single"
+        "tier": "two"
       },
       {
         "name": "Rajiv Gandhi International Cricket Stadium, Dehradun",
@@ -2429,7 +2504,7 @@
           "key": "efhg4x"
         },
         "views": 76219,
-        "tier": "single"
+        "tier": "two"
       },
       {
         "name": "Tolerance Oval",
@@ -2443,7 +2518,8 @@
           "key": "mryb6h"
         },
         "views": 1350,
-        "tier": "two"
+        "tier": "single",
+        "guess": 1
       },
       {
         "name": "Barsapara Cricket Stadium",
@@ -2457,7 +2533,8 @@
           "key": "qfpil0"
         },
         "views": 28684,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.33
       },
       {
         "name": "Maharaja Yadavindra Singh International Cricket Stadium",
@@ -2485,7 +2562,8 @@
           "key": "1b1ysyz"
         },
         "views": 11747,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.67
       },
       {
         "name": "Harrup Park",
@@ -2499,7 +2577,8 @@
           "key": "mlo1rd"
         },
         "views": 13822,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.6
       }
     ]
   },
@@ -2636,7 +2715,8 @@
           "key": "1vry1ae"
         },
         "views": 20408,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.17
       },
       {
         "name": "Newlands",
@@ -2650,7 +2730,8 @@
           "key": "145m076"
         },
         "views": 32543,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.07
       },
       {
         "name": "Old Wanderers",
@@ -2668,7 +2749,8 @@
           "key": "u5q939"
         },
         "views": 3200,
-        "tier": "six"
+        "tier": "two",
+        "guess": 1
       },
       {
         "name": "Trent Bridge",
@@ -2705,7 +2787,8 @@
           "key": "aarfq1"
         },
         "views": 32741,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.08
       },
       {
         "name": "Edgbaston",
@@ -2733,7 +2816,7 @@
           "key": "he36xc"
         },
         "views": 73226,
-        "tier": "four"
+        "tier": "six"
       },
       {
         "name": "Lord's (Durban)",
@@ -2764,7 +2847,8 @@
           "key": "zpi3os"
         },
         "views": 17050,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.25
       },
       {
         "name": "Brisbane Exhibition Ground",
@@ -2806,7 +2890,8 @@
           "key": "cbo954"
         },
         "views": 28950,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.13
       },
       {
         "name": "Basin Reserve",
@@ -2820,7 +2905,8 @@
           "key": "ufhppa"
         },
         "views": 23162,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.09
       },
       {
         "name": "Queen's Park Oval",
@@ -2837,7 +2923,8 @@
           "key": "loyiqt"
         },
         "views": 16068,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.22
       },
       {
         "name": "Eden Park",
@@ -2869,7 +2956,8 @@
           "key": "ec0dv8"
         },
         "views": 5756,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.25
       },
       {
         "name": "Sabina Park",
@@ -2883,7 +2971,8 @@
           "key": "ykgi9c"
         },
         "views": 18061,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.09
       },
       {
         "name": "The Gabba",
@@ -2956,7 +3045,7 @@
           "key": "cnuai1"
         },
         "views": 69458,
-        "tier": "two"
+        "tier": "four"
       },
       {
         "name": "Brabourne Stadium",
@@ -2973,7 +3062,8 @@
           "key": "1gy8ocp"
         },
         "views": 34617,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.2
       },
       {
         "name": "Ellis Park Stadium",
@@ -3576,7 +3666,7 @@
           "key": "1on6ovo"
         },
         "views": 10656,
-        "tier": "four"
+        "tier": "six"
       },
       {
         "name": "Headingley",
@@ -3596,7 +3686,8 @@
           "key": "11rt7fj"
         },
         "views": 34129,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.08
       },
       {
         "name": "The Oval",
@@ -3624,7 +3715,8 @@
           "key": "jpcw7q"
         },
         "views": 10890,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.25
       },
       {
         "name": "Trent Bridge",
@@ -3655,7 +3747,8 @@
           "key": "s9yzak"
         },
         "views": 18558,
-        "tier": "two"
+        "tier": "four",
+        "guess": 0.09
       },
       {
         "name": "Adelaide Oval",
@@ -3771,7 +3864,8 @@
           "key": "1e741be"
         },
         "views": 8617,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.25
       },
       {
         "name": "Mindoo Phillip Park",
@@ -3844,7 +3938,8 @@
           "key": "v0wvmj"
         },
         "views": 17422,
-        "tier": "two"
+        "tier": "single",
+        "guess": 0.31
       },
       {
         "name": "WACA Ground",
@@ -3872,7 +3967,8 @@
           "key": "v3f3ky"
         },
         "views": 9912,
-        "tier": "four"
+        "tier": "two",
+        "guess": 0.67
       },
       {
         "name": "Seddon Park",
@@ -3886,7 +3982,8 @@
           "key": "a44vec"
         },
         "views": 11830,
-        "tier": "four"
+        "tier": "two",
+        "guess": 0.3
       },
       {
         "name": "Sardar Patel Gujarat Stadium",
@@ -3933,7 +4030,7 @@
           "key": "zj1y7q"
         },
         "views": 35512,
-        "tier": "two"
+        "tier": "four"
       },
       {
         "name": "Sinhalese Sports Club Ground",
@@ -3947,7 +4044,7 @@
           "key": "22rldh"
         },
         "views": 47204,
-        "tier": "single"
+        "tier": "two"
       },
       {
         "name": "Gandhi Sports Complex Ground",
@@ -4017,7 +4114,8 @@
           "key": "ps8mvy"
         },
         "views": 3538,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.5
       },
       {
         "name": "Ibn-e-Qasim Bagh Stadium",
@@ -4031,7 +4129,8 @@
           "key": "1dbs7gq"
         },
         "views": 2095,
-        "tier": "six"
+        "tier": "four",
+        "guess": 0.67
       }
     ]
   },
@@ -4149,7 +4248,8 @@
           "key": "aw0aim"
         },
         "views": 2144,
-        "tier": "ootg"
+        "tier": "ootg",
+        "guess": 0.33
       },
       {
         "name": "Wellington Regional Stadium",
@@ -4163,7 +4263,7 @@
           "key": "1lzdjke"
         },
         "views": 73195,
-        "tier": "single"
+        "tier": "two"
       },
       {
         "name": "Sydney Cricket Ground",
@@ -4177,7 +4277,7 @@
           "key": "1n2r3h8"
         },
         "views": 77906,
-        "tier": "single"
+        "tier": "two"
       },
       {
         "name": "The Oval",
@@ -4205,7 +4305,8 @@
           "key": "7pzaco"
         },
         "views": 4210,
-        "tier": "two"
+        "tier": "single",
+        "guess": 0.75
       },
       {
         "name": "Kingsmead",
@@ -4219,7 +4320,8 @@
           "key": "1h516hc"
         },
         "views": 17050,
-        "tier": "four"
+        "tier": "two",
+        "guess": 0.25
       },
       {
         "name": "Newlands",
@@ -4233,7 +4335,8 @@
           "key": "oijtlq"
         },
         "views": 32543,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.07
       },
       {
         "name": "Brabourne Stadium",
@@ -4261,7 +4364,7 @@
           "key": "x5gj2"
         },
         "views": 38440,
-        "tier": "four"
+        "tier": "six"
       },
       {
         "name": "St George's Park",
@@ -4275,7 +4378,8 @@
           "key": "1hwhhy2"
         },
         "views": 20408,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.17
       },
       {
         "name": "Melbourne Cricket Ground",
@@ -4303,7 +4407,7 @@
           "key": "pwyc5g"
         },
         "views": 34270,
-        "tier": "four"
+        "tier": "six"
       },
       {
         "name": "National Stadium, Karachi",
@@ -4317,7 +4421,8 @@
           "key": "1bdrpsw"
         },
         "views": 17422,
-        "tier": "six"
+        "tier": "four",
+        "guess": 0.23
       },
       {
         "name": "Old Trafford",
@@ -4350,7 +4455,8 @@
           "key": "1i2wf00"
         },
         "views": 28950,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.13
       },
       {
         "name": "Stormont",
@@ -4364,7 +4470,8 @@
           "key": "1m13f7i"
         },
         "views": 12313,
-        "tier": "two"
+        "tier": "single",
+        "guess": 1
       },
       {
         "name": "Maple Leaf North-West Ground",
@@ -4392,7 +4499,8 @@
           "key": "178ize"
         },
         "views": 12810,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.3
       },
       {
         "name": "R. Premadasa Stadium",
@@ -4423,7 +4531,8 @@
           "key": "10im91n"
         },
         "views": 16068,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.11
       },
       {
         "name": "Centurion Park",
@@ -4451,7 +4560,8 @@
           "key": "1haccqq"
         },
         "views": 19747,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.13
       },
       {
         "name": "Lord's",
@@ -4486,7 +4596,7 @@
           "key": "1wa0had"
         },
         "views": 43815,
-        "tier": "two"
+        "tier": "four"
       },
       {
         "name": "Warner Park",
@@ -4500,7 +4610,8 @@
           "key": "1tmluiw"
         },
         "views": 10502,
-        "tier": "six"
+        "tier": "four",
+        "guess": 0.25
       },
       {
         "name": "Vidarbha Cricket Association Stadium",
@@ -4514,7 +4625,8 @@
           "key": "q7hxkg"
         },
         "views": 27501,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.13
       },
       {
         "name": "Inderjit Singh Bindra Stadium",
@@ -4635,7 +4747,8 @@
           "key": "1oz1e9j"
         },
         "views": 13628,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.5
       },
       {
         "name": "Manuka Oval",
@@ -4771,7 +4884,7 @@
           "key": "1yicfit"
         },
         "views": 132489,
-        "tier": "single"
+        "tier": "two"
       },
       {
         "name": "St Peter's College",
@@ -4920,7 +5033,8 @@
           "key": "1oljg0d"
         },
         "views": 16593,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.33
       },
       {
         "name": "Lilac Hill",
@@ -5077,7 +5191,8 @@
           "key": "136xa2p"
         },
         "views": 13822,
-        "tier": "two"
+        "tier": "single",
+        "guess": 0.6
       }
     ]
   }

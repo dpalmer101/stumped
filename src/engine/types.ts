@@ -80,6 +80,11 @@ export interface Answer {
   viewsFrom?: string;
   /** Mentions across the source pages, used instead of views when answers share an article. */
   mentions?: number;
+  /**
+   * Share (0–1) of this answer's other questions of the same answer type where it ranks Six or
+   * better: a go-to guess. Set by `npm run content:rank`; lowers its rarity.
+   */
+  guess?: number;
   /** Set by `npm run content:verify`; never by hand. */
   verified?: { wiki: string; date: string; key: string };
   /** Manual tier with a reason, when the computed one is clearly wrong. */

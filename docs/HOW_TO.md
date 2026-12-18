@@ -65,7 +65,8 @@ Open http://localhost:5173/stumped/. Useful URL parameters (local only unless no
    `npm run content:spellings -- <id>`.
 5. **Verify** every answer against Wikipedia: `npm run content:verify -- <id>`. Fix failures and
    re-run; finish with `--fresh`. Never mark an answer verified by hand.
-6. **Rank** to set the tiers: `npm run content:rank -- <id>`, then review with
+6. **Rank** to set the tiers: `npm run content:rank -- <id>`, then `npm run content:retier`,
+   as new questions change other answers' guessability. Review with
    `npm run content:report -- <id>`.
 7. **Delivery:** `npm run content:deliveries` gives it one from its difficulty band.
 8. **Schedule** new days if needed: `npm run content:schedule -- --days=N`. This also locks them.
@@ -92,6 +93,11 @@ npm run content:gaps         # easy / medium / hard counts, and short answer typ
 - For a single answer, add `"override": { "tier": "single", "reason": "…" }` and re-run
   `npm run content:rank -- <id>`: tiers are only stored when ranking runs, so `npm test` fails
   until it does. Keep overrides rare; the reason is required.
+
+**One answer is a go-to guess** (out of the ground in question after question): guessability
+handles this for non-player answers. Run `npm run content:retier` after adding questions, and check
+the answer's `guess` in `npm run content:report -- <id>`
+([CONTENT.md, Rank](CONTENT.md#3-rank-rarity)).
 
 **A question is too hard or too easy:** fix its `rating` (recency, breadth, conditions; see
 [CONTENT.md, Difficulty rating](CONTENT.md#difficulty-rating)) or its answer set, then run

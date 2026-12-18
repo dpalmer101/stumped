@@ -147,7 +147,7 @@
           "key": "17jngb3"
         },
         "views": 51201,
-        "tier": "two"
+        "tier": "four"
       },
       {
         "name": "Brendon McCullum",
@@ -240,7 +240,8 @@
           "key": "s1jc1n"
         },
         "views": 23780,
-        "tier": "four"
+        "tier": "two",
+        "guess": 0.25
       },
       {
         "name": "Darren Lehmann",
@@ -658,7 +659,8 @@
           "key": "1xd02al"
         },
         "views": 23780,
-        "tier": "four"
+        "tier": "two",
+        "guess": 0.25
       },
       {
         "name": "Misbah-ul-Haq",
@@ -729,7 +731,7 @@
           "key": "1uzsc4h"
         },
         "views": 34930,
-        "tier": "two",
+        "tier": "four",
         "aliases": [
           "Mahmood"
         ]
@@ -1014,7 +1016,8 @@
           "key": "y6xwfr"
         },
         "views": 23780,
-        "tier": "two"
+        "tier": "single",
+        "guess": 0.25
       },
       {
         "name": "Chris Silverwood",
@@ -1136,7 +1139,7 @@
           "key": "1x4b4mq"
         },
         "views": 32239,
-        "tier": "single"
+        "tier": "two"
       },
       {
         "name": "Shane Jurgensen",

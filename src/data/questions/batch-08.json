@@ -1281,7 +1281,7 @@
         "values": [
           11
         ],
-        "tier": "two",
+        "tier": "four",
         "verified": {
           "wiki": "Antigua Recreation Ground",
           "date": "2026-12-15",
@@ -1291,7 +1291,8 @@
         "aliases": [
           "St John's",
           "Antigua"
-        ]
+        ],
+        "guess": 0.25
       },
       {
         "name": "Mindoo Phillip Park",
@@ -1311,13 +1312,14 @@
         "values": [
           31
         ],
-        "tier": "two",
+        "tier": "single",
         "verified": {
           "wiki": "Arnos Vale Stadium",
           "date": "2026-12-15",
           "key": "6asbzm"
         },
-        "views": 9912
+        "views": 9912,
+        "guess": 0.67
       },
       {
         "name": "Queen's Park Oval",
@@ -1334,7 +1336,8 @@
           "date": "2026-12-15",
           "key": "btldot"
         },
-        "views": 16068
+        "views": 16068,
+        "guess": 0.22
       },
       {
         "name": "Queen's Park (Old), Grenada",
@@ -1364,7 +1367,8 @@
           "date": "2026-12-15",
           "key": "5t3ifg"
         },
-        "views": 18227
+        "views": 18227,
+        "guess": 0.09
       },
       {
         "name": "Kensington Oval",
@@ -1377,7 +1381,8 @@
           "date": "2026-12-15",
           "key": "rwbqci"
         },
-        "views": 29813
+        "views": 29813,
+        "guess": 0.13
       },
       {
         "name": "Bourda",
@@ -1390,7 +1395,8 @@
           "date": "2026-12-15",
           "key": "ssn4b"
         },
-        "views": 5756
+        "views": 5756,
+        "guess": 0.5
       },
       {
         "name": "National Cricket Stadium, Grenada",
@@ -1407,7 +1413,8 @@
           "date": "2026-12-15",
           "key": "29ux18"
         },
-        "views": 4997
+        "views": 4997,
+        "guess": 0.8
       },
       {
         "name": "Daren Sammy Cricket Ground",
@@ -1423,7 +1430,8 @@
           "date": "2026-12-15",
           "key": "hun2rs"
         },
-        "views": 9583
+        "views": 9583,
+        "guess": 0.44
       },
       {
         "name": "Warner Park",
@@ -1437,14 +1445,15 @@
           "date": "2026-12-15",
           "key": "17dxvej"
         },
-        "views": 10502
+        "views": 10502,
+        "guess": 0.5
       },
       {
         "name": "Sir Vivian Richards Stadium",
         "values": [
           39
         ],
-        "tier": "single",
+        "tier": "two",
         "verified": {
           "wiki": "Sir Vivian Richards Stadium",
           "date": "2026-12-15",
@@ -1466,7 +1475,8 @@
           "date": "2026-12-15",
           "key": "6p0oqp"
         },
-        "views": 17300
+        "views": 17300,
+        "guess": 0.29
       },
       {
         "name": "Windsor Park",
@@ -1474,13 +1484,14 @@
         "values": [
           7
         ],
-        "tier": "four",
+        "tier": "two",
         "verified": {
           "wiki": "Windsor Park (Dominica)",
           "date": "2026-12-15",
           "key": "73qi5u"
         },
-        "views": 6017
+        "views": 6017,
+        "guess": 0.67
       },
       {
         "name": "Brian Lara Stadium",
@@ -1494,7 +1505,8 @@
           "date": "2026-12-15",
           "key": "nykjdx"
         },
-        "views": 11747
+        "views": 11747,
+        "guess": 0.67
       },
       {
         "name": "National Cricket Centre, Couva",

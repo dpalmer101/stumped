@@ -7,7 +7,7 @@ import { basename, join } from "node:path";
 import { assignDeliveries, bandFor, bandOf } from "../src/engine/delivery";
 import { appendDays, startedQuestionIds } from "../src/engine/locks";
 import { answerKeys, entity, generatedForms, normalise, words } from "../src/engine/match";
-import { computeTiers, rarityScores } from "../src/engine/rarity";
+import { computeTiers, guesses, guessStats, measured, rarityScores } from "../src/engine/rarity";
 import { type Rated, rate } from "../src/engine/rating";
 import { allocate, isBroader, REUSE_AFTER_DAYS } from "../src/engine/schedule";
 import { sharedFor, withShared } from "../src/engine/spellings";
@@ -583,9 +583,32 @@ function knownViews(): Map<string, number> {
   return known;
 }
 
+/** Questions on started days: their tiers are locked (docs/CONTENT.md, Locked days). */
+function startedIds(): Set<string> {
+  const schedule = JSON.parse(readFileSync(SCHEDULE, "utf8")) as Schedule;
+  return startedQuestionIds(schedule, new Date());
+}
+
+/** Stores each answer's `guess` against the rest of the bank, then the tiers. */
+function setTiers(q: Question, stats: ReturnType<typeof guessStats>) {
+  const shares = guesses(q, stats);
+  for (const a of q.answers) {
+    const guess = shares.get(a.name) ?? 0;
+    if (guess) a.guess = guess;
+    else delete a.guess;
+  }
+  const tiers = computeTiers(q);
+  for (const a of q.answers) a.tier = tiers.get(a.name) ?? a.tier;
+}
+
 async function rank() {
   const known = knownViews();
+  const started = startedIds();
   for (const { pf, q } of selected()) {
+    if (started.has(q.id)) {
+      console.log(`- ${q.id}: on a started day, tiers locked`);
+      continue;
+    }
     const unverified = q.answers.filter((a) => !a.verified);
     if (unverified.length) {
       console.log(`✗ ${q.id}: verify first (${unverified.length} unverified)`);
@@ -615,11 +638,35 @@ async function rank() {
         delete a.viewsFrom;
       }
     }
-    const tiers = computeTiers(q);
-    for (const a of q.answers) a.tier = tiers.get(a.name) ?? a.tier;
+    // Read afresh: earlier questions in this run may have new views.
+    setTiers(q, guessStats(readPool().flatMap((p) => p.questions)));
     console.log(`✓ ${q.id}`);
     writeJson(pf.file, pf.questions);
   }
+}
+
+/**
+ * Recomputes guesses and tiers from stored views for every ranked question not on a started
+ * day, with no lookups. Run after adding questions, which can change other answers' guesses.
+ */
+function retier() {
+  const pool = readPool();
+  const stats = guessStats(pool.flatMap((pf) => pf.questions));
+  const started = startedIds();
+  let changed = 0;
+  for (const pf of pool) {
+    for (const q of pf.questions) {
+      if (started.has(q.id) || !measured(q)) continue;
+      const before = q.answers.map((a) => `${a.tier}${a.guess ?? ""}`).join();
+      setTiers(q, stats);
+      if (q.answers.map((a) => `${a.tier}${a.guess ?? ""}`).join() !== before) {
+        changed++;
+        console.log(`✓ ${q.id}`);
+      }
+    }
+    writeJson(pf.file, pf.questions);
+  }
+  console.log(`\n${changed} question(s) changed.`);
 }
 
 const describeRating = (r: Rated | null) =>
@@ -638,7 +685,7 @@ function report() {
     const byName = new Map(q.answers.map((a) => [a.name, a]));
     for (const r of rows) {
       const a = byName.get(r.name);
-      const spec = r.specific === null ? "" : ` specific ${r.specific.toFixed(2)}`;
+      const spec = `${r.specific === null ? "" : ` specific ${r.specific.toFixed(2)}`}${r.guess ? ` guess ${r.guess.toFixed(2)}` : ""}`;
       console.log(
         `  ${(a?.tier ?? "").padEnd(6)} ${r.score.toFixed(2)}  ${r.name}  (${q.popularity === "mentions" ? `mentions ${a?.mentions ?? "?"}` : `views ${a?.views ?? "?"}`}, general ${r.general.toFixed(2)}${spec}${a?.override ? `, override: ${a.override.reason}` : ""})`,
       );
@@ -841,6 +888,7 @@ const run: Record<string, () => unknown> = {
   import: () => importDays(process.argv[3] ?? ""),
   verify,
   rank,
+  retier,
   report,
   spellings,
   schedule,
@@ -862,7 +910,7 @@ const run: Record<string, () => unknown> = {
 const fn = command ? run[command] : undefined;
 if (!fn) {
   console.log(
-    "Usage: tsx tools/content.ts <draft ID URL…|gaps|import FILE|cricsheet-fetch|cricsheet [ids]|prompts [ids]|verify [ids]|rank [ids]|report [ids]|difficulty|deliveries|spellings [ids]|schedule [--days=N]|lock|free-hit|check-pushed [url]>",
+    "Usage: tsx tools/content.ts <draft ID URL…|gaps|import FILE|cricsheet-fetch|cricsheet [ids]|prompts [ids]|verify [ids]|rank [ids]|retier|report [ids]|difficulty|deliveries|spellings [ids]|schedule [--days=N]|lock|free-hit|check-pushed [url]>",
   );
   process.exitCode = 1;
 } else {

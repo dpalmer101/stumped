@@ -94,7 +94,7 @@
           "key": "1dw3kw3"
         },
         "views": 288609,
-        "tier": "two"
+        "tier": "four"
       },
       {
         "name": "Mumbai Indians",
@@ -240,7 +240,8 @@
           "key": "1lifzb7"
         },
         "views": 45629,
-        "tier": "four"
+        "tier": "two",
+        "guess": 0.71
       },
       {
         "name": "Brisbane Heat",
@@ -253,7 +254,8 @@
           "key": "n9h94z"
         },
         "views": 42908,
-        "tier": "six"
+        "tier": "four",
+        "guess": 0.25
       },
       {
         "name": "Hobart Hurricanes",
@@ -266,7 +268,8 @@
           "key": "yrwyvj"
         },
         "views": 54077,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.14
       },
       {
         "name": "Melbourne Renegades",
@@ -279,7 +282,8 @@
           "key": "1dpvq9e"
         },
         "views": 57232,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.17
       },
       {
         "name": "Melbourne Stars",
@@ -295,7 +299,7 @@
           "key": "1os812e"
         },
         "views": 58848,
-        "tier": "four"
+        "tier": "six"
       },
       {
         "name": "Perth Scorchers",
@@ -324,7 +328,7 @@
           "key": "uipj7l"
         },
         "views": 74565,
-        "tier": "two"
+        "tier": "four"
       },
       {
         "name": "Sydney Thunder",
@@ -337,7 +341,8 @@
           "key": "oetruj"
         },
         "views": 51510,
-        "tier": "four"
+        "tier": "two",
+        "guess": 0.33
       }
     ]
   },
@@ -518,7 +523,7 @@
           "key": "19x0do2"
         },
         "views": 18925,
-        "tier": "single"
+        "tier": "two"
       },
       {
         "name": "Central Districts",
@@ -550,7 +555,8 @@
           "key": "lwkemc"
         },
         "views": 16724,
-        "tier": "two"
+        "tier": "single",
+        "guess": 0.33
       },
       {
         "name": "Transvaal",
@@ -599,7 +605,7 @@
           "key": "c2hveu"
         },
         "views": 7131,
-        "tier": "two"
+        "tier": "four"
       },
       {
         "name": "Titans",
@@ -641,7 +647,7 @@
           "key": "9utcf4"
         },
         "views": 4138,
-        "tier": "four"
+        "tier": "six"
       },
       {
         "name": "Knights",
@@ -731,7 +737,8 @@
           "key": "15jtdwy"
         },
         "views": 2131,
-        "tier": "six"
+        "tier": "four",
+        "guess": 0.67
       },
       {
         "name": "Barbados",
@@ -745,7 +752,7 @@
           "key": "1yhijqs"
         },
         "views": 14218,
-        "tier": "single"
+        "tier": "two"
       },
       {
         "name": "Guyana",
@@ -759,7 +766,8 @@
           "key": "hi11x8"
         },
         "views": 15394,
-        "tier": "two"
+        "tier": "single",
+        "guess": 0.25
       },
       {
         "name": "Jamaica",
@@ -773,7 +781,8 @@
           "key": "1cts0ys"
         },
         "views": 10424,
-        "tier": "four"
+        "tier": "two",
+        "guess": 0.25
       },
       {
         "name": "Trinidad and Tobago",
@@ -787,7 +796,8 @@
           "key": "ttbk00"
         },
         "views": 18072,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.2
       },
       {
         "name": "Leeward Islands",
@@ -2454,7 +2464,7 @@
           "key": "1sdslfo"
         },
         "views": 8832,
-        "tier": "single"
+        "tier": "two"
       },
       {
         "name": "Adelaide Strikers",
@@ -2468,7 +2478,8 @@
           "key": "1c0tcrs"
         },
         "views": 8960,
-        "tier": "two"
+        "tier": "single",
+        "guess": 0.71
       },
       {
         "name": "Sydney Thunder",
@@ -2485,7 +2496,8 @@
           "key": "1xsd6ms"
         },
         "views": 8465,
-        "tier": "two"
+        "tier": "single",
+        "guess": 0.33
       },
       {
         "name": "Brisbane Heat",
@@ -2499,7 +2511,8 @@
           "key": "1l7w1cw"
         },
         "views": 9740,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.38
       },
       {
         "name": "Hobart Hurricanes",
@@ -2513,7 +2526,8 @@
           "key": "gsgiv8"
         },
         "views": 10204,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.14
       },
       {
         "name": "Melbourne Renegades",
@@ -2530,7 +2544,8 @@
           "key": "ps5pvr"
         },
         "views": 7529,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.17
       },
       {
         "name": "Perth Scorchers",
@@ -2735,7 +2750,8 @@
           "key": "vkqfax"
         },
         "views": 3676,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.14
       },
       {
         "name": "Supernovas",
@@ -2774,7 +2790,7 @@
           "key": "8c9uek"
         },
         "views": 4806,
-        "tier": "single"
+        "tier": "two"
       },
       {
         "name": "Canterbury Magicians",
@@ -3598,7 +3614,8 @@
           "key": "ktez0k"
         },
         "views": 31776,
-        "tier": "two"
+        "tier": "single",
+        "guess": 0.25
       },
       {
         "name": "B-Love Kandy",
@@ -3651,7 +3668,7 @@
           "key": "1yuejah"
         },
         "views": 153696,
-        "tier": "single"
+        "tier": "two"
       },
       {
         "name": "Lumbini Lions",

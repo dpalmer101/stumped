@@ -113,6 +113,9 @@ Every question has a curated list of accepted answers, each in exactly one tier.
 
 - ≥ 20 accepted answers per question in total (≥ 16 for county questions: England has only 18 first-class counties; ≥ 14 for one side's squad at one event).
 - Tier is about how few people would think of it, not how good the player was.
+- No go-to answers: an answer that isn't a player (a country, county, team, ground and so on) and
+  ranks Six or better in most of its other questions is marked down, so guessing it every time doesn't pay
+  ([CONTENT.md, Rank](CONTENT.md#3-rank-rarity)).
 - The tier is never shown before the player answers.
 
 ## 5. Dismissals
@@ -353,3 +356,4 @@ the anonymous counts in §1.
 - 2026-12-15: The **Free Hit** (§3b): a bonus number question on Sundays, scored by closeness (5/10/20/40/80% for 12/6/4/2/1) and kept out of the innings total. Its flight can last about 5 s, longer than other animations, so a tap, Enter, Space or Escape skips it.
 - 2026-12-15: The Free Hit bank starts with 52 questions, a year of Sundays, all career figures of retired players, read from their Wikipedia infoboxes.
 - 2026-12-15: Questions on career milestones for a country ("10 Test matches for England") can have as many answers as there are players who qualify, over 300 for some. They cover men and women unless the prompt says otherwise.
+- 2026-12-18: Rarity is lowered for non-player answers that rank Six or better in most of their other questions of the same answer type (Derbyshire was out of the ground in 14 of its 20 county questions). Started days keep their tiers.

@@ -62,6 +62,7 @@ const SCREENS = [
   ["answers", "Answers"],
   ["archive", "Archive"],
   ["replay", "Archive replay"],
+  ["stats", "Stats page"],
   ["night", "Ball one at night"],
   ["freehitcard", "Scorecard on a Sunday"],
   ["freehitready", "Free Hit, ready"],
@@ -221,6 +222,11 @@ async function screens(browser: Browser, theme: ThemeKey) {
   await page.locator('[data-act="play-day"][data-day="1"]').click();
   await innings(page, dayQuestions(1), ["single", "two", "four", "single", "six", "two"]);
   await still(page, theme, "replay");
+  await page.getByRole("button", { name: /More stats/ }).click();
+  // Strengths come from a file of their own; wait for them to replace the loading note.
+  await page.locator(".stats-page").waitFor();
+  await page.getByText("Working out your strengths").waitFor({ state: "detached" });
+  await still(page, theme, "stats");
   await page.context().close();
 
   // Just after midnight, today's scorecard offers the next over.

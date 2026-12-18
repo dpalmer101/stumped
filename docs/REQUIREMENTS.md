@@ -233,6 +233,9 @@ Run out, Hit wicket.
 - Stats: innings played, average, highest score, current and best streak (days played in a row,
   on the day), count of each tier hit, ducks (0 runs total). Archive plays count in all but the
   streaks.
+- The home screen shows played, average, best and streak on a **View your stats** button; the
+  scorecard shows the stat tiles and every ball faced, then a **More stats** button. Both open the
+  stats page (§10b).
 - While a ball is live, the play screen fits the visible area, so an on-screen keyboard shrinks the
   pitch instead of pushing the timer and question off screen. It doesn't scroll, so dragging it
   with the keyboard up does nothing rather than jittering (from the answer box too; pinch zoom still works).
@@ -253,6 +256,28 @@ Run out, Hit wicket.
   Playful and creative, in the game's cricket voice (a pun or a wink is welcome), but the player
   must still come away knowing exactly what changed. For example: "Every ball now has a delivery.
   A fast ball gives you 15 seconds, a slower ball 25. Anything else? Same 20 seconds."
+
+## 10b. Stats page
+
+- Worked out only from what the device already saves (§10): each finished innings' ball outcomes.
+  A day's questions never change once it has started, so ball _n_ of a day is matched to that day's
+  question _n_ to find what it was about. The game fetches a cut-down list of every scheduled
+  question's answer type, delivery and tags (`days/facts.json`) when the page opens. Overs 1–2
+  were played on the day before deliveries, so their balls count as Regular unless replayed from
+  the archive later.
+- Shows, from top to bottom: the stat tiles; a **sweet spot** and **nemesis** (the best and worst
+  pairing of a format with a country or a non-player answer type, e.g. "T20 Pakistan", "Test
+  grounds"); **form** (the latest 14 innings, with the average of the last 7); every ball faced,
+  with share of balls hit, share of hits a Six or better, and runs a ball; **strengths** by format,
+  level, men's or women's, answer type, country and delivery speed (Fast, Regular or Slow: the
+  20-second deliveries' names are only flavour, and balls from before deliveries count as
+  Regular); runs and wickets by ball of the over; average score by weekday, and on the day against
+  from the archive (each only once played); personal bests; and Free Hit (average and closest %
+  off, shown as the game shows it, and bullseyes).
+- A strength counts only after 8 balls of its kind: rows with fewer aren't shown, nor a group with
+  none scored. Runs a ball is the measure, with share hit and balls faced beside it.
+- If the questions can't be loaded, the strengths and sweet spot are left out with a note; the rest
+  still shows. Back returns to whichever screen opened it.
 
 ## 11. Sharing
 
@@ -356,4 +381,5 @@ the anonymous counts in §1.
 - 2026-12-15: The **Free Hit** (§3b): a bonus number question on Sundays, scored by closeness (5/10/20/40/80% for 12/6/4/2/1) and kept out of the innings total. Its flight can last about 5 s, longer than other animations, so a tap, Enter, Space or Escape skips it.
 - 2026-12-15: The Free Hit bank starts with 52 questions, a year of Sundays, all career figures of retired players, read from their Wikipedia infoboxes.
 - 2026-12-15: Questions on career milestones for a country ("10 Test matches for England") can have as many answers as there are players who qualify, over 300 for some. They cover men and women unless the prompt says otherwise.
+- 2026-12-18: A stats page (§10b) with strengths by format, country, answer type, delivery speed and more, form, bests and Free Hit, opened from a View your stats button on home and More stats on the scorecard.
 - 2026-12-18: Rarity is lowered for non-player answers that rank Six or better in most of their other questions of the same answer type (Derbyshire was out of the ground in 14 of its 20 county questions). Started days keep their tiers.

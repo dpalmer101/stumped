@@ -20,6 +20,11 @@ export const NEWS: readonly NewsItem[] = [
     title: "Free Hit",
     body: "Sundays now come with a bonus ball. <b>Guess the stat</b>, like a player's career runs: the closer you are, the further it flies. And you can't be out!",
   },
+  {
+    id: "stats",
+    title: "Your stats",
+    body: "Find your <b>sweet spot</b>: T20 or Test, England or India, players or grounds. Tap <b>View your stats</b> on the home screen. It counts every innings you've already played.",
+  },
 ];
 
 /** A player back after a long break sees only the latest this many. */

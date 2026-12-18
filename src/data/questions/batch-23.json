@@ -2342,7 +2342,11 @@
           "key": "ahqus6"
         },
         "mentions": 57,
-        "tier": "single"
+        "tier": "single",
+        "override": {
+          "tier": "single",
+          "reason": "The prompt names the Bradford League, which gives it away"
+        }
       },
       {
         "name": "Undercliffe",

@@ -1093,7 +1093,7 @@
   },
   {
     "id": "womens-t20i-hat-trick-teams-before-2026",
-    "prompt": "Name a team whose bowler took a hat-trick in a women's T20 International before 2026 (West Indies counts as one)",
+    "prompt": "Name a team whose bowler took a hat-trick in a women's T20 International before 2026",
     "category": "Women's T20I hat-trick nations",
     "answerType": "country",
     "tags": [
@@ -1578,7 +1578,7 @@
   },
   {
     "id": "tied-t20i-teams-before-2026",
-    "prompt": "Name a team that played in a tied men's or women's T20 International before 2026 (West Indies counts as one)",
+    "prompt": "Name a team that played in a tied men's or women's T20 International before 2026",
     "category": "Tied T20Is",
     "answerType": "country",
     "tags": [
@@ -2363,7 +2363,7 @@
   },
   {
     "id": "first-ball-wicket-teams-before-2025",
-    "prompt": "Name a team whose bowler took a wicket with their first ball in a format of international cricket (men's Test, ODI or T20I, or women's T20I) before 2025 (West Indies counts as one)",
+    "prompt": "Name a team whose bowler took a wicket with their first ball in a format of international cricket (men's Test, ODI or T20I, or women's T20I) before 2025",
     "category": "First-ball wickets",
     "answerType": "country",
     "tags": [
@@ -2759,7 +2759,7 @@
   },
   {
     "id": "womens-odi-teams-before-2026",
-    "prompt": "Name a team that played a women's One Day International before 2026 (West Indies counts as one)",
+    "prompt": "Name a team that played a women's One Day International before 2026",
     "category": "Women's ODI teams",
     "answerType": "country",
     "tags": [
@@ -3748,7 +3748,7 @@
   },
   {
     "id": "mens-t20i-umpire-countries-before-2026",
-    "prompt": "Name a country whose umpire officiated in a men's T20 International before 2026 (West Indies counts as one)",
+    "prompt": "Name a team whose umpire officiated in a men's T20 International before 2026",
     "category": "T20I umpiring nations",
     "answerType": "country",
     "tags": [
@@ -5046,7 +5046,7 @@
   },
   {
     "id": "countries-with-10000-capacity-cricket-grounds-july-2024",
-    "prompt": "Name a country with a cricket ground holding at least 10,000 spectators, as listed by Wikipedia in July 2024 (each West Indian nation and Wales count separately)",
+    "prompt": "Name a country with a cricket ground holding at least 10,000 spectators, as listed by Wikipedia in July 2024",
     "category": "Big-ground nations",
     "answerType": "country",
     "tags": [

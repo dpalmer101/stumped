@@ -66,6 +66,37 @@ const TAG_MAP: Record<string, string[]> = {
   "sri-lanka": ["Sri Lanka"],
   bangladesh: ["Bangladesh"],
 };
+// A question is also about a country when its prompt names a domestic competition or side based
+// there. Prompts carry no player names (CONTENT.md), so these proper nouns don't misfire.
+const PROMPT_PLACES: [RegExp, string[]][] = [
+  [
+    /\b(England|English|Wales|Welsh|Scotland|Scottish|Northern Ireland|British|ECB|Lord's|count(y|ies)|Counties|Hundred|T20 Blast|One-Day Cup|Sunday League|Second XI|Women's Cricket Super League|Rachael Heyhoe Flint Trophy|Southern Brave|Oval Invincibles|MI London|Yorkshire|Lancashire|Surrey|Kent|Middlesex|Essex|Sussex|Hampshire|Glamorgan|Somerset|Warwickshire|Nottinghamshire|Durham|Derbyshire|Worcestershire|Gloucestershire|Leicestershire|Northamptonshire)\b/,
+    ["United Kingdom"],
+  ],
+  [
+    /\b((?<!West )India|(?<!West )Indian|IPL|Ranji|Duleep|Vijay Hazare|Mushtaq Ali|Women's Premier League|Mumbai|Bombay|Maharaja Trophy)\b/,
+    ["India"],
+  ],
+  [
+    /\b(Australia|Australian|Big Bash|BBL|WBBL|Sheffield Shield|Perth Scorchers|Women's National Cricket League)\b/,
+    ["Australia"],
+  ],
+  [/\b(New Zealand|Plunket|Super Smash|Hawke Cup|Hallyburton)/, ["New Zealand"]],
+  [/\b(South Africa|SA20|Currie Cup|Mzansi)/, ["South Africa"]],
+  [/\b(West Indies|West Indian|Caribbean|CPL|Stanford)\b/, CARIBBEAN],
+  [/\b(Pakistan|PSL|Quaid-e-Azam)/, ["Pakistan"]],
+  [/\bLanka/, ["Sri Lanka"]],
+  [/\b(Bangladesh|BPL|Dhaka)/, ["Bangladesh"]],
+  [/\b(Zimbabwe|Logan Cup)/, ["Zimbabwe"]],
+  [/\b((?<!Northern )Ireland|Irish)\b/, ["Ireland"]],
+  [/\bAfghan/, ["Afghanistan"]],
+  [/\b(UAE|Emirates|Abu Dhabi|Sharjah|Dubai|ILT20)\b/, ["United Arab Emirates"]],
+  [
+    /\b(USA|US|United States|Major League Cricket|Minor League Cricket)\b/,
+    ["United States of America"],
+  ],
+  [/\b(Netherlands|Dutch)\b/, ["Netherlands"]],
+];
 // Composite XIs belong to no one country.
 const UNPLACEABLE = new Set([
   "Africa XI",
@@ -192,10 +223,40 @@ const row = (country: string) => {
   }
   return r;
 };
+// Any other country the map knows (from national-side answers) counts when the prompt names it.
+const mapNames = new Set(
+  pool
+    .filter(isNationalSide)
+    .flatMap((q) =>
+      q.answers.flatMap((a) => (UNPLACEABLE.has(a.name) ? [] : (MAP_NAMES[a.name] ?? [a.name]))),
+    ),
+);
+const named = [...mapNames].map((name) => ({
+  name,
+  // (?!\w), not \b: world-atlas names can end in "." ("St. Vin. and Gren.").
+  re: new RegExp(`\\b${name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?!\\w)`),
+}));
+// Countries a prompt rules out ("other than England or Australia") or only notes how to count
+// aren't what it's about. Only the capitalised list after the exclusion goes.
+const NAME = "(?:the )?[A-Z][\\w'.-]*(?: (?:of )?[A-Z][\\w'.-]*)*";
+const EXCLUDED = new RegExp(
+  `\\b(?:other than|outside|except|beyond|apart from) ${NAME}(?:(?:, | or | and |, or |, and )${NAME})*`,
+  "g",
+);
+const aboutText = (prompt: string) =>
+  prompt.replace(EXCLUDED, "").replace(/\([^)]*\bcounts?\b[^)]*\)/g, "");
+const about = (q: Question, tagged: string[]) => {
+  const places = new Set(tagged.flatMap((t) => TAG_MAP[t] ?? []));
+  const text = aboutText(q.prompt);
+  for (const [re, ps] of PROMPT_PLACES) if (re.test(text)) for (const p of ps) places.add(p);
+  for (const { name, re } of named) if (re.test(text)) places.add(name);
+  return places;
+};
+
 const placed = new Map<string, number>();
 for (const q of pool) {
   const tagged = q.tags.filter((t) => COUNTRIES.includes(t));
-  for (const c of new Set(tagged.flatMap((t) => TAG_MAP[t] ?? []))) row(c).questionsAbout++;
+  for (const c of about(q, tagged)) row(c).questionsAbout++;
   for (const a of q.answers) {
     let places: string[] = [];
     if (isNationalSide(q) && !UNPLACEABLE.has(a.name)) places = MAP_NAMES[a.name] ?? [a.name];

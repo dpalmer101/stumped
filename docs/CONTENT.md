@@ -530,6 +530,11 @@ re-ranks, new deliveries or newly scheduled days. Claude does this with its Arti
    set `updated.at` to now. Leave the `world` dataset (the map outlines) alone.
 4. Delete the old uploads once no dataset names them.
 
+The questions map counts a question for every country it's about: its country tags, any country
+its prompt names (not one it rules out, as in "other than England"), and the country of any
+domestic competition or side it names (`PROMPT_PLACES` in `tools/dashboard.ts`; add new ones
+there). Unlike tags, this has no four-country limit.
+
 Answers are placed on the answers map by the answer itself for national sides, otherwise by the
 question's country tag when it has exactly one. A new country answer that the map doesn't colour
 needs its world-atlas name added to `MAP_NAMES` in `tools/dashboard.ts`.

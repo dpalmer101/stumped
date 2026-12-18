@@ -370,7 +370,11 @@
           "key": "1d094mh"
         },
         "views": 24999,
-        "tier": "four"
+        "tier": "single",
+        "override": {
+          "tier": "single",
+          "reason": "\"Hall of Fame\" in the prompt matches his surname"
+        }
       },
       {
         "name": "Matthew Hayden",
@@ -383,7 +387,7 @@
           "key": "jyhu4q"
         },
         "views": 204399,
-        "tier": "single"
+        "tier": "two"
       },
       {
         "name": "Desmond Haynes",
@@ -801,7 +805,7 @@
           "key": "phtyvj"
         },
         "views": 53432,
-        "tier": "two"
+        "tier": "four"
       },
       {
         "name": "Betty Wilson",

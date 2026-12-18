@@ -5914,7 +5914,7 @@
   },
   {
     "id": "mumbai-ranji-trophy-titles-1934-2026",
-    "prompt": "Name a season, such as 1934–35, in which Mumbai (Bombay until 1995) won India's Ranji Trophy, from 1934–35 to 2025–26",
+    "prompt": "Name a season in which Mumbai (Bombay until 1995) won India's Ranji Trophy, from 1934–35 to 2025–26",
     "category": "Mumbai's Ranji titles",
     "answerType": "tournament",
     "tags": [
@@ -6352,7 +6352,11 @@
           "key": "rh5j2h"
         },
         "views": 4277,
-        "tier": "two"
+        "tier": "single",
+        "override": {
+          "tier": "single",
+          "reason": "The prompt's date range starts with it"
+        }
       },
       {
         "name": "1935–36",
@@ -7367,7 +7371,7 @@
           "key": "1jotb0j"
         },
         "views": 1188,
-        "tier": "single"
+        "tier": "two"
       },
       {
         "name": "2006–07",
@@ -9152,7 +9156,11 @@
           "key": "i80jku"
         },
         "views": 283585,
-        "tier": "single"
+        "tier": "single",
+        "override": {
+          "tier": "single",
+          "reason": "The prompt gives it as an example"
+        }
       },
       {
         "name": "2023 Cricket World Cup",
@@ -10081,7 +10089,7 @@
   },
   {
     "id": "cricket-career-statistics",
-    "prompt": "Name a statistic kept in a cricketer's career record (batting, bowling or fielding), such as batting average",
+    "prompt": "Name a statistic kept in a cricketer's career record (batting, bowling or fielding)",
     "category": "Career statistics",
     "answerType": "other",
     "tags": [

@@ -3921,7 +3921,8 @@
           "date": "2026-11-24",
           "key": "1e60wrp"
         },
-        "mentions": 52
+        "mentions": 52,
+        "guess": 0.05
       },
       {
         "name": "Scotland",
@@ -3934,7 +3935,8 @@
           "date": "2026-11-24",
           "key": "l2ndne"
         },
-        "mentions": 34
+        "mentions": 34,
+        "guess": 0.1
       },
       {
         "name": "United States",
@@ -3947,7 +3949,8 @@
           "date": "2026-11-24",
           "key": "1g2dn2x"
         },
-        "mentions": 89
+        "mentions": 89,
+        "guess": 0.03
       },
       {
         "name": "Zimbabwe",
@@ -3976,7 +3979,8 @@
           "date": "2026-11-24",
           "key": "1qta34g"
         },
-        "mentions": 33
+        "mentions": 33,
+        "guess": 0.15
       },
       {
         "name": "Indonesia",
@@ -3989,7 +3993,8 @@
           "date": "2026-11-24",
           "key": "vyw6u0"
         },
-        "mentions": 22
+        "mentions": 22,
+        "guess": 0.22
       },
       {
         "name": "Rwanda",
@@ -4002,7 +4007,8 @@
           "date": "2026-11-24",
           "key": "1w36ach"
         },
-        "mentions": 22
+        "mentions": 22,
+        "guess": 0.11
       },
       {
         "name": "Malaysia",
@@ -4015,20 +4021,22 @@
           "date": "2026-11-24",
           "key": "6r64kt"
         },
-        "mentions": 35
+        "mentions": 35,
+        "guess": 0.18
       },
       {
         "name": "Nepal",
         "values": [
           1
         ],
-        "tier": "six",
+        "tier": "ootg",
         "verified": {
           "wiki": "Nepal",
           "date": "2026-11-24",
           "key": "8rv9e4"
         },
-        "mentions": 22
+        "mentions": 22,
+        "guess": 0.05
       },
       {
         "name": "Nigeria",
@@ -4041,20 +4049,22 @@
           "date": "2026-11-24",
           "key": "1yf1six"
         },
-        "mentions": 27
+        "mentions": 27,
+        "guess": 0.24
       },
       {
         "name": "Samoa",
         "values": [
           1
         ],
-        "tier": "ootg",
+        "tier": "six",
         "verified": {
           "wiki": "2025 ICC Under-19 Women's T20 World Cup",
           "date": "2026-11-24",
           "key": "1dn557p"
         },
-        "mentions": 16
+        "mentions": 16,
+        "guess": 0.29
       }
     ],
     "popularity": "mentions"

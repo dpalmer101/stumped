@@ -20,8 +20,12 @@ export interface RarityRow {
   name: string;
   general: number;
   specific: number | null;
+  guess: number;
   score: number;
 }
+
+/** How far a stored `guess` of 1 lowers an answer's rarity score. */
+export const GUESS_WEIGHT = 0.5;
 
 /** 0 = most common answer, 1 = rarest. Needs `views` on every answer. */
 export function rarityScores(q: Question): RarityRow[] {
@@ -37,9 +41,70 @@ export function rarityScores(q: Question): RarityRow[] {
       ? perMetric.reduce((sum, p) => sum + (p[i] ?? 0), 0) / perMetric.length
       : null;
     const g = general[i] ?? 0;
-    return { name: a.name, general: g, specific, score: (1 - w) * g + w * (specific ?? 0) };
+    const guess = a.guess ?? 0;
+    const score = (1 - w) * g + w * (specific ?? 0) - GUESS_WEIGHT * guess;
+    return { name: a.name, general: g, specific, guess, score };
   });
 }
+
+/** Fewest other questions an answer must be in before its record there counts against it. */
+export const GUESS_MIN_OTHERS = 3;
+
+// By name, not article: a go-to guess is what players type, and men's and women's sides share it.
+const guessKey = (q: Question, a: Answer) => `${q.answerType}:${a.name}`;
+
+/** For each answer type and name, the bank questions it answers and whether it ranks Six or better. */
+export type GuessStats = Map<string, { id: string; high: boolean }[]>;
+
+/**
+ * Players are left out: with thousands to pick from, being rare in overlapping squad and records
+ * questions doesn't make one a safe guess the way a county out of 18 is.
+ */
+export const guessable = (q: Question) => q.answerType !== "player";
+
+const HIGH: ReadonlySet<Tier> = new Set(["ootg", "six"]);
+
+/** Ranks each measured bank question on rarity before guesses, so no guess feeds another. */
+export function guessStats(bank: Question[]): GuessStats {
+  const stats: GuessStats = new Map();
+  for (const q of bank) {
+    if (!guessable(q) || !measured(q)) continue;
+    const rows = rarityScores({ ...q, answers: q.answers.map(({ guess: _, ...a }) => a) });
+    const top = new Set(
+      rows
+        .sort((a, b) => b.score - a.score || a.name.localeCompare(b.name))
+        .slice(0, 1 + tierCounts(rows.length).six)
+        .map((r) => r.name),
+    );
+    for (const a of q.answers) {
+      const key = guessKey(q, a);
+      // A hand-set tier is the verdict players see, so it decides instead of the ranking.
+      const high = a.override ? HIGH.has(a.override.tier) : top.has(a.name);
+      stats.set(key, [...(stats.get(key) ?? []), { id: q.id, high }]);
+    }
+  }
+  return stats;
+}
+
+/**
+ * Each answer's `guess` for `q`: of the other bank questions with the same answer type that it
+ * answers, the share where it ranks Six or better. An answer that is rare everywhere, like the
+ * least-viewed county, would otherwise be a safe guess for big runs.
+ */
+export function guesses(q: Question, stats: GuessStats): Map<string, number> {
+  return new Map(
+    q.answers.map((a) => {
+      const others = (stats.get(guessKey(q, a)) ?? []).filter((o) => o.id !== q.id);
+      const share =
+        others.length >= GUESS_MIN_OTHERS ? others.filter((o) => o.high).length / others.length : 0;
+      return [a.name, Math.round(share * 100) / 100];
+    }),
+  );
+}
+
+/** Every answer has the figure its question ranks general obscurity by. */
+export const measured = (q: Question) =>
+  q.answers.every((a) => typeof (q.popularity === "mentions" ? a.mentions : a.views) === "number");
 
 /** How well known an answer is in its own right: page views, or source mentions for shared articles. */
 export const popularity = (q: Question) => (a: Answer) =>

@@ -1,5 +1,12 @@
 import { describe, expect, it } from "vitest";
-import { computeTiers, percentiles, rarityScores, tierCounts } from "../../src/engine/rarity";
+import {
+  computeTiers,
+  guesses,
+  guessStats,
+  percentiles,
+  rarityScores,
+  tierCounts,
+} from "../../src/engine/rarity";
 import type { Answer, Question } from "../../src/engine/types";
 import { validateContent, verificationKey } from "../../src/engine/validate";
 import { groundsQuestion } from "./fixtures";
@@ -137,5 +144,92 @@ describe("verification stamps", () => {
     expect(validateContent(renamed).join()).toMatch(/changed since it was verified/);
     const resourced = { ...ranked, sources: ["https://en.wikipedia.org/wiki/Other"] };
     expect(validateContent(resourced).join()).toMatch(/changed since it was verified/);
+  });
+});
+
+describe("guessability", () => {
+  /** A question whose least-viewed answer (a19) is renamed, so one name can be rare everywhere. */
+  const withRarest = (id: string, rarest: string, extra: Partial<Question> = {}) => {
+    const q = question({ id, ...extra });
+    q.answers[19] = { ...(q.answers[19] as Answer), name: rarest };
+    return q;
+  };
+
+  it("marks down an answer that ranks Six or better in most of its other questions", () => {
+    const bank = ["q1", "q2", "q3", "q4"].map((id) => withRarest(id, "Derbyshire"));
+    const q = withRarest("q5", "Derbyshire");
+    const guess = guesses(q, guessStats([...bank, q]));
+    expect(guess.get("Derbyshire")).toBe(1);
+    expect(guess.get("a0")).toBe(0);
+    q.answers = q.answers.map((a) => ({ ...a, guess: guess.get(a.name) }));
+    const tiers = computeTiers(q);
+    expect(tiers.get("Derbyshire")).not.toBe("ootg");
+    const ootg = [...tiers].find(([, t]) => t === "ootg")?.[0] ?? "";
+    expect(guess.get(ootg)).toBe(0);
+  });
+
+  it("counts the share of other questions, not this one", () => {
+    // Rarest in two of four others: a18's slot is Six or better in all of them too.
+    const bank = [
+      withRarest("q1", "Malawi"),
+      withRarest("q2", "Malawi"),
+      question({ id: "q3" }),
+      question({ id: "q4" }),
+    ];
+    for (const other of bank.slice(2)) {
+      other.answers[0] = { ...(other.answers[0] as Answer), name: "Malawi" };
+    }
+    const q = withRarest("q5", "Malawi");
+    expect(guesses(q, guessStats([...bank, q])).get("Malawi")).toBe(0.5);
+  });
+
+  it("needs three other questions before it counts", () => {
+    const bank = ["q1", "q2"].map((id) => withRarest(id, "Chile"));
+    const q = withRarest("q3", "Chile");
+    expect(guesses(q, guessStats([...bank, q])).get("Chile")).toBe(0);
+  });
+
+  it("only compares questions with the same answer type", () => {
+    const bank = ["q1", "q2", "q3"].map((id) =>
+      withRarest(id, "Derbyshire", { answerType: "county" }),
+    );
+    const q = withRarest("q4", "Derbyshire");
+    expect(guesses(q, guessStats([...bank, q])).get("Derbyshire")).toBe(0);
+  });
+
+  it("counts an overridden answer by its override", () => {
+    const bank = ["q1", "q2", "q3"].map((id) => withRarest(id, "Derbyshire"));
+    for (const other of bank) {
+      other.answers[19] = {
+        ...(other.answers[19] as Answer),
+        override: { tier: "single", reason: "Famous" },
+      };
+    }
+    const q = withRarest("q4", "Derbyshire");
+    expect(guesses(q, guessStats([...bank, q])).get("Derbyshire")).toBe(0);
+  });
+
+  it("leaves player questions out", () => {
+    const bank = ["q1", "q2", "q3"].map((id) =>
+      withRarest(id, "Jackson Bird", { answerType: "player" }),
+    );
+    const q = withRarest("q4", "Jackson Bird", { answerType: "player" });
+    expect(guesses(q, guessStats([...bank, q])).get("Jackson Bird")).toBe(0);
+  });
+
+  it("ranks the rest of the bank before guesses, so stored ones don't feed back", () => {
+    const bank = ["q1", "q2", "q3"].map((id) => {
+      const q = withRarest(id, "Derbyshire");
+      q.answers = q.answers.map((a) => ({ ...a, guess: a.name === "Derbyshire" ? 1 : 0 }));
+      return q;
+    });
+    const q = withRarest("q4", "Derbyshire");
+    expect(guesses(q, guessStats([...bank, q])).get("Derbyshire")).toBe(1);
+  });
+
+  it("leaves questions without guesses ranked as before", () => {
+    const q = question();
+    expect(rarityScores(q).every((r) => r.guess === 0)).toBe(true);
+    expect(computeTiers(q).get("a19")).toBe("ootg");
   });
 });

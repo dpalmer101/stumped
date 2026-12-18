@@ -660,7 +660,8 @@
           "key": "lptoqw"
         },
         "views": 43110,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.19
       },
       {
         "name": "Surrey",
@@ -716,7 +717,8 @@
           "key": "szpag"
         },
         "views": 48247,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.05
       },
       {
         "name": "Yorkshire",
@@ -771,7 +773,8 @@
           "key": "xz1hx6"
         },
         "views": 50492,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.05
       },
       {
         "name": "Worcestershire",
@@ -790,7 +793,8 @@
           "key": "17641c6"
         },
         "views": 33199,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.52
       },
       {
         "name": "Sussex",
@@ -808,7 +812,8 @@
           "key": "1qwt6r4"
         },
         "views": 45021,
-        "tier": "four"
+        "tier": "two",
+        "guess": 0.29
       },
       {
         "name": "Warwickshire",
@@ -827,7 +832,8 @@
           "key": "watfvo"
         },
         "views": 54426,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.04
       },
       {
         "name": "Leicestershire",
@@ -845,7 +851,8 @@
           "key": "jpqtl4"
         },
         "views": 33236,
-        "tier": "six"
+        "tier": "four",
+        "guess": 0.58
       },
       {
         "name": "Durham",
@@ -863,7 +870,8 @@
           "key": "1a1nmwk"
         },
         "views": 50017,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.09
       },
       {
         "name": "Northamptonshire",
@@ -881,7 +889,8 @@
           "key": "yx2xsw"
         },
         "views": 44582,
-        "tier": "four"
+        "tier": "six",
+        "guess": 0.21
       },
       {
         "name": "Glamorgan",
@@ -899,7 +908,8 @@
           "key": "i4nd5i"
         },
         "views": 56554,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.11
       },
       {
         "name": "Somerset",
@@ -917,7 +927,7 @@
           "key": "8tzhl4"
         },
         "views": 60353,
-        "tier": "two"
+        "tier": "four"
       },
       {
         "name": "Gloucestershire",
@@ -935,7 +945,8 @@
           "key": "nyznsq"
         },
         "views": 40101,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.41
       },
       {
         "name": "Essex",
@@ -953,7 +964,8 @@
           "key": "15owvje"
         },
         "views": 39137,
-        "tier": "ootg"
+        "tier": "ootg",
+        "guess": 0.19
       }
     ]
   },
@@ -1027,7 +1039,8 @@
           "key": "mtjsk6"
         },
         "views": 50492,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.05
       },
       {
         "name": "Middlesex",
@@ -1044,7 +1057,8 @@
           "key": "15tdreq"
         },
         "views": 48247,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.05
       },
       {
         "name": "Lancashire",
@@ -1075,7 +1089,8 @@
           "key": "1q1czhm"
         },
         "views": 54426,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.04
       },
       {
         "name": "Essex",
@@ -1089,7 +1104,8 @@
           "key": "wadvpa"
         },
         "views": 39137,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.24
       },
       {
         "name": "Kent",
@@ -1103,7 +1119,8 @@
           "key": "1m0f2ku"
         },
         "views": 43110,
-        "tier": "two"
+        "tier": "four",
+        "guess": 0.19
       },
       {
         "name": "Worcestershire",
@@ -1120,7 +1137,8 @@
           "key": "6yo36g"
         },
         "views": 33199,
-        "tier": "six"
+        "tier": "four",
+        "guess": 0.52
       },
       {
         "name": "Gloucestershire",
@@ -1134,7 +1152,8 @@
           "key": "p2d7pa"
         },
         "views": 40101,
-        "tier": "four"
+        "tier": "two",
+        "guess": 0.45
       },
       {
         "name": "Glamorgan",
@@ -1148,7 +1167,8 @@
           "key": "176eace"
         },
         "views": 56554,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.11
       },
       {
         "name": "Leicestershire",
@@ -1162,7 +1182,8 @@
           "key": "uvslou"
         },
         "views": 33236,
-        "tier": "six"
+        "tier": "four",
+        "guess": 0.58
       },
       {
         "name": "Sussex",
@@ -1176,7 +1197,8 @@
           "key": "11kfjba"
         },
         "views": 45021,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.24
       },
       {
         "name": "Durham",
@@ -1190,7 +1212,8 @@
           "key": "1mm9eay"
         },
         "views": 50017,
-        "tier": "four"
+        "tier": "six",
+        "guess": 0.09
       },
       {
         "name": "Hampshire",
@@ -1207,7 +1230,7 @@
           "key": "yf3my6"
         },
         "views": 59305,
-        "tier": "four"
+        "tier": "six"
       },
       {
         "name": "Derbyshire",
@@ -1224,7 +1247,8 @@
           "key": "ox8oo3"
         },
         "views": 32483,
-        "tier": "ootg"
+        "tier": "ootg",
+        "guess": 0.79
       }
     ]
   },
@@ -1603,7 +1627,8 @@
           "key": "93e0wo"
         },
         "views": 56554,
-        "tier": "four"
+        "tier": "six",
+        "guess": 0.11
       },
       {
         "name": "Worcestershire",
@@ -1622,7 +1647,8 @@
           "key": "1lch0w8"
         },
         "views": 33199,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.52
       },
       {
         "name": "Sussex",
@@ -1640,7 +1666,8 @@
           "key": "cmo1k2"
         },
         "views": 45021,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.29
       },
       {
         "name": "Hampshire",
@@ -1659,7 +1686,7 @@
           "key": "19zxz66"
         },
         "views": 59305,
-        "tier": "two"
+        "tier": "four"
       },
       {
         "name": "Derbyshire",
@@ -1678,7 +1705,8 @@
           "key": "1lehszf"
         },
         "views": 32483,
-        "tier": "six"
+        "tier": "two",
+        "guess": 0.79
       },
       {
         "name": "Kent",
@@ -1696,7 +1724,8 @@
           "key": "d93sze"
         },
         "views": 43110,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.19
       },
       {
         "name": "Middlesex",
@@ -1715,7 +1744,8 @@
           "key": "123jfsq"
         },
         "views": 48247,
-        "tier": "two"
+        "tier": "four",
+        "guess": 0.05
       },
       {
         "name": "Surrey",
@@ -1751,7 +1781,8 @@
           "key": "1biuuj6"
         },
         "views": 44582,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.21
       },
       {
         "name": "Essex",
@@ -1769,7 +1800,8 @@
           "key": "amsf0c"
         },
         "views": 39137,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.24
       },
       {
         "name": "Gloucestershire",
@@ -1787,7 +1819,8 @@
           "key": "paiurw"
         },
         "views": 40101,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.45
       },
       {
         "name": "Leicestershire",
@@ -1805,7 +1838,8 @@
           "key": "44czzu"
         },
         "views": 33236,
-        "tier": "four"
+        "tier": "two",
+        "guess": 0.63
       },
       {
         "name": "Nottinghamshire",
@@ -1823,7 +1857,8 @@
           "key": "1ivdkb0"
         },
         "views": 50492,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.05
       },
       {
         "name": "Warwickshire",
@@ -1842,7 +1877,8 @@
           "key": "5fbs12"
         },
         "views": 54426,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.04
       },
       {
         "name": "Yorkshire",
@@ -1911,7 +1947,8 @@
           "key": "w2ze5z"
         },
         "views": 50017,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.09
       }
     ]
   },

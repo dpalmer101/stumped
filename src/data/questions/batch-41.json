@@ -103,7 +103,8 @@
           "key": "ifx52y"
         },
         "views": 89230,
-        "tier": "single"
+        "tier": "two",
+        "guess": 0.05
       },
       {
         "name": "South Africa",
@@ -145,7 +146,8 @@
           "key": "40gcjb"
         },
         "views": 187827,
-        "tier": "single"
+        "tier": "two",
+        "guess": 0.02
       },
       {
         "name": "Bhutan",
@@ -159,7 +161,8 @@
           "key": "1pmara7"
         },
         "views": 9362,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.08
       },
       {
         "name": "Canada",
@@ -173,7 +176,8 @@
           "key": "vxer7r"
         },
         "views": 52643,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.17
       },
       {
         "name": "China",
@@ -187,7 +191,8 @@
           "key": "1rswu1l"
         },
         "views": 30801,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.14
       },
       {
         "name": "Hong Kong",
@@ -201,7 +206,8 @@
           "key": "1fplve5"
         },
         "views": 21239,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.24
       },
       {
         "name": "Italy",
@@ -215,7 +221,8 @@
           "key": "1gut8lp"
         },
         "views": 164183,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.04
       },
       {
         "name": "Japan",
@@ -229,7 +236,8 @@
           "key": "ggc6yv"
         },
         "views": 51042,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.05
       },
       {
         "name": "Kenya",
@@ -243,7 +251,8 @@
           "key": "5sdxev"
         },
         "views": 45064,
-        "tier": "two"
+        "tier": "single",
+        "guess": 0.17
       },
       {
         "name": "Kuwait",
@@ -257,7 +266,8 @@
           "key": "1rgjq2n"
         },
         "views": 8025,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.18
       },
       {
         "name": "Malaysia",
@@ -271,7 +281,8 @@
           "key": "1t98lmn"
         },
         "views": 15445,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.18
       },
       {
         "name": "Maldives",
@@ -285,7 +296,8 @@
           "key": "ntjxyv"
         },
         "views": 4470,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.43
       },
       {
         "name": "Mongolia",
@@ -299,7 +311,8 @@
           "key": "8fiqsv"
         },
         "views": 5787,
-        "tier": "ootg"
+        "tier": "six",
+        "guess": 0.2
       },
       {
         "name": "Namibia",
@@ -313,7 +326,8 @@
           "key": "hy6j7p"
         },
         "views": 80569,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.03
       },
       {
         "name": "Netherlands",
@@ -327,7 +341,8 @@
           "key": "1ji53pz"
         },
         "views": 68411,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.07
       },
       {
         "name": "Oman",
@@ -341,7 +356,8 @@
           "key": "1i722tz"
         },
         "views": 31148,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.34
       },
       {
         "name": "Papua New Guinea",
@@ -355,7 +371,8 @@
           "key": "16mqklb"
         },
         "views": 17151,
-        "tier": "two"
+        "tier": "single",
+        "guess": 0.5
       },
       {
         "name": "Philippines",
@@ -369,7 +386,8 @@
           "key": "tgf6et"
         },
         "views": 6847,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.29
       },
       {
         "name": "Qatar",
@@ -383,7 +401,8 @@
           "key": "1u6lgrt"
         },
         "views": 7462,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.21
       },
       {
         "name": "Samoa",
@@ -397,7 +416,8 @@
           "key": "xhawkx"
         },
         "views": 12187,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.29
       },
       {
         "name": "Saudi Arabia",
@@ -411,7 +431,8 @@
           "key": "ozix6b"
         },
         "views": 13763,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.25
       },
       {
         "name": "Scotland",
@@ -425,7 +446,8 @@
           "key": "x7shtz"
         },
         "views": 56333,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.1
       },
       {
         "name": "Singapore",
@@ -439,7 +461,8 @@
           "key": "15feoyn"
         },
         "views": 13405,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.19
       },
       {
         "name": "Thailand",
@@ -453,7 +476,8 @@
           "key": "1ox1rdn"
         },
         "views": 6788,
-        "tier": "six"
+        "tier": "ootg",
+        "guess": 0.1
       },
       {
         "name": "United Arab Emirates",
@@ -467,7 +491,8 @@
           "key": "wwffcv"
         },
         "views": 50796,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.15
       },
       {
         "name": "United States",
@@ -481,7 +506,8 @@
           "key": "8bs9c5"
         },
         "views": 180102,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.03
       }
     ]
   },
@@ -531,7 +557,8 @@
           "key": "10z0n0h"
         },
         "views": 13575,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.05
       },
       {
         "name": "Austria",
@@ -545,7 +572,8 @@
           "key": "1k5148"
         },
         "views": 1124,
-        "tier": "two"
+        "tier": "single",
+        "guess": 0.24
       },
       {
         "name": "Botswana",
@@ -559,7 +587,8 @@
           "key": "80yovm"
         },
         "views": 788,
-        "tier": "four"
+        "tier": "two",
+        "guess": 0.53
       },
       {
         "name": "Brazil",
@@ -573,7 +602,8 @@
           "key": "x9sqmi"
         },
         "views": 3182,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.08
       },
       {
         "name": "Denmark",
@@ -587,7 +617,8 @@
           "key": "wio212"
         },
         "views": 2270,
-        "tier": "two"
+        "tier": "single",
+        "guess": 0.32
       },
       {
         "name": "Finland",
@@ -601,7 +632,8 @@
           "key": "1pmvkgu"
         },
         "views": 520,
-        "tier": "ootg"
+        "tier": "six",
+        "guess": 0.3
       },
       {
         "name": "France",
@@ -615,7 +647,8 @@
           "key": "pqnqsi"
         },
         "views": 1117,
-        "tier": "single"
+        "tier": "two",
+        "guess": 0.08
       },
       {
         "name": "Greece",
@@ -643,7 +676,8 @@
           "key": "1vltrp8"
         },
         "views": 869,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.22
       },
       {
         "name": "Italy",
@@ -657,7 +691,8 @@
           "key": "fvieqw"
         },
         "views": 3458,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.04
       },
       {
         "name": "Jersey",
@@ -671,7 +706,8 @@
           "key": "yadk4k"
         },
         "views": 1133,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.27
       },
       {
         "name": "Kenya",
@@ -685,7 +721,8 @@
           "key": "c6v59a"
         },
         "views": 1159,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.17
       },
       {
         "name": "Namibia",
@@ -699,7 +736,8 @@
           "key": "1gpui1c"
         },
         "views": 2569,
-        "tier": "single"
+        "tier": "two",
+        "guess": 0.03
       },
       {
         "name": "Netherlands",
@@ -713,7 +751,8 @@
           "key": "1u80csu"
         },
         "views": 14586,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.07
       },
       {
         "name": "Nigeria",
@@ -727,7 +766,8 @@
           "key": "73qz1s"
         },
         "views": 1244,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.24
       },
       {
         "name": "Norway",
@@ -741,7 +781,8 @@
           "key": "1bsmke"
         },
         "views": 848,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.17
       },
       {
         "name": "Oman",
@@ -755,7 +796,8 @@
           "key": "ncyhvy"
         },
         "views": 2311,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.34
       },
       {
         "name": "Rwanda",
@@ -769,7 +811,8 @@
           "key": "1l0850a"
         },
         "views": 1901,
-        "tier": "two"
+        "tier": "four",
+        "guess": 0.17
       },
       {
         "name": "Scotland",
@@ -783,7 +826,8 @@
           "key": "10sb20u"
         },
         "views": 9867,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.1
       },
       {
         "name": "Spain",
@@ -797,7 +841,8 @@
           "key": "195zxsw"
         },
         "views": 893,
-        "tier": "six"
+        "tier": "six",
+        "guess": 0.07
       },
       {
         "name": "Sweden",
@@ -811,7 +856,8 @@
           "key": "j17j2"
         },
         "views": 987,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.15
       },
       {
         "name": "Tanzania",
@@ -825,7 +871,8 @@
           "key": "djmzoq"
         },
         "views": 926,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.32
       },
       {
         "name": "Turkey",
@@ -839,7 +886,7 @@
           "key": "lbjoye"
         },
         "views": 777,
-        "tier": "six"
+        "tier": "ootg"
       },
       {
         "name": "Uganda",
@@ -853,7 +900,8 @@
           "key": "1vrf35a"
         },
         "views": 1660,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.2
       }
     ]
   }

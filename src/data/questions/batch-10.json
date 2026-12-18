@@ -96,7 +96,8 @@
           "key": "1joxqen"
         },
         "views": 17422,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.31
       },
       {
         "name": "Niaz Stadium",
@@ -123,7 +124,8 @@
           "key": "1abk01o"
         },
         "views": 3538,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.5
       },
       {
         "name": "Ibn-e-Qasim Bagh Stadium",
@@ -136,7 +138,8 @@
           "key": "13ts1wx"
         },
         "views": 2095,
-        "tier": "four"
+        "tier": "two",
+        "guess": 1
       },
       {
         "name": "Sharjah Cricket Stadium",
@@ -176,7 +179,8 @@
           "key": "dkygm9"
         },
         "views": 9115,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.25
       },
       {
         "name": "Pindi Club Ground",
@@ -189,7 +193,8 @@
           "key": "xjk5j4"
         },
         "views": 1623,
-        "tier": "six"
+        "tier": "four",
+        "guess": 1
       },
       {
         "name": "Sargodha Cricket Stadium",
@@ -219,7 +224,8 @@
           "key": "18ey4aj"
         },
         "views": 21100,
-        "tier": "single"
+        "tier": "two",
+        "guess": 0.14
       },
       {
         "name": "Bugti Stadium",
@@ -235,7 +241,7 @@
           "key": "gdfnzx"
         },
         "views": 7870,
-        "tier": "four"
+        "tier": "six"
       },
       {
         "name": "Sheikhupura Stadium",
@@ -264,7 +270,8 @@
           "key": "1qlxz4r"
         },
         "views": 10653,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.43
       },
       {
         "name": "Sheikh Zayed Cricket Stadium",
@@ -277,7 +284,8 @@
           "key": "1fbuyh4"
         },
         "views": 10445,
-        "tier": "two"
+        "tier": "single",
+        "guess": 0.4
       },
       {
         "name": "Dubai International Cricket Stadium",
@@ -290,7 +298,8 @@
           "key": "7yfjdy"
         },
         "views": 20522,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.13
       },
       {
         "name": "ICC Academy Ground",
@@ -304,7 +313,7 @@
           "key": "h8w6fo"
         },
         "views": 6554,
-        "tier": "two"
+        "tier": "four"
       }
     ]
   },

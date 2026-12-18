@@ -86,7 +86,8 @@
         "tier": "single",
         "aliases": [
           "Heat"
-        ]
+        ],
+        "guess": 0.38
       },
       {
         "name": "Sydney Sixers",
@@ -134,7 +135,8 @@
           "key": "nc41mu"
         },
         "views": 57232,
-        "tier": "two"
+        "tier": "single",
+        "guess": 0.17
       },
       {
         "name": "Sydney Thunder",
@@ -151,7 +153,8 @@
         "tier": "two",
         "aliases": [
           "Thunder"
-        ]
+        ],
+        "guess": 0.33
       },
       {
         "name": "Adelaide Strikers",
@@ -165,10 +168,11 @@
           "key": "1fknfb7"
         },
         "views": 45629,
-        "tier": "six",
+        "tier": "two",
         "aliases": [
           "Strikers"
-        ]
+        ],
+        "guess": 0.57
       },
       {
         "name": "Hobart Hurricanes",
@@ -182,7 +186,8 @@
           "key": "yuh58y"
         },
         "views": 54077,
-        "tier": "four"
+        "tier": "four",
+        "guess": 0.14
       },
       {
         "name": "Islamabad United",
@@ -196,7 +201,7 @@
           "key": "zkmw92"
         },
         "views": 68223,
-        "tier": "two"
+        "tier": "four"
       },
       {
         "name": "Peshawar Zalmi",
@@ -210,7 +215,7 @@
           "key": "1sxv9sk"
         },
         "views": 82426,
-        "tier": "single"
+        "tier": "two"
       },
       {
         "name": "Quetta Gladiators",
@@ -224,7 +229,7 @@
           "key": "1weryrs"
         },
         "views": 59727,
-        "tier": "four",
+        "tier": "six",
         "aliases": [
           "Gladiators"
         ]
@@ -380,7 +385,8 @@
           "key": "dxvrxs"
         },
         "views": 51275,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.29
       },
       {
         "name": "Barbados Royals",
@@ -637,7 +643,8 @@
           "key": "1y3ktak"
         },
         "views": 58225,
-        "tier": "six"
+        "tier": "four",
+        "guess": 0.25
       },
       {
         "name": "Rajshahi Warriors",
@@ -905,11 +912,12 @@
           "key": "z86a3z"
         },
         "views": 31776,
-        "tier": "two",
+        "tier": "single",
         "aliases": [
           "Jaffna",
           "Jaffna Stallions"
-        ]
+        ],
+        "guess": 0.25
       },
       {
         "name": "Colombo Kaps",
@@ -923,7 +931,7 @@
           "key": "dpo1iy"
         },
         "views": 12756,
-        "tier": "four"
+        "tier": "six"
       },
       {
         "name": "Amsterdam Flames",
@@ -1001,7 +1009,7 @@
           "key": "tuxbvw"
         },
         "views": 153696,
-        "tier": "single"
+        "tier": "two"
       },
       {
         "name": "Vancouver Guardians",

@@ -10,6 +10,7 @@ npm run content:draft      # step 1a: pull candidate answers from Wikipedia list
 npm run content:spellings  # step 1b: review every form each answer accepts
 npm run content:verify     # step 2: check every answer against Wikipedia
 npm run content:rank       # step 3: work out rarity and set tiers
+npm run content:retier     # re-work tiers of unstarted questions from stored views (no lookups)
 npm run content:schedule   # step 4: allocate questions to days for variety
 npm run content:report     # show each question's ranking and difficulty, to review tiers
 npm run content:difficulty # every question's 1–10 difficulty, easiest first
@@ -381,15 +382,28 @@ question's `metrics`, with a value per answer in `values`. Examples:
 | England Test captains                    | Tests as captain              | lower                     |
 | Grounds to host a Test                   | Tests hosted                  | lower                     |
 
-**Score.** Each signal becomes a percentile within the question (0 = most common, 1 = rarest),
-averaged across metrics. The two are combined as
+**Guessability: whether the answer is a safe guess across the bank.** Some answers are rare in
+almost every question they fit, like Derbyshire, the least-viewed first-class county, so players
+learn to guess them for big runs. `guess` is the share of an answer's other questions with the same
+answer type where it ranks Six or better (counted before guesses, so none feeds another). It's 0
+until a name is in at least three other questions. Player questions are left out: with thousands
+of players, being rare across overlapping squad and records questions doesn't make one a safe
+guess. `content:rank` stores it on each answer.
+
+**Score.** Each of the first two signals becomes a percentile within the question (0 = most
+common, 1 = rarest), averaged across metrics. They are combined as
 
 ```
-rarity = (1 − w) × general + w × specific
+rarity = (1 − w) × general + w × specific − 0.5 × guess
 ```
 
 `w` is the question's `specificWeight`: 0.5 by default when the question has metrics, and 0 when it
 doesn't. Raise it when the question-specific angle is what makes an answer impressive.
+
+**Re-tier after adding questions.** New questions change other answers' guesses. Run
+`npm run content:retier` to recompute guesses and tiers for every question not on a started day,
+from stored views with no lookups. `content:rank` and `content:retier` skip questions on started
+days, including ones scheduled again later: their tiers are locked.
 
 **Tiers** come from ranking by score, rarest first: the top answer is **Out of the ground**, then
 about 18% **Six**, 25% **Four**, 27% **Two**, and the rest **Single** (at least 2 in each tier).

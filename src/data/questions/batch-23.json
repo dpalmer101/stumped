@@ -1967,7 +1967,8 @@
           "key": "36yhf"
         },
         "views": 31776,
-        "tier": "two"
+        "tier": "two",
+        "guess": 0.25
       },
       {
         "name": "Jaffna Stallions",
@@ -2957,7 +2958,8 @@
           "key": "svd3ww"
         },
         "mentions": 48,
-        "tier": "single"
+        "tier": "single",
+        "guess": 0.33
       }
     ],
     "popularity": "mentions"

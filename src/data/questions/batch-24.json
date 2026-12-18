@@ -1,7 +1,7 @@
 [
   {
     "id": "womens-t20-world-cup-and-qualifier-teams-to-2026",
-    "prompt": "Name a team that played at a women's T20 World Cup or its global qualifier, up to 2026 (West Indies counts as one)",
+    "prompt": "Name a team that played at a women's T20 World Cup or its global qualifier, up to 2026",
     "category": "Women's T20 World Cup teams",
     "answerType": "country",
     "tags": [
@@ -929,7 +929,7 @@
   },
   {
     "id": "womens-t20i-century-teams-before-2026",
-    "prompt": "Name a team whose batter scored a women's T20I century before 2026 (West Indies counts as one)",
+    "prompt": "Name a team whose batter scored a women's T20I century before 2026",
     "category": "Women's T20I hundreds",
     "answerType": "country",
     "tags": [
@@ -1385,7 +1385,7 @@
   },
   {
     "id": "england-mens-internationals-birth-countries-to-2024",
-    "prompt": "Name a country, other than England, where a man who played for England (Test, ODI or T20I) up to 2024 was born (today's names; Wales, Scotland and each West Indian nation count separately)",
+    "prompt": "Name a country, other than England, where a man who played for England (Test, ODI or T20I) up to 2024 was born (today's names)",
     "category": "England's overseas-born",
     "answerType": "country",
     "tags": [
@@ -1803,7 +1803,7 @@
   },
   {
     "id": "mens-t20i-hat-trick-teams-before-2026",
-    "prompt": "Name a team whose bowler took a men's T20I hat-trick before 2026 (West Indies counts as one)",
+    "prompt": "Name a team whose bowler took a men's T20I hat-trick before 2026",
     "category": "T20I hat-trick nations",
     "answerType": "country",
     "tags": [

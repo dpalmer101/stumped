@@ -1445,7 +1445,11 @@
           "key": "i5ohhi"
         },
         "views": 3248,
-        "tier": "single"
+        "tier": "single",
+        "override": {
+          "tier": "single",
+          "reason": "The category, \"One-day cup names\", gives it away"
+        }
       },
       {
         "name": "Dean Jones Trophy",

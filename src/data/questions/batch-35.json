@@ -2968,7 +2968,11 @@
           "key": "1dn0ntq"
         },
         "views": 1903,
-        "tier": "single"
+        "tier": "single",
+        "override": {
+          "tier": "single",
+          "reason": "The prompt names Sydney, which gives it away"
+        }
       },
       {
         "name": "Bankstown",
@@ -3238,7 +3242,11 @@
           "key": "tp6pew"
         },
         "views": 15653,
-        "tier": "single"
+        "tier": "single",
+        "override": {
+          "tier": "single",
+          "reason": "The prompt names Melbourne, which gives it away"
+        }
       },
       {
         "name": "St Kilda",

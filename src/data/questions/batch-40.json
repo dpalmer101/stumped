@@ -544,6 +544,10 @@
           "wiki": "Delhi Premier League T20",
           "date": "2026-12-14",
           "key": "195f5f8"
+        },
+        "override": {
+          "tier": "single",
+          "reason": "The prompt names Delhi, which is one of its accepted names"
         }
       }
     ]
@@ -1105,6 +1109,10 @@
           "wiki": "Liverpool Cricket Club",
           "date": "2026-12-14",
           "key": "1il6q2f"
+        },
+        "override": {
+          "tier": "single",
+          "reason": "The prompt names the Liverpool competition, which gives it away"
         }
       },
       {

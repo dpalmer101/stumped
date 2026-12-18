@@ -25,11 +25,6 @@ export const NEWS: readonly NewsItem[] = [
     title: "Your stats",
     body: "Find your <b>sweet spot</b>: T20 or Test, England or India, players or grounds. Tap <b>View your stats</b> on the home screen. It counts every innings you've already played.",
   },
-  {
-    id: "export",
-    title: "Take your data",
-    body: "Every ball you've faced, in one spreadsheet. Tap <b>Export data</b> at the bottom of your stats.",
-  },
 ];
 
 /** A player back after a long break sees only the latest this many. */

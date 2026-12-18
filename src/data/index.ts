@@ -1,4 +1,5 @@
 import { type FreeHitQuestion, freeHitNumber } from "../engine/free-hit";
+import { factsLookup, type QuestionFacts } from "../engine/insights";
 import { dayIndex } from "../engine/puzzle";
 import type { PlayableQuestion, Schedule } from "../engine/types";
 import scheduleJson from "./schedule.json";
@@ -19,6 +20,20 @@ export async function loadDay(puzzle: number): Promise<PlayableQuestion[]> {
   return ((await res.json()) as DayFile).questions;
 }
 
+/** Every scheduled day's questions, cut down to what the stats page needs, in schedule order. */
+export interface FactsFile {
+  days: QuestionFacts[][];
+}
+
+export const factsFileName = "days/facts.json";
+
+/** The stats page's view of each puzzle's questions; null for any it can't place. */
+export async function loadFacts(): Promise<(puzzle: number) => QuestionFacts[] | null> {
+  const res = await fetch(`${import.meta.env.BASE_URL}${factsFileName}`);
+  if (!res.ok) throw new Error(`Couldn't load question facts (${res.status})`);
+  return factsLookup(((await res.json()) as FactsFile).days, schedule);
+}
+
 export const freeHitFileName = (number: number) => `days/free-hit-${number}.json`;
 
 /** Dev server only: `?freehit` (or `?freehit=12` for the twelfth question) has one on any day. */
@@ -37,7 +52,10 @@ const FREE_HIT_WAIT_MS = 4000;
  */
 export async function loadFreeHit(puzzle: number): Promise<FreeHitQuestion | null> {
   const number = forcedFreeHit() ?? freeHitNumber(puzzle, schedule.launchDate);
-  if (number === null) return null;
+  return number === null ? null : loadFreeHitNumber(number);
+}
+
+export async function loadFreeHitNumber(number: number): Promise<FreeHitQuestion | null> {
   try {
     const res = await fetch(`${import.meta.env.BASE_URL}${freeHitFileName(number)}`, {
       signal: AbortSignal.timeout(FREE_HIT_WAIT_MS),

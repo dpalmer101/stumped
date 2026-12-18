@@ -1,5 +1,12 @@
 import { claimEvent, countEvent, countVisit, eventKey, type PlayEvent } from "../analytics";
-import { forcedFreeHit, loadDay, loadFreeHit, schedule } from "../data";
+import {
+  forcedFreeHit,
+  loadDay,
+  loadFacts,
+  loadFreeHit,
+  loadFreeHitNumber,
+  schedule,
+} from "../data";
 import { type Ball, ballMs, guess, MAX_GUESS, startBall, tick, timeLeft } from "../engine/ball";
 import { deliveryHint, deliveryMs } from "../engine/delivery";
 import { TIMED_OUT } from "../engine/dismissal";
@@ -12,6 +19,7 @@ import {
   formatNumber,
   freeHitBand,
   freeHitDone,
+  freeHitNumber,
   freeHitTimeLeft,
   mergeFreeHits,
   parseGuess,
@@ -27,6 +35,12 @@ import {
   replaceBall,
   total,
 } from "../engine/innings";
+import {
+  computeInsights,
+  type FreeHitGo,
+  freeHitInsights,
+  type QuestionFacts,
+} from "../engine/insights";
 import { createMatcher, type Matcher, normalise } from "../engine/match";
 import { type NewsItem, newsIds, unseenNews } from "../engine/news";
 import { isNight } from "../engine/night";
@@ -72,9 +86,10 @@ import { bowledBall } from "./pixels";
 import { pickQuote } from "./quotes";
 import { duckSvg, type Night, Pitch, sceneSvg } from "./scene";
 import { bannerHtml, garlandHtml, SEASON_QUOTES, skyArt, snowHtml } from "./season";
+import { statsPageHtml, statTilesHtml, tallyHtml } from "./stats-page";
 import { THEMES } from "./themes";
 
-type View = "home" | "play" | "scorecard" | "answers" | "archive" | "free-hit";
+type View = "home" | "play" | "scorecard" | "answers" | "archive" | "free-hit" | "stats";
 
 const CALL: Record<Tier, string> = {
   ootg: "Out of the ground!",
@@ -107,33 +122,14 @@ const esc = (s: string) =>
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 const mark = (b: Ball): BallMark | null =>
   !b.result ? null : b.result.kind === "out" ? "out" : b.result.tier;
-/** Scorecard stats: headline numbers as tiles, then every ball ever faced by outcome. */
+/** Scorecard stats: headline numbers as tiles, every ball faced, then the way to the rest. */
 function statsHtml(s: Stats): string {
-  const tiles = [
-    ["Played", s.played],
-    ["Average", s.average.toFixed(1)],
-    ["Best", s.best],
-    ["Streak", s.currentStreak],
-    ["Best streak", s.bestStreak],
-    ["Ducks", s.ducks],
-  ]
-    .map(
-      ([label, value]) =>
-        `<div class="tile"><b class="tile-value">${value}</b><span class="tile-label">${label}</span></div>`,
-    )
-    .join("");
-  const marks: BallMark[] = [...TIERS, "out"];
-  const tally = marks
-    .map(
-      (m) =>
-        `<li><span class="tier" data-t="${m}">${m === "out" ? "Out" : TIER_LABEL[m]}</span><b class="tally-count">${s.marks[m]}</b></li>`,
-    )
-    .join("");
   return `<section class="stats" aria-labelledby="stats-title">
       <h2 class="cat" id="stats-title">Your stats</h2>
-      <div class="tiles">${tiles}</div>
+      ${statTilesHtml(s)}
       <h3 class="sub">Every ball you've faced</h3>
-      <ul class="tally">${tally}</ul>
+      ${tallyHtml(s)}
+      <button class="btn ghost wide stats-more" data-act="stats"><b>More stats</b><span class="stats-btn-sub">Strengths, form and personal bests</span></button>
     </section>`;
 }
 
@@ -292,6 +288,13 @@ export class App {
   private loadedPuzzle = 0;
   /** The loaded day's Free Hit question, if it's a Sunday with one. */
   private freeHit: FreeHitQuestion | null = null;
+  /** For the stats page, fetched on its first visit: each day's questions and past Free Hits. */
+  private facts: ((puzzle: number) => QuestionFacts[] | null) | null = null;
+  private factsState: "idle" | "loading" | "failed" | "ready" = "idle";
+  private readonly pastFreeHits = new Map<number, FreeHitQuestion>();
+  /** Free Hits already asked for on this visit to the stats page, so a failure isn't retried in a loop. */
+  private readonly freeHitsTried = new Set<number>();
+  private statsFrom: "home" | "scorecard" = "home";
   /** A new one each page load, not each redraw. */
   private readonly quote = pickQuote();
   /** `?theme=christmas` and friends: a season's home screen on any day, for testing. */
@@ -806,6 +809,7 @@ export class App {
     else if (this.view === "free-hit") this.renderFreeHit();
     else if (this.view === "scorecard") this.renderScorecard();
     else if (this.view === "archive") this.screen(this.archiveHtml());
+    else if (this.view === "stats") this.renderStats();
     else this.screen(this.answersHtml());
     // A sheet over home stops the wait; closing it starts a fresh one.
     if (this.view === "home" && !this.root.querySelector(".sheet")) this.idle.start();
@@ -858,7 +862,9 @@ export class App {
           ? "Resume innings"
           : "Walk out to bat";
     const stats = computeStats(this.saved.history, this.innings.puzzle);
-    const stat = stats.played ? `<div class="statline">${statline(stats)}</div>` : "";
+    const stat = stats.played
+      ? `<button class="btn ghost stats-link" data-act="stats"><b>View your stats</b><span class="stats-btn-sub">${statline(stats)}</span></button>`
+      : "";
     const formats = THEME_KEYS.map((k) => {
       const t = THEMES[k];
       return `<button data-theme="${k}" aria-pressed="${k === this.saved.theme}" style="background:${t.swatch[0]};box-shadow:inset 0 -6px ${t.swatch[1]}">${t.label}<small>${t.blurb}</small></button>`;
@@ -1331,6 +1337,63 @@ export class App {
     this.callout(guess === null ? TIMED_OUT : freeHitCall(guess, q.answer), mark, false);
     panel.innerHTML = freeHitResult(q, guess);
     this.wideButton(panel, "back", "See scorecard");
+  }
+
+  /** Sunday numbers of the Free Hits the player has finished, keyed by puzzle. */
+  private finishedFreeHits(): [number, number][] {
+    return Object.entries(this.saved.freeHits).flatMap(([puzzle, play]) => {
+      const n = freeHitDone(play) ? freeHitNumber(Number(puzzle), schedule.launchDate) : null;
+      return n === null ? [] : [[Number(puzzle), n] as [number, number]];
+    });
+  }
+
+  private async loadStatsFacts() {
+    this.factsState = "loading";
+    this.facts = await loadFacts().catch(() => null);
+    this.factsState = this.facts ? "ready" : "failed";
+    if (this.view === "stats") this.render();
+  }
+
+  /** Each visit tries once more for any finished Free Hit it doesn't have, such as today's. */
+  private async loadPastFreeHits() {
+    const missing = this.finishedFreeHits()
+      .map(([, n]) => n)
+      .filter((n) => !this.pastFreeHits.has(n) && !this.freeHitsTried.has(n));
+    if (!missing.length) return;
+    for (const n of missing) this.freeHitsTried.add(n);
+    const found = await Promise.all(
+      missing.map(async (n) => {
+        const q = await loadFreeHitNumber(n);
+        if (q) this.pastFreeHits.set(n, q);
+        return q;
+      }),
+    );
+    if (found.some(Boolean) && this.view === "stats") this.render();
+  }
+
+  private renderStats() {
+    const stats = computeStats(this.saved.history, this.todayPuzzle());
+    const goes: FreeHitGo[] = this.finishedFreeHits().flatMap(([puzzle, n]) => {
+      const question = this.pastFreeHits.get(n);
+      const guess = this.saved.freeHits[puzzle]?.guess;
+      return question && guess !== undefined ? [{ question, guess }] : [];
+    });
+    const page = statsPageHtml({
+      stats,
+      insights: computeInsights(
+        this.saved.history,
+        this.facts ?? (() => null),
+        schedule.launchDate,
+      ),
+      questions:
+        this.factsState === "ready" ? "ready" : this.factsState === "failed" ? "failed" : "loading",
+      freeHit: goes.length ? freeHitInsights(goes) : null,
+      dayLabel: (p) => `#${p} · ${this.dayLabel(p)}`,
+      back: this.statsFrom === "scorecard" ? "Back to scorecard" : "Back home",
+    });
+    this.screen(`${this.topBar(false)}<main class="card stats-page">${page}</main>`);
+    if (this.factsState === "idle") void this.loadStatsFacts();
+    void this.loadPastFreeHits();
   }
 
   private renderScorecard() {
@@ -1980,6 +2043,15 @@ export class App {
         return this.render();
       case "back":
         this.view = "scorecard";
+        return this.render();
+      case "stats":
+        this.statsFrom = this.view === "scorecard" ? "scorecard" : "home";
+        if (this.factsState === "failed") this.factsState = "idle";
+        this.freeHitsTried.clear();
+        this.view = "stats";
+        return this.render();
+      case "stats-back":
+        this.view = this.statsFrom;
         return this.render();
     }
   }

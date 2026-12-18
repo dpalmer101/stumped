@@ -1243,6 +1243,263 @@ td .tt {
     monospace;
 }
 
+/* ---------- Stats page (REQUIREMENTS §10b) ---------- */
+.btn.stats-link,
+.btn.stats-more {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 11px 16px;
+  text-align: center;
+}
+.btn.wide.stats-more {
+  width: 100%;
+  margin: 14px 0 0;
+}
+.stats-btn-sub {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.home .copyright {
+  margin-top: 14px;
+}
+.stats-page {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.stats-head h2 {
+  margin: 6px 0 2px;
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+.stats-head p,
+.stats-page .note {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+.stats-page .note.fine {
+  font-size: 12px;
+}
+.stat-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px;
+  border-radius: var(--radius);
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+.stat-panel-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+.stat-panel-head .cat {
+  margin: 0;
+}
+.stat-panel-aside,
+.stat-panel-sub {
+  font-size: 12px;
+  color: var(--muted);
+}
+.stat-panel-sub {
+  margin: 4px 0 -4px;
+  font-weight: 700;
+}
+.figs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.fig {
+  display: grid;
+  gap: 2px;
+}
+.fig-v {
+  font:
+    800 17px ui-monospace,
+    Menlo,
+    monospace;
+}
+.fig-l {
+  font-size: 11px;
+  color: var(--muted);
+}
+.spots {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 8px;
+}
+.spot {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px;
+  border-radius: var(--radius);
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+.spot-name {
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 1.15;
+}
+.spot-sub {
+  font-size: 12px;
+  color: var(--muted);
+}
+.spot.sweet {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+.spot.sweet .cat,
+.spot.sweet .spot-sub {
+  color: var(--accent-ink);
+}
+.cols {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+}
+.col {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+.col-bar {
+  width: 100%;
+  border-radius: 3px 3px 0 0;
+  background: var(--line);
+}
+.col.on .col-bar {
+  background: var(--accent);
+}
+.col-value {
+  font:
+    700 10px ui-monospace,
+    Menlo,
+    monospace;
+  color: var(--muted);
+}
+.col.on .col-value {
+  color: var(--text);
+}
+.col-label {
+  font-size: 11px;
+  color: var(--muted);
+}
+.outs {
+  display: flex;
+  gap: 4px;
+  margin-top: -6px;
+}
+.out {
+  flex: 1;
+  text-align: center;
+  font-size: 11px;
+  color: var(--muted);
+}
+.out-n {
+  color: var(--t-out);
+}
+.mix {
+  display: flex;
+  gap: 2px;
+  height: 12px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.strengths,
+.bests {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+.strength {
+  display: grid;
+  grid-template-columns: minmax(0, 7.5em) minmax(0, 1fr) 5.5em;
+  align-items: center;
+  gap: 8px;
+}
+.s-label {
+  font-size: 13px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.strength.best .s-label {
+  font-weight: 800;
+}
+.s-bar {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--line);
+  overflow: hidden;
+}
+.s-fill {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  background: var(--accent);
+}
+.s-value {
+  text-align: right;
+  line-height: 1.15;
+}
+.s-rate {
+  font:
+    800 13px ui-monospace,
+    Menlo,
+    monospace;
+}
+.s-sub {
+  display: block;
+  font-size: 10px;
+  color: var(--muted);
+}
+.bests li {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding-top: 7px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+}
+.b-label {
+  flex: 1;
+}
+.b-when {
+  font-size: 11px;
+  color: var(--muted);
+}
+.b-value {
+  min-width: 2.5em;
+  text-align: right;
+  font:
+    800 15px ui-monospace,
+    Menlo,
+    monospace;
+}
+.btn.wide.stats-back {
+  width: 100%;
+  margin: 0;
+}
+
 /* Last 5 seconds of the timer: thicker and striped, readable without colour or sound. */
 .track.final {
   height: 10px;

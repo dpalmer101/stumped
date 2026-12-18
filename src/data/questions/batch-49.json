@@ -572,7 +572,7 @@
   },
   {
     "id": "county-championship-620-innings-2021-2026",
-    "prompt": "Name a county that made 620 or more in a County Championship innings (2021–2026)",
+    "prompt": "Name a county that made 620 or more in an innings in the County Championship in England and Wales (2021–2026)",
     "category": "Championship totals of 620",
     "answerType": "county",
     "tags": [
@@ -925,7 +925,7 @@
   },
   {
     "id": "county-blast-230-innings-2014-2026",
-    "prompt": "Name a county that made 230 or more in a men's T20 Blast innings (2014–2026)",
+    "prompt": "Name a county that made 230 or more in a men's T20 Blast innings in England and Wales (2014–2026)",
     "category": "Blast 230s",
     "answerType": "county",
     "tags": [
@@ -1261,7 +1261,7 @@
   },
   {
     "id": "county-one-day-cup-340-innings-2023-2026",
-    "prompt": "Name a county that made 340 or more in a men's One-Day Cup innings (2023–2026)",
+    "prompt": "Name a county that made 340 or more in a men's One-Day Cup innings in England and Wales (2023–2026)",
     "category": "One-Day Cup 340s",
     "answerType": "county",
     "tags": [
@@ -1938,7 +1938,7 @@
   },
   {
     "id": "wbbl-60-wickets-2018-2026",
-    "prompt": "Name a bowler who took 60 or more WBBL wickets from 2018–19 to 2025–26",
+    "prompt": "Name a bowler who took 60 or more wickets in Australia's WBBL from 2018–19 to 2025–26",
     "category": "WBBL wicket-takers",
     "answerType": "player",
     "tags": [
@@ -2374,7 +2374,7 @@
   },
   {
     "id": "wpl-400-runs-2023-2026",
-    "prompt": "Name a batter who scored 400 or more Women's Premier League runs (2023–2026)",
+    "prompt": "Name a batter who scored 400 or more runs in India's Women's Premier League (2023–2026)",
     "category": "WPL run-makers",
     "answerType": "player",
     "tags": [
@@ -2757,7 +2757,7 @@
   },
   {
     "id": "wpl-15-wickets-2023-2026",
-    "prompt": "Name a bowler who took 15 or more Women's Premier League wickets (2023–2026)",
+    "prompt": "Name a bowler who took 15 or more wickets in India's Women's Premier League (2023–2026)",
     "category": "WPL wicket-takers",
     "answerType": "player",
     "tags": [
@@ -3205,7 +3205,7 @@
   },
   {
     "id": "womens-hundred-600-runs-2021-2026",
-    "prompt": "Name a batter who scored 600 or more runs in the women's Hundred (2021–2026)",
+    "prompt": "Name a batter who scored 600 or more runs in the women's Hundred in England and Wales (2021–2026)",
     "category": "Women's Hundred runs",
     "answerType": "player",
     "tags": [
@@ -3547,7 +3547,7 @@
   },
   {
     "id": "womens-hundred-30-wickets-2021-2026",
-    "prompt": "Name a bowler who took 30 or more wickets in the women's Hundred (2021–2026)",
+    "prompt": "Name a bowler who took 30 or more wickets in the women's Hundred in England and Wales (2021–2026)",
     "category": "Women's Hundred wickets",
     "answerType": "player",
     "tags": [
@@ -4379,7 +4379,7 @@
   },
   {
     "id": "womens-blast-400-runs-2025-2026",
-    "prompt": "Name a batter who scored 400 or more runs in the women's T20 Blast (2025–2026)",
+    "prompt": "Name a batter who scored 400 or more runs in the women's T20 Blast in England and Wales (2025–2026)",
     "category": "Women's Blast run-makers",
     "answerType": "player",
     "tags": [
@@ -4785,7 +4785,7 @@
   },
   {
     "id": "womens-one-day-cup-25-wickets-2025-2026",
-    "prompt": "Name a bowler who took 25 or more wickets in the women's One-Day Cup (2025–2026)",
+    "prompt": "Name a bowler who took 25 or more wickets in the women's One-Day Cup in England and Wales (2025–2026)",
     "category": "Women's One-Day Cup wickets",
     "answerType": "player",
     "tags": [

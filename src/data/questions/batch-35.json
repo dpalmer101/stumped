@@ -1,7 +1,7 @@
 [
   {
     "id": "ipl-bbl-teams-all-time-to-2026",
-    "prompt": "Name a team that has ever played in the men's Indian Premier League (2008–2026) or Big Bash League (2011–12 to 2025–26)",
+    "prompt": "Name a team that has ever played in the men's Indian Premier League (2008–2026) or Australia's Big Bash League (2011–12 to 2025–26)",
     "category": "IPL and Big Bash, all time",
     "answerType": "team",
     "tags": [
@@ -835,7 +835,7 @@
   },
   {
     "id": "sussex-hampshire-home-counties-league-champions-to-2026",
-    "prompt": "Name a club that won the Sussex Cricket League (1971–2026), Hampshire's Southern Premier League (1969–2026) or the Home Counties Premier League (2000–2026)",
+    "prompt": "Name a club that won England's Sussex Cricket League (1971–2026), Hampshire's Southern Premier League (1969–2026) or Home Counties Premier League (2000–2026)",
     "category": "Southern club champions",
     "answerType": "team",
     "tags": [
@@ -1887,7 +1887,7 @@
   },
   {
     "id": "west-devon-cornwall-league-champions-to-2026",
-    "prompt": "Name a club that won the West of England Premier League (1999–2026), the Devon Cricket League (1972–2026) or Cornwall's top league (1990–2026)",
+    "prompt": "Name a club that won one of these English leagues: the West of England Premier League (1999–2026), Devon Cricket League (1972–2026) or Cornwall's top league (1990–2026)",
     "category": "South West club champions",
     "answerType": "team",
     "tags": [
@@ -2404,7 +2404,7 @@
   },
   {
     "id": "womens-t20-franchise-champions-to-2026",
-    "prompt": "Name a team that won a women's T20 title in the Women's Big Bash League, Women's Premier League, women's Hundred, Women's Cricket Super League, Women's Caribbean Premier League, India's Women's T20 Challenge or New Zealand's Super Smash, up to 2026",
+    "prompt": "Name a team that won a women's T20 title in Australia's Women's Big Bash League, India's Women's Premier League or Women's T20 Challenge, the Women's Caribbean Premier League, New Zealand's Super Smash, or the women's Hundred or Women's Cricket Super League in England and Wales, up to 2026",
     "category": "Women's league champions",
     "answerType": "team",
     "tags": [
@@ -3443,7 +3443,7 @@
   },
   {
     "id": "bpl-lpl-npl-gt20-t10-champions-to-2026",
-    "prompt": "Name a team that won the men's title in the Bangladesh Premier League, Lanka Premier League, Nepal Premier League or Abu Dhabi T10 (up to 2026), or in Global T20 Canada (2018–2024)",
+    "prompt": "Name a team that won the men's title in the Bangladesh Premier League, Lanka Premier League, Nepal Premier League or the UAE's Abu Dhabi T10 (up to 2026), or in Global T20 Canada (2018–2024)",
     "category": "More franchise champions",
     "answerType": "team",
     "tags": [

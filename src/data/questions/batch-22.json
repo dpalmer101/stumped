@@ -620,7 +620,7 @@
   },
   {
     "id": "second-xi-championship-winners-1959-2025",
-    "prompt": "Name a county whose second XI won or shared the Second XI Championship between 1959 and 2025",
+    "prompt": "Name a county that won or shared the Second XI Championship in England and Wales (1959–2025)",
     "category": "Second XI champions",
     "answerType": "county",
     "tags": [
@@ -971,7 +971,7 @@
   },
   {
     "id": "county-champions-incl-unofficial-1864-2026",
-    "prompt": "Name a county that won or shared the County Championship between 1864 and 2026 (the unofficial titles before 1890 count)",
+    "prompt": "Name a county that won or shared the County Championship in England and Wales, 1864–2026 (unofficial pre-1890 titles count)",
     "category": "County champions",
     "answerType": "county",
     "tags": [
@@ -1545,7 +1545,7 @@
   },
   {
     "id": "former-minor-counties-championship-sides-to-2026",
-    "prompt": "Name a county whose first or second XI played in the Minor Counties Championship but had left it for good before 2026",
+    "prompt": "Name a county whose first or second XI played in the Minor Counties Championship in England and Wales but had left it for good before 2026",
     "category": "Ex-Minor Counties sides",
     "answerType": "county",
     "tags": [

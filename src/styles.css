@@ -1499,6 +1499,16 @@ td .tt {
   width: 100%;
   margin: 0;
 }
+.stats-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.stats-actions .btn {
+  width: 100%;
+  margin: 0;
+  padding: 14px 8px;
+}
 
 /* Last 5 seconds of the timer: thicker and striped, readable without colour or sound. */
 .track.final {

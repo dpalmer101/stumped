@@ -278,6 +278,11 @@ Run out, Hit wicket.
   none scored. Runs a ball is the measure, with share hit and balls faced beside it.
 - If the questions can't be loaded, the strengths and sweet spot are left out with a note; the rest
   still shows. Back returns to whichever screen opened it.
+- **Export data**, beside Back, gives a CSV with a row per ball (date, over, on the day or archive,
+  outcome, runs, and the question's answer type, delivery, speed, format, level, men's or women's
+  and country) and a row per Free Hit (guess, answer, % off). It opens the share sheet where the
+  browser can share files, and downloads the file where it can't. Typed answers aren't saved, so
+  aren't in it.
 
 ## 11. Sharing
 
@@ -381,5 +386,6 @@ the anonymous counts in §1.
 - 2026-12-15: The **Free Hit** (§3b): a bonus number question on Sundays, scored by closeness (5/10/20/40/80% for 12/6/4/2/1) and kept out of the innings total. Its flight can last about 5 s, longer than other animations, so a tap, Enter, Space or Escape skips it.
 - 2026-12-15: The Free Hit bank starts with 52 questions, a year of Sundays, all career figures of retired players, read from their Wikipedia infoboxes.
 - 2026-12-15: Questions on career milestones for a country ("10 Test matches for England") can have as many answers as there are players who qualify, over 300 for some. They cover men and women unless the prompt says otherwise.
+- 2026-12-18: Export data on the stats page (§10b) shares or downloads a CSV of every ball and Free Hit.
 - 2026-12-18: A stats page (§10b) with strengths by format, country, answer type, delivery speed and more, form, bests and Free Hit, opened from a View your stats button on home and More stats on the scorecard.
 - 2026-12-18: Rarity is lowered for non-player answers that rank Six or better in most of their other questions of the same answer type (Derbyshire was out of the ground in 14 of its 20 county questions). Started days keep their tiers.

@@ -10,6 +10,7 @@ import {
 import { type Ball, ballMs, guess, MAX_GUESS, startBall, tick, timeLeft } from "../engine/ball";
 import { deliveryHint, deliveryMs } from "../engine/delivery";
 import { TIMED_OUT } from "../engine/dismissal";
+import { historyCsv, isoDate } from "../engine/export";
 import {
   type Bullseye,
   bullseye,
@@ -294,6 +295,9 @@ export class App {
   private readonly pastFreeHits = new Map<number, FreeHitQuestion>();
   /** Free Hits already asked for on this visit to the stats page, so a failure isn't retried in a loop. */
   private readonly freeHitsTried = new Set<number>();
+  private freeHitsLoading = 0;
+  private exporting = false;
+  private exportStatus = "";
   private statsFrom: "home" | "scorecard" = "home";
   /** A new one each page load, not each redraw. */
   private readonly quote = pickQuote();
@@ -1361,14 +1365,15 @@ export class App {
       .filter((n) => !this.pastFreeHits.has(n) && !this.freeHitsTried.has(n));
     if (!missing.length) return;
     for (const n of missing) this.freeHitsTried.add(n);
-    const found = await Promise.all(
+    this.freeHitsLoading += 1;
+    await Promise.all(
       missing.map(async (n) => {
         const q = await loadFreeHitNumber(n);
         if (q) this.pastFreeHits.set(n, q);
-        return q;
       }),
     );
-    if (found.some(Boolean) && this.view === "stats") this.render();
+    this.freeHitsLoading -= 1;
+    if (this.view === "stats") this.render();
   }
 
   private renderStats() {
@@ -1390,6 +1395,10 @@ export class App {
       freeHit: goes.length ? freeHitInsights(goes) : null,
       dayLabel: (p) => `#${p} · ${this.dayLabel(p)}`,
       back: this.statsFrom === "scorecard" ? "Back to scorecard" : "Back home",
+      // Sharing needs the tap that asked for it to be recent, so nothing is fetched after it.
+      exportReady:
+        (this.factsState === "ready" || this.factsState === "failed") && !this.freeHitsLoading,
+      exportStatus: this.exportStatus,
     });
     this.screen(`${this.topBar(false)}<main class="card stats-page">${page}</main>`);
     if (this.factsState === "idle") void this.loadStatsFacts();
@@ -2048,12 +2057,63 @@ export class App {
         this.statsFrom = this.view === "scorecard" ? "scorecard" : "home";
         if (this.factsState === "failed") this.factsState = "idle";
         this.freeHitsTried.clear();
+        this.exportStatus = "";
         this.view = "stats";
         return this.render();
       case "stats-back":
         this.view = this.statsFrom;
         return this.render();
+      case "stats-export":
+        return void this.exportData();
     }
+  }
+
+  private async exportData() {
+    if (this.exporting) return;
+    const finished = this.finishedFreeHits();
+    const freeHits = finished.flatMap(([puzzle, n]) => {
+      const question = this.pastFreeHits.get(n);
+      const guess = this.saved.freeHits[puzzle]?.guess;
+      return question && guess !== undefined ? [{ puzzle, question, guess }] : [];
+    });
+    const csv = historyCsv(
+      this.saved.history,
+      this.facts ?? (() => null),
+      freeHits,
+      schedule.launchDate,
+    );
+    const name = `stumped-${isoDate(new Date())}.csv`;
+    const file = new File([csv], name, { type: "text/csv" });
+    const left = [
+      ...(this.facts ? [] : ["question details"]),
+      ...(freeHits.length < finished.length ? ["some Free Hits"] : []),
+    ];
+    const note = left.length ? ` Left out, as they couldn't load: ${left.join(" and ")}.` : "";
+    const say = (msg: string) => {
+      this.exportStatus = msg;
+      const el = this.root.querySelector("#export-status");
+      if (el) el.textContent = msg;
+    };
+    say(note.trim());
+    if (navigator.canShare?.({ files: [file] })) {
+      this.exporting = true;
+      try {
+        await navigator.share({ files: [file], title: "Stumped data" });
+        return;
+      } catch (e) {
+        if ((e as DOMException).name === "AbortError") return;
+      } finally {
+        this.exporting = false;
+      }
+    }
+    // Firefox and some desktop browsers can't share files: save it instead.
+    const url = URL.createObjectURL(file);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = name;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 10_000);
+    say(`Saved to your downloads.${note}`);
   }
 
   private async share() {

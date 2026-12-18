@@ -125,6 +125,7 @@ Follow [CONTENT.md](CONTENT.md): write → verify → rank → schedule.
 - [ ] Progress, stats, streak and mute stored in localStorage under one versioned key. 🤖
 - [ ] The stats page uses only saved innings: each ball is matched to its day's question by position, and a strength needs 8 balls to be scored. 🤖
 - [ ] View your stats (home) and More stats (scorecard) open the stats page, and Back returns to where it was opened; the page still shows everything but the strengths if the question facts don't load. 🤖
+- [ ] Export data gives a CSV with one row per ball played and per Free Hit, through the share sheet where files can be shared and as a download otherwise; values that start like a formula are defused. 🤖
 - [ ] A page left open picks up a new deploy by itself, reloading only on a screen outside a ball, and at most once per deploy. 🤖
 - [ ] Corrupt or old-version storage is discarded safely, not crashing the app. 🤖
 - [ ] Share text contains no answers. 🤖

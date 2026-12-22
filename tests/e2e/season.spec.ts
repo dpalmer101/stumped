@@ -1,5 +1,16 @@
 import { expect, type Page, test } from "@playwright/test";
+import { santaHat } from "../../src/ui/pixels";
 import { LAUNCH, open } from "./helpers";
+
+/** Whether the batter on the pitch has a Santa hat, once out in the middle. */
+async function batterHasHat(page: Page) {
+  await page.getByRole("button", { name: "Walk out to bat" }).click();
+  const batter = page.locator('.scene [data-part="batter"]');
+  await expect(batter).toBeAttached();
+  const brim = santaHat(33, 4, 7).match(/x="(\d+)" y="(\d+)" width="(\d+)"/);
+  const [, x, y, width] = brim ?? [];
+  return (await batter.locator(`rect[x="${x}"][y="${y}"][width="${width}"]`).count()) === 1;
+}
 
 const banner = (page: Page) => page.locator(".season-banner");
 
@@ -11,6 +22,7 @@ test.describe("in the UK", () => {
     await expect(banner(page)).toHaveText("Happy Christmas from the pavilion");
     await expect(page.locator(".home.season-christmas .snow")).toBeAttached();
     await expect(page.locator(".home .quote blockquote")).toContainText("Dropped on nought");
+    expect(await batterHasHat(page)).toBe(true);
   });
 
   test("Boxing Day keeps the Christmas look", async ({ context }) => {
@@ -23,6 +35,7 @@ test.describe("in the UK", () => {
     const page = await open(context, new Date(2026, 11, 31, 15));
     await expect(banner(page)).toHaveText("Last over of 2026 · See it out in style");
     await expect(page.locator(".home.season-newyear .sky .big")).toBeVisible();
+    expect(await batterHasHat(page)).toBe(false);
   });
 
   test("an ordinary day has no season", async ({ context }) => {

@@ -118,6 +118,8 @@ Don't cut the schedule short and re-run `content:schedule` to redo days; edit th
 ## Add a seasonal theme
 
 Seasonal themes dress up the home screen on certain dates, on top of whichever format is chosen.
+Christmas also puts Santa hats on the players (`santaHat` in [src/ui/pixels.ts](../src/ui/pixels.ts),
+switched on by `hats` in app.ts).
 They never change questions or scoring. Christmas (24–26 December, UK players only) and New Year
 (31 December–1 January) are the examples to copy.
 

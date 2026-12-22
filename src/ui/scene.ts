@@ -13,7 +13,7 @@ import {
   wipeKeys,
   wipeSvg,
 } from "./landing";
-import { crowd, P, px } from "./pixels";
+import { crowd, P, px, santaHat } from "./pixels";
 import { type ScenePalette, THEMES } from "./themes";
 
 const WOOD = "#f1e6c8";
@@ -164,7 +164,7 @@ function floodlights(theme: ThemeKey, dark: boolean): string {
   return `<g data-part="floodlights" pointer-events="none"${dark ? ' opacity="0"' : ""}>${s}</g>`;
 }
 
-export function sceneSvg(theme: ThemeKey, night?: Night): string {
+export function sceneSvg(theme: ThemeKey, night?: Night, hats = false): string {
   const c = THEMES[theme].scene;
   let s = BACKDROPS[theme](c);
   if (night) s += nightSky(theme);
@@ -190,16 +190,17 @@ export function sceneSvg(theme: ThemeKey, night?: Night): string {
   s += px(34, 18, 2, 10, "#fff") + px(37, 18, 2, 10, "#fff");
   s += px(33, 9, 7, 9, c.kit) + px(32, 10, 1, 5, c.kit) + px(40, 10, 1, 4, c.kit);
   s += px(34, 4, 5, 5, c.helmet) + px(34, 7, 5, 1, "#222") + px(35, 8, 3, 1, c.skin);
+  if (hats) s += santaHat(33, 4, 7);
   s += `<g data-part="bat" style="transform-origin:${40 * P}px ${14 * P}px">${px(40, 13, 1, 2, "#333")}${px(39, 15, 2, 10, "#d9b779")}</g></g>`;
   s += px(41, 44, 2, 11, WOOD) + px(44, 44, 2, 11, WOOD) + px(47, 44, 2, 11, WOOD);
-  s += `<g data-part="bowler">${px(30, 48, 2, 7, c.kit2)}${px(33, 48, 2, 7, c.kit2)}${px(29, 39, 7, 10, c.kit2)}${px(35, 31, 2, 9, c.kit2)}${px(30, 34, 5, 5, "#5a3b26")}</g>`;
+  s += `<g data-part="bowler">${px(30, 48, 2, 7, c.kit2)}${px(33, 48, 2, 7, c.kit2)}${px(29, 39, 7, 10, c.kit2)}${px(35, 31, 2, 9, c.kit2)}${px(30, 34, 5, 5, "#5a3b26")}${hats ? santaHat(29, 34, 7, "left") : ""}</g>`;
   // Invisible, generous tap target over the far stumps (an easter egg; see App.tapStumps).
   s += px(39, 12, 11, 18, "transparent", 'data-part="stumps-hit"');
   s += `<rect data-part="ball" x="-2" y="-2" width="4" height="4" fill="${c.ball}" transform="translate(144 122) scale(2)"/>`;
   if (night === "dark")
     s += px(0, 0, 90, 55, "#02030a", 'data-part="dark" opacity=".9" pointer-events="none"');
   if (night) s += floodlights(theme, night === "dark");
-  return `<svg data-theme="${theme}"${night ? " data-night" : ""} viewBox="0 0 360 220" preserveAspectRatio="xMidYMid slice" shape-rendering="crispEdges" role="img" aria-label="${PITCH_LABEL}">${s}</svg>`;
+  return `<svg data-theme="${theme}"${night ? " data-night" : ""}${hats ? " data-hats" : ""} viewBox="0 0 360 220" preserveAspectRatio="xMidYMid slice" shape-rendering="crispEdges" role="img" aria-label="${PITCH_LABEL}">${s}</svg>`;
 }
 
 type Frame = { transform: string };
@@ -434,10 +435,11 @@ export class Pitch {
     if (!theme || !(theme in LANDINGS)) return Promise.resolve();
     const landing = LANDINGS[theme as keyof typeof LANDINGS][tier];
     const night = this.svg.hasAttribute("data-night");
+    const art = landing.svg(this.svg.hasAttribute("data-hats"));
     const wipe = still ? "" : `<g data-part="wipe">${wipeSvg(theme as keyof typeof LANDINGS)}</g>`;
     this.svg.insertAdjacentHTML(
       "beforeend",
-      `<g data-part="landing"${still ? "" : ' opacity="0"'}>${night ? atNight(landing.svg()) : landing.svg()}</g>${wipe}`,
+      `<g data-part="landing"${still ? "" : ' opacity="0"'}>${night ? atNight(art) : art}</g>${wipe}`,
     );
     const scene = this.part("landing");
     this.svg.setAttribute("aria-label", "Where the ball landed");

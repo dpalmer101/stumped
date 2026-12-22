@@ -50,6 +50,17 @@ export function scatter(
   return s;
 }
 
+/** A Santa hat for the Christmas theme: a white brim `w` wide at row `y`, its tip hanging to one side. */
+export function santaHat(x: number, y: number, w: number, tip: "left" | "right" = "right") {
+  const row = (dx: number, dy: number, rw: number, h: number, fill: string) =>
+    px(tip === "right" ? x + dx : x + w - dx - rw, y - dy, rw, h, fill);
+  const red = "#d3202c";
+  let s = row(0, 0, w, 1, "#fff") + row(1, 1, w - 2, 1, red) + row(2, 2, w - 3, 1, red);
+  if (w < 7) return s + row(w - 1, 2, 1, 1, "#fff");
+  s += row(3, 3, w - 4, 1, red);
+  return s + row(w - 1, 3, 2, 2, "#fff");
+}
+
 /** A 12×12 pixel cricket ball on its way down, speed lines trailing in `trail`. */
 export function bowledBall(trail: string) {
   let s = "";

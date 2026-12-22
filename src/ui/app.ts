@@ -46,7 +46,7 @@ import { createMatcher, type Matcher, normalise } from "../engine/match";
 import { type NewsItem, newsIds, unseenNews } from "../engine/news";
 import { isNight } from "../engine/night";
 import { puzzleDate, puzzleNumber, questionIdsFor, scheduleHasWrapped } from "../engine/puzzle";
-import { isUk, parseSeasonOverride, seasonDay, seasonOf } from "../engine/season";
+import { isUk, parseSeasonOverride, type SeasonDay, seasonDay, seasonOf } from "../engine/season";
 import { shareText } from "../engine/share";
 import {
   type BallMark,
@@ -874,7 +874,7 @@ export class App {
       return `<button data-theme="${k}" aria-pressed="${k === this.saved.theme}" style="background:${t.swatch[0]};box-shadow:inset 0 -6px ${t.swatch[1]}">${t.label}<small>${t.blurb}</small></button>`;
     }).join("");
     const now = new Date();
-    const day = seasonDay(now, this.inUk, this.seasonOverride);
+    const day = this.seasonDay(now);
     const season = day && seasonOf(day);
     const [quote, by] = season ? SEASON_QUOTES[season] : this.quote;
     let top = `<h1 class="big logo" aria-label="Stumped">${[..."Stumped"].map((l) => `<span class="l" aria-hidden="true">${l}</span>`).join("")}</h1><div class="date">#${this.innings.puzzle} · ${date}</div>${day ? bannerHtml(day, now) : ""}`;
@@ -1023,6 +1023,16 @@ export class App {
     this.render();
   }
 
+  private seasonDay(now = new Date()): SeasonDay | null {
+    return seasonDay(now, this.inUk, this.seasonOverride);
+  }
+
+  /** The players wear Santa hats at Christmas. */
+  private hats(): boolean {
+    const day = this.seasonDay();
+    return !!day && seasonOf(day) === "christmas";
+  }
+
   private night(): boolean {
     // Dev server only: ?night forces the night scene for trying it out by day.
     return (
@@ -1033,7 +1043,7 @@ export class App {
 
   /** The pitch, and the panel under it that the ball's question and result go in. */
   private pitchHtml(night?: Night) {
-    return `<div class="scene">${sceneSvg(this.saved.theme, night)}
+    return `<div class="scene">${sceneSvg(this.saved.theme, night, this.hats())}
         <div class="track" id="track" aria-hidden="true"><div class="bar" id="bar"></div></div>
         <div class="callout" id="callout" aria-hidden="true"></div></div>
       <section class="panel" id="panel" aria-live="polite"></section>
@@ -1280,6 +1290,7 @@ export class App {
     this.flight = new Flight(scene, {
       theme: this.saved.theme,
       night: this.night(),
+      hats: this.hats(),
       mark,
       guess,
       answer: q.answer,

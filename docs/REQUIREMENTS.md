@@ -194,11 +194,12 @@ Run out, Hit wicket.
   shine over the ground in every theme. The first ball's scene opens almost black, and the
   floodlights flicker on 1 second later, before the ball is faced; every ball after starts lit.
   Landing scenes match: their skies and clouds are darkened the same way.
-- **Seasonal home screens** (player's local date), on top of whichever format is chosen; looks only,
+- **Seasonal looks** (player's local date), on top of whichever format is chosen; looks only,
   never questions or scoring:
   - Christmas Eve to Boxing Day (24–26 December), UK players only (a browser language with region
     GB, such as en-GB, or the Europe/London time zone): falling pixel snow, a garland of cricket-ball baubles, a holly
-    banner, snow on the walk-out button and a festive quote.
+    banner, snow on the walk-out button and a festive quote. During play the batter, bowler and
+    fielder wear Santa hats, in the Free Hit too.
   - New Year's Eve and New Year's Day: the logo on a night sky with pixel fireworks over a ground and
     its floodlights, a gold banner naming the year ending or starting, and a New Year quote.
   - `?theme=christmas-eve|christmas|boxing-day|newyear-eve|newyear` shows one on any day, `?theme=none` hides
@@ -389,3 +390,4 @@ the anonymous counts in §1.
 - 2026-12-18: Export data on the stats page (§10b) shares or downloads a CSV of every ball and Free Hit.
 - 2026-12-18: A stats page (§10b) with strengths by format, country, answer type, delivery speed and more, form, bests and Free Hit, opened from a View your stats button on home and More stats on the scorecard.
 - 2026-12-18: Rarity is lowered for non-player answers that rank Six or better in most of their other questions of the same answer type (Derbyshire was out of the ground in 14 of its 20 county questions). Started days keep their tiers.
+- 2026-12-22: With the Christmas look, the players wear Santa hats during play (§9).

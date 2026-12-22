@@ -51,6 +51,7 @@ const SCREENS = [
   ["home", "Home"],
   ["christmas", "Home at Christmas"],
   ["newyear", "Home at New Year"],
+  ["santa", "Ball one at Christmas"],
   ["help", "How to play"],
   ["news", "What's new"],
   ["ready", "Ball one, ready"],
@@ -177,6 +178,11 @@ async function screens(browser: Browser, theme: ThemeKey) {
     await page.goto(`${home}?theme=${season}`);
     await page.locator(".season-banner").waitFor();
     await still(page, theme, season);
+    if (season === "christmas") {
+      await page.getByRole("button", { name: "Walk out to bat" }).click();
+      await page.locator('[data-act="face"]').waitFor();
+      await still(page, theme, "santa");
+    }
   }
   await page.goto(home);
   await page.getByRole("button", { name: "How to play" }).click();

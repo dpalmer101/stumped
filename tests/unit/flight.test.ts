@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { freeHitBand, percentOff } from "../../src/engine/free-hit";
 import type { ThemeKey } from "../../src/storage";
 import { flightSvg, landsAt, offAt, ZONES } from "../../src/ui/flight";
+import { santaHat } from "../../src/ui/pixels";
 import { THEMES } from "../../src/ui/themes";
 
 describe("where Free Hit's ball lands", () => {
@@ -27,10 +28,22 @@ describe("where Free Hit's ball lands", () => {
 
   it("labels every band in every format", () => {
     for (const theme of Object.keys(THEMES) as ThemeKey[]) {
-      const svg = flightSvg(theme, 280, "ootg", false);
+      const svg = flightSvg(theme, 280, "ootg", false, false);
       for (const text of ["1 · within 80%", "2 · within 40%", "12 · within 5%"])
         expect(svg).toContain(text);
-      expect(flightSvg(theme, 280, "ootg", true) !== svg).toBe(theme !== "hundred");
+      expect(flightSvg(theme, 280, "ootg", true, false) !== svg).toBe(theme !== "hundred");
+    }
+  });
+
+  it("puts Santa hats on the batter and the fielder only when asked", () => {
+    for (const theme of Object.keys(THEMES) as ThemeKey[]) {
+      const [batter, fielder] = [santaHat(8, 31, 5), santaHat(44, 31, 5)];
+      const festive = flightSvg(theme, 280, "ootg", false, true);
+      expect(festive).toContain(batter);
+      expect(festive).toContain(fielder);
+      expect(festive.replace(batter, "").replace(fielder, "")).toBe(
+        flightSvg(theme, 280, "ootg", false, false),
+      );
     }
   });
 });

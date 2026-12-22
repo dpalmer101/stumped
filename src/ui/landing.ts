@@ -1,6 +1,6 @@
 import type { Tier } from "../engine/types";
 import type { ThemeKey } from "../storage";
-import { crowd, P, pixelText, px, rng, scatter } from "./pixels";
+import { crowd, P, pixelText, px, rng, santaHat, scatter } from "./pixels";
 import { THEMES } from "./themes";
 
 /**
@@ -23,7 +23,8 @@ export type Key = [number, Props];
 export type Track = (part: string, keys: Key[]) => void;
 
 export interface Landing {
-  svg(): string;
+  /** `hats` puts Santa hats on any players in it, for Christmas. */
+  svg(hats?: boolean): string;
   play(track: Track): void;
 }
 
@@ -188,7 +189,7 @@ const burst = (t: number, from: string, to: string): Key[] => [
 const village: Record<LandingTier, Landing> = {
   // Over the rope into a family picnic; the fielder's dive is too late and the dog fetches it.
   four: {
-    svg() {
+    svg(hats = false) {
       let s = px(0, 0, 90, 12, "#a9d8f2") + px(0, 12, 90, 6, "#e6f4fb");
       s += px(12, 3, 10, 2, CLOUD) + px(14, 2, 5, 1, CLOUD) + px(60, 5, 8, 1, CLOUD);
       for (let x = 0; x < 90; x += 7)
@@ -228,7 +229,8 @@ const village: Record<LandingTier, Landing> = {
           px(20, 42, 3, 1, "#2f6b45") +
           px(23, 43, 8, 3, "#ffffff") +
           px(31, 44, 6, 2, "#f3efe2") +
-          px(37, 44, 1, 2, "#333"),
+          px(37, 44, 1, 2, "#333") +
+          (hats ? santaHat(19, 42, 5) : ""),
       );
       s += G(
         "dust",

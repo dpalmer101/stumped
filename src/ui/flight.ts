@@ -2,7 +2,7 @@ import { bullseye, FREE_HIT_BANDS, percentOff, percentText } from "../engine/fre
 import type { BallMark } from "../engine/stats";
 import type { ThemeKey } from "../storage";
 import { NIGHT_ALPHA, NIGHT_TINT, WIPE_IN, wipeKeys, wipeSvg } from "./landing";
-import { crowd, P, px } from "./pixels";
+import { crowd, P, px, santaHat } from "./pixels";
 import { THEMES } from "./themes";
 
 /**
@@ -179,9 +179,17 @@ const fireworks = (theme: ThemeKey, night: boolean) =>
     return g(`burst${i}`, sparks, `fill="${(day ? DEEP : BRIGHT)[i]}" ${HIDDEN}`);
   }).join("");
 
-export function flightSvg(theme: ThemeKey, landX: number, mark: BallMark, night: boolean): string {
+export function flightSvg(
+  theme: ThemeKey,
+  landX: number,
+  mark: BallMark,
+  night: boolean,
+  hats: boolean,
+): string {
   const c = THEMES[theme].scene;
   const l = LOOKS[theme];
+  const player = (x: number, y: number, kit: string) =>
+    person(x, y, kit, c.helmet, c.skin) + (hats ? santaHat(x, y - 1, 5) : "");
   let sky = px(0, 0, VIEW, 22, l.sky[0]) + px(0, 22, VIEW, 16, l.sky[1]);
   if (night && theme !== "hundred")
     sky += px(0, 0, VIEW, 38, NIGHT_TINT, `opacity="${NIGHT_ALPHA}"`);
@@ -198,14 +206,14 @@ export function flightSvg(theme: ThemeKey, landX: number, mark: BallMark, night:
   for (let x = STAND + 1; x < WALL - 2; x += 4)
     fans += crowd(x, standTop(x) - 1, 4, 47 - standTop(x), l.fans, 0.42, x);
   w += g("fans", fans) + outside(theme, mark === "ootg" ? landX : 285);
-  w += px(4, 34, 1, 11, "#f1e6c8") + person(8, 32, c.kit, c.helmet, c.skin);
+  w += px(4, 34, 1, 11, "#f1e6c8") + player(8, 32, c.kit);
   w += px(12, 36, 2, 1, c.kit) + g("bat", px(14, 28, 2, 9, "#d9b779"));
   const arms =
     px(43, 31, 1, 4, c.kit2) +
     px(49, 31, 1, 4, c.kit2) +
     px(43, 30, 1, 1, c.skin) +
     px(49, 30, 1, 1, c.skin);
-  w += g("cover", person(44, 32, c.kit2, c.helmet, c.skin) + g("arms", arms, HIDDEN));
+  w += g("cover", player(44, 32, c.kit2) + g("arms", arms, HIDDEN));
   const drops =
     px(-3, -3, 1, 2, "#fff") +
     px(0, -6, 1, 3, "#fff") +
@@ -233,6 +241,7 @@ const AFTER_MS = 2600;
 export interface FlightOptions {
   theme: ThemeKey;
   night: boolean;
+  hats: boolean;
   mark: BallMark;
   guess: number;
   answer: number;
@@ -269,7 +278,7 @@ export class Flight {
     this.dur = 900 + this.landX * 4.6;
     this.el = document.createElement("div");
     this.el.className = "flight";
-    this.el.innerHTML = flightSvg(opts.theme, this.landX, opts.mark, opts.night);
+    this.el.innerHTML = flightSvg(opts.theme, this.landX, opts.mark, opts.night, opts.hats);
     this.meter = document.createElement("div");
     this.meter.className = "meter";
     this.meter.setAttribute("aria-hidden", "true");
